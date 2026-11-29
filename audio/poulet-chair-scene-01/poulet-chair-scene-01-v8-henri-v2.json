@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-01",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Une dernière chose. Les poulets élevés ensemble forment une bande. Dans la prochaine leçon, nous verrons combien de bandes on peut élever en une année.",
+ "texte_prononce": "Une dernière chose. Les poulets élevés ensemble forment une bande. Dans la prochaine leçon, nous verrons combien de bandes on peut élever en une année.",
+ "substitutions": [],
+ "duree_ms": 9384,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "dernière",
+   "debut_ms": 312,
+   "duree_ms": 350
+  },
+  {
+   "texte": "chose",
+   "debut_ms": 675,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 2000,
+   "duree_ms": 212
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2225,
+   "duree_ms": 238
+  },
+  {
+   "texte": "élevés",
+   "debut_ms": 2475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 2800,
+   "duree_ms": 425
+  },
+  {
+   "texte": "forment",
+   "debut_ms": 3238,
+   "duree_ms": 250
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3500,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 3612,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4912,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 5225,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 5625,
+   "duree_ms": 400
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 6325,
+   "duree_ms": 100
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 6438,
+   "duree_ms": 238
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 6688,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7025,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 7150,
+   "duree_ms": 238
+  },
+  {
+   "texte": "on",
+   "debut_ms": 7400,
+   "duree_ms": 75
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 7488,
+   "duree_ms": 138
+  },
+  {
+   "texte": "élever",
+   "debut_ms": 7638,
+   "duree_ms": 312
+  },
+  {
+   "texte": "en",
+   "debut_ms": 7962,
+   "duree_ms": 62
+  },
+  {
+   "texte": "une",
+   "debut_ms": 8038,
+   "duree_ms": 162
+  },
+  {
+   "texte": "année",
+   "debut_ms": 8212,
+   "duree_ms": 300
+  }
+ ]
+}
