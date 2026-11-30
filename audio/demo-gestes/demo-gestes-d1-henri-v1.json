@@ -1,0 +1,42 @@
+{
+ "scene": "demo-gestes",
+ "segment": "d1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Voyons ensemble comment calculer un bénéfice.",
+ "texte_prononce": "Voyons ensemble comment calculer un bénéfice.",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "Voyons",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 488,
+   "duree_ms": 450
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 950,
+   "duree_ms": 300
+  },
+  {
+   "texte": "calculer",
+   "debut_ms": 1262,
+   "duree_ms": 488
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1762,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bénéfice",
+   "debut_ms": 1838,
+   "duree_ms": 762
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "demo-gestes",
+ "segment": "d6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ton bénéfice est donc de trois mille francs.",
+ "texte_prononce": "Ton bénéfice est donc de trois mille francs.",
+ "substitutions": [],
+ "duree_ms": 2832,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "bénéfice",
+   "debut_ms": 288,
+   "duree_ms": 512
+  },
+  {
+   "texte": "est",
+   "debut_ms": 812,
+   "duree_ms": 62
+  },
+  {
+   "texte": "donc",
+   "debut_ms": 888,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1125,
+   "duree_ms": 100
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1238,
+   "duree_ms": 200
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1450,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1625,
+   "duree_ms": 325
+  }
+ ]
+}

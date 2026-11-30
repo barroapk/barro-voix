@@ -1,0 +1,117 @@
+{
+ "scene": "demo-gestes",
+ "segment": "d3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Prenons un exemple. Tu achètes un sac de maïs à quinze mille francs, et tu le revends à dix-huit mille francs.",
+ "texte_prononce": "Prenons un exemple. Tu achètes un sac de maïs à quinze mille francs, et tu le revends à dix-huit mille francs.",
+ "substitutions": [],
+ "duree_ms": 6744,
+ "reperes": [
+  {
+   "texte": "Prenons",
+   "debut_ms": 100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 450,
+   "duree_ms": 62
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 525,
+   "duree_ms": 600
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 2000,
+   "duree_ms": 162
+  },
+  {
+   "texte": "achètes",
+   "debut_ms": 2175,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2525,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sac",
+   "debut_ms": 2612,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2838,
+   "duree_ms": 100
+  },
+  {
+   "texte": "maïs",
+   "debut_ms": 2950,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3250,
+   "duree_ms": 75
+  },
+  {
+   "texte": "quinze",
+   "debut_ms": 3338,
+   "duree_ms": 262
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 3612,
+   "duree_ms": 150
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 3775,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4412,
+   "duree_ms": 38
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4462,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4612,
+   "duree_ms": 75
+  },
+  {
+   "texte": "revends",
+   "debut_ms": 4700,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5000,
+   "duree_ms": 50
+  },
+  {
+   "texte": "dix-huit",
+   "debut_ms": 5062,
+   "duree_ms": 300
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 5375,
+   "duree_ms": 150
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 5538,
+   "duree_ms": 312
+  }
+ ]
+}

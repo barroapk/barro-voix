@@ -1,0 +1,87 @@
+{
+ "scene": "demo-gestes",
+ "segment": "d2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le bénéfice, c'est le prix de vente moins le prix d'achat. Retiens bien cette règle.",
+ "texte_prononce": "Le bénéfice, c'est le prix de vente moins le prix d'achat. Retiens bien cette règle.",
+ "substitutions": [],
+ "duree_ms": 6096,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "bénéfice",
+   "debut_ms": 312,
+   "duree_ms": 675
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1250,
+   "duree_ms": 162
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1425,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1538,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1725,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 1850,
+   "duree_ms": 250
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2112,
+   "duree_ms": 175
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2300,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2400,
+   "duree_ms": 162
+  },
+  {
+   "texte": "d'achat",
+   "debut_ms": 2575,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Retiens",
+   "debut_ms": 3912,
+   "duree_ms": 450
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 4375,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cette",
+   "debut_ms": 4588,
+   "duree_ms": 225
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 4825,
+   "duree_ms": 375
+  }
+ ]
+}

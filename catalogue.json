@@ -4442,5 +4442,71 @@
   "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/poulet-chair-scene-01/poulet-chair-scene-01-v8-henri-v2.json",
   "duree_ms": 9384,
   "date": "2026-11-29T18:33:01.913023+00:00"
+ },
+ {
+  "scene": "demo-gestes",
+  "segment": "d1",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d1-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d1-henri-v1.json",
+  "duree_ms": 3480,
+  "date": "2026-11-30T00:33:46.753774+00:00"
+ },
+ {
+  "scene": "demo-gestes",
+  "segment": "d2",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d2-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d2-henri-v1.json",
+  "duree_ms": 6096,
+  "date": "2026-11-30T00:33:48.194476+00:00"
+ },
+ {
+  "scene": "demo-gestes",
+  "segment": "d3",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d3-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d3-henri-v1.json",
+  "duree_ms": 6744,
+  "date": "2026-11-30T00:33:49.897026+00:00"
+ },
+ {
+  "scene": "demo-gestes",
+  "segment": "d4",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d4-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d4-henri-v1.json",
+  "duree_ms": 7416,
+  "date": "2026-11-30T00:33:51.500643+00:00"
+ },
+ {
+  "scene": "demo-gestes",
+  "segment": "d5",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d5-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d5-henri-v1.json",
+  "duree_ms": 6144,
+  "date": "2026-11-30T00:33:52.797145+00:00"
+ },
+ {
+  "scene": "demo-gestes",
+  "segment": "d6",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d6-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d6-henri-v1.json",
+  "duree_ms": 2832,
+  "date": "2026-11-30T00:33:53.685405+00:00"
  }
 ]
