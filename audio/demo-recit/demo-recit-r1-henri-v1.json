@@ -1,0 +1,77 @@
+{
+ "scene": "demo-recit",
+ "segment": "r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Voici Awa. Elle vend des tomates au marché, mais elle gagne très peu.",
+ "texte_prononce": "Voici Awa. Elle vend des tomates au marché, mais elle gagne très peu.",
+ "substitutions": [],
+ "duree_ms": 5304,
+ "reperes": [
+  {
+   "texte": "Voici",
+   "debut_ms": 100,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 612,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 1800,
+   "duree_ms": 175
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 1988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2125,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tomates",
+   "debut_ms": 2250,
+   "duree_ms": 325
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2588,
+   "duree_ms": 38
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 2638,
+   "duree_ms": 450
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 3400,
+   "duree_ms": 125
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 3538,
+   "duree_ms": 150
+  },
+  {
+   "texte": "gagne",
+   "debut_ms": 3700,
+   "duree_ms": 225
+  },
+  {
+   "texte": "très",
+   "debut_ms": 3938,
+   "duree_ms": 200
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4150,
+   "duree_ms": 262
+  }
+ ]
+}

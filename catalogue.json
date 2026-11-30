@@ -4508,5 +4508,49 @@
   "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-gestes/demo-gestes-d6-henri-v1.json",
   "duree_ms": 2832,
   "date": "2026-11-30T00:33:53.685405+00:00"
+ },
+ {
+  "scene": "demo-recit",
+  "segment": "r1",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-recit/demo-recit-r1-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-recit/demo-recit-r1-henri-v1.json",
+  "duree_ms": 5304,
+  "date": "2026-11-30T01:19:58.715911+00:00"
+ },
+ {
+  "scene": "demo-recit",
+  "segment": "r2",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-recit/demo-recit-r2-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-recit/demo-recit-r2-henri-v1.json",
+  "duree_ms": 6672,
+  "date": "2026-11-30T01:20:00.674750+00:00"
+ },
+ {
+  "scene": "demo-recit",
+  "segment": "r3",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-recit/demo-recit-r3-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-recit/demo-recit-r3-henri-v1.json",
+  "duree_ms": 4536,
+  "date": "2026-11-30T01:20:02.039663+00:00"
+ },
+ {
+  "scene": "demo-recit",
+  "segment": "r4",
+  "voix": "henri",
+  "version": 1,
+  "actif": true,
+  "audio": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-recit/demo-recit-r4-henri-v1.mp3",
+  "reperes": "https://cdn.jsdelivr.net/gh/barroapk/barro-voix@main/audio/demo-recit/demo-recit-r4-henri-v1.json",
+  "duree_ms": 4536,
+  "date": "2026-11-30T01:20:03.356219+00:00"
  }
 ]

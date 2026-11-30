@@ -1,0 +1,107 @@
+{
+ "scene": "demo-recit",
+ "segment": "r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un jour, elle se lance dans l'élevage de poulets de chair. Elle installe ses poussins avec beaucoup de soin.",
+ "texte_prononce": "Un jour, elle se lance dans l'élevage de poulets de chair. Elle installe ses poussins avec beaucoup de soin.",
+ "substitutions": [],
+ "duree_ms": 6672,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 275,
+   "duree_ms": 325
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 950,
+   "duree_ms": 100
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1062,
+   "duree_ms": 112
+  },
+  {
+   "texte": "lance",
+   "debut_ms": 1188,
+   "duree_ms": 200
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "l'élevage",
+   "debut_ms": 1525,
+   "duree_ms": 375
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2050,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 2438,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 3762,
+   "duree_ms": 175
+  },
+  {
+   "texte": "installe",
+   "debut_ms": 3950,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4300,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 4462,
+   "duree_ms": 338
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4812,
+   "duree_ms": 212
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 5038,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5325,
+   "duree_ms": 138
+  },
+  {
+   "texte": "soin",
+   "debut_ms": 5475,
+   "duree_ms": 325
+  }
+ ]
+}
