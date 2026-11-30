@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les microbes de l'ancienne bande restent dans la litière, sur les murs et sur le sol. Le vide sanitaire les empêche de passer à la nouvelle bande.",
+ "texte_prononce": "Les microbes de l'ancienne bande restent dans la litière, sur les murs et sur le sol. Le vide sanitaire les empêche de passer à la nouvelle bande.",
+ "substitutions": [],
+ "duree_ms": 9264,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 322,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 743,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'ancienne",
+   "debut_ms": 852,
+   "duree_ms": 435
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 1300,
+   "duree_ms": 245
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 1558,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1911,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2034,
+   "duree_ms": 68
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 2115,
+   "duree_ms": 584
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2985,
+   "duree_ms": 177
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3175,
+   "duree_ms": 82
+  },
+  {
+   "texte": "murs",
+   "debut_ms": 3270,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3501,
+   "duree_ms": 54
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 3569,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3746,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 3882,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 5299,
+   "duree_ms": 217
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 5530,
+   "duree_ms": 204
+  },
+  {
+   "texte": "sanitaire",
+   "debut_ms": 5747,
+   "duree_ms": 503
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6264,
+   "duree_ms": 95
+  },
+  {
+   "texte": "empêche",
+   "debut_ms": 6372,
+   "duree_ms": 421
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6807,
+   "duree_ms": 149
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 6970,
+   "duree_ms": 367
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7351,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7405,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nouvelle",
+   "debut_ms": 7500,
+   "duree_ms": 340
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 7853,
+   "duree_ms": 448
+  }
+ ]
+}

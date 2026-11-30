@@ -1,0 +1,177 @@
+{
+ "scene": "poulet-chair-scene-02-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Parce que les microbes de l'ancienne bande sont encore là, sur le sol, les murs et le matériel. Les poussins sont fragiles. En attendant, on leur donne un poulailler propre pour bien démarrer.",
+ "texte_prononce": "Parce que les microbes de l'ancienne bande sont encore là, sur le sol, les murs et le matériel. Les poussins sont fragiles. En attendant, on leur donne un poulailler propre pour bien démarrer.",
+ "substitutions": [],
+ "duree_ms": 12840,
+ "reperes": [
+  {
+   "texte": "Parce",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "que",
+   "debut_ms": 417,
+   "duree_ms": 95
+  },
+  {
+   "texte": "les",
+   "debut_ms": 526,
+   "duree_ms": 82
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 621,
+   "duree_ms": 435
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1069,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'ancienne",
+   "debut_ms": 1178,
+   "duree_ms": 421
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 1612,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1857,
+   "duree_ms": 136
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2007,
+   "duree_ms": 421
+  },
+  {
+   "texte": "là",
+   "debut_ms": 2441,
+   "duree_ms": 190
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2971,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3161,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 3297,
+   "duree_ms": 340
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4017,
+   "duree_ms": 109
+  },
+  {
+   "texte": "murs",
+   "debut_ms": 4140,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4371,
+   "duree_ms": 27
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4411,
+   "duree_ms": 68
+  },
+  {
+   "texte": "matériel",
+   "debut_ms": 4493,
+   "duree_ms": 761
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 6196,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 6440,
+   "duree_ms": 367
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 6821,
+   "duree_ms": 163
+  },
+  {
+   "texte": "fragiles",
+   "debut_ms": 6997,
+   "duree_ms": 652
+  },
+  {
+   "texte": "En",
+   "debut_ms": 8587,
+   "duree_ms": 163
+  },
+  {
+   "texte": "attendant",
+   "debut_ms": 8764,
+   "duree_ms": 584
+  },
+  {
+   "texte": "on",
+   "debut_ms": 9620,
+   "duree_ms": 54
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 9688,
+   "duree_ms": 149
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 9851,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 10068,
+   "duree_ms": 68
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 10149,
+   "duree_ms": 408
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 10571,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 10965,
+   "duree_ms": 190
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 11168,
+   "duree_ms": 190
+  },
+  {
+   "texte": "démarrer",
+   "debut_ms": 11372,
+   "duree_ms": 516
+  }
+ ]
+}

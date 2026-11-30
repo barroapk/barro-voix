@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Prends un calendrier. Les poussins arrivent début janvier. Ils sont vendus vers la mi-février. Puis le poulailler se repose. La bande suivante arrive vers le début mars.",
+ "texte_prononce": "Prends un calendrier. Les poussins arrivent début janvier. Ils sont vendus vers la mi-février. Puis le poulailler se repose. La bande suivante arrive vers le début mars.",
+ "substitutions": [],
+ "duree_ms": 13344,
+ "reperes": [
+  {
+   "texte": "Prends",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "un",
+   "debut_ms": 349,
+   "duree_ms": 68
+  },
+  {
+   "texte": "calendrier",
+   "debut_ms": 430,
+   "duree_ms": 720
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 2106,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2351,
+   "duree_ms": 380
+  },
+  {
+   "texte": "arrivent",
+   "debut_ms": 2745,
+   "duree_ms": 258
+  },
+  {
+   "texte": "début",
+   "debut_ms": 3016,
+   "duree_ms": 285
+  },
+  {
+   "texte": "janvier",
+   "debut_ms": 3315,
+   "duree_ms": 543
+  },
+  {
+   "texte": "Ils",
+   "debut_ms": 4796,
+   "duree_ms": 217
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 5027,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 5177,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 5503,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5734,
+   "duree_ms": 82
+  },
+  {
+   "texte": "mi-février",
+   "debut_ms": 5829,
+   "duree_ms": 761
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 7527,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7717,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 7853,
+   "duree_ms": 408
+  },
+  {
+   "texte": "se",
+   "debut_ms": 8274,
+   "duree_ms": 149
+  },
+  {
+   "texte": "repose",
+   "debut_ms": 8438,
+   "duree_ms": 639
+  },
+  {
+   "texte": "La",
+   "debut_ms": 10027,
+   "duree_ms": 217
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 10258,
+   "duree_ms": 231
+  },
+  {
+   "texte": "suivante",
+   "debut_ms": 10503,
+   "duree_ms": 448
+  },
+  {
+   "texte": "arrive",
+   "debut_ms": 10965,
+   "duree_ms": 258
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 11236,
+   "duree_ms": 190
+  },
+  {
+   "texte": "le",
+   "debut_ms": 11440,
+   "duree_ms": 95
+  },
+  {
+   "texte": "début",
+   "debut_ms": 11549,
+   "duree_ms": 258
+  },
+  {
+   "texte": "mars",
+   "debut_ms": 11821,
+   "duree_ms": 584
+  }
+ ]
+}

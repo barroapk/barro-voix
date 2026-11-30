@@ -1,0 +1,177 @@
+{
+ "scene": "poulet-chair-scene-02-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La litière, c'est la couche posée sur le sol du poulailler, souvent des copeaux de bois blanc. Elle absorbe l'humidité et les fientes. Après une bande, elle est sale : on la sort entièrement.",
+ "texte_prononce": "La litière, c'est la couche posée sur le sol du poulailler, souvent des copeaux de bois blanc. Elle absorbe l'humidité et les fientes. Après une bande, elle est sale : on la sort entièrement.",
+ "substitutions": [],
+ "duree_ms": 12697,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 308,
+   "duree_ms": 557
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1164,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1286,
+   "duree_ms": 95
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 1395,
+   "duree_ms": 272
+  },
+  {
+   "texte": "posée",
+   "debut_ms": 1680,
+   "duree_ms": 340
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2034,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2210,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 2333,
+   "duree_ms": 217
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2564,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2713,
+   "duree_ms": 516
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 3528,
+   "duree_ms": 299
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3841,
+   "duree_ms": 122
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 3977,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4316,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 4452,
+   "duree_ms": 177
+  },
+  {
+   "texte": "blanc",
+   "debut_ms": 4642,
+   "duree_ms": 326
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 5910,
+   "duree_ms": 190
+  },
+  {
+   "texte": "absorbe",
+   "debut_ms": 6114,
+   "duree_ms": 421
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 6549,
+   "duree_ms": 598
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7160,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7201,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fientes",
+   "debut_ms": 7323,
+   "duree_ms": 584
+  },
+  {
+   "texte": "Après",
+   "debut_ms": 8859,
+   "duree_ms": 367
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9239,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 9375,
+   "duree_ms": 340
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 10068,
+   "duree_ms": 95
+  },
+  {
+   "texte": "est",
+   "debut_ms": 10177,
+   "duree_ms": 54
+  },
+  {
+   "texte": "sale",
+   "debut_ms": 10245,
+   "duree_ms": 326
+  },
+  {
+   "texte": "on",
+   "debut_ms": 10747,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 10815,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sort",
+   "debut_ms": 10938,
+   "duree_ms": 217
+  },
+  {
+   "texte": "entièrement",
+   "debut_ms": 11168,
+   "duree_ms": 584
+  }
+ ]
+}

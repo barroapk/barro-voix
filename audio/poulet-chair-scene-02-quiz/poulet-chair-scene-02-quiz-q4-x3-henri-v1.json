@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'ordre est simple : vendre, sortir la litière, nettoyer, désinfecter, laisser vide. Ensuite seulement, les nouveaux poussins arrivent.",
+ "texte_prononce": "L'ordre est simple : vendre, sortir la litière, nettoyer, désinfecter, laisser vide. Ensuite seulement, les nouveaux poussins arrivent.",
+ "substitutions": [],
+ "duree_ms": 10272,
+ "reperes": [
+  {
+   "texte": "L'ordre",
+   "debut_ms": 104,
+   "duree_ms": 394
+  },
+  {
+   "texte": "est",
+   "debut_ms": 512,
+   "duree_ms": 54
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 580,
+   "duree_ms": 340
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 1123,
+   "duree_ms": 367
+  },
+  {
+   "texte": "sortir",
+   "debut_ms": 1776,
+   "duree_ms": 367
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2156,
+   "duree_ms": 68
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 2238,
+   "duree_ms": 557
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 3121,
+   "duree_ms": 557
+  },
+  {
+   "texte": "désinfecter",
+   "debut_ms": 3922,
+   "duree_ms": 802
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 5050,
+   "duree_ms": 326
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 5390,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Ensuite",
+   "debut_ms": 6766,
+   "duree_ms": 476
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 7255,
+   "duree_ms": 448
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7962,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nouveaux",
+   "debut_ms": 8071,
+   "duree_ms": 312
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 8397,
+   "duree_ms": 380
+  },
+  {
+   "texte": "arrivent",
+   "debut_ms": 8791,
+   "duree_ms": 516
+  }
+ ]
+}

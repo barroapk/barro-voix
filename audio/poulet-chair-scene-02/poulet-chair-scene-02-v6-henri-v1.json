@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-02",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce repos du poulailler vide porte un nom : le vide sanitaire. Il sert à casser le cycle des microbes.",
+ "texte_prononce": "Ce repos du poulailler vide porte un nom : le vide sanitaire. Il sert à casser le cycle des microbes.",
+ "substitutions": [],
+ "duree_ms": 6888,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "repos",
+   "debut_ms": 325,
+   "duree_ms": 275
+  },
+  {
+   "texte": "du",
+   "debut_ms": 612,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 738,
+   "duree_ms": 375
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 1125,
+   "duree_ms": 175
+  },
+  {
+   "texte": "porte",
+   "debut_ms": 1312,
+   "duree_ms": 262
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1588,
+   "duree_ms": 62
+  },
+  {
+   "texte": "nom",
+   "debut_ms": 1662,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2088,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 2188,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sanitaire",
+   "debut_ms": 2388,
+   "duree_ms": 675
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3938,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 4162,
+   "duree_ms": 200
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4375,
+   "duree_ms": 62
+  },
+  {
+   "texte": "casser",
+   "debut_ms": 4450,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4788,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cycle",
+   "debut_ms": 4938,
+   "duree_ms": 312
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5262,
+   "duree_ms": 100
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 5375,
+   "duree_ms": 638
+  }
+ ]
+}

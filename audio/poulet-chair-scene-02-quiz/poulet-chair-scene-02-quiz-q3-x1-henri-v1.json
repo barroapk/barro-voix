@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Fais le calcul. Cinquante-deux semaines divisées par huit semaines, cela fait six et demi. On peut donc élever environ six bandes par an.",
+ "texte_prononce": "Fais le calcul. Cinquante-deux semaines divisées par huit semaines, cela fait six et demi. On peut donc élever environ six bandes par an.",
+ "substitutions": [],
+ "duree_ms": 10008,
+ "reperes": [
+  {
+   "texte": "Fais",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "le",
+   "debut_ms": 349,
+   "duree_ms": 95
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 458,
+   "duree_ms": 693
+  },
+  {
+   "texte": "Cinquante-deux",
+   "debut_ms": 2092,
+   "duree_ms": 666
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 2772,
+   "duree_ms": 326
+  },
+  {
+   "texte": "divisées",
+   "debut_ms": 3111,
+   "duree_ms": 448
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3573,
+   "duree_ms": 177
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 3764,
+   "duree_ms": 163
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 3940,
+   "duree_ms": 448
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 4728,
+   "duree_ms": 285
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 5027,
+   "duree_ms": 177
+  },
+  {
+   "texte": "six",
+   "debut_ms": 5217,
+   "duree_ms": 285
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5516,
+   "duree_ms": 54
+  },
+  {
+   "texte": "demi",
+   "debut_ms": 5584,
+   "duree_ms": 408
+  },
+  {
+   "texte": "On",
+   "debut_ms": 6929,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 7133,
+   "duree_ms": 163
+  },
+  {
+   "texte": "donc",
+   "debut_ms": 7310,
+   "duree_ms": 258
+  },
+  {
+   "texte": "élever",
+   "debut_ms": 7582,
+   "duree_ms": 245
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 7840,
+   "duree_ms": 380
+  },
+  {
+   "texte": "six",
+   "debut_ms": 8234,
+   "duree_ms": 190
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 8438,
+   "duree_ms": 231
+  },
+  {
+   "texte": "par",
+   "debut_ms": 8682,
+   "duree_ms": 177
+  },
+  {
+   "texte": "an",
+   "debut_ms": 8872,
+   "duree_ms": 190
+  }
+ ]
+}

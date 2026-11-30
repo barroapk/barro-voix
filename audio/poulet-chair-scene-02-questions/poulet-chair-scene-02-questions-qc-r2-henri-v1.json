@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-02-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce qui compte surtout, c'est l'ordre : sortir la litière, nettoyer, désinfecter, puis laisser le poulailler vide et ouvert, bien sec avant les nouveaux poussins.",
+ "texte_prononce": "Ce qui compte surtout, c'est l'ordre : sortir la litière, nettoyer, désinfecter, puis laisser le poulailler vide et ouvert, bien sec avant les nouveaux poussins.",
+ "substitutions": [],
+ "duree_ms": 10008,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 362,
+   "duree_ms": 149
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 526,
+   "duree_ms": 245
+  },
+  {
+   "texte": "surtout",
+   "debut_ms": 784,
+   "duree_ms": 421
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1517,
+   "duree_ms": 136
+  },
+  {
+   "texte": "l'ordre",
+   "debut_ms": 1667,
+   "duree_ms": 326
+  },
+  {
+   "texte": "sortir",
+   "debut_ms": 2197,
+   "duree_ms": 380
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2591,
+   "duree_ms": 68
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 2672,
+   "duree_ms": 557
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 3542,
+   "duree_ms": 530
+  },
+  {
+   "texte": "désinfecter",
+   "debut_ms": 4330,
+   "duree_ms": 802
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 5458,
+   "duree_ms": 149
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 5621,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5906,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 6028,
+   "duree_ms": 394
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 6436,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6667,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 6735,
+   "duree_ms": 435
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 7509,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 7754,
+   "duree_ms": 245
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 8012,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8189,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nouveaux",
+   "debut_ms": 8297,
+   "duree_ms": 272
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 8583,
+   "duree_ms": 476
+  }
+ ]
+}

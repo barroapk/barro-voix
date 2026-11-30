@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Élevage, nettoyage et vide sanitaire : combien de semaines en tout ?",
+ "texte_prononce": "Élevage, nettoyage et vide sanitaire : combien de semaines en tout ?",
+ "substitutions": [],
+ "duree_ms": 4584,
+ "reperes": [
+  {
+   "texte": "Élevage",
+   "debut_ms": 100,
+   "duree_ms": 562
+  },
+  {
+   "texte": "nettoyage",
+   "debut_ms": 975,
+   "duree_ms": 525
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1512,
+   "duree_ms": 38
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 1562,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sanitaire",
+   "debut_ms": 1762,
+   "duree_ms": 625
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 2562,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2888,
+   "duree_ms": 112
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 3012,
+   "duree_ms": 300
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3325,
+   "duree_ms": 75
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 3412,
+   "duree_ms": 288
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La vieille litière est sale et pleine de microbes. On la sort entièrement, avant de nettoyer et de désinfecter.",
+ "texte_prononce": "La vieille litière est sale et pleine de microbes. On la sort entièrement, avant de nettoyer et de désinfecter.",
+ "substitutions": [],
+ "duree_ms": 7752,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "vieille",
+   "debut_ms": 335,
+   "duree_ms": 245
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 593,
+   "duree_ms": 421
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1028,
+   "duree_ms": 54
+  },
+  {
+   "texte": "sale",
+   "debut_ms": 1096,
+   "duree_ms": 231
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1341,
+   "duree_ms": 68
+  },
+  {
+   "texte": "pleine",
+   "debut_ms": 1422,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1721,
+   "duree_ms": 95
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 1830,
+   "duree_ms": 693
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3465,
+   "duree_ms": 163
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3641,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sort",
+   "debut_ms": 3791,
+   "duree_ms": 231
+  },
+  {
+   "texte": "entièrement",
+   "debut_ms": 4035,
+   "duree_ms": 543
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 4918,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5177,
+   "duree_ms": 109
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 5299,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5774,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5829,
+   "duree_ms": 122
+  },
+  {
+   "texte": "désinfecter",
+   "debut_ms": 5965,
+   "duree_ms": 856
+  }
+ ]
+}

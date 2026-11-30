@@ -1,0 +1,167 @@
+{
+ "scene": "poulet-chair-scene-02",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Dans la leçon précédente, nous avons vu qu'un poulet de chair est prêt en six semaines environ. Aujourd'hui, nous allons compter combien de bandes on peut élever en une année.",
+ "texte_prononce": "Bonjour ! Dans la leçon précédente, nous avons vu qu'un poulet de chair est prêt en six semaines environ. Aujourd'hui, nous allons compter combien de bandes on peut élever en une année.",
+ "substitutions": [],
+ "duree_ms": 10848,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 1650,
+   "duree_ms": 212
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1875,
+   "duree_ms": 62
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 1950,
+   "duree_ms": 300
+  },
+  {
+   "texte": "précédente",
+   "debut_ms": 2262,
+   "duree_ms": 625
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 3188,
+   "duree_ms": 112
+  },
+  {
+   "texte": "avons",
+   "debut_ms": 3312,
+   "duree_ms": 212
+  },
+  {
+   "texte": "vu",
+   "debut_ms": 3538,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 3662,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 3838,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4088,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 4238,
+   "duree_ms": 225
+  },
+  {
+   "texte": "est",
+   "debut_ms": 4475,
+   "duree_ms": 50
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 4538,
+   "duree_ms": 188
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4738,
+   "duree_ms": 88
+  },
+  {
+   "texte": "six",
+   "debut_ms": 4838,
+   "duree_ms": 175
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 5025,
+   "duree_ms": 288
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 5325,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 6625,
+   "duree_ms": 588
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7525,
+   "duree_ms": 125
+  },
+  {
+   "texte": "allons",
+   "debut_ms": 7662,
+   "duree_ms": 212
+  },
+  {
+   "texte": "compter",
+   "debut_ms": 7888,
+   "duree_ms": 275
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 8175,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8512,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 8638,
+   "duree_ms": 225
+  },
+  {
+   "texte": "on",
+   "debut_ms": 8875,
+   "duree_ms": 75
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 8962,
+   "duree_ms": 150
+  },
+  {
+   "texte": "élever",
+   "debut_ms": 9125,
+   "duree_ms": 300
+  },
+  {
+   "texte": "en",
+   "debut_ms": 9438,
+   "duree_ms": 62
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9512,
+   "duree_ms": 162
+  },
+  {
+   "texte": "année",
+   "debut_ms": 9688,
+   "duree_ms": 300
+  }
+ ]
+}

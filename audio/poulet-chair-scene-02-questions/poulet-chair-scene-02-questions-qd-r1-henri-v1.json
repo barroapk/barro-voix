@@ -1,0 +1,192 @@
+{
+ "scene": "poulet-chair-scene-02-questions",
+ "segment": "qd-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Parce que le calcul donne six et demi, mais la vie réelle n'est pas parfaite. Un retard de poussins, une panne, ou la saison chaude peuvent faire perdre une bande. Prévoir cinq, c'est garder une marge.",
+ "texte_prononce": "Parce que le calcul donne six et demi, mais la vie réelle n'est pas parfaite. Un retard de poussins, une panne, ou la saison chaude peuvent faire perdre une bande. Prévoir cinq, c'est garder une marge.",
+ "substitutions": [],
+ "duree_ms": 13872,
+ "reperes": [
+  {
+   "texte": "Parce",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "que",
+   "debut_ms": 417,
+   "duree_ms": 95
+  },
+  {
+   "texte": "le",
+   "debut_ms": 526,
+   "duree_ms": 109
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 648,
+   "duree_ms": 448
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1110,
+   "duree_ms": 217
+  },
+  {
+   "texte": "six",
+   "debut_ms": 1341,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1626,
+   "duree_ms": 54
+  },
+  {
+   "texte": "demi",
+   "debut_ms": 1694,
+   "duree_ms": 367
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 2428,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2564,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vie",
+   "debut_ms": 2686,
+   "duree_ms": 163
+  },
+  {
+   "texte": "réelle",
+   "debut_ms": 2862,
+   "duree_ms": 258
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 3134,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3270,
+   "duree_ms": 149
+  },
+  {
+   "texte": "parfaite",
+   "debut_ms": 3433,
+   "duree_ms": 707
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 5095,
+   "duree_ms": 190
+  },
+  {
+   "texte": "retard",
+   "debut_ms": 5299,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5666,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 5788,
+   "duree_ms": 462
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6617,
+   "duree_ms": 122
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 6753,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 7473,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7541,
+   "duree_ms": 109
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 7663,
+   "duree_ms": 353
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 8030,
+   "duree_ms": 285
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 8329,
+   "duree_ms": 217
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 8560,
+   "duree_ms": 204
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 8777,
+   "duree_ms": 285
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9076,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 9212,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Prévoir",
+   "debut_ms": 10625,
+   "duree_ms": 435
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 11073,
+   "duree_ms": 394
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 11739,
+   "duree_ms": 163
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 11916,
+   "duree_ms": 340
+  },
+  {
+   "texte": "une",
+   "debut_ms": 12269,
+   "duree_ms": 122
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 12405,
+   "duree_ms": 503
+  }
+ ]
+}

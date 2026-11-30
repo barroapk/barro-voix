@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à un champ qu'on peut semer plusieurs fois dans l'année. Le poulailler, c'est pareil : une bande, un repos, une autre bande, et ainsi de suite.",
+ "texte_prononce": "Pense à un champ qu'on peut semer plusieurs fois dans l'année. Le poulailler, c'est pareil : une bande, un repos, une autre bande, et ainsi de suite.",
+ "substitutions": [],
+ "duree_ms": 9936,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 430,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 512,
+   "duree_ms": 82
+  },
+  {
+   "texte": "champ",
+   "debut_ms": 607,
+   "duree_ms": 217
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 838,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1042,
+   "duree_ms": 163
+  },
+  {
+   "texte": "semer",
+   "debut_ms": 1218,
+   "duree_ms": 285
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 1517,
+   "duree_ms": 435
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 1966,
+   "duree_ms": 190
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2170,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'année",
+   "debut_ms": 2305,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3614,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 3859,
+   "duree_ms": 489
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4633,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pareil",
+   "debut_ms": 4796,
+   "duree_ms": 408
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5394,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5516,
+   "duree_ms": 326
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6168,
+   "duree_ms": 54
+  },
+  {
+   "texte": "repos",
+   "debut_ms": 6236,
+   "duree_ms": 448
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6943,
+   "duree_ms": 95
+  },
+  {
+   "texte": "autre",
+   "debut_ms": 7052,
+   "duree_ms": 258
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 7323,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7976,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ainsi",
+   "debut_ms": 8057,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8342,
+   "duree_ms": 136
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 8492,
+   "duree_ms": 476
+  }
+ ]
+}

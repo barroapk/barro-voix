@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En un an, combien de bandes un éleveur peut-il faire, à peu près ?",
+ "texte_prononce": "En un an, combien de bandes un éleveur peut-il faire, à peu près ?",
+ "substitutions": [],
+ "duree_ms": 4368,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "un",
+   "debut_ms": 262,
+   "duree_ms": 125
+  },
+  {
+   "texte": "an",
+   "debut_ms": 400,
+   "duree_ms": 225
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 950,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1262,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 1388,
+   "duree_ms": 238
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1638,
+   "duree_ms": 38
+  },
+  {
+   "texte": "éleveur",
+   "debut_ms": 1688,
+   "duree_ms": 350
+  },
+  {
+   "texte": "peut-il",
+   "debut_ms": 2050,
+   "duree_ms": 325
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2388,
+   "duree_ms": 338
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2975,
+   "duree_ms": 38
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3025,
+   "duree_ms": 138
+  },
+  {
+   "texte": "près",
+   "debut_ms": 3175,
+   "duree_ms": 312
+  }
+ ]
+}

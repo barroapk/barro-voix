@@ -1,0 +1,167 @@
+{
+ "scene": "poulet-chair-scene-02-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Imagine un tapis dans une maison. Il protège le sol, mais il se salit avec le temps. Entre deux bandes, on ne garde jamais l'ancien tapis : on met une litière neuve.",
+ "texte_prononce": "Imagine un tapis dans une maison. Il protège le sol, mais il se salit avec le temps. Entre deux bandes, on ne garde jamais l'ancien tapis : on met une litière neuve.",
+ "substitutions": [],
+ "duree_ms": 11616,
+ "reperes": [
+  {
+   "texte": "Imagine",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "un",
+   "debut_ms": 661,
+   "duree_ms": 54
+  },
+  {
+   "texte": "tapis",
+   "debut_ms": 729,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1083,
+   "duree_ms": 136
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1232,
+   "duree_ms": 163
+  },
+  {
+   "texte": "maison",
+   "debut_ms": 1409,
+   "duree_ms": 421
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 2785,
+   "duree_ms": 204
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 3003,
+   "duree_ms": 435
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3451,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 3601,
+   "duree_ms": 326
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 4307,
+   "duree_ms": 136
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4457,
+   "duree_ms": 149
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4620,
+   "duree_ms": 149
+  },
+  {
+   "texte": "salit",
+   "debut_ms": 4783,
+   "duree_ms": 285
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 5082,
+   "duree_ms": 231
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5326,
+   "duree_ms": 122
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 5462,
+   "duree_ms": 285
+  },
+  {
+   "texte": "Entre",
+   "debut_ms": 6698,
+   "duree_ms": 326
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 7038,
+   "duree_ms": 163
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 7215,
+   "duree_ms": 340
+  },
+  {
+   "texte": "on",
+   "debut_ms": 7867,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7935,
+   "duree_ms": 95
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 8043,
+   "duree_ms": 258
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 8315,
+   "duree_ms": 258
+  },
+  {
+   "texte": "l'ancien",
+   "debut_ms": 8587,
+   "duree_ms": 326
+  },
+  {
+   "texte": "tapis",
+   "debut_ms": 8927,
+   "duree_ms": 408
+  },
+  {
+   "texte": "on",
+   "debut_ms": 9552,
+   "duree_ms": 54
+  },
+  {
+   "texte": "met",
+   "debut_ms": 9620,
+   "duree_ms": 136
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9769,
+   "duree_ms": 109
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 9891,
+   "duree_ms": 353
+  },
+  {
+   "texte": "neuve",
+   "debut_ms": 10258,
+   "duree_ms": 408
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Six, c'est un repère. Pour débuter, prévois plutôt cinq bandes. Tu gardes une marge en cas de retard ou de saison chaude.",
+ "texte_prononce": "Six, c'est un repère. Pour débuter, prévois plutôt cinq bandes. Tu gardes une marge en cas de retard ou de saison chaude.",
+ "substitutions": [],
+ "duree_ms": 9912,
+ "reperes": [
+  {
+   "texte": "Six",
+   "debut_ms": 104,
+   "duree_ms": 503
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 865,
+   "duree_ms": 163
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1042,
+   "duree_ms": 136
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 1191,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 2758,
+   "duree_ms": 217
+  },
+  {
+   "texte": "débuter",
+   "debut_ms": 2989,
+   "duree_ms": 584
+  },
+  {
+   "texte": "prévois",
+   "debut_ms": 3859,
+   "duree_ms": 340
+  },
+  {
+   "texte": "plutôt",
+   "debut_ms": 4212,
+   "duree_ms": 340
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 4565,
+   "duree_ms": 245
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 4823,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 6209,
+   "duree_ms": 163
+  },
+  {
+   "texte": "gardes",
+   "debut_ms": 6386,
+   "duree_ms": 299
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6698,
+   "duree_ms": 109
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 6821,
+   "duree_ms": 285
+  },
+  {
+   "texte": "en",
+   "debut_ms": 7120,
+   "duree_ms": 82
+  },
+  {
+   "texte": "cas",
+   "debut_ms": 7215,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7405,
+   "duree_ms": 109
+  },
+  {
+   "texte": "retard",
+   "debut_ms": 7527,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 7921,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7976,
+   "duree_ms": 136
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 8125,
+   "duree_ms": 326
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 8465,
+   "duree_ms": 489
+  }
+ ]
+}

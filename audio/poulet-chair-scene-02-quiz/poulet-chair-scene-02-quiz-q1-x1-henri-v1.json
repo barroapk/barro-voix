@@ -1,0 +1,162 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à une marmite après le repas. Avant de cuisiner à nouveau, tu la vides, tu la laves, et tu la laisses sécher. Le poulailler, c'est pareil entre deux bandes.",
+ "texte_prononce": "Pense à une marmite après le repas. Avant de cuisiner à nouveau, tu la vides, tu la laves, et tu la laisses sécher. Le poulailler, c'est pareil entre deux bandes.",
+ "substitutions": [],
+ "duree_ms": 11616,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 417,
+   "duree_ms": 54
+  },
+  {
+   "texte": "une",
+   "debut_ms": 485,
+   "duree_ms": 109
+  },
+  {
+   "texte": "marmite",
+   "debut_ms": 607,
+   "duree_ms": 380
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1001,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1259,
+   "duree_ms": 82
+  },
+  {
+   "texte": "repas",
+   "debut_ms": 1354,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 2758,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3084,
+   "duree_ms": 136
+  },
+  {
+   "texte": "cuisiner",
+   "debut_ms": 3234,
+   "duree_ms": 462
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3709,
+   "duree_ms": 54
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 3777,
+   "duree_ms": 462
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4497,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4647,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vides",
+   "debut_ms": 4783,
+   "duree_ms": 326
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5435,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5584,
+   "duree_ms": 82
+  },
+  {
+   "texte": "laves",
+   "debut_ms": 5679,
+   "duree_ms": 285
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6304,
+   "duree_ms": 41
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 6359,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6522,
+   "duree_ms": 82
+  },
+  {
+   "texte": "laisses",
+   "debut_ms": 6617,
+   "duree_ms": 177
+  },
+  {
+   "texte": "sécher",
+   "debut_ms": 6807,
+   "duree_ms": 530
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 8274,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 8519,
+   "duree_ms": 489
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 9307,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pareil",
+   "debut_ms": 9457,
+   "duree_ms": 326
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 9796,
+   "duree_ms": 231
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 10041,
+   "duree_ms": 149
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 10204,
+   "duree_ms": 448
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-02",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, elle lave les murs et le sol, elle désinfecte, puis elle laisse le poulailler vide et ouvert, pendant plusieurs jours.",
+ "texte_prononce": "Ensuite, elle lave les murs et le sol, elle désinfecte, puis elle laisse le poulailler vide et ouvert, pendant plusieurs jours.",
+ "substitutions": [],
+ "duree_ms": 7320,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 925,
+   "duree_ms": 100
+  },
+  {
+   "texte": "lave",
+   "debut_ms": 1038,
+   "duree_ms": 162
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1212,
+   "duree_ms": 88
+  },
+  {
+   "texte": "murs",
+   "debut_ms": 1312,
+   "duree_ms": 188
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1512,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 1675,
+   "duree_ms": 300
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2275,
+   "duree_ms": 100
+  },
+  {
+   "texte": "désinfecte",
+   "debut_ms": 2388,
+   "duree_ms": 600
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 3325,
+   "duree_ms": 175
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 3512,
+   "duree_ms": 75
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 3600,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3812,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 3962,
+   "duree_ms": 362
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 4338,
+   "duree_ms": 200
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4550,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 4625,
+   "duree_ms": 412
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 5300,
+   "duree_ms": 262
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 5575,
+   "duree_ms": 388
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 5975,
+   "duree_ms": 475
+  }
+ ]
+}

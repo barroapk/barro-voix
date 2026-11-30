@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-02",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Écoute l'histoire d'Awa. Elle vient de vendre sa première bande. Avant d'acheter de nouveaux poussins, elle sort toute la vieille litière du poulailler.",
+ "texte_prononce": "Écoute l'histoire d'Awa. Elle vient de vendre sa première bande. Avant d'acheter de nouveaux poussins, elle sort toute la vieille litière du poulailler.",
+ "substitutions": [],
+ "duree_ms": 9408,
+ "reperes": [
+  {
+   "texte": "Écoute",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "l'histoire",
+   "debut_ms": 488,
+   "duree_ms": 412
+  },
+  {
+   "texte": "d'Awa",
+   "debut_ms": 912,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 2162,
+   "duree_ms": 188
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 2362,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 2662,
+   "duree_ms": 300
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 2975,
+   "duree_ms": 112
+  },
+  {
+   "texte": "première",
+   "debut_ms": 3100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 3450,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 4738,
+   "duree_ms": 288
+  },
+  {
+   "texte": "d'acheter",
+   "debut_ms": 5038,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5375,
+   "duree_ms": 112
+  },
+  {
+   "texte": "nouveaux",
+   "debut_ms": 5500,
+   "duree_ms": 262
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 5775,
+   "duree_ms": 450
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 6575,
+   "duree_ms": 175
+  },
+  {
+   "texte": "sort",
+   "debut_ms": 6762,
+   "duree_ms": 212
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 6988,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7200,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vieille",
+   "debut_ms": 7325,
+   "duree_ms": 212
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 7550,
+   "duree_ms": 338
+  },
+  {
+   "texte": "du",
+   "debut_ms": 7900,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 8025,
+   "duree_ms": 512
+  }
+ ]
+}

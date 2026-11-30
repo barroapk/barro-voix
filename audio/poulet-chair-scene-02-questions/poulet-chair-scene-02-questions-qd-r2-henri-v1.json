@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-02-questions",
+ "segment": "qd-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense au trajet vers le marché. S'il faut dix minutes, tu pars un peu plus tôt, au cas où. Avec les bandes, c'est pareil : on compte large.",
+ "texte_prononce": "Pense au trajet vers le marché. S'il faut dix minutes, tu pars un peu plus tôt, au cas où. Avec les bandes, c'est pareil : on compte large.",
+ "substitutions": [],
+ "duree_ms": 10488,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "au",
+   "debut_ms": 417,
+   "duree_ms": 54
+  },
+  {
+   "texte": "trajet",
+   "debut_ms": 485,
+   "duree_ms": 353
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 852,
+   "duree_ms": 190
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1055,
+   "duree_ms": 68
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 1137,
+   "duree_ms": 489
+  },
+  {
+   "texte": "S'il",
+   "debut_ms": 2582,
+   "duree_ms": 326
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 2921,
+   "duree_ms": 163
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 3098,
+   "duree_ms": 136
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 3247,
+   "duree_ms": 462
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3995,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pars",
+   "debut_ms": 4158,
+   "duree_ms": 190
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4361,
+   "duree_ms": 54
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4429,
+   "duree_ms": 163
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4606,
+   "duree_ms": 190
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 4810,
+   "duree_ms": 285
+  },
+  {
+   "texte": "au",
+   "debut_ms": 5353,
+   "duree_ms": 54
+  },
+  {
+   "texte": "cas",
+   "debut_ms": 5421,
+   "duree_ms": 204
+  },
+  {
+   "texte": "où",
+   "debut_ms": 5639,
+   "duree_ms": 204
+  },
+  {
+   "texte": "Avec",
+   "debut_ms": 6780,
+   "duree_ms": 353
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7147,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 7269,
+   "duree_ms": 353
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 7935,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pareil",
+   "debut_ms": 8098,
+   "duree_ms": 421
+  },
+  {
+   "texte": "on",
+   "debut_ms": 8696,
+   "duree_ms": 68
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 8777,
+   "duree_ms": 272
+  },
+  {
+   "texte": "large",
+   "debut_ms": 9062,
+   "duree_ms": 462
+  }
+ ]
+}

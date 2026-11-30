@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-02-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à un bébé. Avant de le poser quelque part, on vérifie que l'endroit est propre. Les poussins d'un jour ont besoin du même soin.",
+ "texte_prononce": "Pense à un bébé. Avant de le poser quelque part, on vérifie que l'endroit est propre. Les poussins d'un jour ont besoin du même soin.",
+ "substitutions": [],
+ "duree_ms": 9600,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 430,
+   "duree_ms": 82
+  },
+  {
+   "texte": "un",
+   "debut_ms": 526,
+   "duree_ms": 68
+  },
+  {
+   "texte": "bébé",
+   "debut_ms": 607,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 1997,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2323,
+   "duree_ms": 95
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2432,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poser",
+   "debut_ms": 2554,
+   "duree_ms": 312
+  },
+  {
+   "texte": "quelque",
+   "debut_ms": 2880,
+   "duree_ms": 312
+  },
+  {
+   "texte": "part",
+   "debut_ms": 3207,
+   "duree_ms": 285
+  },
+  {
+   "texte": "on",
+   "debut_ms": 3818,
+   "duree_ms": 54
+  },
+  {
+   "texte": "vérifie",
+   "debut_ms": 3886,
+   "duree_ms": 462
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4361,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'endroit",
+   "debut_ms": 4497,
+   "duree_ms": 380
+  },
+  {
+   "texte": "est",
+   "debut_ms": 4891,
+   "duree_ms": 54
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 4959,
+   "duree_ms": 516
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 6413,
+   "duree_ms": 217
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 6644,
+   "duree_ms": 353
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 7011,
+   "duree_ms": 190
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 7215,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 7446,
+   "duree_ms": 68
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 7527,
+   "duree_ms": 380
+  },
+  {
+   "texte": "du",
+   "debut_ms": 7921,
+   "duree_ms": 109
+  },
+  {
+   "texte": "même",
+   "debut_ms": 8043,
+   "duree_ms": 217
+  },
+  {
+   "texte": "soin",
+   "debut_ms": 8274,
+   "duree_ms": 380
+  }
+ ]
+}

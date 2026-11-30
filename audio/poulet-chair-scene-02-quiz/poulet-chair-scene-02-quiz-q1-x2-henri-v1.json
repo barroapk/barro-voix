@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Souviens-toi d'Awa. Elle a sorti la vieille litière, elle a lavé, désinfecté, puis laissé le poulailler vide. Ses nouveaux poussins ont démarré en bonne santé.",
+ "texte_prononce": "Souviens-toi d'Awa. Elle a sorti la vieille litière, elle a lavé, désinfecté, puis laissé le poulailler vide. Ses nouveaux poussins ont démarré en bonne santé.",
+ "substitutions": [],
+ "duree_ms": 11616,
+ "reperes": [
+  {
+   "texte": "Souviens-toi",
+   "debut_ms": 104,
+   "duree_ms": 666
+  },
+  {
+   "texte": "d'Awa",
+   "debut_ms": 784,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 2160,
+   "duree_ms": 177
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2351,
+   "duree_ms": 54
+  },
+  {
+   "texte": "sorti",
+   "debut_ms": 2418,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2772,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vieille",
+   "debut_ms": 2894,
+   "duree_ms": 231
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 3139,
+   "duree_ms": 530
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 4008,
+   "duree_ms": 95
+  },
+  {
+   "texte": "a",
+   "debut_ms": 4117,
+   "duree_ms": 14
+  },
+  {
+   "texte": "lavé",
+   "debut_ms": 4144,
+   "duree_ms": 380
+  },
+  {
+   "texte": "désinfecté",
+   "debut_ms": 4783,
+   "duree_ms": 802
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 5897,
+   "duree_ms": 163
+  },
+  {
+   "texte": "laissé",
+   "debut_ms": 6073,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6359,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 6481,
+   "duree_ms": 394
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 6889,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Ses",
+   "debut_ms": 8261,
+   "duree_ms": 245
+  },
+  {
+   "texte": "nouveaux",
+   "debut_ms": 8519,
+   "duree_ms": 312
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 8845,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 9253,
+   "duree_ms": 82
+  },
+  {
+   "texte": "démarré",
+   "debut_ms": 9348,
+   "duree_ms": 408
+  },
+  {
+   "texte": "en",
+   "debut_ms": 9769,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 9878,
+   "duree_ms": 231
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 10122,
+   "duree_ms": 530
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Souviens-toi d'Awa. Juste après la vente, elle a sorti toute la vieille litière. Ensuite, elle a lavé, désinfecté, et laissé son poulailler vide.",
+ "texte_prononce": "Souviens-toi d'Awa. Juste après la vente, elle a sorti toute la vieille litière. Ensuite, elle a lavé, désinfecté, et laissé son poulailler vide.",
+ "substitutions": [],
+ "duree_ms": 11688,
+ "reperes": [
+  {
+   "texte": "Souviens-toi",
+   "debut_ms": 104,
+   "duree_ms": 666
+  },
+  {
+   "texte": "d'Awa",
+   "debut_ms": 784,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Juste",
+   "debut_ms": 2160,
+   "duree_ms": 421
+  },
+  {
+   "texte": "après",
+   "debut_ms": 2595,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2853,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 2976,
+   "duree_ms": 340
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 3682,
+   "duree_ms": 122
+  },
+  {
+   "texte": "a",
+   "debut_ms": 3818,
+   "duree_ms": 54
+  },
+  {
+   "texte": "sorti",
+   "debut_ms": 3886,
+   "duree_ms": 380
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 4280,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4538,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vieille",
+   "debut_ms": 4674,
+   "duree_ms": 231
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 4918,
+   "duree_ms": 639
+  },
+  {
+   "texte": "Ensuite",
+   "debut_ms": 6495,
+   "duree_ms": 516
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 7364,
+   "duree_ms": 109
+  },
+  {
+   "texte": "a",
+   "debut_ms": 7486,
+   "duree_ms": 27
+  },
+  {
+   "texte": "lavé",
+   "debut_ms": 7527,
+   "duree_ms": 380
+  },
+  {
+   "texte": "désinfecté",
+   "debut_ms": 8179,
+   "duree_ms": 829
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9334,
+   "duree_ms": 27
+  },
+  {
+   "texte": "laissé",
+   "debut_ms": 9375,
+   "duree_ms": 312
+  },
+  {
+   "texte": "son",
+   "debut_ms": 9701,
+   "duree_ms": 163
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 9878,
+   "duree_ms": 394
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 10285,
+   "duree_ms": 435
+  }
+ ]
+}

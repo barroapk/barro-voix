@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les poulets sont vendus. Quelle est la bonne suite ?",
+ "texte_prononce": "Les poulets sont vendus. Quelle est la bonne suite ?",
+ "substitutions": [],
+ "duree_ms": 4008,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 325,
+   "duree_ms": 250
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 588,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 750,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Quelle",
+   "debut_ms": 2075,
+   "duree_ms": 212
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 2450,
+   "duree_ms": 200
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 2662,
+   "duree_ms": 475
+  }
+ ]
+}

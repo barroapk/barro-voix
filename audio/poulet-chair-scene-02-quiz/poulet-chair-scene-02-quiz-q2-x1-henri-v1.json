@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comptons ensemble. Six semaines d'élevage, plus deux semaines de nettoyage et de vide sanitaire. Six plus deux, cela fait huit semaines.",
+ "texte_prononce": "Comptons ensemble. Six semaines d'élevage, plus deux semaines de nettoyage et de vide sanitaire. Six plus deux, cela fait huit semaines.",
+ "substitutions": [],
+ "duree_ms": 10512,
+ "reperes": [
+  {
+   "texte": "Comptons",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 498,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Six",
+   "debut_ms": 2038,
+   "duree_ms": 272
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 2323,
+   "duree_ms": 340
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 2677,
+   "duree_ms": 611
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3614,
+   "duree_ms": 272
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 3899,
+   "duree_ms": 163
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 4076,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4443,
+   "duree_ms": 109
+  },
+  {
+   "texte": "nettoyage",
+   "debut_ms": 4565,
+   "duree_ms": 571
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5149,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5204,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 5340,
+   "duree_ms": 204
+  },
+  {
+   "texte": "sanitaire",
+   "debut_ms": 5557,
+   "duree_ms": 747
+  },
+  {
+   "texte": "Six",
+   "debut_ms": 7255,
+   "duree_ms": 258
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 7527,
+   "duree_ms": 299
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 7840,
+   "duree_ms": 285
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 8410,
+   "duree_ms": 272
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 8696,
+   "duree_ms": 149
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 8859,
+   "duree_ms": 163
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 9035,
+   "duree_ms": 530
+  }
+ ]
+}

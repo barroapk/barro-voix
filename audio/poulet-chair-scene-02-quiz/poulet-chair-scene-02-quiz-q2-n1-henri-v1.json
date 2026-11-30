@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Six semaines, c'est le temps de l'élevage seulement. Il faut ajouter environ deux semaines pour nettoyer et laisser le poulailler vide.",
+ "texte_prononce": "Six semaines, c'est le temps de l'élevage seulement. Il faut ajouter environ deux semaines pour nettoyer et laisser le poulailler vide.",
+ "substitutions": [],
+ "duree_ms": 8424,
+ "reperes": [
+  {
+   "texte": "Six",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 390,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1178,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1327,
+   "duree_ms": 109
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 1449,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1640,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'élevage",
+   "debut_ms": 1762,
+   "duree_ms": 408
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 2183,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3614,
+   "duree_ms": 204
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 3832,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ajouter",
+   "debut_ms": 3981,
+   "duree_ms": 489
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 4484,
+   "duree_ms": 367
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 4864,
+   "duree_ms": 163
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 5041,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 5435,
+   "duree_ms": 190
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 5639,
+   "duree_ms": 476
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6128,
+   "duree_ms": 41
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 6182,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6508,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 6630,
+   "duree_ms": 408
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 7052,
+   "duree_ms": 435
+  }
+ ]
+}

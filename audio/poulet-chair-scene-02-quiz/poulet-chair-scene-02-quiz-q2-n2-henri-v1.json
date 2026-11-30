@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Six mois, c'est beaucoup trop long. Le poulet de chair va vite : six semaines d'élevage, plus deux semaines de repos.",
+ "texte_prononce": "Six mois, c'est beaucoup trop long. Le poulet de chair va vite : six semaines d'élevage, plus deux semaines de repos.",
+ "substitutions": [],
+ "duree_ms": 8208,
+ "reperes": [
+  {
+   "texte": "Six",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 390,
+   "duree_ms": 272
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 947,
+   "duree_ms": 136
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1096,
+   "duree_ms": 312
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1422,
+   "duree_ms": 204
+  },
+  {
+   "texte": "long",
+   "debut_ms": 1640,
+   "duree_ms": 258
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2840,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 3084,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3342,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 3505,
+   "duree_ms": 217
+  },
+  {
+   "texte": "va",
+   "debut_ms": 3736,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 3872,
+   "duree_ms": 312
+  },
+  {
+   "texte": "six",
+   "debut_ms": 4416,
+   "duree_ms": 177
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 4606,
+   "duree_ms": 326
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 4946,
+   "duree_ms": 625
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5870,
+   "duree_ms": 272
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 6155,
+   "duree_ms": 177
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 6345,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6671,
+   "duree_ms": 109
+  },
+  {
+   "texte": "repos",
+   "debut_ms": 6793,
+   "duree_ms": 476
+  }
+ ]
+}

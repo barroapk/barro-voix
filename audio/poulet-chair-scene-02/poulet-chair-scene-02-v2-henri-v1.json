@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-02",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "D'abord, un petit rappel. Une bande, ce sont des poussins du même âge. Ils arrivent ensemble, grandissent ensemble, et sortent ensemble.",
+ "texte_prononce": "D'abord, un petit rappel. Une bande, ce sont des poussins du même âge. Ils arrivent ensemble, grandissent ensemble, et sortent ensemble.",
+ "substitutions": [],
+ "duree_ms": 10080,
+ "reperes": [
+  {
+   "texte": "D'abord",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "un",
+   "debut_ms": 938,
+   "duree_ms": 50
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1000,
+   "duree_ms": 275
+  },
+  {
+   "texte": "rappel",
+   "debut_ms": 1288,
+   "duree_ms": 538
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 2688,
+   "duree_ms": 212
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 2912,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3538,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 3688,
+   "duree_ms": 138
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3838,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 3962,
+   "duree_ms": 312
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4288,
+   "duree_ms": 100
+  },
+  {
+   "texte": "même",
+   "debut_ms": 4400,
+   "duree_ms": 188
+  },
+  {
+   "texte": "âge",
+   "debut_ms": 4600,
+   "duree_ms": 362
+  },
+  {
+   "texte": "Ils",
+   "debut_ms": 5838,
+   "duree_ms": 200
+  },
+  {
+   "texte": "arrivent",
+   "debut_ms": 6050,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 6375,
+   "duree_ms": 438
+  },
+  {
+   "texte": "grandissent",
+   "debut_ms": 7112,
+   "duree_ms": 425
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 7550,
+   "duree_ms": 438
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8300,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sortent",
+   "debut_ms": 8375,
+   "duree_ms": 288
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 8675,
+   "duree_ms": 538
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu as pensé à la croissance. Mais pendant le vide sanitaire, il n'y a aucun poulet dans le poulailler. Ce repos sert à la santé de la prochaine bande.",
+ "texte_prononce": "Tu as pensé à la croissance. Mais pendant le vide sanitaire, il n'y a aucun poulet dans le poulailler. Ce repos sert à la santé de la prochaine bande.",
+ "substitutions": [],
+ "duree_ms": 10728,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "as",
+   "debut_ms": 322,
+   "duree_ms": 82
+  },
+  {
+   "texte": "pensé",
+   "debut_ms": 417,
+   "duree_ms": 408
+  },
+  {
+   "texte": "à",
+   "debut_ms": 838,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 892,
+   "duree_ms": 109
+  },
+  {
+   "texte": "croissance",
+   "debut_ms": 1015,
+   "duree_ms": 842
+  },
+  {
+   "texte": "Mais",
+   "debut_ms": 2812,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 3057,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3342,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 3451,
+   "duree_ms": 204
+  },
+  {
+   "texte": "sanitaire",
+   "debut_ms": 3668,
+   "duree_ms": 679
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4701,
+   "duree_ms": 68
+  },
+  {
+   "texte": "n'y",
+   "debut_ms": 4783,
+   "duree_ms": 122
+  },
+  {
+   "texte": "a",
+   "debut_ms": 4918,
+   "duree_ms": 68
+  },
+  {
+   "texte": "aucun",
+   "debut_ms": 5000,
+   "duree_ms": 272
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 5285,
+   "duree_ms": 285
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5584,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5720,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 5829,
+   "duree_ms": 543
+  },
+  {
+   "texte": "Ce",
+   "debut_ms": 7310,
+   "duree_ms": 231
+  },
+  {
+   "texte": "repos",
+   "debut_ms": 7554,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 7880,
+   "duree_ms": 258
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8152,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8193,
+   "duree_ms": 109
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 8315,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8668,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8777,
+   "duree_ms": 95
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 8886,
+   "duree_ms": 435
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 9334,
+   "duree_ms": 435
+  }
+ ]
+}

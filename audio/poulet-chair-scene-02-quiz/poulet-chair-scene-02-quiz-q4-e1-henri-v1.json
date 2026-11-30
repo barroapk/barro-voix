@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-02-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après la vente d'une bande, que fait-on avec le poulailler ?",
+ "texte_prononce": "Après la vente d'une bande, que fait-on avec le poulailler ?",
+ "substitutions": [],
+ "duree_ms": 3696,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 438,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 538,
+   "duree_ms": 212
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 762,
+   "duree_ms": 138
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 912,
+   "duree_ms": 325
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1538,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fait-on",
+   "debut_ms": 1688,
+   "duree_ms": 275
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1975,
+   "duree_ms": 225
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2212,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2325,
+   "duree_ms": 488
+  }
+ ]
+}
