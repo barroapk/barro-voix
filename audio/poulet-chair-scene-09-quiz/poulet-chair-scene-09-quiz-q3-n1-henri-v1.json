@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La couleur des plumes ne dit pas pourquoi ils grandissent mal. Vérifie l'eau, l'aliment, la chaleur et la santé.",
+ "texte_prononce": "La couleur des plumes ne dit pas pourquoi ils grandissent mal. Vérifie l'eau, l'aliment, la chaleur et la santé.",
+ "substitutions": [],
+ "duree_ms": 8016,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "couleur",
+   "debut_ms": 349,
+   "duree_ms": 353
+  },
+  {
+   "texte": "des",
+   "debut_ms": 716,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plumes",
+   "debut_ms": 852,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1123,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dit",
+   "debut_ms": 1259,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1422,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pourquoi",
+   "debut_ms": 1599,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2020,
+   "duree_ms": 109
+  },
+  {
+   "texte": "grandissent",
+   "debut_ms": 2142,
+   "duree_ms": 448
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 2604,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Vérifie",
+   "debut_ms": 3981,
+   "duree_ms": 557
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 4552,
+   "duree_ms": 258
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 5068,
+   "duree_ms": 462
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5883,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 6033,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6399,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6440,
+   "duree_ms": 109
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 6562,
+   "duree_ms": 516
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tes poulets sont trop légers. Où chercher la cause ?",
+ "texte_prononce": "Tes poulets sont trop légers. Où chercher la cause ?",
+ "substitutions": [],
+ "duree_ms": 4176,
+ "reperes": [
+  {
+   "texte": "Tes",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 275,
+   "duree_ms": 262
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 550,
+   "duree_ms": 162
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 725,
+   "duree_ms": 175
+  },
+  {
+   "texte": "légers",
+   "debut_ms": 912,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Où",
+   "debut_ms": 2200,
+   "duree_ms": 150
+  },
+  {
+   "texte": "chercher",
+   "debut_ms": 2362,
+   "duree_ms": 350
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2725,
+   "duree_ms": 100
+  },
+  {
+   "texte": "cause",
+   "debut_ms": 2838,
+   "duree_ms": 462
+  }
+ ]
+}

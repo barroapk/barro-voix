@@ -3,20 +3,20 @@
  "segment": "q2-e1",
  "voix": "henri",
  "version": 1,
- "texte_affiche": "Dix poulets pèsent 8 kg en tout. Quel est le poids moyen ?",
- "texte_prononce": "Dix poulets pèsent 8 kg en tout. Quel est le poids moyen ?",
+ "texte_affiche": "Dix poulets pèsent huit kilos en tout. Quel est le poids moyen ?",
+ "texte_prononce": "Dix poulets pèsent huit kilos en tout. Quel est le poids moyen ?",
  "substitutions": [],
- "duree_ms": 4512,
+ "duree_ms": 4344,
  "reperes": [
   {
    "texte": "Dix",
    "debut_ms": 100,
-   "duree_ms": 238
+   "duree_ms": 225
   },
   {
    "texte": "poulets",
-   "debut_ms": 350,
-   "duree_ms": 238
+   "debut_ms": 338,
+   "duree_ms": 250
   },
   {
    "texte": "pèsent",
@@ -24,43 +24,48 @@
    "duree_ms": 238
   },
   {
-   "texte": "8 kg",
+   "texte": "huit",
    "debut_ms": 850,
-   "duree_ms": 575
+   "duree_ms": 112
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 975,
+   "duree_ms": 250
   },
   {
    "texte": "en",
-   "debut_ms": 1438,
-   "duree_ms": 75
+   "debut_ms": 1238,
+   "duree_ms": 100
   },
   {
    "texte": "tout",
-   "debut_ms": 1525,
-   "duree_ms": 300
+   "debut_ms": 1350,
+   "duree_ms": 288
   },
   {
    "texte": "Quel",
-   "debut_ms": 2688,
+   "debut_ms": 2500,
    "duree_ms": 200
   },
   {
    "texte": "est",
-   "debut_ms": 2900,
+   "debut_ms": 2712,
    "duree_ms": 25
   },
   {
    "texte": "le",
-   "debut_ms": 2938,
+   "debut_ms": 2750,
    "duree_ms": 100
   },
   {
    "texte": "poids",
-   "debut_ms": 3050,
+   "debut_ms": 2862,
    "duree_ms": 162
   },
   {
    "texte": "moyen",
-   "debut_ms": 3225,
+   "debut_ms": 3038,
    "duree_ms": 412
   }
  ]

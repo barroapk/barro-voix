@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Astuce : diviser par dix, c'est déplacer la virgule d'un rang vers la gauche. Huit devient zéro virgule huit.",
+ "texte_prononce": "Astuce : diviser par dix, c'est déplacer la virgule d'un rang vers la gauche. Huit devient zéro virgule huit.",
+ "substitutions": [],
+ "duree_ms": 8448,
+ "reperes": [
+  {
+   "texte": "Astuce",
+   "debut_ms": 104,
+   "duree_ms": 666
+  },
+  {
+   "texte": "diviser",
+   "debut_ms": 947,
+   "duree_ms": 448
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1409,
+   "duree_ms": 204
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 1626,
+   "duree_ms": 435
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2333,
+   "duree_ms": 149
+  },
+  {
+   "texte": "déplacer",
+   "debut_ms": 2496,
+   "duree_ms": 489
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2998,
+   "duree_ms": 95
+  },
+  {
+   "texte": "virgule",
+   "debut_ms": 3107,
+   "duree_ms": 367
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 3488,
+   "duree_ms": 149
+  },
+  {
+   "texte": "rang",
+   "debut_ms": 3651,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 3800,
+   "duree_ms": 177
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3990,
+   "duree_ms": 109
+  },
+  {
+   "texte": "gauche",
+   "debut_ms": 4112,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Huit",
+   "debut_ms": 5666,
+   "duree_ms": 285
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 5965,
+   "duree_ms": 353
+  },
+  {
+   "texte": "zéro",
+   "debut_ms": 6332,
+   "duree_ms": 285
+  },
+  {
+   "texte": "virgule",
+   "debut_ms": 6630,
+   "duree_ms": 367
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 7011,
+   "duree_ms": 476
+  }
+ ]
+}

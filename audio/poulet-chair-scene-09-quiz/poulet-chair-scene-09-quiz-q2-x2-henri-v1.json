@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Huit divisé par dix, cela donne zéro virgule huit kilo, soit huit cents grammes.",
+ "texte_prononce": "Huit divisé par dix, cela donne zéro virgule huit kilo, soit huit cents grammes.",
+ "substitutions": [],
+ "duree_ms": 5664,
+ "reperes": [
+  {
+   "texte": "Huit",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "divisé",
+   "debut_ms": 335,
+   "duree_ms": 435
+  },
+  {
+   "texte": "par",
+   "debut_ms": 784,
+   "duree_ms": 204
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 1001,
+   "duree_ms": 448
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 1708,
+   "duree_ms": 272
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1993,
+   "duree_ms": 204
+  },
+  {
+   "texte": "zéro",
+   "debut_ms": 2210,
+   "duree_ms": 272
+  },
+  {
+   "texte": "virgule",
+   "debut_ms": 2496,
+   "duree_ms": 353
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 2862,
+   "duree_ms": 149
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 3026,
+   "duree_ms": 408
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 3678,
+   "duree_ms": 177
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 3868,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 4031,
+   "duree_ms": 163
+  },
+  {
+   "texte": "grammes",
+   "debut_ms": 4208,
+   "duree_ms": 503
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le poids moyen est trop bas. Que faut-il vérifier ?",
+ "texte_prononce": "Le poids moyen est trop bas. Que faut-il vérifier ?",
+ "substitutions": [],
+ "duree_ms": 4248,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 325,
+   "duree_ms": 175
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 512,
+   "duree_ms": 312
+  },
+  {
+   "texte": "est",
+   "debut_ms": 838,
+   "duree_ms": 50
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 900,
+   "duree_ms": 212
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 1125,
+   "duree_ms": 275
+  },
+  {
+   "texte": "Que",
+   "debut_ms": 2262,
+   "duree_ms": 188
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 2462,
+   "duree_ms": 325
+  },
+  {
+   "texte": "vérifier",
+   "debut_ms": 2800,
+   "duree_ms": 562
+  }
+ ]
+}

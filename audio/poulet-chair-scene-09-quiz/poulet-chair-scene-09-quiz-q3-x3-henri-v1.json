@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Enfin la santé : un poulet malade ne grandit pas. Si tu as un doute, appelle le vétérinaire.",
+ "texte_prononce": "Enfin la santé : un poulet malade ne grandit pas. Si tu as un doute, appelle le vétérinaire.",
+ "substitutions": [],
+ "duree_ms": 7320,
+ "reperes": [
+  {
+   "texte": "Enfin",
+   "debut_ms": 104,
+   "duree_ms": 421
+  },
+  {
+   "texte": "la",
+   "debut_ms": 539,
+   "duree_ms": 95
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 648,
+   "duree_ms": 489
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1395,
+   "duree_ms": 68
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1477,
+   "duree_ms": 258
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 1748,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2047,
+   "duree_ms": 122
+  },
+  {
+   "texte": "grandit",
+   "debut_ms": 2183,
+   "duree_ms": 326
+  },
+  {
+   "texte": "pas.",
+   "debut_ms": 2523,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 3791,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4062,
+   "duree_ms": 204
+  },
+  {
+   "texte": "as",
+   "debut_ms": 4280,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4389,
+   "duree_ms": 68
+  },
+  {
+   "texte": "doute",
+   "debut_ms": 4470,
+   "duree_ms": 272
+  },
+  {
+   "texte": "appelle",
+   "debut_ms": 5122,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5448,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 5557,
+   "duree_ms": 829
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Puis l'aliment, le bon pour son âge, et en quantité suffisante. Puis la chaleur : trop chaud ou trop froid, il grandit mal.",
+ "texte_prononce": "Puis l'aliment, le bon pour son âge, et en quantité suffisante. Puis la chaleur : trop chaud ou trop froid, il grandit mal.",
+ "substitutions": [],
+ "duree_ms": 9216,
+ "reperes": [
+  {
+   "texte": "Puis",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 295,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1015,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 1137,
+   "duree_ms": 190
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1341,
+   "duree_ms": 204
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1558,
+   "duree_ms": 136
+  },
+  {
+   "texte": "âge",
+   "debut_ms": 1708,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2428,
+   "duree_ms": 68
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2509,
+   "duree_ms": 82
+  },
+  {
+   "texte": "quantité",
+   "debut_ms": 2604,
+   "duree_ms": 476
+  },
+  {
+   "texte": "suffisante",
+   "debut_ms": 3093,
+   "duree_ms": 815
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 4864,
+   "duree_ms": 177
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5054,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 5204,
+   "duree_ms": 503
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 5897,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 6141,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6359,
+   "duree_ms": 82
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 6454,
+   "duree_ms": 217
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 6685,
+   "duree_ms": 394
+  },
+  {
+   "texte": "il",
+   "debut_ms": 7378,
+   "duree_ms": 122
+  },
+  {
+   "texte": "grandit",
+   "debut_ms": 7514,
+   "duree_ms": 326
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 7853,
+   "duree_ms": 408
+  }
+ ]
+}

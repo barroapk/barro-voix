@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Huit kilos, c'est le poids des dix poulets ensemble. Il faut encore diviser par dix.",
+ "texte_prononce": "Huit kilos, c'est le poids des dix poulets ensemble. Il faut encore diviser par dix.",
+ "substitutions": [],
+ "duree_ms": 6504,
+ "reperes": [
+  {
+   "texte": "Huit",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 335,
+   "duree_ms": 380
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 974,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1110,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 1232,
+   "duree_ms": 217
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1463,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 1585,
+   "duree_ms": 163
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1762,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 2020,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3573,
+   "duree_ms": 204
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 3791,
+   "duree_ms": 177
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 3981,
+   "duree_ms": 340
+  },
+  {
+   "texte": "diviser",
+   "debut_ms": 4334,
+   "duree_ms": 435
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4783,
+   "duree_ms": 190
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 4986,
+   "duree_ms": 557
+  }
+ ]
+}

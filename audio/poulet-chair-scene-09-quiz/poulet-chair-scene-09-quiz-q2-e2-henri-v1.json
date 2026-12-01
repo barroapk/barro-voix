@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Total de huit kilos pour dix poulets : quel poids moyen ?",
+ "texte_prononce": "Total de huit kilos pour dix poulets : quel poids moyen ?",
+ "substitutions": [],
+ "duree_ms": 3552,
+ "reperes": [
+  {
+   "texte": "Total",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "de",
+   "debut_ms": 500,
+   "duree_ms": 88
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 600,
+   "duree_ms": 125
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 738,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1025,
+   "duree_ms": 162
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 1200,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1325,
+   "duree_ms": 350
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 1888,
+   "duree_ms": 188
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 2088,
+   "duree_ms": 162
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 2262,
+   "duree_ms": 412
+  }
+ ]
+}
