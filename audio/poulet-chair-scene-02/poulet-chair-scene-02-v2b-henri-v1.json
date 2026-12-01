@@ -1,0 +1,187 @@
+{
+ "scene": "poulet-chair-scene-02",
+ "segment": "v2b",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un mot à bien connaître : la litière. C'est la couche de copeaux, des petits morceaux de bois, qu'on étale sur le sol du poulailler. Elle absorbe l'humidité et les fientes, c'est-à-dire le caca des poulets.",
+ "texte_prononce": "Un mot à bien connaître : la litière. C'est la couche de copeaux, des petits morceaux de bois, qu'on étale sur le sol du poulailler. Elle absorbe l'humidité et les fientes, c'est-à-dire le caca des poulets.",
+ "substitutions": [],
+ "duree_ms": 12504,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mot",
+   "debut_ms": 288,
+   "duree_ms": 175
+  },
+  {
+   "texte": "à",
+   "debut_ms": 475,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 550,
+   "duree_ms": 212
+  },
+  {
+   "texte": "connaître",
+   "debut_ms": 775,
+   "duree_ms": 450
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1400,
+   "duree_ms": 75
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 1488,
+   "duree_ms": 612
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 2975,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3188,
+   "duree_ms": 88
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 3288,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3538,
+   "duree_ms": 125
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 3675,
+   "duree_ms": 425
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4400,
+   "duree_ms": 125
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 4538,
+   "duree_ms": 262
+  },
+  {
+   "texte": "morceaux",
+   "debut_ms": 4812,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5125,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 5250,
+   "duree_ms": 300
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 5875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "étale",
+   "debut_ms": 6000,
+   "duree_ms": 325
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 6338,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6500,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 6625,
+   "duree_ms": 200
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6838,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 6950,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 8325,
+   "duree_ms": 162
+  },
+  {
+   "texte": "absorbe",
+   "debut_ms": 8500,
+   "duree_ms": 375
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 8888,
+   "duree_ms": 525
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9425,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 9475,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fientes",
+   "debut_ms": 9588,
+   "duree_ms": 388
+  },
+  {
+   "texte": "c'est-à-dire",
+   "debut_ms": 10300,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 10775,
+   "duree_ms": 75
+  },
+  {
+   "texte": "caca",
+   "debut_ms": 10862,
+   "duree_ms": 288
+  },
+  {
+   "texte": "des",
+   "debut_ms": 11162,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 11275,
+   "duree_ms": 362
+  }
+ ]
+}

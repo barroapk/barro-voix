@@ -1,0 +1,162 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Ton module un est presque fini. Installe deux abreuvoirs et deux mangeoires dans ta zone de démarrage. Dans le prochain module, nous verrons comment nourrir et faire grandir tes poulets.",
+ "texte_prononce": "Ton module un est presque fini. Installe deux abreuvoirs et deux mangeoires dans ta zone de démarrage. Dans le prochain module, nous verrons comment nourrir et faire grandir tes poulets.",
+ "substitutions": [],
+ "duree_ms": 10656,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "module",
+   "debut_ms": 262,
+   "duree_ms": 300
+  },
+  {
+   "texte": "un",
+   "debut_ms": 575,
+   "duree_ms": 75
+  },
+  {
+   "texte": "est",
+   "debut_ms": 662,
+   "duree_ms": 50
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 725,
+   "duree_ms": 338
+  },
+  {
+   "texte": "fini",
+   "debut_ms": 1075,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Installe",
+   "debut_ms": 2325,
+   "duree_ms": 462
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 2962,
+   "duree_ms": 500
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3475,
+   "duree_ms": 50
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 3538,
+   "duree_ms": 150
+  },
+  {
+   "texte": "mangeoires",
+   "debut_ms": 3700,
+   "duree_ms": 388
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 4225,
+   "duree_ms": 150
+  },
+  {
+   "texte": "zone",
+   "debut_ms": 4388,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4612,
+   "duree_ms": 112
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 4738,
+   "duree_ms": 662
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 6275,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6500,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochain",
+   "debut_ms": 6600,
+   "duree_ms": 350
+  },
+  {
+   "texte": "module",
+   "debut_ms": 6962,
+   "duree_ms": 362
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7662,
+   "duree_ms": 100
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 7775,
+   "duree_ms": 238
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 8025,
+   "duree_ms": 275
+  },
+  {
+   "texte": "nourrir",
+   "debut_ms": 8312,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8638,
+   "duree_ms": 50
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 8700,
+   "duree_ms": 188
+  },
+  {
+   "texte": "grandir",
+   "debut_ms": 8900,
+   "duree_ms": 350
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 9262,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 9400,
+   "duree_ms": 375
+  }
+ ]
+}

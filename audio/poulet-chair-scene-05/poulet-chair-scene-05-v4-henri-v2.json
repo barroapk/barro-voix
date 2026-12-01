@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Calculons la deuxième semaine. Trente-cinq moins trois font trente-deux, et trente-deux moins trois font vingt-neuf. On vise donc vingt-neuf à trente-deux degrés.",
+ "texte_prononce": "Calculons la deuxième semaine. Trente-cinq moins trois font trente-deux, et trente-deux moins trois font vingt-neuf. On vise donc vingt-neuf à trente-deux degrés.",
+ "substitutions": [],
+ "duree_ms": 9528,
+ "reperes": [
+  {
+   "texte": "Calculons",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "la",
+   "debut_ms": 575,
+   "duree_ms": 112
+  },
+  {
+   "texte": "deuxième",
+   "debut_ms": 700,
+   "duree_ms": 350
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 1062,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Trente-cinq",
+   "debut_ms": 2425,
+   "duree_ms": 475
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2912,
+   "duree_ms": 162
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 3088,
+   "duree_ms": 200
+  },
+  {
+   "texte": "font",
+   "debut_ms": 3300,
+   "duree_ms": 150
+  },
+  {
+   "texte": "trente-deux",
+   "debut_ms": 3462,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4238,
+   "duree_ms": 50
+  },
+  {
+   "texte": "trente-deux",
+   "debut_ms": 4300,
+   "duree_ms": 325
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 4638,
+   "duree_ms": 162
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 4812,
+   "duree_ms": 200
+  },
+  {
+   "texte": "font",
+   "debut_ms": 5025,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vingt-neuf",
+   "debut_ms": 5188,
+   "duree_ms": 700
+  },
+  {
+   "texte": "On",
+   "debut_ms": 6762,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vise",
+   "debut_ms": 6925,
+   "duree_ms": 188
+  },
+  {
+   "texte": "donc",
+   "debut_ms": 7125,
+   "duree_ms": 212
+  },
+  {
+   "texte": "vingt-neuf",
+   "debut_ms": 7350,
+   "duree_ms": 450
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7812,
+   "duree_ms": 62
+  },
+  {
+   "texte": "trente-deux",
+   "debut_ms": 7888,
+   "duree_ms": 338
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 8238,
+   "duree_ms": 412
+  }
+ ]
+}

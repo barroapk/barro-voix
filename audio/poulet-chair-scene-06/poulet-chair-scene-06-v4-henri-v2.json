@@ -1,0 +1,162 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "L'aliment de démarrage, c'est l'aliment spécial des tout premiers jours. Il se donne en miettes. Les sept à dix premiers jours, pose-en aussi un peu sur du papier, au sol.",
+ "texte_prononce": "L'aliment de démarrage, c'est l'aliment spécial des tout premiers jours. Il se donne en miettes. Les sept à dix premiers jours, pose-en aussi un peu sur du papier, au sol.",
+ "substitutions": [],
+ "duree_ms": 11496,
+ "reperes": [
+  {
+   "texte": "L'aliment",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "de",
+   "debut_ms": 562,
+   "duree_ms": 112
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 688,
+   "duree_ms": 625
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1612,
+   "duree_ms": 150
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 1775,
+   "duree_ms": 338
+  },
+  {
+   "texte": "spécial",
+   "debut_ms": 2125,
+   "duree_ms": 475
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2612,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2762,
+   "duree_ms": 162
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 2938,
+   "duree_ms": 312
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 3262,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4600,
+   "duree_ms": 212
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4825,
+   "duree_ms": 125
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 4962,
+   "duree_ms": 188
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5162,
+   "duree_ms": 62
+  },
+  {
+   "texte": "miettes",
+   "debut_ms": 5238,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 6612,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sept",
+   "debut_ms": 6838,
+   "duree_ms": 225
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7075,
+   "duree_ms": 38
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 7125,
+   "duree_ms": 138
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 7275,
+   "duree_ms": 300
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 7588,
+   "duree_ms": 338
+  },
+  {
+   "texte": "pose-en",
+   "debut_ms": 8225,
+   "duree_ms": 275
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 8512,
+   "duree_ms": 288
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8812,
+   "duree_ms": 75
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 8900,
+   "duree_ms": 175
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 9088,
+   "duree_ms": 150
+  },
+  {
+   "texte": "du",
+   "debut_ms": 9250,
+   "duree_ms": 100
+  },
+  {
+   "texte": "papier",
+   "debut_ms": 9362,
+   "duree_ms": 450
+  },
+  {
+   "texte": "au",
+   "debut_ms": 10088,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 10175,
+   "duree_ms": 450
+  }
+ ]
+}

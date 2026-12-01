@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Et quand ils sont bien répartis et calmes, la chaleur est juste.",
+ "texte_prononce": "Et quand ils sont bien répartis et calmes, la chaleur est juste.",
+ "substitutions": [],
+ "duree_ms": 4152,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 262,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 438,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 650,
+   "duree_ms": 150
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 812,
+   "duree_ms": 188
+  },
+  {
+   "texte": "répartis",
+   "debut_ms": 1012,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1488,
+   "duree_ms": 62
+  },
+  {
+   "texte": "calmes",
+   "debut_ms": 1562,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2238,
+   "duree_ms": 162
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 2412,
+   "duree_ms": 312
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2738,
+   "duree_ms": 50
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 2800,
+   "duree_ms": 475
+  }
+ ]
+}

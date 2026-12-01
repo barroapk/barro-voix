@@ -1,0 +1,197 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Commençons par la place. Pour un petit poulailler ouvert, on vise environ dix poulets par mètre carré. Un mètre carré, c'est un carré d'un mètre de côté : à peu près un grand pas sur un grand pas.",
+ "texte_prononce": "Commençons par la place. Pour un petit poulailler ouvert, on vise environ dix poulets par mètre carré. Un mètre carré, c'est un carré d'un mètre de côté : à peu près un grand pas sur un grand pas.",
+ "substitutions": [],
+ "duree_ms": 12096,
+ "reperes": [
+  {
+   "texte": "Commençons",
+   "debut_ms": 100,
+   "duree_ms": 512
+  },
+  {
+   "texte": "par",
+   "debut_ms": 625,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 812,
+   "duree_ms": 88
+  },
+  {
+   "texte": "place",
+   "debut_ms": 912,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 2350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2562,
+   "duree_ms": 50
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 2625,
+   "duree_ms": 275
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2912,
+   "duree_ms": 388
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 3312,
+   "duree_ms": 388
+  },
+  {
+   "texte": "on",
+   "debut_ms": 4012,
+   "duree_ms": 50
+  },
+  {
+   "texte": "vise",
+   "debut_ms": 4075,
+   "duree_ms": 212
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 4300,
+   "duree_ms": 300
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 4612,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4762,
+   "duree_ms": 250
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5025,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 5212,
+   "duree_ms": 288
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 5512,
+   "duree_ms": 375
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 6750,
+   "duree_ms": 162
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 6925,
+   "duree_ms": 288
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 7225,
+   "duree_ms": 350
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 7888,
+   "duree_ms": 112
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8012,
+   "duree_ms": 125
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 8150,
+   "duree_ms": 262
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 8425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 8550,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8825,
+   "duree_ms": 88
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 8925,
+   "duree_ms": 425
+  },
+  {
+   "texte": "à",
+   "debut_ms": 9562,
+   "duree_ms": 50
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 9625,
+   "duree_ms": 138
+  },
+  {
+   "texte": "près",
+   "debut_ms": 9775,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 9975,
+   "duree_ms": 75
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 10062,
+   "duree_ms": 212
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 10288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 10450,
+   "duree_ms": 175
+  },
+  {
+   "texte": "un",
+   "debut_ms": 10638,
+   "duree_ms": 50
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 10700,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 10912,
+   "duree_ms": 288
+  }
+ ]
+}

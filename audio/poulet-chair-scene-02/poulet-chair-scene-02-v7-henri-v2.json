@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-02",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Retiens bien cette règle : nettoyer, désinfecter, puis laisser vide. Ainsi, les microbes de l'ancienne bande ne passent pas à la nouvelle.",
+ "texte_prononce": "Retiens bien cette règle : nettoyer, désinfecter, puis laisser vide. Ainsi, les microbes de l'ancienne bande ne passent pas à la nouvelle.",
+ "substitutions": [],
+ "duree_ms": 9024,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 562,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cette",
+   "debut_ms": 775,
+   "duree_ms": 200
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 988,
+   "duree_ms": 250
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 1438,
+   "duree_ms": 500
+  },
+  {
+   "texte": "désinfecter",
+   "debut_ms": 2162,
+   "duree_ms": 738
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 3162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 3312,
+   "duree_ms": 275
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 3600,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Ainsi",
+   "debut_ms": 4850,
+   "duree_ms": 475
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5700,
+   "duree_ms": 125
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 5838,
+   "duree_ms": 375
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6225,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'ancienne",
+   "debut_ms": 6325,
+   "duree_ms": 388
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 6725,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 6938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "passent",
+   "debut_ms": 7050,
+   "duree_ms": 225
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 7288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7562,
+   "duree_ms": 62
+  },
+  {
+   "texte": "nouvelle",
+   "debut_ms": 7638,
+   "duree_ms": 525
+  }
+ ]
+}

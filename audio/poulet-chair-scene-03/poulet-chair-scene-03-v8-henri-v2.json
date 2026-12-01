@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Ses poulets ont de la place, de l'air, et ils sont protégés des chats, des serpents et des voleurs.",
+ "texte_prononce": "Ses poulets ont de la place, de l'air, et ils sont protégés des chats, des serpents et des voleurs.",
+ "substitutions": [],
+ "duree_ms": 5928,
+ "reperes": [
+  {
+   "texte": "Ses",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 350,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 588,
+   "duree_ms": 62
+  },
+  {
+   "texte": "de",
+   "debut_ms": 662,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 762,
+   "duree_ms": 88
+  },
+  {
+   "texte": "place",
+   "debut_ms": 862,
+   "duree_ms": 462
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1538,
+   "duree_ms": 150
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 1700,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2338,
+   "duree_ms": 38
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2388,
+   "duree_ms": 100
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2500,
+   "duree_ms": 162
+  },
+  {
+   "texte": "protégés",
+   "debut_ms": 2675,
+   "duree_ms": 425
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3112,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chats",
+   "debut_ms": 3250,
+   "duree_ms": 250
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3812,
+   "duree_ms": 138
+  },
+  {
+   "texte": "serpents",
+   "debut_ms": 3962,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4350,
+   "duree_ms": 50
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "voleurs",
+   "debut_ms": 4525,
+   "duree_ms": 525
+  }
+ ]
+}

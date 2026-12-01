@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Retiens ces trois signes. Serrés : froid. Loin, bec ouvert : trop chaud. Répartis : tout va bien.",
+ "texte_prononce": "Retiens ces trois signes. Serrés : froid. Loin, bec ouvert : trop chaud. Répartis : tout va bien.",
+ "substitutions": [],
+ "duree_ms": 9312,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 575,
+   "duree_ms": 125
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 712,
+   "duree_ms": 212
+  },
+  {
+   "texte": "signes",
+   "debut_ms": 938,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Serrés",
+   "debut_ms": 2250,
+   "duree_ms": 450
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 2900,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Loin",
+   "debut_ms": 4175,
+   "duree_ms": 388
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 4812,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 5038,
+   "duree_ms": 388
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 5588,
+   "duree_ms": 200
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 5800,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Répartis",
+   "debut_ms": 7000,
+   "duree_ms": 638
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 7850,
+   "duree_ms": 138
+  },
+  {
+   "texte": "va",
+   "debut_ms": 8000,
+   "duree_ms": 125
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 8138,
+   "duree_ms": 312
+  }
+ ]
+}

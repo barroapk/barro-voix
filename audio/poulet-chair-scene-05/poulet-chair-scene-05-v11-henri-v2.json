@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Observe tes poussins plusieurs fois par jour, et aussi la nuit. Dans la prochaine leçon, nous verrons l'eau et l'aliment des premiers jours.",
+ "texte_prononce": "Observe tes poussins plusieurs fois par jour, et aussi la nuit. Dans la prochaine leçon, nous verrons l'eau et l'aliment des premiers jours.",
+ "substitutions": [],
+ "duree_ms": 8208,
+ "reperes": [
+  {
+   "texte": "Observe",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 562,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 688,
+   "duree_ms": 338
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 1038,
+   "duree_ms": 388
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 1438,
+   "duree_ms": 188
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1638,
+   "duree_ms": 188
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1838,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2488,
+   "duree_ms": 50
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 2550,
+   "duree_ms": 238
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2800,
+   "duree_ms": 75
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 2888,
+   "duree_ms": 288
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4038,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4250,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 4362,
+   "duree_ms": 400
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 4775,
+   "duree_ms": 400
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 5488,
+   "duree_ms": 112
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 5612,
+   "duree_ms": 238
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5862,
+   "duree_ms": 150
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6025,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 6075,
+   "duree_ms": 325
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 6525,
+   "duree_ms": 288
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 6825,
+   "duree_ms": 500
+  }
+ ]
+}

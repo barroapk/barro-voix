@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "En saison chaude, la chaleur du dehors suffit souvent dès la troisième semaine.",
+ "texte_prononce": "En saison chaude, la chaleur du dehors suffit souvent dès la troisième semaine.",
+ "substitutions": [],
+ "duree_ms": 4896,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 275,
+   "duree_ms": 350
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 638,
+   "duree_ms": 362
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1350,
+   "duree_ms": 175
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1538,
+   "duree_ms": 300
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1850,
+   "duree_ms": 112
+  },
+  {
+   "texte": "dehors",
+   "debut_ms": 1975,
+   "duree_ms": 275
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 2262,
+   "duree_ms": 338
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 2612,
+   "duree_ms": 275
+  },
+  {
+   "texte": "dès",
+   "debut_ms": 2900,
+   "duree_ms": 100
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3012,
+   "duree_ms": 100
+  },
+  {
+   "texte": "troisième",
+   "debut_ms": 3125,
+   "duree_ms": 388
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 3525,
+   "duree_ms": 500
+  }
+ ]
+}

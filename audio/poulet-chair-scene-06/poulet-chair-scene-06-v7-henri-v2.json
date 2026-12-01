@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Étape un : fais un petit trou sur le côté du bidon, à environ deux centimètres du fond.",
+ "texte_prononce": "Étape un : fais un petit trou sur le côté du bidon, à environ deux centimètres du fond.",
+ "substitutions": [],
+ "duree_ms": 5352,
+ "reperes": [
+  {
+   "texte": "Étape",
+   "debut_ms": 100,
+   "duree_ms": 400
+  },
+  {
+   "texte": "un",
+   "debut_ms": 512,
+   "duree_ms": 112
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 862,
+   "duree_ms": 150
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1025,
+   "duree_ms": 88
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1125,
+   "duree_ms": 275
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 1412,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1612,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1762,
+   "duree_ms": 75
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 1850,
+   "duree_ms": 275
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2138,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 2262,
+   "duree_ms": 375
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2938,
+   "duree_ms": 75
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 3025,
+   "duree_ms": 338
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 3375,
+   "duree_ms": 150
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 3538,
+   "duree_ms": 525
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4075,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fond",
+   "debut_ms": 4188,
+   "duree_ms": 275
+  }
+ ]
+}

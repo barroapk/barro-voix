@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Maintenant, un atelier : fabriquer un abreuvoir avec un bidon. Il te faut un bidon propre de cinq litres avec son bouchon, et une assiette creuse.",
+ "texte_prononce": "Maintenant, un atelier : fabriquer un abreuvoir avec un bidon. Il te faut un bidon propre de cinq litres avec son bouchon, et une assiette creuse.",
+ "substitutions": [],
+ "duree_ms": 9168,
+ "reperes": [
+  {
+   "texte": "Maintenant",
+   "debut_ms": 100,
+   "duree_ms": 600
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1000,
+   "duree_ms": 38
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 1050,
+   "duree_ms": 512
+  },
+  {
+   "texte": "fabriquer",
+   "debut_ms": 1788,
+   "duree_ms": 475
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2275,
+   "duree_ms": 50
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 2338,
+   "duree_ms": 450
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2800,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3025,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 3100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4350,
+   "duree_ms": 188
+  },
+  {
+   "texte": "te",
+   "debut_ms": 4550,
+   "duree_ms": 138
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 4700,
+   "duree_ms": 175
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4888,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 4962,
+   "duree_ms": 275
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 5250,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5575,
+   "duree_ms": 125
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 5712,
+   "duree_ms": 238
+  },
+  {
+   "texte": "litres",
+   "debut_ms": 5962,
+   "duree_ms": 250
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 6225,
+   "duree_ms": 188
+  },
+  {
+   "texte": "son",
+   "debut_ms": 6425,
+   "duree_ms": 138
+  },
+  {
+   "texte": "bouchon",
+   "debut_ms": 6575,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7338,
+   "duree_ms": 50
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "assiette",
+   "debut_ms": 7525,
+   "duree_ms": 275
+  },
+  {
+   "texte": "creuse",
+   "debut_ms": 7812,
+   "duree_ms": 462
+  }
+ ]
+}

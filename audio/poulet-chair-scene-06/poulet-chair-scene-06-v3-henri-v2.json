@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Par exemple, si tes poussins mangent un kilo d'aliment, ils boivent entre un litre six et deux litres.",
+ "texte_prononce": "Par exemple, si tes poussins mangent un kilo d'aliment, ils boivent entre un litre six et deux litres.",
+ "substitutions": [],
+ "duree_ms": 5640,
+ "reperes": [
+  {
+   "texte": "Par",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 300,
+   "duree_ms": 438
+  },
+  {
+   "texte": "si",
+   "debut_ms": 1075,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1225,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 1362,
+   "duree_ms": 325
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 1700,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1925,
+   "duree_ms": 62
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 2000,
+   "duree_ms": 250
+  },
+  {
+   "texte": "d'aliment",
+   "debut_ms": 2262,
+   "duree_ms": 438
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 3000,
+   "duree_ms": 100
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 3112,
+   "duree_ms": 238
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 3362,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3562,
+   "duree_ms": 25
+  },
+  {
+   "texte": "litre",
+   "debut_ms": 3600,
+   "duree_ms": 325
+  },
+  {
+   "texte": "six",
+   "debut_ms": 3938,
+   "duree_ms": 225
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4175,
+   "duree_ms": 50
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 4238,
+   "duree_ms": 112
+  },
+  {
+   "texte": "litres",
+   "debut_ms": 4362,
+   "duree_ms": 412
+  }
+ ]
+}

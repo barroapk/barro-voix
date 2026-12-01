@@ -1,0 +1,167 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Bonjour ! Aujourd'hui, nous allons aménager le poulailler. Un bon poulailler protège tes poulets du soleil, de la pluie et des prédateurs, c'est-à-dire des animaux qui attaquent les poulets pour les manger.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, nous allons aménager le poulailler. Un bon poulailler protège tes poulets du soleil, de la pluie et des prédateurs, c'est-à-dire des animaux qui attaquent les poulets pour les manger.",
+ "substitutions": [],
+ "duree_ms": 12168,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 1650,
+   "duree_ms": 600
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 2562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "allons",
+   "debut_ms": 2700,
+   "duree_ms": 225
+  },
+  {
+   "texte": "aménager",
+   "debut_ms": 2938,
+   "duree_ms": 450
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3400,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 3512,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 4888,
+   "duree_ms": 175
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 5075,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 5250,
+   "duree_ms": 362
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 5625,
+   "duree_ms": 375
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6012,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 6150,
+   "duree_ms": 238
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 6525,
+   "duree_ms": 438
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7238,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7362,
+   "duree_ms": 88
+  },
+  {
+   "texte": "pluie",
+   "debut_ms": 7462,
+   "duree_ms": 188
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7662,
+   "duree_ms": 38
+  },
+  {
+   "texte": "des",
+   "debut_ms": 7712,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prédateurs",
+   "debut_ms": 7825,
+   "duree_ms": 712
+  },
+  {
+   "texte": "c'est-à-dire",
+   "debut_ms": 8825,
+   "duree_ms": 412
+  },
+  {
+   "texte": "des",
+   "debut_ms": 9250,
+   "duree_ms": 100
+  },
+  {
+   "texte": "animaux",
+   "debut_ms": 9362,
+   "duree_ms": 362
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 9738,
+   "duree_ms": 175
+  },
+  {
+   "texte": "attaquent",
+   "debut_ms": 9925,
+   "duree_ms": 288
+  },
+  {
+   "texte": "les",
+   "debut_ms": 10225,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 10338,
+   "duree_ms": 250
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 10600,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 10762,
+   "duree_ms": 62
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 10838,
+   "duree_ms": 450
+  }
+ ]
+}

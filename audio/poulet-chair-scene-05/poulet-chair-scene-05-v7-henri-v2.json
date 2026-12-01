@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Quand ils s'éloignent de la lampe, le bec ouvert, ils ont trop chaud.",
+ "texte_prononce": "Quand ils s'éloignent de la lampe, le bec ouvert, ils ont trop chaud.",
+ "substitutions": [],
+ "duree_ms": 4416,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 288,
+   "duree_ms": 200
+  },
+  {
+   "texte": "s'éloignent",
+   "debut_ms": 500,
+   "duree_ms": 388
+  },
+  {
+   "texte": "de",
+   "debut_ms": 900,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1000,
+   "duree_ms": 75
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 1088,
+   "duree_ms": 300
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1675,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 1800,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 2012,
+   "duree_ms": 400
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2712,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 2850,
+   "duree_ms": 125
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 2988,
+   "duree_ms": 212
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 3212,
+   "duree_ms": 338
+  }
+ ]
+}

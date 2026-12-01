@@ -1,0 +1,192 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Un abreuvoir, c'est le récipient où les poulets boivent ; une mangeoire, celui où ils mangent. Pour cinquante poussins, il en faut au moins un de chaque. Mets-en deux de chaque : il y aura moins de bousculade.",
+ "texte_prononce": "Un abreuvoir, c'est le récipient où les poulets boivent ; une mangeoire, celui où ils mangent. Pour cinquante poussins, il en faut au moins un de chaque. Mets-en deux de chaque : il y aura moins de bousculade.",
+ "substitutions": [],
+ "duree_ms": 12624,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 262,
+   "duree_ms": 638
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1175,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1300,
+   "duree_ms": 88
+  },
+  {
+   "texte": "récipient",
+   "debut_ms": 1400,
+   "duree_ms": 512
+  },
+  {
+   "texte": "où",
+   "debut_ms": 1925,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1975,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2100,
+   "duree_ms": 250
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 2362,
+   "duree_ms": 350
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2925,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mangeoire",
+   "debut_ms": 3025,
+   "duree_ms": 512
+  },
+  {
+   "texte": "celui",
+   "debut_ms": 3788,
+   "duree_ms": 300
+  },
+  {
+   "texte": "où",
+   "debut_ms": 4100,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 4162,
+   "duree_ms": 112
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 4288,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 5638,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 5862,
+   "duree_ms": 362
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 6238,
+   "duree_ms": 412
+  },
+  {
+   "texte": "il",
+   "debut_ms": 6950,
+   "duree_ms": 138
+  },
+  {
+   "texte": "en",
+   "debut_ms": 7100,
+   "duree_ms": 62
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 7175,
+   "duree_ms": 188
+  },
+  {
+   "texte": "au",
+   "debut_ms": 7375,
+   "duree_ms": 50
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 7438,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7662,
+   "duree_ms": 38
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7712,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 7862,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Mets-en",
+   "debut_ms": 9212,
+   "duree_ms": 338
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 9562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9700,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 9850,
+   "duree_ms": 338
+  },
+  {
+   "texte": "il",
+   "debut_ms": 10388,
+   "duree_ms": 88
+  },
+  {
+   "texte": "y",
+   "debut_ms": 10488,
+   "duree_ms": 75
+  },
+  {
+   "texte": "aura",
+   "debut_ms": 10575,
+   "duree_ms": 162
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 10750,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 10925,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bousculade",
+   "debut_ms": 11038,
+   "duree_ms": 700
+  }
+ ]
+}

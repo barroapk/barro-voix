@@ -1,0 +1,202 @@
+{
+ "scene": "poulet-chair-scene-02",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Ensuite, elle lave les murs et le sol. Puis elle désinfecte : avec un produit spécial, elle tue les microbes, ces êtres minuscules et invisibles qui rendent malade. Enfin, elle laisse le poulailler vide et ouvert, pendant plusieurs jours.",
+ "texte_prononce": "Ensuite, elle lave les murs et le sol. Puis elle désinfecte : avec un produit spécial, elle tue les microbes, ces êtres minuscules et invisibles qui rendent malade. Enfin, elle laisse le poulailler vide et ouvert, pendant plusieurs jours.",
+ "substitutions": [],
+ "duree_ms": 15000,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 500
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "lave",
+   "debut_ms": 1050,
+   "duree_ms": 162
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1225,
+   "duree_ms": 100
+  },
+  {
+   "texte": "murs",
+   "debut_ms": 1338,
+   "duree_ms": 212
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1562,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1600,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 1725,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 3038,
+   "duree_ms": 175
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 3225,
+   "duree_ms": 175
+  },
+  {
+   "texte": "désinfecte",
+   "debut_ms": 3412,
+   "duree_ms": 575
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4262,
+   "duree_ms": 225
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4500,
+   "duree_ms": 62
+  },
+  {
+   "texte": "produit",
+   "debut_ms": 4575,
+   "duree_ms": 325
+  },
+  {
+   "texte": "spécial",
+   "debut_ms": 4912,
+   "duree_ms": 562
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 5825,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tue",
+   "debut_ms": 5962,
+   "duree_ms": 138
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6112,
+   "duree_ms": 75
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 6200,
+   "duree_ms": 512
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 6988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "êtres",
+   "debut_ms": 7125,
+   "duree_ms": 288
+  },
+  {
+   "texte": "minuscules",
+   "debut_ms": 7425,
+   "duree_ms": 500
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7938,
+   "duree_ms": 75
+  },
+  {
+   "texte": "invisibles",
+   "debut_ms": 8025,
+   "duree_ms": 462
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 8500,
+   "duree_ms": 162
+  },
+  {
+   "texte": "rendent",
+   "debut_ms": 8675,
+   "duree_ms": 175
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 8862,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Enfin",
+   "debut_ms": 10225,
+   "duree_ms": 500
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 11075,
+   "duree_ms": 150
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 11238,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 11462,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 11625,
+   "duree_ms": 362
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 12000,
+   "duree_ms": 200
+  },
+  {
+   "texte": "et",
+   "debut_ms": 12212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 12288,
+   "duree_ms": 425
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 12975,
+   "duree_ms": 262
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 13250,
+   "duree_ms": 400
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 13662,
+   "duree_ms": 475
+  }
+ ]
+}

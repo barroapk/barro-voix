@@ -1,0 +1,157 @@
+{
+ "scene": "poulet-chair-scene-02",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "C'est un repère, pas une promesse. Un retard, une panne, ou la saison chaude peuvent en enlever une. Pour débuter, prévois plutôt cinq bandes : tu gardes une petite marge.",
+ "texte_prononce": "C'est un repère, pas une promesse. Un retard, une panne, ou la saison chaude peuvent en enlever une. Pour débuter, prévois plutôt cinq bandes : tu gardes une petite marge.",
+ "substitutions": [],
+ "duree_ms": 12024,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "un",
+   "debut_ms": 338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 488,
+   "duree_ms": 500
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1262,
+   "duree_ms": 125
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1400,
+   "duree_ms": 150
+  },
+  {
+   "texte": "promesse",
+   "debut_ms": 1562,
+   "duree_ms": 662
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "retard",
+   "debut_ms": 3288,
+   "duree_ms": 475
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4075,
+   "duree_ms": 100
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 4188,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4850,
+   "duree_ms": 50
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4912,
+   "duree_ms": 100
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 5025,
+   "duree_ms": 325
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 5362,
+   "duree_ms": 262
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 5638,
+   "duree_ms": 200
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5850,
+   "duree_ms": 50
+  },
+  {
+   "texte": "enlever",
+   "debut_ms": 5912,
+   "duree_ms": 288
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6212,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 7388,
+   "duree_ms": 200
+  },
+  {
+   "texte": "débuter",
+   "debut_ms": 7600,
+   "duree_ms": 525
+  },
+  {
+   "texte": "prévois",
+   "debut_ms": 8400,
+   "duree_ms": 325
+  },
+  {
+   "texte": "plutôt",
+   "debut_ms": 8738,
+   "duree_ms": 312
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 9062,
+   "duree_ms": 225
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 9300,
+   "duree_ms": 325
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 9812,
+   "duree_ms": 125
+  },
+  {
+   "texte": "gardes",
+   "debut_ms": 9950,
+   "duree_ms": 262
+  },
+  {
+   "texte": "une",
+   "debut_ms": 10225,
+   "duree_ms": 100
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 10338,
+   "duree_ms": 338
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 10688,
+   "duree_ms": 462
+  }
+ ]
+}

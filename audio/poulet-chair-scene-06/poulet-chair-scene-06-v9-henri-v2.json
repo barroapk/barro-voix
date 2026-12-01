@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 2,
+ "texte_affiche": "Étape trois : pose le bidon debout dans l'assiette et retire ton doigt. L'eau coule, puis s'arrête toute seule quand elle recouvre le trou.",
+ "texte_prononce": "Étape trois : pose le bidon debout dans l'assiette et retire ton doigt. L'eau coule, puis s'arrête toute seule quand elle recouvre le trou.",
+ "substitutions": [],
+ "duree_ms": 7944,
+ "reperes": [
+  {
+   "texte": "Étape",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 975,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1200,
+   "duree_ms": 125
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 1338,
+   "duree_ms": 262
+  },
+  {
+   "texte": "debout",
+   "debut_ms": 1612,
+   "duree_ms": 262
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1888,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'assiette",
+   "debut_ms": 2000,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2388,
+   "duree_ms": 38
+  },
+  {
+   "texte": "retire",
+   "debut_ms": 2438,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2775,
+   "duree_ms": 138
+  },
+  {
+   "texte": "doigt",
+   "debut_ms": 2925,
+   "duree_ms": 312
+  },
+  {
+   "texte": "L'eau",
+   "debut_ms": 4100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "coule",
+   "debut_ms": 4338,
+   "duree_ms": 338
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 4988,
+   "duree_ms": 162
+  },
+  {
+   "texte": "s'arrête",
+   "debut_ms": 5162,
+   "duree_ms": 312
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 5488,
+   "duree_ms": 200
+  },
+  {
+   "texte": "seule",
+   "debut_ms": 5700,
+   "duree_ms": 175
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 5888,
+   "duree_ms": 150
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 6050,
+   "duree_ms": 200
+  },
+  {
+   "texte": "recouvre",
+   "debut_ms": 6262,
+   "duree_ms": 400
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6675,
+   "duree_ms": 75
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 6762,
+   "duree_ms": 300
+  }
+ ]
+}
