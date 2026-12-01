@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les poussins ont besoin de chaleur dès le premier jour. Le chauffage s'allume vingt-quatre heures avant leur arrivée.",
+ "texte_prononce": "Les poussins ont besoin de chaleur dès le premier jour. Le chauffage s'allume vingt-quatre heures avant leur arrivée.",
+ "substitutions": [],
+ "duree_ms": 7200,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 335,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 716,
+   "duree_ms": 95
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 824,
+   "duree_ms": 394
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1232,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1395,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dès",
+   "debut_ms": 1748,
+   "duree_ms": 95
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1857,
+   "duree_ms": 109
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 1979,
+   "duree_ms": 312
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 2305,
+   "duree_ms": 543
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3791,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chauffage",
+   "debut_ms": 4035,
+   "duree_ms": 435
+  },
+  {
+   "texte": "s'allume",
+   "debut_ms": 4484,
+   "duree_ms": 299
+  },
+  {
+   "texte": "vingt-quatre",
+   "debut_ms": 4796,
+   "duree_ms": 516
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 5326,
+   "duree_ms": 95
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 5435,
+   "duree_ms": 163
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 5611,
+   "duree_ms": 136
+  },
+  {
+   "texte": "arrivée",
+   "debut_ms": 5761,
+   "duree_ms": 489
+  }
+ ]
+}

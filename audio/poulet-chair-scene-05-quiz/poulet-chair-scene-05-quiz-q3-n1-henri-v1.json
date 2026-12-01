@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le cercle ne nourrit pas. Il protège des courants d'air et empêche les poussins de s'entasser dans les coins.",
+ "texte_prononce": "Le cercle ne nourrit pas. Il protège des courants d'air et empêche les poussins de s'entasser dans les coins.",
+ "substitutions": [],
+ "duree_ms": 6864,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "cercle",
+   "debut_ms": 349,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 702,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nourrit",
+   "debut_ms": 811,
+   "duree_ms": 272
+  },
+  {
+   "texte": "pas.",
+   "debut_ms": 1096,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 2364,
+   "duree_ms": 217
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 2595,
+   "duree_ms": 408
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3016,
+   "duree_ms": 109
+  },
+  {
+   "texte": "courants",
+   "debut_ms": 3139,
+   "duree_ms": 326
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 3478,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3709,
+   "duree_ms": 54
+  },
+  {
+   "texte": "empêche",
+   "debut_ms": 3777,
+   "duree_ms": 380
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4171,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 4307,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4660,
+   "duree_ms": 136
+  },
+  {
+   "texte": "s'entasser",
+   "debut_ms": 4810,
+   "duree_ms": 476
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5299,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5435,
+   "duree_ms": 95
+  },
+  {
+   "texte": "coins",
+   "debut_ms": 5543,
+   "duree_ms": 367
+  }
+ ]
+}

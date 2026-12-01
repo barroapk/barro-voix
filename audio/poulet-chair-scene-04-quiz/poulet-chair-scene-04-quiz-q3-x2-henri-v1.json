@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poulailler encore humide attire les microbes. C'est pour cela qu'on attend qu'il soit bien sec avant de poser la litière.",
+ "texte_prononce": "Un poulailler encore humide attire les microbes. C'est pour cela qu'on attend qu'il soit bien sec avant de poser la litière.",
+ "substitutions": [],
+ "duree_ms": 7920,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 308,
+   "duree_ms": 421
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 743,
+   "duree_ms": 340
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 1096,
+   "duree_ms": 285
+  },
+  {
+   "texte": "attire",
+   "debut_ms": 1395,
+   "duree_ms": 285
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1694,
+   "duree_ms": 82
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 1789,
+   "duree_ms": 679
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 3410,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3682,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 3913,
+   "duree_ms": 231
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 4158,
+   "duree_ms": 136
+  },
+  {
+   "texte": "attend",
+   "debut_ms": 4307,
+   "duree_ms": 312
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 4633,
+   "duree_ms": 231
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 4878,
+   "duree_ms": 177
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5068,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 5312,
+   "duree_ms": 245
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 5571,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5774,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poser",
+   "debut_ms": 5910,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6223,
+   "duree_ms": 68
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 6304,
+   "duree_ms": 666
+  }
+ ]
+}

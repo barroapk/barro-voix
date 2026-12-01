@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après la désinfection, que reste-t-il à faire ?",
+ "texte_prononce": "Après la désinfection, que reste-t-il à faire ?",
+ "substitutions": [],
+ "duree_ms": 3408,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 438,
+   "duree_ms": 75
+  },
+  {
+   "texte": "désinfection",
+   "debut_ms": 525,
+   "duree_ms": 688
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1525,
+   "duree_ms": 125
+  },
+  {
+   "texte": "reste-t-il",
+   "debut_ms": 1662,
+   "duree_ms": 362
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2038,
+   "duree_ms": 50
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2100,
+   "duree_ms": 412
+  }
+ ]
+}

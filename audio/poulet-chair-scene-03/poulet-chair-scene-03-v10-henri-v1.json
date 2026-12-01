@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le toit déborde pour faire de l'ombre. Et un grillage solide protège tes poulets des prédateurs.",
+ "texte_prononce": "Le toit déborde pour faire de l'ombre. Et un grillage solide protège tes poulets des prédateurs.",
+ "substitutions": [],
+ "duree_ms": 6216,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "toit",
+   "debut_ms": 312,
+   "duree_ms": 188
+  },
+  {
+   "texte": "déborde",
+   "debut_ms": 512,
+   "duree_ms": 388
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 912,
+   "duree_ms": 175
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 1100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1288,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1388,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 2738,
+   "duree_ms": 162
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2912,
+   "duree_ms": 62
+  },
+  {
+   "texte": "grillage",
+   "debut_ms": 2988,
+   "duree_ms": 375
+  },
+  {
+   "texte": "solide",
+   "debut_ms": 3375,
+   "duree_ms": 288
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 3675,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4075,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4212,
+   "duree_ms": 250
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4475,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prédateurs",
+   "debut_ms": 4588,
+   "duree_ms": 762
+  }
+ ]
+}

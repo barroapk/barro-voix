@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les poussins sont serrés sous la lampe. Qu'est-ce que cela veut dire ?",
+ "texte_prononce": "Les poussins sont serrés sous la lampe. Qu'est-ce que cela veut dire ?",
+ "substitutions": [],
+ "duree_ms": 4704,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 312,
+   "duree_ms": 350
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 675,
+   "duree_ms": 150
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 838,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 1162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1312,
+   "duree_ms": 88
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 1412,
+   "duree_ms": 350
+  },
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 2638,
+   "duree_ms": 250
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2900,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 3050,
+   "duree_ms": 225
+  },
+  {
+   "texte": "veut",
+   "debut_ms": 3288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "dire",
+   "debut_ms": 3438,
+   "duree_ms": 375
+  }
+ ]
+}

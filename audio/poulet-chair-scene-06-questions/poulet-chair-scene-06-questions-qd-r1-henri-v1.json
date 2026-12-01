@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-06-questions",
+ "segment": "qd-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'aliment de démarrage se donne les premiers jours, jusqu'à une dizaine de jours environ. Ensuite vient l'aliment de croissance.",
+ "texte_prononce": "L'aliment de démarrage se donne les premiers jours, jusqu'à une dizaine de jours environ. Ensuite vient l'aliment de croissance.",
+ "substitutions": [],
+ "duree_ms": 8448,
+ "reperes": [
+  {
+   "texte": "L'aliment",
+   "debut_ms": 104,
+   "duree_ms": 489
+  },
+  {
+   "texte": "de",
+   "debut_ms": 607,
+   "duree_ms": 122
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 743,
+   "duree_ms": 489
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1246,
+   "duree_ms": 149
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1409,
+   "duree_ms": 204
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1626,
+   "duree_ms": 122
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 1762,
+   "duree_ms": 326
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 2102,
+   "duree_ms": 367
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 2835,
+   "duree_ms": 353
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3202,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dizaine",
+   "debut_ms": 3338,
+   "duree_ms": 394
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3746,
+   "duree_ms": 149
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 3909,
+   "duree_ms": 190
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 4112,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Ensuite",
+   "debut_ms": 5516,
+   "duree_ms": 462
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 5992,
+   "duree_ms": 177
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 6182,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6549,
+   "duree_ms": 109
+  },
+  {
+   "texte": "croissance",
+   "debut_ms": 6671,
+   "duree_ms": 829
+  }
+ ]
+}

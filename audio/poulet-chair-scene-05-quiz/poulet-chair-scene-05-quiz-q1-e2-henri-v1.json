@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En première semaine, combien de degrés au bord de la source de chaleur ?",
+ "texte_prononce": "En première semaine, combien de degrés au bord de la source de chaleur ?",
+ "substitutions": [],
+ "duree_ms": 4392,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "première",
+   "debut_ms": 275,
+   "duree_ms": 350
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 638,
+   "duree_ms": 412
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1362,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1675,
+   "duree_ms": 100
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 1788,
+   "duree_ms": 312
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2112,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 2188,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2425,
+   "duree_ms": 62
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2500,
+   "duree_ms": 100
+  },
+  {
+   "texte": "source",
+   "debut_ms": 2612,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2850,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 3000,
+   "duree_ms": 512
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-05-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vérifie aussi qu'ils ont toujours de l'eau propre et fraîche : avec la chaleur, ils boivent davantage.",
+ "texte_prononce": "Vérifie aussi qu'ils ont toujours de l'eau propre et fraîche : avec la chaleur, ils boivent davantage.",
+ "substitutions": [],
+ "duree_ms": 6432,
+ "reperes": [
+  {
+   "texte": "Vérifie",
+   "debut_ms": 104,
+   "duree_ms": 557
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 675,
+   "duree_ms": 272
+  },
+  {
+   "texte": "qu'ils",
+   "debut_ms": 960,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 1191,
+   "duree_ms": 149
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 1354,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1735,
+   "duree_ms": 82
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1830,
+   "duree_ms": 109
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1952,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2305,
+   "duree_ms": 54
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 2373,
+   "duree_ms": 462
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3053,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3311,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 3460,
+   "duree_ms": 516
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 4303,
+   "duree_ms": 109
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 4425,
+   "duree_ms": 231
+  },
+  {
+   "texte": "davantage",
+   "debut_ms": 4670,
+   "duree_ms": 802
+  }
+ ]
+}

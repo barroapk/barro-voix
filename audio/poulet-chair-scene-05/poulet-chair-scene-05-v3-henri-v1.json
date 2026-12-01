@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, on baisse d'environ trois degrés chaque semaine.",
+ "texte_prononce": "Ensuite, on baisse d'environ trois degrés chaque semaine.",
+ "substitutions": [],
+ "duree_ms": 3696,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "on",
+   "debut_ms": 862,
+   "duree_ms": 62
+  },
+  {
+   "texte": "baisse",
+   "debut_ms": 938,
+   "duree_ms": 188
+  },
+  {
+   "texte": "d'environ",
+   "debut_ms": 1138,
+   "duree_ms": 400
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1550,
+   "duree_ms": 212
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 1775,
+   "duree_ms": 312
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 2338,
+   "duree_ms": 488
+  }
+ ]
+}

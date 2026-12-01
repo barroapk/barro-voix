@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour cinquante poulets, quelle surface faut-il environ ?",
+ "texte_prononce": "Pour cinquante poulets, quelle surface faut-il environ ?",
+ "substitutions": [],
+ "duree_ms": 3600,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 325,
+   "duree_ms": 375
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 712,
+   "duree_ms": 350
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 1362,
+   "duree_ms": 188
+  },
+  {
+   "texte": "surface",
+   "debut_ms": 1562,
+   "duree_ms": 412
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 1988,
+   "duree_ms": 312
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 2312,
+   "duree_ms": 412
+  }
+ ]
+}

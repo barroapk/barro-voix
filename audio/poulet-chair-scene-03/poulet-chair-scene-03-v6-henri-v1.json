@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde comment Awa prépare son poulailler. D'abord, elle mesure la longueur et la largeur de son espace.",
+ "texte_prononce": "Regarde comment Awa prépare son poulailler. D'abord, elle mesure la longueur et la largeur de son espace.",
+ "substitutions": [],
+ "duree_ms": 7152,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 588,
+   "duree_ms": 288
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 888,
+   "duree_ms": 200
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 1100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1500,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 1662,
+   "duree_ms": 525
+  },
+  {
+   "texte": "D'abord",
+   "debut_ms": 3062,
+   "duree_ms": 550
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 3962,
+   "duree_ms": 62
+  },
+  {
+   "texte": "mesure",
+   "debut_ms": 4038,
+   "duree_ms": 300
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4350,
+   "duree_ms": 62
+  },
+  {
+   "texte": "longueur",
+   "debut_ms": 4425,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4800,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4838,
+   "duree_ms": 75
+  },
+  {
+   "texte": "largeur",
+   "debut_ms": 4925,
+   "duree_ms": 350
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5288,
+   "duree_ms": 125
+  },
+  {
+   "texte": "son",
+   "debut_ms": 5425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "espace",
+   "debut_ms": 5550,
+   "duree_ms": 725
+  }
+ ]
+}

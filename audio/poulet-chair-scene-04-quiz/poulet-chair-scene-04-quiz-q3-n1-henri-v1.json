@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Balayer, c'est la deuxième étape, juste après avoir tout sorti. La dernière, c'est laisser sécher.",
+ "texte_prononce": "Balayer, c'est la deuxième étape, juste après avoir tout sorti. La dernière, c'est laisser sécher.",
+ "substitutions": [],
+ "duree_ms": 7944,
+ "reperes": [
+  {
+   "texte": "Balayer",
+   "debut_ms": 104,
+   "duree_ms": 584
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 988,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1137,
+   "duree_ms": 95
+  },
+  {
+   "texte": "deuxième",
+   "debut_ms": 1246,
+   "duree_ms": 353
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 1612,
+   "duree_ms": 421
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 2373,
+   "duree_ms": 312
+  },
+  {
+   "texte": "après",
+   "debut_ms": 2699,
+   "duree_ms": 258
+  },
+  {
+   "texte": "avoir",
+   "debut_ms": 2971,
+   "duree_ms": 326
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 3311,
+   "duree_ms": 190
+  },
+  {
+   "texte": "sorti",
+   "debut_ms": 3515,
+   "duree_ms": 530
+  },
+  {
+   "texte": "La",
+   "debut_ms": 4986,
+   "duree_ms": 217
+  },
+  {
+   "texte": "dernière",
+   "debut_ms": 5217,
+   "duree_ms": 543
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 6033,
+   "duree_ms": 122
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 6168,
+   "duree_ms": 285
+  },
+  {
+   "texte": "sécher",
+   "debut_ms": 6467,
+   "duree_ms": 516
+  }
+ ]
+}

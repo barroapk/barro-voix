@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'eau, c'est la base : un poulet qui manque d'eau arrête de manger et ne grandit plus.",
+ "texte_prononce": "L'eau, c'est la base : un poulet qui manque d'eau arrête de manger et ne grandit plus.",
+ "substitutions": [],
+ "duree_ms": 5017,
+ "reperes": [
+  {
+   "texte": "L'eau",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 743,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 879,
+   "duree_ms": 109
+  },
+  {
+   "texte": "base",
+   "debut_ms": 1001,
+   "duree_ms": 380
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1612,
+   "duree_ms": 54
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1680,
+   "duree_ms": 272
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1966,
+   "duree_ms": 163
+  },
+  {
+   "texte": "manque",
+   "debut_ms": 2142,
+   "duree_ms": 204
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 2360,
+   "duree_ms": 149
+  },
+  {
+   "texte": "arrête",
+   "debut_ms": 2523,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2795,
+   "duree_ms": 109
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 2917,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3311,
+   "duree_ms": 27
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3352,
+   "duree_ms": 109
+  },
+  {
+   "texte": "grandit",
+   "debut_ms": 3474,
+   "duree_ms": 326
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3814,
+   "duree_ms": 258
+  }
+ ]
+}

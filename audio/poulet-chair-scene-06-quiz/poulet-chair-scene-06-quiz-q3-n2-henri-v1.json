@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dix abreuvoirs, ce serait beaucoup trop pour cinquante poussins. Deux suffisent largement.",
+ "texte_prononce": "Dix abreuvoirs, ce serait beaucoup trop pour cinquante poussins. Deux suffisent largement.",
+ "substitutions": [],
+ "duree_ms": 6720,
+ "reperes": [
+  {
+   "texte": "Dix",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 349,
+   "duree_ms": 707
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1382,
+   "duree_ms": 149
+  },
+  {
+   "texte": "serait",
+   "debut_ms": 1545,
+   "duree_ms": 272
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1830,
+   "duree_ms": 340
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 2183,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2441,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 2672,
+   "duree_ms": 394
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 3080,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Deux",
+   "debut_ms": 4511,
+   "duree_ms": 285
+  },
+  {
+   "texte": "suffisent",
+   "debut_ms": 4810,
+   "duree_ms": 394
+  },
+  {
+   "texte": "largement",
+   "debut_ms": 5217,
+   "duree_ms": 543
+  }
+ ]
+}

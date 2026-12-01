@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-04",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, nettoie ton poulailler dans le bon ordre et prépare ta litière. Dans la prochaine leçon, nous verrons comment garder les poussins au chaud.",
+ "texte_prononce": "Avant la prochaine leçon, nettoie ton poulailler dans le bon ordre et prépare ta litière. Dans la prochaine leçon, nous verrons comment garder les poussins au chaud.",
+ "substitutions": [],
+ "duree_ms": 9264,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 275
+  },
+  {
+   "texte": "la",
+   "debut_ms": 388,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 888,
+   "duree_ms": 400
+  },
+  {
+   "texte": "nettoie",
+   "debut_ms": 1612,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1950,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2125,
+   "duree_ms": 350
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2488,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2612,
+   "duree_ms": 88
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 2712,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ordre",
+   "debut_ms": 2900,
+   "duree_ms": 212
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3125,
+   "duree_ms": 38
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 3175,
+   "duree_ms": 362
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 3675,
+   "duree_ms": 600
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 5138,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5350,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 5462,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 5850,
+   "duree_ms": 400
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 6550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 6675,
+   "duree_ms": 238
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 6925,
+   "duree_ms": 262
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 7200,
+   "duree_ms": 288
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7500,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 7600,
+   "duree_ms": 338
+  },
+  {
+   "texte": "au",
+   "debut_ms": 7950,
+   "duree_ms": 75
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 8038,
+   "duree_ms": 350
+  }
+ ]
+}

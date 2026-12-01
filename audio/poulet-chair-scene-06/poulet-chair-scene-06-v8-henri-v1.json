@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Étape deux : bouche le trou avec le doigt, remplis le bidon d'eau propre, et ferme bien le bouchon.",
+ "texte_prononce": "Étape deux : bouche le trou avec le doigt, remplis le bidon d'eau propre, et ferme bien le bouchon.",
+ "substitutions": [],
+ "duree_ms": 5736,
+ "reperes": [
+  {
+   "texte": "Étape",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 488,
+   "duree_ms": 238
+  },
+  {
+   "texte": "bouche",
+   "debut_ms": 925,
+   "duree_ms": 225
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1162,
+   "duree_ms": 112
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 1288,
+   "duree_ms": 200
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1500,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1725,
+   "duree_ms": 100
+  },
+  {
+   "texte": "doigt",
+   "debut_ms": 1838,
+   "duree_ms": 262
+  },
+  {
+   "texte": "remplis",
+   "debut_ms": 2438,
+   "duree_ms": 288
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2738,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 2850,
+   "duree_ms": 238
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 3100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 3225,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3838,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ferme",
+   "debut_ms": 3900,
+   "duree_ms": 238
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 4150,
+   "duree_ms": 188
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4350,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bouchon",
+   "debut_ms": 4438,
+   "duree_ms": 425
+  }
+ ]
+}

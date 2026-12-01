@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-04",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Beaucoup de poussins meurent dans les premiers jours à cause d'un poulailler sale. La propreté, c'est leur première protection.",
+ "texte_prononce": "Beaucoup de poussins meurent dans les premiers jours à cause d'un poulailler sale. La propreté, c'est leur première protection.",
+ "substitutions": [],
+ "duree_ms": 7320,
+ "reperes": [
+  {
+   "texte": "Beaucoup",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "de",
+   "debut_ms": 488,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 625,
+   "duree_ms": 325
+  },
+  {
+   "texte": "meurent",
+   "debut_ms": 962,
+   "duree_ms": 212
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1188,
+   "duree_ms": 100
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1300,
+   "duree_ms": 100
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 1412,
+   "duree_ms": 312
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 1738,
+   "duree_ms": 225
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1975,
+   "duree_ms": 50
+  },
+  {
+   "texte": "cause",
+   "debut_ms": 2038,
+   "duree_ms": 225
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 2275,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2438,
+   "duree_ms": 388
+  },
+  {
+   "texte": "sale",
+   "debut_ms": 2838,
+   "duree_ms": 438
+  },
+  {
+   "texte": "La",
+   "debut_ms": 4138,
+   "duree_ms": 200
+  },
+  {
+   "texte": "propreté",
+   "debut_ms": 4350,
+   "duree_ms": 588
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5238,
+   "duree_ms": 125
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 5375,
+   "duree_ms": 125
+  },
+  {
+   "texte": "première",
+   "debut_ms": 5512,
+   "duree_ms": 312
+  },
+  {
+   "texte": "protection",
+   "debut_ms": 5838,
+   "duree_ms": 588
+  }
+ ]
+}

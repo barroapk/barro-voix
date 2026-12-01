@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand tu achètes tes copeaux, demande d'où ils viennent. Si c'est du bois rouge, ne les utilise pas pour la litière.",
+ "texte_prononce": "Quand tu achètes tes copeaux, demande d'où ils viennent. Si c'est du bois rouge, ne les utilise pas pour la litière.",
+ "substitutions": [],
+ "duree_ms": 7944,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 295,
+   "duree_ms": 163
+  },
+  {
+   "texte": "achètes",
+   "debut_ms": 471,
+   "duree_ms": 299
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 784,
+   "duree_ms": 109
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 906,
+   "duree_ms": 462
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 1626,
+   "duree_ms": 340
+  },
+  {
+   "texte": "d'où",
+   "debut_ms": 1979,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2115,
+   "duree_ms": 109
+  },
+  {
+   "texte": "viennent",
+   "debut_ms": 2238,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 3668,
+   "duree_ms": 272
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3954,
+   "duree_ms": 136
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4103,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 4239,
+   "duree_ms": 217
+  },
+  {
+   "texte": "rouge",
+   "debut_ms": 4470,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5190,
+   "duree_ms": 109
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5312,
+   "duree_ms": 95
+  },
+  {
+   "texte": "utilise",
+   "debut_ms": 5421,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5897,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6073,
+   "duree_ms": 163
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6250,
+   "duree_ms": 54
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 6318,
+   "duree_ms": 666
+  }
+ ]
+}

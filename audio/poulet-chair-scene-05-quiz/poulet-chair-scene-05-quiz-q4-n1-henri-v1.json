@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dix degrés d'un coup, c'est beaucoup trop : les poussins auraient froid. On baisse d'environ trois degrés par semaine.",
+ "texte_prononce": "Dix degrés d'un coup, c'est beaucoup trop : les poussins auraient froid. On baisse d'environ trois degrés par semaine.",
+ "substitutions": [],
+ "duree_ms": 7680,
+ "reperes": [
+  {
+   "texte": "Dix",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 362,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 689,
+   "duree_ms": 163
+  },
+  {
+   "texte": "coup",
+   "debut_ms": 865,
+   "duree_ms": 272
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1449,
+   "duree_ms": 149
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1612,
+   "duree_ms": 312
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1939,
+   "duree_ms": 326
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2441,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2564,
+   "duree_ms": 367
+  },
+  {
+   "texte": "auraient",
+   "debut_ms": 2944,
+   "duree_ms": 177
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 3134,
+   "duree_ms": 462
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4538,
+   "duree_ms": 177
+  },
+  {
+   "texte": "baisse",
+   "debut_ms": 4728,
+   "duree_ms": 217
+  },
+  {
+   "texte": "d'environ",
+   "debut_ms": 4959,
+   "duree_ms": 435
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 5408,
+   "duree_ms": 231
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 5652,
+   "duree_ms": 326
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5992,
+   "duree_ms": 204
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 6209,
+   "duree_ms": 530
+  }
+ ]
+}

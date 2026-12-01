@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cinq, ce n'est pas nécessaire pour cinquante poussins. Le minimum, c'est un ; l'idéal, c'est deux.",
+ "texte_prononce": "Cinq, ce n'est pas nécessaire pour cinquante poussins. Le minimum, c'est un ; l'idéal, c'est deux.",
+ "substitutions": [],
+ "duree_ms": 7824,
+ "reperes": [
+  {
+   "texte": "Cinq",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 892,
+   "duree_ms": 122
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 1028,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1164,
+   "duree_ms": 136
+  },
+  {
+   "texte": "nécessaire",
+   "debut_ms": 1314,
+   "duree_ms": 557
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1884,
+   "duree_ms": 190
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 2088,
+   "duree_ms": 380
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2482,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3886,
+   "duree_ms": 190
+  },
+  {
+   "texte": "minimum",
+   "debut_ms": 4090,
+   "duree_ms": 557
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4918,
+   "duree_ms": 149
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5082,
+   "duree_ms": 258
+  },
+  {
+   "texte": "l'idéal",
+   "debut_ms": 5543,
+   "duree_ms": 571
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 6399,
+   "duree_ms": 149
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 6562,
+   "duree_ms": 299
+  }
+ ]
+}

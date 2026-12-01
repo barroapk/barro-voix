@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au contraire, les copeaux de bois blanc bien secs sont la bonne litière. Ce sont ceux de bois rouge qu'on évite.",
+ "texte_prononce": "Au contraire, les copeaux de bois blanc bien secs sont la bonne litière. Ce sont ceux de bois rouge qu'on évite.",
+ "substitutions": [],
+ "duree_ms": 7776,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "contraire",
+   "debut_ms": 281,
+   "duree_ms": 598
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1246,
+   "duree_ms": 109
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 1368,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1721,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 1857,
+   "duree_ms": 190
+  },
+  {
+   "texte": "blanc",
+   "debut_ms": 2061,
+   "duree_ms": 204
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2278,
+   "duree_ms": 217
+  },
+  {
+   "texte": "secs",
+   "debut_ms": 2509,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2754,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2903,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 3026,
+   "duree_ms": 190
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 3229,
+   "duree_ms": 666
+  },
+  {
+   "texte": "Ce",
+   "debut_ms": 4851,
+   "duree_ms": 258
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 5122,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ceux",
+   "debut_ms": 5312,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5503,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 5625,
+   "duree_ms": 190
+  },
+  {
+   "texte": "rouge",
+   "debut_ms": 5829,
+   "duree_ms": 231
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 6073,
+   "duree_ms": 149
+  },
+  {
+   "texte": "évite",
+   "debut_ms": 6236,
+   "duree_ms": 584
+  }
+ ]
+}

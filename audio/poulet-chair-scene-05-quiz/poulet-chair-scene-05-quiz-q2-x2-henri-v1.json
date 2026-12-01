@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tes poussins sont serrés sous la lampe, rapproche la source de chaleur ou augmente-la un peu, puis observe à nouveau.",
+ "texte_prononce": "Si tes poussins sont serrés sous la lampe, rapproche la source de chaleur ou augmente-la un peu, puis observe à nouveau.",
+ "substitutions": [],
+ "duree_ms": 7104,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 376,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 526,
+   "duree_ms": 367
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 906,
+   "duree_ms": 163
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 1083,
+   "duree_ms": 326
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 1422,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1572,
+   "duree_ms": 95
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 1680,
+   "duree_ms": 326
+  },
+  {
+   "texte": "rapproche",
+   "debut_ms": 2360,
+   "duree_ms": 448
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2822,
+   "duree_ms": 136
+  },
+  {
+   "texte": "source",
+   "debut_ms": 2971,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3243,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 3406,
+   "duree_ms": 326
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3746,
+   "duree_ms": 68
+  },
+  {
+   "texte": "augmente-la",
+   "debut_ms": 3827,
+   "duree_ms": 448
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4289,
+   "duree_ms": 82
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4384,
+   "duree_ms": 272
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 4982,
+   "duree_ms": 177
+  },
+  {
+   "texte": "observe",
+   "debut_ms": 5172,
+   "duree_ms": 394
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5580,
+   "duree_ms": 27
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 5621,
+   "duree_ms": 530
+  }
+ ]
+}

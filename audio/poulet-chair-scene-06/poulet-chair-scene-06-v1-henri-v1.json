@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Un poulet boit presque deux fois plus qu'il ne mange. Aujourd'hui, nous préparons l'eau et l'aliment des premiers jours.",
+ "texte_prononce": "Bonjour ! Un poulet boit presque deux fois plus qu'il ne mange. Aujourd'hui, nous préparons l'eau et l'aliment des premiers jours.",
+ "substitutions": [],
+ "duree_ms": 8736,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1650,
+   "duree_ms": 175
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1838,
+   "duree_ms": 262
+  },
+  {
+   "texte": "boit",
+   "debut_ms": 2112,
+   "duree_ms": 175
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 2300,
+   "duree_ms": 362
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2675,
+   "duree_ms": 162
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 2850,
+   "duree_ms": 200
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3062,
+   "duree_ms": 150
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 3225,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 3550,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 4888,
+   "duree_ms": 575
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 5800,
+   "duree_ms": 138
+  },
+  {
+   "texte": "préparons",
+   "debut_ms": 5950,
+   "duree_ms": 438
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 6400,
+   "duree_ms": 162
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6575,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 6625,
+   "duree_ms": 325
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6962,
+   "duree_ms": 100
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 7075,
+   "duree_ms": 300
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 7388,
+   "duree_ms": 488
+  }
+ ]
+}

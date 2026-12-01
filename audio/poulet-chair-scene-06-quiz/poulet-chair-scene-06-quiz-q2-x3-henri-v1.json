@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Plus tard, l'aliment changera de forme et de nom. Nous le verrons dans le module deux.",
+ "texte_prononce": "Plus tard, l'aliment changera de forme et de nom. Nous le verrons dans le module deux.",
+ "substitutions": [],
+ "duree_ms": 6096,
+ "reperes": [
+  {
+   "texte": "Plus",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 308,
+   "duree_ms": 367
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 1028,
+   "duree_ms": 408
+  },
+  {
+   "texte": "changera",
+   "debut_ms": 1449,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1871,
+   "duree_ms": 136
+  },
+  {
+   "texte": "forme",
+   "debut_ms": 2020,
+   "duree_ms": 285
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2319,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2373,
+   "duree_ms": 109
+  },
+  {
+   "texte": "nom",
+   "debut_ms": 2496,
+   "duree_ms": 245
+  },
+  {
+   "texte": "Nous",
+   "debut_ms": 3696,
+   "duree_ms": 190
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3899,
+   "duree_ms": 109
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 4022,
+   "duree_ms": 258
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4293,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4429,
+   "duree_ms": 82
+  },
+  {
+   "texte": "module",
+   "debut_ms": 4524,
+   "duree_ms": 326
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 4864,
+   "duree_ms": 299
+  }
+ ]
+}

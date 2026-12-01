@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-03-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les poussins sont fragiles : ils ne savent pas encore bien garder leur chaleur. Un courant d'air direct les refroidit, et ils peuvent tomber malades.",
+ "texte_prononce": "Les poussins sont fragiles : ils ne savent pas encore bien garder leur chaleur. Un courant d'air direct les refroidit, et ils peuvent tomber malades.",
+ "substitutions": [],
+ "duree_ms": 9432,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 349,
+   "duree_ms": 367
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 729,
+   "duree_ms": 163
+  },
+  {
+   "texte": "fragiles",
+   "debut_ms": 906,
+   "duree_ms": 516
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 1667,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1762,
+   "duree_ms": 122
+  },
+  {
+   "texte": "savent",
+   "debut_ms": 1898,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2142,
+   "duree_ms": 136
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2292,
+   "duree_ms": 380
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2686,
+   "duree_ms": 204
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 2903,
+   "duree_ms": 299
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 3216,
+   "duree_ms": 163
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 3392,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 4946,
+   "duree_ms": 190
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 5149,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 5476,
+   "duree_ms": 190
+  },
+  {
+   "texte": "direct",
+   "debut_ms": 5679,
+   "duree_ms": 408
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6101,
+   "duree_ms": 82
+  },
+  {
+   "texte": "refroidit",
+   "debut_ms": 6196,
+   "duree_ms": 639
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7201,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 7283,
+   "duree_ms": 109
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 7405,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tomber",
+   "debut_ms": 7622,
+   "duree_ms": 272
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 7908,
+   "duree_ms": 557
+  }
+ ]
+}

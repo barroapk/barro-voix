@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poulailler fermé devient chaud et humide, et les microbes s'y plaisent. L'air doit circuler.",
+ "texte_prononce": "Un poulailler fermé devient chaud et humide, et les microbes s'y plaisent. L'air doit circuler.",
+ "substitutions": [],
+ "duree_ms": 6744,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 308,
+   "duree_ms": 408
+  },
+  {
+   "texte": "fermé",
+   "debut_ms": 729,
+   "duree_ms": 340
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 1083,
+   "duree_ms": 353
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 1449,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1680,
+   "duree_ms": 68
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 1762,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2468,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2509,
+   "duree_ms": 95
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 2618,
+   "duree_ms": 421
+  },
+  {
+   "texte": "s'y",
+   "debut_ms": 3053,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plaisent",
+   "debut_ms": 3216,
+   "duree_ms": 530
+  },
+  {
+   "texte": "L'air",
+   "debut_ms": 4701,
+   "duree_ms": 272
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 4986,
+   "duree_ms": 190
+  },
+  {
+   "texte": "circuler",
+   "debut_ms": 5190,
+   "duree_ms": 611
+  }
+ ]
+}

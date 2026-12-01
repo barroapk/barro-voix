@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En grandissant, les poulets produisent leur propre chaleur. On baisse donc d'environ trois degrés chaque semaine.",
+ "texte_prononce": "En grandissant, les poulets produisent leur propre chaleur. On baisse donc d'environ trois degrés chaque semaine.",
+ "substitutions": [],
+ "duree_ms": 7704,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "grandissant",
+   "debut_ms": 281,
+   "duree_ms": 639
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1327,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1477,
+   "duree_ms": 258
+  },
+  {
+   "texte": "produisent",
+   "debut_ms": 1748,
+   "duree_ms": 408
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 2170,
+   "duree_ms": 163
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 2346,
+   "duree_ms": 367
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 2727,
+   "duree_ms": 584
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4253,
+   "duree_ms": 177
+  },
+  {
+   "texte": "baisse",
+   "debut_ms": 4443,
+   "duree_ms": 217
+  },
+  {
+   "texte": "donc",
+   "debut_ms": 4674,
+   "duree_ms": 217
+  },
+  {
+   "texte": "d'environ",
+   "debut_ms": 4905,
+   "duree_ms": 448
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 5367,
+   "duree_ms": 231
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 5611,
+   "duree_ms": 340
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 5965,
+   "duree_ms": 245
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 6223,
+   "duree_ms": 530
+  }
+ ]
+}

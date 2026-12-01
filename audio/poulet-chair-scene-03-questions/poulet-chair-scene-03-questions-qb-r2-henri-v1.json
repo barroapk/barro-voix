@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-03-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux protéger le bas des parois, à la hauteur des poussins, avec une bâche ou du carton, tout en laissant l'air passer plus haut.",
+ "texte_prononce": "Tu peux protéger le bas des parois, à la hauteur des poussins, avec une bâche ou du carton, tout en laissant l'air passer plus haut.",
+ "substitutions": [],
+ "duree_ms": 7752,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 295,
+   "duree_ms": 149
+  },
+  {
+   "texte": "protéger",
+   "debut_ms": 458,
+   "duree_ms": 448
+  },
+  {
+   "texte": "le",
+   "debut_ms": 920,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 1042,
+   "duree_ms": 136
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1191,
+   "duree_ms": 95
+  },
+  {
+   "texte": "parois",
+   "debut_ms": 1300,
+   "duree_ms": 448
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2007,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2074,
+   "duree_ms": 109
+  },
+  {
+   "texte": "hauteur",
+   "debut_ms": 2197,
+   "duree_ms": 299
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2509,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2632,
+   "duree_ms": 476
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3474,
+   "duree_ms": 299
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3786,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bâche",
+   "debut_ms": 3922,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4180,
+   "duree_ms": 54
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4248,
+   "duree_ms": 109
+  },
+  {
+   "texte": "carton",
+   "debut_ms": 4371,
+   "duree_ms": 503
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5240,
+   "duree_ms": 149
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5403,
+   "duree_ms": 136
+  },
+  {
+   "texte": "laissant",
+   "debut_ms": 5553,
+   "duree_ms": 312
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 5879,
+   "duree_ms": 163
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 6055,
+   "duree_ms": 326
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6395,
+   "duree_ms": 163
+  },
+  {
+   "texte": "haut",
+   "debut_ms": 6572,
+   "duree_ms": 245
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "De gros grains sont trop gros pour un poussin d'un jour. L'aliment de démarrage se donne en miettes.",
+ "texte_prononce": "De gros grains sont trop gros pour un poussin d'un jour. L'aliment de démarrage se donne en miettes.",
+ "substitutions": [],
+ "duree_ms": 6912,
+ "reperes": [
+  {
+   "texte": "De",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "gros",
+   "debut_ms": 349,
+   "duree_ms": 204
+  },
+  {
+   "texte": "grains",
+   "debut_ms": 566,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 811,
+   "duree_ms": 163
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 988,
+   "duree_ms": 204
+  },
+  {
+   "texte": "gros",
+   "debut_ms": 1205,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1463,
+   "duree_ms": 190
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1667,
+   "duree_ms": 54
+  },
+  {
+   "texte": "poussin",
+   "debut_ms": 1735,
+   "duree_ms": 340
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 2088,
+   "duree_ms": 177
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 2278,
+   "duree_ms": 530
+  },
+  {
+   "texte": "L'aliment",
+   "debut_ms": 3764,
+   "duree_ms": 489
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4266,
+   "duree_ms": 136
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 4416,
+   "duree_ms": 503
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4932,
+   "duree_ms": 149
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 5095,
+   "duree_ms": 204
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5312,
+   "duree_ms": 68
+  },
+  {
+   "texte": "miettes",
+   "debut_ms": 5394,
+   "duree_ms": 557
+  }
+ ]
+}

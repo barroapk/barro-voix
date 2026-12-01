@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poussin d'un jour ne sait pas encore garder sa chaleur. Il lui faut trente-deux à trente-cinq degrés au bord de la source.",
+ "texte_prononce": "Un poussin d'un jour ne sait pas encore garder sa chaleur. Il lui faut trente-deux à trente-cinq degrés au bord de la source.",
+ "substitutions": [],
+ "duree_ms": 8016,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "poussin",
+   "debut_ms": 308,
+   "duree_ms": 353
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 675,
+   "duree_ms": 177
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 865,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1096,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sait",
+   "debut_ms": 1218,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1382,
+   "duree_ms": 149
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1545,
+   "duree_ms": 367
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 1925,
+   "duree_ms": 326
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 2265,
+   "duree_ms": 163
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 2441,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3995,
+   "duree_ms": 204
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 4212,
+   "duree_ms": 149
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 4375,
+   "duree_ms": 177
+  },
+  {
+   "texte": "trente-deux",
+   "debut_ms": 4565,
+   "duree_ms": 353
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4932,
+   "duree_ms": 95
+  },
+  {
+   "texte": "trente-cinq",
+   "debut_ms": 5041,
+   "duree_ms": 489
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 5543,
+   "duree_ms": 340
+  },
+  {
+   "texte": "au",
+   "debut_ms": 5897,
+   "duree_ms": 82
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 5992,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6250,
+   "duree_ms": 68
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6332,
+   "duree_ms": 95
+  },
+  {
+   "texte": "source",
+   "debut_ms": 6440,
+   "duree_ms": 625
+  }
+ ]
+}

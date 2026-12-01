@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La faim ne les rassemble pas sous la lampe. Serrés sous la chaleur, c'est le signe qu'ils ont froid.",
+ "texte_prononce": "La faim ne les rassemble pas sous la lampe. Serrés sous la chaleur, c'est le signe qu'ils ont froid.",
+ "substitutions": [],
+ "duree_ms": 6960,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "faim",
+   "debut_ms": 349,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 566,
+   "duree_ms": 82
+  },
+  {
+   "texte": "les",
+   "debut_ms": 661,
+   "duree_ms": 82
+  },
+  {
+   "texte": "rassemble",
+   "debut_ms": 757,
+   "duree_ms": 489
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1259,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 1436,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1599,
+   "duree_ms": 95
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 1708,
+   "duree_ms": 394
+  },
+  {
+   "texte": "Serrés",
+   "debut_ms": 3057,
+   "duree_ms": 421
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 3492,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3641,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 3791,
+   "duree_ms": 516
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4606,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4742,
+   "duree_ms": 136
+  },
+  {
+   "texte": "signe",
+   "debut_ms": 4891,
+   "duree_ms": 245
+  },
+  {
+   "texte": "qu'ils",
+   "debut_ms": 5149,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 5394,
+   "duree_ms": 149
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 5557,
+   "duree_ms": 462
+  }
+ ]
+}

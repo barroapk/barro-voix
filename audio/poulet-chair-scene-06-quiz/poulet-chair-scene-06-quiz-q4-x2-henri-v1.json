@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand les poussins boivent, le niveau baisse, le trou se découvre, un peu d'air entre, et l'eau coule à nouveau. C'est automatique.",
+ "texte_prononce": "Quand les poussins boivent, le niveau baisse, le trou se découvre, un peu d'air entre, et l'eau coule à nouveau. C'est automatique.",
+ "substitutions": [],
+ "duree_ms": 8976,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 281,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 403,
+   "duree_ms": 367
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 784,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1436,
+   "duree_ms": 82
+  },
+  {
+   "texte": "niveau",
+   "debut_ms": 1531,
+   "duree_ms": 299
+  },
+  {
+   "texte": "baisse",
+   "debut_ms": 1843,
+   "duree_ms": 448
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2577,
+   "duree_ms": 122
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 2713,
+   "duree_ms": 204
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2930,
+   "duree_ms": 122
+  },
+  {
+   "texte": "découvre",
+   "debut_ms": 3066,
+   "duree_ms": 503
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3882,
+   "duree_ms": 54
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3949,
+   "duree_ms": 163
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 4126,
+   "duree_ms": 190
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 4330,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4901,
+   "duree_ms": 27
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 4941,
+   "duree_ms": 122
+  },
+  {
+   "texte": "coule",
+   "debut_ms": 5077,
+   "duree_ms": 217
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5308,
+   "duree_ms": 27
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 5349,
+   "duree_ms": 530
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 6821,
+   "duree_ms": 245
+  },
+  {
+   "texte": "automatique",
+   "debut_ms": 7079,
+   "duree_ms": 951
+  }
+ ]
+}

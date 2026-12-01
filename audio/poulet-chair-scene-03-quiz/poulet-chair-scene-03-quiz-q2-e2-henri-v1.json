@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que se passe-t-il quand les poulets sont trop serrés ?",
+ "texte_prononce": "Que se passe-t-il quand les poulets sont trop serrés ?",
+ "substitutions": [],
+ "duree_ms": 3000,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "se",
+   "debut_ms": 288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "passe-t-il",
+   "debut_ms": 438,
+   "duree_ms": 388
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "les",
+   "debut_ms": 975,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1375,
+   "duree_ms": 138
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1525,
+   "duree_ms": 188
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 1725,
+   "duree_ms": 388
+  }
+ ]
+}

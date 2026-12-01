@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cinquante centimètres, c'est bien trop : les poussins s'y enfonceraient. Environ cinq centimètres suffisent.",
+ "texte_prononce": "Cinquante centimètres, c'est bien trop : les poussins s'y enfonceraient. Environ cinq centimètres suffisent.",
+ "substitutions": [],
+ "duree_ms": 7752,
+ "reperes": [
+  {
+   "texte": "Cinquante",
+   "debut_ms": 104,
+   "duree_ms": 530
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 648,
+   "duree_ms": 639
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1585,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1735,
+   "duree_ms": 217
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1966,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2468,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2591,
+   "duree_ms": 367
+  },
+  {
+   "texte": "s'y",
+   "debut_ms": 2971,
+   "duree_ms": 190
+  },
+  {
+   "texte": "enfonceraient",
+   "debut_ms": 3175,
+   "duree_ms": 639
+  },
+  {
+   "texte": "Environ",
+   "debut_ms": 4755,
+   "duree_ms": 476
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 5245,
+   "duree_ms": 258
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 5516,
+   "duree_ms": 652
+  },
+  {
+   "texte": "suffisent",
+   "debut_ms": 6182,
+   "duree_ms": 625
+  }
+ ]
+}

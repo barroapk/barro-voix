@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-06-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est que de l'air entre dans le bidon. Serre bien le bouchon, et vérifie qu'il n'y a pas d'autre trou ou de fissure.",
+ "texte_prononce": "C'est que de l'air entre dans le bidon. Serre bien le bouchon, et vérifie qu'il n'y a pas d'autre trou ou de fissure.",
+ "substitutions": [],
+ "duree_ms": 7560,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "que",
+   "debut_ms": 362,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 526,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 648,
+   "duree_ms": 163
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 824,
+   "duree_ms": 231
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1069,
+   "duree_ms": 95
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1178,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 1286,
+   "duree_ms": 394
+  },
+  {
+   "texte": "Serre",
+   "debut_ms": 2636,
+   "duree_ms": 312
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2962,
+   "duree_ms": 217
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3193,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bouchon",
+   "debut_ms": 3302,
+   "duree_ms": 476
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4158,
+   "duree_ms": 41
+  },
+  {
+   "texte": "vérifie",
+   "debut_ms": 4212,
+   "duree_ms": 435
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 4660,
+   "duree_ms": 204
+  },
+  {
+   "texte": "n'y",
+   "debut_ms": 4878,
+   "duree_ms": 122
+  },
+  {
+   "texte": "a",
+   "debut_ms": 5014,
+   "duree_ms": 68
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5095,
+   "duree_ms": 163
+  },
+  {
+   "texte": "d'autre",
+   "debut_ms": 5272,
+   "duree_ms": 312
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 5598,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5829,
+   "duree_ms": 54
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5897,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fissure",
+   "debut_ms": 6046,
+   "duree_ms": 571
+  }
+ ]
+}

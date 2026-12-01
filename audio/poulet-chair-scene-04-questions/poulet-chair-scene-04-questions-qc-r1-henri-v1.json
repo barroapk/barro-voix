@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-04-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un petit thermomètre coûte peu et il est très utile. En attendant, regarde tes poussins : leur façon de se placer montre s'ils ont froid ou chaud.",
+ "texte_prononce": "Un petit thermomètre coûte peu et il est très utile. En attendant, regarde tes poussins : leur façon de se placer montre s'ils ont froid ou chaud.",
+ "substitutions": [],
+ "duree_ms": 9745,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 308,
+   "duree_ms": 272
+  },
+  {
+   "texte": "thermomètre",
+   "debut_ms": 593,
+   "duree_ms": 666
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 1273,
+   "duree_ms": 258
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1545,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1735,
+   "duree_ms": 68
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1816,
+   "duree_ms": 109
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1939,
+   "duree_ms": 41
+  },
+  {
+   "texte": "très",
+   "debut_ms": 1993,
+   "duree_ms": 204
+  },
+  {
+   "texte": "utile",
+   "debut_ms": 2210,
+   "duree_ms": 543
+  },
+  {
+   "texte": "En",
+   "debut_ms": 3696,
+   "duree_ms": 163
+  },
+  {
+   "texte": "attendant",
+   "debut_ms": 3872,
+   "duree_ms": 584
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 4796,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 5190,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 5326,
+   "duree_ms": 476
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 6073,
+   "duree_ms": 177
+  },
+  {
+   "texte": "façon",
+   "debut_ms": 6264,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6603,
+   "duree_ms": 136
+  },
+  {
+   "texte": "se",
+   "debut_ms": 6753,
+   "duree_ms": 136
+  },
+  {
+   "texte": "placer",
+   "debut_ms": 6902,
+   "duree_ms": 353
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 7269,
+   "duree_ms": 380
+  },
+  {
+   "texte": "s'ils",
+   "debut_ms": 7663,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 7894,
+   "duree_ms": 149
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 8057,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 8329,
+   "duree_ms": 82
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 8424,
+   "duree_ms": 367
+  }
+ ]
+}

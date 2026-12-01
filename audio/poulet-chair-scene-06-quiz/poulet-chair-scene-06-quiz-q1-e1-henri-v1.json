@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Combien un poulet boit-il par rapport à ce qu'il mange ?",
+ "texte_prononce": "Combien un poulet boit-il par rapport à ce qu'il mange ?",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "Combien",
+   "debut_ms": 100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "un",
+   "debut_ms": 462,
+   "duree_ms": 50
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 525,
+   "duree_ms": 250
+  },
+  {
+   "texte": "boit-il",
+   "debut_ms": 788,
+   "duree_ms": 312
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1112,
+   "duree_ms": 162
+  },
+  {
+   "texte": "rapport",
+   "debut_ms": 1288,
+   "duree_ms": 338
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1638,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1700,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 1825,
+   "duree_ms": 188
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 2025,
+   "duree_ms": 450
+  }
+ ]
+}

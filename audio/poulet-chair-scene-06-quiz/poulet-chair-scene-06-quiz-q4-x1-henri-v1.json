@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand l'eau de l'assiette recouvre le trou, l'air ne peut plus entrer dans le bidon. Sans air, l'eau reste dedans.",
+ "texte_prononce": "Quand l'eau de l'assiette recouvre le trou, l'air ne peut plus entrer dans le bidon. Sans air, l'eau reste dedans.",
+ "substitutions": [],
+ "duree_ms": 7584,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 295,
+   "duree_ms": 122
+  },
+  {
+   "texte": "de",
+   "debut_ms": 430,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'assiette",
+   "debut_ms": 539,
+   "duree_ms": 380
+  },
+  {
+   "texte": "recouvre",
+   "debut_ms": 933,
+   "duree_ms": 435
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1382,
+   "duree_ms": 95
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 1490,
+   "duree_ms": 285
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 2156,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2373,
+   "duree_ms": 122
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2509,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2672,
+   "duree_ms": 163
+  },
+  {
+   "texte": "entrer",
+   "debut_ms": 2849,
+   "duree_ms": 353
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3216,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3352,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 3460,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Sans",
+   "debut_ms": 4783,
+   "duree_ms": 299
+  },
+  {
+   "texte": "air",
+   "debut_ms": 5095,
+   "duree_ms": 367
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5747,
+   "duree_ms": 122
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 5883,
+   "duree_ms": 326
+  },
+  {
+   "texte": "dedans",
+   "debut_ms": 6223,
+   "duree_ms": 408
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-04",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Avant l'arrivée des poussins, le poulailler doit être propre, sec et chaud. Aujourd'hui, nous allons le préparer, étape par étape.",
+ "texte_prononce": "Bonjour ! Avant l'arrivée des poussins, le poulailler doit être propre, sec et chaud. Aujourd'hui, nous allons le préparer, étape par étape.",
+ "substitutions": [],
+ "duree_ms": 10224,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 1650,
+   "duree_ms": 275
+  },
+  {
+   "texte": "l'arrivée",
+   "debut_ms": 1938,
+   "duree_ms": 338
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2412,
+   "duree_ms": 438
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3200,
+   "duree_ms": 175
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 3388,
+   "duree_ms": 350
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 3750,
+   "duree_ms": 150
+  },
+  {
+   "texte": "être",
+   "debut_ms": 3912,
+   "duree_ms": 300
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 4225,
+   "duree_ms": 338
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 4825,
+   "duree_ms": 188
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5025,
+   "duree_ms": 75
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 5112,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 6300,
+   "duree_ms": 575
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7175,
+   "duree_ms": 112
+  },
+  {
+   "texte": "allons",
+   "debut_ms": 7300,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7525,
+   "duree_ms": 100
+  },
+  {
+   "texte": "préparer",
+   "debut_ms": 7638,
+   "duree_ms": 538
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 8488,
+   "duree_ms": 262
+  },
+  {
+   "texte": "par",
+   "debut_ms": 8762,
+   "duree_ms": 150
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 8925,
+   "duree_ms": 425
+  }
+ ]
+}

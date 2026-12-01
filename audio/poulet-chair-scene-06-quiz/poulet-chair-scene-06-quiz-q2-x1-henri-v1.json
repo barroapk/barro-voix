@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poussin d'un jour a un tout petit bec. Les miettes sont à sa taille : il les attrape facilement.",
+ "texte_prononce": "Un poussin d'un jour a un tout petit bec. Les miettes sont à sa taille : il les attrape facilement.",
+ "substitutions": [],
+ "duree_ms": 6864,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "poussin",
+   "debut_ms": 308,
+   "duree_ms": 340
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 661,
+   "duree_ms": 177
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 852,
+   "duree_ms": 231
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1096,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1178,
+   "duree_ms": 68
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1259,
+   "duree_ms": 163
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1436,
+   "duree_ms": 285
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 1735,
+   "duree_ms": 516
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 3207,
+   "duree_ms": 217
+  },
+  {
+   "texte": "miettes",
+   "debut_ms": 3438,
+   "duree_ms": 258
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 3709,
+   "duree_ms": 122
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3845,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 3995,
+   "duree_ms": 149
+  },
+  {
+   "texte": "taille",
+   "debut_ms": 4158,
+   "duree_ms": 340
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4701,
+   "duree_ms": 95
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4810,
+   "duree_ms": 82
+  },
+  {
+   "texte": "attrape",
+   "debut_ms": 4905,
+   "duree_ms": 394
+  },
+  {
+   "texte": "facilement",
+   "debut_ms": 5312,
+   "duree_ms": 611
+  }
+ ]
+}

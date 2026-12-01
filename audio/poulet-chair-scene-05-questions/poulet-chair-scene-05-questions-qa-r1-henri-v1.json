@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-05-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une lampe chauffante ou un radiant est le plus simple. Quelle que soit ta source, garde-la loin de la litière et de tout ce qui peut brûler.",
+ "texte_prononce": "Une lampe chauffante ou un radiant est le plus simple. Quelle que soit ta source, garde-la loin de la litière et de tout ce qui peut brûler.",
+ "substitutions": [],
+ "duree_ms": 8472,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 308,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chauffante",
+   "debut_ms": 553,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1069,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1178,
+   "duree_ms": 68
+  },
+  {
+   "texte": "radiant",
+   "debut_ms": 1259,
+   "duree_ms": 326
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1599,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1653,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1776,
+   "duree_ms": 190
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 1979,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Quelle",
+   "debut_ms": 3410,
+   "duree_ms": 231
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3655,
+   "duree_ms": 149
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 3818,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3995,
+   "duree_ms": 149
+  },
+  {
+   "texte": "source",
+   "debut_ms": 4158,
+   "duree_ms": 462
+  },
+  {
+   "texte": "garde-la",
+   "debut_ms": 4959,
+   "duree_ms": 380
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 5353,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5584,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5693,
+   "duree_ms": 68
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 5774,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6209,
+   "duree_ms": 27
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6250,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 6427,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 6630,
+   "duree_ms": 122
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 6766,
+   "duree_ms": 163
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 6943,
+   "duree_ms": 136
+  },
+  {
+   "texte": "brûler",
+   "debut_ms": 7092,
+   "duree_ms": 435
+  }
+ ]
+}

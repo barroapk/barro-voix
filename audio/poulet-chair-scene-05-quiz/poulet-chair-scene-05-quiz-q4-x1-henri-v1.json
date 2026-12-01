@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Calculons : trente-cinq moins trois font trente-deux ; trente-deux moins trois font vingt-neuf. Semaine deux : vingt-neuf à trente-deux degrés.",
+ "texte_prononce": "Calculons : trente-cinq moins trois font trente-deux ; trente-deux moins trois font vingt-neuf. Semaine deux : vingt-neuf à trente-deux degrés.",
+ "substitutions": [],
+ "duree_ms": 8760,
+ "reperes": [
+  {
+   "texte": "Calculons",
+   "debut_ms": 104,
+   "duree_ms": 625
+  },
+  {
+   "texte": "trente-cinq",
+   "debut_ms": 933,
+   "duree_ms": 476
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1422,
+   "duree_ms": 177
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1612,
+   "duree_ms": 217
+  },
+  {
+   "texte": "font",
+   "debut_ms": 1843,
+   "duree_ms": 163
+  },
+  {
+   "texte": "trente-deux",
+   "debut_ms": 2020,
+   "duree_ms": 489
+  },
+  {
+   "texte": "trente-deux",
+   "debut_ms": 2754,
+   "duree_ms": 340
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 3107,
+   "duree_ms": 177
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 3297,
+   "duree_ms": 217
+  },
+  {
+   "texte": "font",
+   "debut_ms": 3528,
+   "duree_ms": 177
+  },
+  {
+   "texte": "vingt-neuf",
+   "debut_ms": 3718,
+   "duree_ms": 734
+  },
+  {
+   "texte": "Semaine",
+   "debut_ms": 5408,
+   "duree_ms": 489
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5910,
+   "duree_ms": 258
+  },
+  {
+   "texte": "vingt-neuf",
+   "debut_ms": 6399,
+   "duree_ms": 476
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6889,
+   "duree_ms": 68
+  },
+  {
+   "texte": "trente-deux",
+   "debut_ms": 6970,
+   "duree_ms": 367
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 7351,
+   "duree_ms": 448
+  }
+ ]
+}

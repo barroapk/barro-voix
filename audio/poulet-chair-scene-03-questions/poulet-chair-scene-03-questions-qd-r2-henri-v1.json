@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-03-questions",
+ "segment": "qd-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En saison très chaude, mets plutôt un peu moins de poulets : ils auront moins chaud et grandiront mieux.",
+ "texte_prononce": "En saison très chaude, mets plutôt un peu moins de poulets : ils auront moins chaud et grandiront mieux.",
+ "substitutions": [],
+ "duree_ms": 6192,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 295,
+   "duree_ms": 326
+  },
+  {
+   "texte": "très",
+   "debut_ms": 634,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 879,
+   "duree_ms": 367
+  },
+  {
+   "texte": "mets",
+   "debut_ms": 1626,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plutôt",
+   "debut_ms": 1789,
+   "duree_ms": 380
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2183,
+   "duree_ms": 82
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 2278,
+   "duree_ms": 149
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2441,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2618,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2754,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 3392,
+   "duree_ms": 177
+  },
+  {
+   "texte": "auront",
+   "debut_ms": 3583,
+   "duree_ms": 245
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 3841,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 4085,
+   "duree_ms": 231
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4330,
+   "duree_ms": 54
+  },
+  {
+   "texte": "grandiront",
+   "debut_ms": 4398,
+   "duree_ms": 476
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 4887,
+   "duree_ms": 367
+  }
+ ]
+}

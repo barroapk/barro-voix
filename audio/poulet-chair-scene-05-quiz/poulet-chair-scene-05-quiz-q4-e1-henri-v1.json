@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "De combien baisse-t-on la température chaque semaine ?",
+ "texte_prononce": "De combien baisse-t-on la température chaque semaine ?",
+ "substitutions": [],
+ "duree_ms": 3336,
+ "reperes": [
+  {
+   "texte": "De",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 312,
+   "duree_ms": 325
+  },
+  {
+   "texte": "baisse-t-on",
+   "debut_ms": 650,
+   "duree_ms": 338
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1000,
+   "duree_ms": 100
+  },
+  {
+   "texte": "température",
+   "debut_ms": 1112,
+   "duree_ms": 612
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1738,
+   "duree_ms": 225
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 1975,
+   "duree_ms": 475
+  }
+ ]
+}

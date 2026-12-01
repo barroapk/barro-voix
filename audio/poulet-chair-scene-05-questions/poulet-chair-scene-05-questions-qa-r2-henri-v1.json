@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-05-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vérifie toujours la température au bord de la source, à la hauteur des poussins, et regarde comment ils se placent.",
+ "texte_prononce": "Vérifie toujours la température au bord de la source, à la hauteur des poussins, et regarde comment ils se placent.",
+ "substitutions": [],
+ "duree_ms": 7224,
+ "reperes": [
+  {
+   "texte": "Vérifie",
+   "debut_ms": 104,
+   "duree_ms": 557
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 675,
+   "duree_ms": 380
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1069,
+   "duree_ms": 95
+  },
+  {
+   "texte": "température",
+   "debut_ms": 1178,
+   "duree_ms": 693
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1884,
+   "duree_ms": 68
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 1966,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2210,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2305,
+   "duree_ms": 109
+  },
+  {
+   "texte": "source",
+   "debut_ms": 2428,
+   "duree_ms": 462
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3148,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3216,
+   "duree_ms": 109
+  },
+  {
+   "texte": "hauteur",
+   "debut_ms": 3338,
+   "duree_ms": 299
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3651,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 3773,
+   "duree_ms": 476
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4602,
+   "duree_ms": 54
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 4670,
+   "duree_ms": 394
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 5077,
+   "duree_ms": 299
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 5390,
+   "duree_ms": 122
+  },
+  {
+   "texte": "se",
+   "debut_ms": 5526,
+   "duree_ms": 136
+  },
+  {
+   "texte": "placent",
+   "debut_ms": 5675,
+   "duree_ms": 598
+  }
+ ]
+}

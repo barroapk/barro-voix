@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-05-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde-le plusieurs fois par jour, surtout tôt le matin et la nuit, quand il fait plus frais.",
+ "texte_prononce": "Regarde-le plusieurs fois par jour, surtout tôt le matin et la nuit, quand il fait plus frais.",
+ "substitutions": [],
+ "duree_ms": 6240,
+ "reperes": [
+  {
+   "texte": "Regarde-le",
+   "debut_ms": 104,
+   "duree_ms": 611
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 729,
+   "duree_ms": 421
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 1164,
+   "duree_ms": 190
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1368,
+   "duree_ms": 204
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1585,
+   "duree_ms": 394
+  },
+  {
+   "texte": "surtout",
+   "debut_ms": 2305,
+   "duree_ms": 353
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 2672,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2835,
+   "duree_ms": 82
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 2930,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3324,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3379,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 3474,
+   "duree_ms": 312
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 4140,
+   "duree_ms": 136
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4289,
+   "duree_ms": 204
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4507,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4670,
+   "duree_ms": 272
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 4955,
+   "duree_ms": 326
+  }
+ ]
+}

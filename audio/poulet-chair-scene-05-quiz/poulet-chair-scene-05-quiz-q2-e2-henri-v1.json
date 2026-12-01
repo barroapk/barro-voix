@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tes poussins se collent tous sous la lampe. Que ressentent-ils ?",
+ "texte_prononce": "Tes poussins se collent tous sous la lampe. Que ressentent-ils ?",
+ "substitutions": [],
+ "duree_ms": 4512,
+ "reperes": [
+  {
+   "texte": "Tes",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 275,
+   "duree_ms": 338
+  },
+  {
+   "texte": "se",
+   "debut_ms": 625,
+   "duree_ms": 138
+  },
+  {
+   "texte": "collent",
+   "debut_ms": 775,
+   "duree_ms": 225
+  },
+  {
+   "texte": "tous",
+   "debut_ms": 1012,
+   "duree_ms": 238
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 1262,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1388,
+   "duree_ms": 88
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 1488,
+   "duree_ms": 362
+  },
+  {
+   "texte": "Que",
+   "debut_ms": 2725,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ressentent-ils",
+   "debut_ms": 2900,
+   "duree_ms": 738
+  }
+ ]
+}

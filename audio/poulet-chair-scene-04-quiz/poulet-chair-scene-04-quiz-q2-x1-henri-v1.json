@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à une marmite : il faut du temps pour qu'elle chauffe. Le sol et la litière aussi ont besoin de temps pour être chauds.",
+ "texte_prononce": "Pense à une marmite : il faut du temps pour qu'elle chauffe. Le sol et la litière aussi ont besoin de temps pour être chauds.",
+ "substitutions": [],
+ "duree_ms": 7800,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 417,
+   "duree_ms": 54
+  },
+  {
+   "texte": "une",
+   "debut_ms": 485,
+   "duree_ms": 122
+  },
+  {
+   "texte": "marmite",
+   "debut_ms": 621,
+   "duree_ms": 435
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1300,
+   "duree_ms": 122
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1436,
+   "duree_ms": 149
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1599,
+   "duree_ms": 136
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 1748,
+   "duree_ms": 190
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1952,
+   "duree_ms": 204
+  },
+  {
+   "texte": "qu'elle",
+   "debut_ms": 2170,
+   "duree_ms": 204
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 2387,
+   "duree_ms": 543
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3886,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 4130,
+   "duree_ms": 231
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4375,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4416,
+   "duree_ms": 68
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 4497,
+   "duree_ms": 367
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 4878,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 5177,
+   "duree_ms": 82
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 5272,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5666,
+   "duree_ms": 122
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 5802,
+   "duree_ms": 190
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6005,
+   "duree_ms": 217
+  },
+  {
+   "texte": "être",
+   "debut_ms": 6236,
+   "duree_ms": 245
+  },
+  {
+   "texte": "chauds",
+   "debut_ms": 6495,
+   "duree_ms": 340
+  }
+ ]
+}

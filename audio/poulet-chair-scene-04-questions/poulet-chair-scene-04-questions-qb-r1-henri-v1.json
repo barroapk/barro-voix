@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-04-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les copeaux de bois rouge peuvent être nocifs pour les poussins. Pour ne prendre aucun risque, on choisit des copeaux de bois blanc.",
+ "texte_prononce": "Les copeaux de bois rouge peuvent être nocifs pour les poussins. Pour ne prendre aucun risque, on choisit des copeaux de bois blanc.",
+ "substitutions": [],
+ "duree_ms": 7992,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 322,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 675,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 811,
+   "duree_ms": 190
+  },
+  {
+   "texte": "rouge",
+   "debut_ms": 1015,
+   "duree_ms": 217
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 1246,
+   "duree_ms": 204
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1463,
+   "duree_ms": 299
+  },
+  {
+   "texte": "nocifs",
+   "debut_ms": 1776,
+   "duree_ms": 435
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2224,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2401,
+   "duree_ms": 82
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2496,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 3927,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4158,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 4280,
+   "duree_ms": 299
+  },
+  {
+   "texte": "aucun",
+   "debut_ms": 4592,
+   "duree_ms": 258
+  },
+  {
+   "texte": "risque",
+   "debut_ms": 4864,
+   "duree_ms": 326
+  },
+  {
+   "texte": "on",
+   "debut_ms": 5448,
+   "duree_ms": 68
+  },
+  {
+   "texte": "choisit",
+   "debut_ms": 5530,
+   "duree_ms": 380
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5924,
+   "duree_ms": 109
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 6046,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6386,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 6522,
+   "duree_ms": 190
+  },
+  {
+   "texte": "blanc",
+   "debut_ms": 6726,
+   "duree_ms": 312
+  }
+ ]
+}

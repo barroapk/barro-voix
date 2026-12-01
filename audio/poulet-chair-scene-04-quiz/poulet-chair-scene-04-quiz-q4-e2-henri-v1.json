@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ta couche de copeaux doit être épaisse de combien ?",
+ "texte_prononce": "Ta couche de copeaux doit être épaisse de combien ?",
+ "substitutions": [],
+ "duree_ms": 3096,
+ "reperes": [
+  {
+   "texte": "Ta",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 262,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 512,
+   "duree_ms": 112
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 638,
+   "duree_ms": 300
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 950,
+   "duree_ms": 150
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1112,
+   "duree_ms": 250
+  },
+  {
+   "texte": "épaisse",
+   "debut_ms": 1375,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1638,
+   "duree_ms": 112
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1762,
+   "duree_ms": 450
+  }
+ ]
+}

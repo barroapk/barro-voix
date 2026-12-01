@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi poser un cercle de carton autour des poussins ?",
+ "texte_prononce": "Pourquoi poser un cercle de carton autour des poussins ?",
+ "substitutions": [],
+ "duree_ms": 3408,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "poser",
+   "debut_ms": 462,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 788,
+   "duree_ms": 75
+  },
+  {
+   "texte": "cercle",
+   "debut_ms": 875,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1212,
+   "duree_ms": 112
+  },
+  {
+   "texte": "carton",
+   "debut_ms": 1338,
+   "duree_ms": 362
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 1712,
+   "duree_ms": 275
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2000,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2088,
+   "duree_ms": 438
+  }
+ ]
+}

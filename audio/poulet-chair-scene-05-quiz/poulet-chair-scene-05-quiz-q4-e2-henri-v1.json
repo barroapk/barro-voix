@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après la première semaine, comment change la température ?",
+ "texte_prononce": "Après la première semaine, comment change la température ?",
+ "substitutions": [],
+ "duree_ms": 3984,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "la",
+   "debut_ms": 450,
+   "duree_ms": 100
+  },
+  {
+   "texte": "première",
+   "debut_ms": 562,
+   "duree_ms": 325
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 900,
+   "duree_ms": 400
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 1612,
+   "duree_ms": 275
+  },
+  {
+   "texte": "change",
+   "debut_ms": 1900,
+   "duree_ms": 300
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2212,
+   "duree_ms": 88
+  },
+  {
+   "texte": "température",
+   "debut_ms": 2312,
+   "duree_ms": 788
+  }
+ ]
+}

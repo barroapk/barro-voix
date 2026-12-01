@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-05-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est le signe qu'ils ont trop chaud. Éloigne ou baisse un peu la source de chaleur, et laisse l'air circuler.",
+ "texte_prononce": "C'est le signe qu'ils ont trop chaud. Éloigne ou baisse un peu la source de chaleur, et laisse l'air circuler.",
+ "substitutions": [],
+ "duree_ms": 7200,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 362,
+   "duree_ms": 136
+  },
+  {
+   "texte": "signe",
+   "debut_ms": 512,
+   "duree_ms": 245
+  },
+  {
+   "texte": "qu'ils",
+   "debut_ms": 770,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 1015,
+   "duree_ms": 149
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1178,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 1422,
+   "duree_ms": 353
+  },
+  {
+   "texte": "Éloigne",
+   "debut_ms": 2717,
+   "duree_ms": 448
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3179,
+   "duree_ms": 68
+  },
+  {
+   "texte": "baisse",
+   "debut_ms": 3261,
+   "duree_ms": 245
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3519,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3601,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3764,
+   "duree_ms": 109
+  },
+  {
+   "texte": "source",
+   "debut_ms": 3886,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4144,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 4307,
+   "duree_ms": 503
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5177,
+   "duree_ms": 27
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 5217,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 5462,
+   "duree_ms": 190
+  },
+  {
+   "texte": "circuler",
+   "debut_ms": 5666,
+   "duree_ms": 584
+  }
+ ]
+}

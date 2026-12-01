@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans l'abreuvoir bidon, pourquoi l'eau s'arrête-t-elle de couler ?",
+ "texte_prononce": "Dans l'abreuvoir bidon, pourquoi l'eau s'arrête-t-elle de couler ?",
+ "substitutions": [],
+ "duree_ms": 3792,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "l'abreuvoir",
+   "debut_ms": 312,
+   "duree_ms": 412
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 738,
+   "duree_ms": 362
+  },
+  {
+   "texte": "pourquoi",
+   "debut_ms": 1412,
+   "duree_ms": 325
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1750,
+   "duree_ms": 112
+  },
+  {
+   "texte": "s'arrête-t-elle",
+   "debut_ms": 1875,
+   "duree_ms": 500
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2388,
+   "duree_ms": 112
+  },
+  {
+   "texte": "couler",
+   "debut_ms": 2512,
+   "duree_ms": 400
+  }
+ ]
+}

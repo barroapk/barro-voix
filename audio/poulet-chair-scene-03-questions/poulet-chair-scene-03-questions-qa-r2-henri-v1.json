@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-03-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il vaut mieux une petite bande en bonne santé qu'une grosse bande entassée. Tu pourras agrandir plus tard, avec tes bénéfices.",
+ "texte_prononce": "Il vaut mieux une petite bande en bonne santé qu'une grosse bande entassée. Tu pourras agrandir plus tard, avec tes bénéfices.",
+ "substitutions": [],
+ "duree_ms": 8496,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vaut",
+   "debut_ms": 322,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 471,
+   "duree_ms": 190
+  },
+  {
+   "texte": "une",
+   "debut_ms": 675,
+   "duree_ms": 122
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 811,
+   "duree_ms": 340
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 1164,
+   "duree_ms": 258
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1436,
+   "duree_ms": 68
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 1517,
+   "duree_ms": 245
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 1776,
+   "duree_ms": 326
+  },
+  {
+   "texte": "qu'une",
+   "debut_ms": 2115,
+   "duree_ms": 231
+  },
+  {
+   "texte": "grosse",
+   "debut_ms": 2360,
+   "duree_ms": 326
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 2699,
+   "duree_ms": 245
+  },
+  {
+   "texte": "entassée",
+   "debut_ms": 2958,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 4497,
+   "duree_ms": 177
+  },
+  {
+   "texte": "pourras",
+   "debut_ms": 4688,
+   "duree_ms": 272
+  },
+  {
+   "texte": "agrandir",
+   "debut_ms": 4973,
+   "duree_ms": 462
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5448,
+   "duree_ms": 190
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 5652,
+   "duree_ms": 353
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 6345,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6562,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bénéfices",
+   "debut_ms": 6698,
+   "duree_ms": 842
+  }
+ ]
+}

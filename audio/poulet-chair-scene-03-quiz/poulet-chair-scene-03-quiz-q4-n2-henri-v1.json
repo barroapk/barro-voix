@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un courant d'air direct refroidit les poussins, qui sont fragiles. L'air doit circuler sans souffler sur eux.",
+ "texte_prononce": "Un courant d'air direct refroidit les poussins, qui sont fragiles. L'air doit circuler sans souffler sur eux.",
+ "substitutions": [],
+ "duree_ms": 7608,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 295,
+   "duree_ms": 326
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 634,
+   "duree_ms": 190
+  },
+  {
+   "texte": "direct",
+   "debut_ms": 838,
+   "duree_ms": 435
+  },
+  {
+   "texte": "refroidit",
+   "debut_ms": 1286,
+   "duree_ms": 503
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1803,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 1925,
+   "duree_ms": 476
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2740,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2917,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fragiles",
+   "debut_ms": 3066,
+   "duree_ms": 652
+  },
+  {
+   "texte": "L'air",
+   "debut_ms": 4660,
+   "duree_ms": 285
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 4959,
+   "duree_ms": 190
+  },
+  {
+   "texte": "circuler",
+   "debut_ms": 5163,
+   "duree_ms": 476
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 5652,
+   "duree_ms": 190
+  },
+  {
+   "texte": "souffler",
+   "debut_ms": 5856,
+   "duree_ms": 380
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 6250,
+   "duree_ms": 204
+  },
+  {
+   "texte": "eux",
+   "debut_ms": 6467,
+   "duree_ms": 190
+  }
+ ]
+}

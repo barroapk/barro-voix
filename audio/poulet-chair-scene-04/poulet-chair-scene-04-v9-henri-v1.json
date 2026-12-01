@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-04",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On l'allume si tôt car un sol froid refroidit les poussins, même sous la lampe. Un sol déjà chaud les accueille bien.",
+ "texte_prononce": "On l'allume si tôt car un sol froid refroidit les poussins, même sous la lampe. Un sol déjà chaud les accueille bien.",
+ "substitutions": [],
+ "duree_ms": 7176,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "l'allume",
+   "debut_ms": 250,
+   "duree_ms": 262
+  },
+  {
+   "texte": "si",
+   "debut_ms": 525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 675,
+   "duree_ms": 150
+  },
+  {
+   "texte": "car",
+   "debut_ms": 838,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1062,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 1138,
+   "duree_ms": 225
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 1375,
+   "duree_ms": 212
+  },
+  {
+   "texte": "refroidit",
+   "debut_ms": 1600,
+   "duree_ms": 438
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2162,
+   "duree_ms": 438
+  },
+  {
+   "texte": "même",
+   "debut_ms": 2912,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 3138,
+   "duree_ms": 125
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3275,
+   "duree_ms": 88
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 3375,
+   "duree_ms": 350
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 4600,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 4800,
+   "duree_ms": 238
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 5050,
+   "duree_ms": 325
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 5388,
+   "duree_ms": 162
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5562,
+   "duree_ms": 88
+  },
+  {
+   "texte": "accueille",
+   "debut_ms": 5662,
+   "duree_ms": 338
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 6012,
+   "duree_ms": 300
+  }
+ ]
+}

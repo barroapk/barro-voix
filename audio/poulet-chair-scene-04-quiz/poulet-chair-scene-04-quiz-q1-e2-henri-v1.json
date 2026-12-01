@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour la litière, quels copeaux ne faut-il pas utiliser ?",
+ "texte_prononce": "Pour la litière, quels copeaux ne faut-il pas utiliser ?",
+ "substitutions": [],
+ "duree_ms": 3744,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 288,
+   "duree_ms": 50
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 350,
+   "duree_ms": 512
+  },
+  {
+   "texte": "quels",
+   "debut_ms": 1138,
+   "duree_ms": 175
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 1325,
+   "duree_ms": 288
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1625,
+   "duree_ms": 112
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 1750,
+   "duree_ms": 338
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "utiliser",
+   "debut_ms": 2238,
+   "duree_ms": 625
+  }
+ ]
+}

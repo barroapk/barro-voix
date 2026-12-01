@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Prends un calendrier : si les poussins arrivent mardi matin, tu allumes le chauffage lundi matin.",
+ "texte_prononce": "Prends un calendrier : si les poussins arrivent mardi matin, tu allumes le chauffage lundi matin.",
+ "substitutions": [],
+ "duree_ms": 6072,
+ "reperes": [
+  {
+   "texte": "Prends",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "un",
+   "debut_ms": 349,
+   "duree_ms": 68
+  },
+  {
+   "texte": "calendrier",
+   "debut_ms": 430,
+   "duree_ms": 707
+  },
+  {
+   "texte": "si",
+   "debut_ms": 1382,
+   "duree_ms": 149
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1545,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 1653,
+   "duree_ms": 380
+  },
+  {
+   "texte": "arrivent",
+   "debut_ms": 2047,
+   "duree_ms": 272
+  },
+  {
+   "texte": "mardi",
+   "debut_ms": 2333,
+   "duree_ms": 272
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 2618,
+   "duree_ms": 448
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3406,
+   "duree_ms": 149
+  },
+  {
+   "texte": "allumes",
+   "debut_ms": 3569,
+   "duree_ms": 217
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3800,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chauffage",
+   "debut_ms": 3936,
+   "duree_ms": 462
+  },
+  {
+   "texte": "lundi",
+   "debut_ms": 4411,
+   "duree_ms": 258
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 4683,
+   "duree_ms": 435
+  }
+ ]
+}

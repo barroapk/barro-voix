@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sous quelle forme donner l'aliment de démarrage ?",
+ "texte_prononce": "Sous quelle forme donner l'aliment de démarrage ?",
+ "substitutions": [],
+ "duree_ms": 3000,
+ "reperes": [
+  {
+   "texte": "Sous",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 312,
+   "duree_ms": 200
+  },
+  {
+   "texte": "forme",
+   "debut_ms": 525,
+   "duree_ms": 250
+  },
+  {
+   "texte": "donner",
+   "debut_ms": 788,
+   "duree_ms": 225
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 1025,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 1488,
+   "duree_ms": 650
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est un repère pour débuter. Un technicien d'élevage de ta zone peut l'ajuster selon ton poulailler.",
+ "texte_prononce": "C'est un repère pour débuter. Un technicien d'élevage de ta zone peut l'ajuster selon ton poulailler.",
+ "substitutions": [],
+ "duree_ms": 7080,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "un",
+   "debut_ms": 362,
+   "duree_ms": 163
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 539,
+   "duree_ms": 408
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 960,
+   "duree_ms": 177
+  },
+  {
+   "texte": "débuter",
+   "debut_ms": 1151,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2704,
+   "duree_ms": 177
+  },
+  {
+   "texte": "technicien",
+   "debut_ms": 2894,
+   "duree_ms": 571
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 3478,
+   "duree_ms": 394
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3886,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 4035,
+   "duree_ms": 149
+  },
+  {
+   "texte": "zone",
+   "debut_ms": 4198,
+   "duree_ms": 231
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 4443,
+   "duree_ms": 136
+  },
+  {
+   "texte": "l'ajuster",
+   "debut_ms": 4592,
+   "duree_ms": 489
+  },
+  {
+   "texte": "selon",
+   "debut_ms": 5095,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 5380,
+   "duree_ms": 177
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 5571,
+   "duree_ms": 557
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si, c'est important : quand les poulets sont trop serrés, la chaleur monte et les maladies passent plus vite.",
+ "texte_prononce": "Si, c'est important : quand les poulets sont trop serrés, la chaleur monte et les maladies passent plus vite.",
+ "substitutions": [],
+ "duree_ms": 6672,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 784,
+   "duree_ms": 136
+  },
+  {
+   "texte": "important",
+   "debut_ms": 933,
+   "duree_ms": 625
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 1803,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1939,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2074,
+   "duree_ms": 258
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2346,
+   "duree_ms": 149
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 2509,
+   "duree_ms": 204
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 2727,
+   "duree_ms": 408
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3515,
+   "duree_ms": 163
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 3691,
+   "duree_ms": 326
+  },
+  {
+   "texte": "monte",
+   "debut_ms": 4031,
+   "duree_ms": 245
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4289,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4330,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 4439,
+   "duree_ms": 367
+  },
+  {
+   "texte": "passent",
+   "debut_ms": 4819,
+   "duree_ms": 245
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5077,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 5254,
+   "duree_ms": 462
+  }
+ ]
+}

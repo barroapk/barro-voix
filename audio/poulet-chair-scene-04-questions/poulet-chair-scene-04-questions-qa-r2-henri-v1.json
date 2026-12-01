@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-04-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Beaucoup d'éleveurs blanchissent aussi les murs à la chaux. Dans tous les cas, on désinfecte seulement après avoir bien lavé.",
+ "texte_prononce": "Beaucoup d'éleveurs blanchissent aussi les murs à la chaux. Dans tous les cas, on désinfecte seulement après avoir bien lavé.",
+ "substitutions": [],
+ "duree_ms": 7968,
+ "reperes": [
+  {
+   "texte": "Beaucoup",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "d'éleveurs",
+   "debut_ms": 526,
+   "duree_ms": 421
+  },
+  {
+   "texte": "blanchissent",
+   "debut_ms": 960,
+   "duree_ms": 489
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 1463,
+   "duree_ms": 272
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1748,
+   "duree_ms": 95
+  },
+  {
+   "texte": "murs",
+   "debut_ms": 1857,
+   "duree_ms": 217
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2088,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2129,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chaux",
+   "debut_ms": 2265,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 3573,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tous",
+   "debut_ms": 3845,
+   "duree_ms": 149
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4008,
+   "duree_ms": 122
+  },
+  {
+   "texte": "cas",
+   "debut_ms": 4144,
+   "duree_ms": 285
+  },
+  {
+   "texte": "on",
+   "debut_ms": 4755,
+   "duree_ms": 54
+  },
+  {
+   "texte": "désinfecte",
+   "debut_ms": 4823,
+   "duree_ms": 639
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 5476,
+   "duree_ms": 326
+  },
+  {
+   "texte": "après",
+   "debut_ms": 5815,
+   "duree_ms": 272
+  },
+  {
+   "texte": "avoir",
+   "debut_ms": 6101,
+   "duree_ms": 312
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 6427,
+   "duree_ms": 190
+  },
+  {
+   "texte": "lavé",
+   "debut_ms": 6630,
+   "duree_ms": 394
+  }
+ ]
+}

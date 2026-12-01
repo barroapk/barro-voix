@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vingt-quatre heures avant, la litière a le temps de monter à vingt-neuf degrés au moins. Les poussins arrivent sur un sol chaud.",
+ "texte_prononce": "Vingt-quatre heures avant, la litière a le temps de monter à vingt-neuf degrés au moins. Les poussins arrivent sur un sol chaud.",
+ "substitutions": [],
+ "duree_ms": 7920,
+ "reperes": [
+  {
+   "texte": "Vingt-quatre",
+   "debut_ms": 104,
+   "duree_ms": 598
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 716,
+   "duree_ms": 95
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 824,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1517,
+   "duree_ms": 122
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 1653,
+   "duree_ms": 394
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2061,
+   "duree_ms": 27
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2102,
+   "duree_ms": 122
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 2238,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2428,
+   "duree_ms": 122
+  },
+  {
+   "texte": "monter",
+   "debut_ms": 2564,
+   "duree_ms": 353
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2930,
+   "duree_ms": 68
+  },
+  {
+   "texte": "vingt-neuf",
+   "debut_ms": 3012,
+   "duree_ms": 448
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 3474,
+   "duree_ms": 353
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3841,
+   "duree_ms": 41
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 3895,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 5204,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 5448,
+   "duree_ms": 353
+  },
+  {
+   "texte": "arrivent",
+   "debut_ms": 5815,
+   "duree_ms": 272
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 6101,
+   "duree_ms": 177
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6291,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 6372,
+   "duree_ms": 245
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 6630,
+   "duree_ms": 340
+  }
+ ]
+}

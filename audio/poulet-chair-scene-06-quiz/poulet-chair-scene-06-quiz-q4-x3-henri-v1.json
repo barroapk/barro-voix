@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deux conditions : un bouchon bien fermé, et une assiette plus haute que le trou.",
+ "texte_prononce": "Deux conditions : un bouchon bien fermé, et une assiette plus haute que le trou.",
+ "substitutions": [],
+ "duree_ms": 5040,
+ "reperes": [
+  {
+   "texte": "Deux",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "conditions",
+   "debut_ms": 376,
+   "duree_ms": 625
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1205,
+   "duree_ms": 68
+  },
+  {
+   "texte": "bouchon",
+   "debut_ms": 1286,
+   "duree_ms": 353
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1653,
+   "duree_ms": 217
+  },
+  {
+   "texte": "fermé",
+   "debut_ms": 1884,
+   "duree_ms": 476
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2686,
+   "duree_ms": 54
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2754,
+   "duree_ms": 122
+  },
+  {
+   "texte": "assiette",
+   "debut_ms": 2890,
+   "duree_ms": 299
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3202,
+   "duree_ms": 149
+  },
+  {
+   "texte": "haute",
+   "debut_ms": 3365,
+   "duree_ms": 177
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3555,
+   "duree_ms": 95
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3664,
+   "duree_ms": 95
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 3773,
+   "duree_ms": 326
+  }
+ ]
+}

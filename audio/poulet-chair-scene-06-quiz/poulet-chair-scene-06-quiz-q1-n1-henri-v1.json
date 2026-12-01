@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est l'inverse : un poulet boit davantage qu'il ne mange, entre un virgule six et deux fois plus.",
+ "texte_prononce": "C'est l'inverse : un poulet boit davantage qu'il ne mange, entre un virgule six et deux fois plus.",
+ "substitutions": [],
+ "duree_ms": 5832,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'inverse",
+   "debut_ms": 349,
+   "duree_ms": 503
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1069,
+   "duree_ms": 54
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1137,
+   "duree_ms": 272
+  },
+  {
+   "texte": "boit",
+   "debut_ms": 1422,
+   "duree_ms": 177
+  },
+  {
+   "texte": "davantage",
+   "debut_ms": 1612,
+   "duree_ms": 543
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 2170,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2387,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 2523,
+   "duree_ms": 408
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 3257,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3474,
+   "duree_ms": 41
+  },
+  {
+   "texte": "virgule",
+   "debut_ms": 3528,
+   "duree_ms": 353
+  },
+  {
+   "texte": "six",
+   "debut_ms": 3895,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4180,
+   "duree_ms": 54
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 4248,
+   "duree_ms": 163
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 4425,
+   "duree_ms": 190
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4629,
+   "duree_ms": 245
+  }
+ ]
+}

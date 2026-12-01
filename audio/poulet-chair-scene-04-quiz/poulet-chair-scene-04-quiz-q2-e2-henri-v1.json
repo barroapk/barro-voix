@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quel moment allume-t-on le chauffage pour les poussins ?",
+ "texte_prononce": "À quel moment allume-t-on le chauffage pour les poussins ?",
+ "substitutions": [],
+ "duree_ms": 3336,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 262,
+   "duree_ms": 200
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 475,
+   "duree_ms": 262
+  },
+  {
+   "texte": "allume-t-on",
+   "debut_ms": 750,
+   "duree_ms": 412
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1175,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chauffage",
+   "debut_ms": 1312,
+   "duree_ms": 438
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1762,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1925,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2012,
+   "duree_ms": 438
+  }
+ ]
+}

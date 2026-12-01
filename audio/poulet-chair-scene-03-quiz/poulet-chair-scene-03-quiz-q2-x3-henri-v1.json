@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poulet stressé et qui a chaud mange moins. Résultat : il grandit lentement, et ta bande met plus longtemps à être prête.",
+ "texte_prononce": "Un poulet stressé et qui a chaud mange moins. Résultat : il grandit lentement, et ta bande met plus longtemps à être prête.",
+ "substitutions": [],
+ "duree_ms": 8472,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 308,
+   "duree_ms": 285
+  },
+  {
+   "texte": "stressé",
+   "debut_ms": 607,
+   "duree_ms": 476
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1096,
+   "duree_ms": 68
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1178,
+   "duree_ms": 217
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1409,
+   "duree_ms": 68
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 1490,
+   "duree_ms": 190
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 1694,
+   "duree_ms": 231
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1939,
+   "duree_ms": 340
+  },
+  {
+   "texte": "Résultat",
+   "debut_ms": 3220,
+   "duree_ms": 747
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4171,
+   "duree_ms": 109
+  },
+  {
+   "texte": "grandit",
+   "debut_ms": 4293,
+   "duree_ms": 326
+  },
+  {
+   "texte": "lentement",
+   "debut_ms": 4633,
+   "duree_ms": 489
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5448,
+   "duree_ms": 41
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 5503,
+   "duree_ms": 149
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5666,
+   "duree_ms": 245
+  },
+  {
+   "texte": "met",
+   "debut_ms": 5924,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6073,
+   "duree_ms": 163
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 6250,
+   "duree_ms": 380
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6644,
+   "duree_ms": 68
+  },
+  {
+   "texte": "être",
+   "debut_ms": 6726,
+   "duree_ms": 258
+  },
+  {
+   "texte": "prête",
+   "debut_ms": 6997,
+   "duree_ms": 516
+  }
+ ]
+}

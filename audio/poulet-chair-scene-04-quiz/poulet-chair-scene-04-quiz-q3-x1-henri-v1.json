@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Récitons l'ordre : tout sortir, balayer, laver, désinfecter, laisser sécher. La dernière étape, c'est le séchage.",
+ "texte_prononce": "Récitons l'ordre : tout sortir, balayer, laver, désinfecter, laisser sécher. La dernière étape, c'est le séchage.",
+ "substitutions": [],
+ "duree_ms": 9816,
+ "reperes": [
+  {
+   "texte": "Récitons",
+   "debut_ms": 104,
+   "duree_ms": 557
+  },
+  {
+   "texte": "l'ordre",
+   "debut_ms": 675,
+   "duree_ms": 326
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1191,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sortir",
+   "debut_ms": 1368,
+   "duree_ms": 571
+  },
+  {
+   "texte": "balayer",
+   "debut_ms": 2251,
+   "duree_ms": 462
+  },
+  {
+   "texte": "laver",
+   "debut_ms": 3012,
+   "duree_ms": 394
+  },
+  {
+   "texte": "désinfecter",
+   "debut_ms": 3651,
+   "duree_ms": 802
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 4778,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sécher",
+   "debut_ms": 5104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "La",
+   "debut_ms": 6576,
+   "duree_ms": 217
+  },
+  {
+   "texte": "dernière",
+   "debut_ms": 6807,
+   "duree_ms": 367
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 7188,
+   "duree_ms": 394
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 7853,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8016,
+   "duree_ms": 122
+  },
+  {
+   "texte": "séchage",
+   "debut_ms": 8152,
+   "duree_ms": 693
+  }
+ ]
+}

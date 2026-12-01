@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-04-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Utilise un désinfectant pour élevage, acheté chez un vendeur de produits vétérinaires, et suis bien sa notice. Demande conseil à ton vétérinaire ou à l'agent d'élevage.",
+ "texte_prononce": "Utilise un désinfectant pour élevage, acheté chez un vendeur de produits vétérinaires, et suis bien sa notice. Demande conseil à ton vétérinaire ou à l'agent d'élevage.",
+ "substitutions": [],
+ "duree_ms": 11376,
+ "reperes": [
+  {
+   "texte": "Utilise",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "un",
+   "debut_ms": 661,
+   "duree_ms": 54
+  },
+  {
+   "texte": "désinfectant",
+   "debut_ms": 729,
+   "duree_ms": 707
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1449,
+   "duree_ms": 190
+  },
+  {
+   "texte": "élevage",
+   "debut_ms": 1653,
+   "duree_ms": 489
+  },
+  {
+   "texte": "acheté",
+   "debut_ms": 2523,
+   "duree_ms": 435
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 2971,
+   "duree_ms": 149
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3134,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 3297,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3664,
+   "duree_ms": 122
+  },
+  {
+   "texte": "produits",
+   "debut_ms": 3800,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vétérinaires",
+   "debut_ms": 4126,
+   "duree_ms": 707
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5199,
+   "duree_ms": 54
+  },
+  {
+   "texte": "suis",
+   "debut_ms": 5267,
+   "duree_ms": 177
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5458,
+   "duree_ms": 217
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 5689,
+   "duree_ms": 136
+  },
+  {
+   "texte": "notice",
+   "debut_ms": 5838,
+   "duree_ms": 693
+  },
+  {
+   "texte": "Demande",
+   "debut_ms": 7473,
+   "duree_ms": 448
+  },
+  {
+   "texte": "conseil",
+   "debut_ms": 7935,
+   "duree_ms": 421
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8370,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 8438,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 8601,
+   "duree_ms": 666
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 9280,
+   "duree_ms": 82
+  },
+  {
+   "texte": "à",
+   "debut_ms": 9375,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'agent",
+   "debut_ms": 9429,
+   "duree_ms": 285
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 9728,
+   "duree_ms": 679
+  }
+ ]
+}

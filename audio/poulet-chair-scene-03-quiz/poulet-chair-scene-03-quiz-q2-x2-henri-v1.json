@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les poulets produisent de la chaleur et de l'humidité. Trop serrés, la litière se mouille, l'air devient lourd, et les microbes se multiplient.",
+ "texte_prononce": "Les poulets produisent de la chaleur et de l'humidité. Trop serrés, la litière se mouille, l'air devient lourd, et les microbes se multiplient.",
+ "substitutions": [],
+ "duree_ms": 9480,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 349,
+   "duree_ms": 258
+  },
+  {
+   "texte": "produisent",
+   "debut_ms": 621,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1042,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1164,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1300,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1680,
+   "duree_ms": 27
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1721,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 1843,
+   "duree_ms": 734
+  },
+  {
+   "texte": "Trop",
+   "debut_ms": 3519,
+   "duree_ms": 231
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 3764,
+   "duree_ms": 394
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4511,
+   "duree_ms": 136
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 4660,
+   "duree_ms": 394
+  },
+  {
+   "texte": "se",
+   "debut_ms": 5068,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mouille",
+   "debut_ms": 5204,
+   "duree_ms": 326
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 5897,
+   "duree_ms": 190
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 6101,
+   "duree_ms": 340
+  },
+  {
+   "texte": "lourd",
+   "debut_ms": 6454,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7120,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7160,
+   "duree_ms": 95
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 7269,
+   "duree_ms": 448
+  },
+  {
+   "texte": "se",
+   "debut_ms": 7731,
+   "duree_ms": 136
+  },
+  {
+   "texte": "multiplient",
+   "debut_ms": 7880,
+   "duree_ms": 666
+  }
+ ]
+}

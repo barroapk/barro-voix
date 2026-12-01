@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-04-questions",
+ "segment": "qd-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cinq centimètres, c'est un repère pour débuter. Ajoute un peu de copeaux secs là où la litière devient humide.",
+ "texte_prononce": "Cinq centimètres, c'est un repère pour débuter. Ajoute un peu de copeaux secs là où la litière devient humide.",
+ "substitutions": [],
+ "duree_ms": 7800,
+ "reperes": [
+  {
+   "texte": "Cinq",
+   "debut_ms": 104,
+   "duree_ms": 326
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 444,
+   "duree_ms": 652
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1409,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1545,
+   "duree_ms": 163
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 1721,
+   "duree_ms": 408
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2142,
+   "duree_ms": 177
+  },
+  {
+   "texte": "débuter",
+   "debut_ms": 2333,
+   "duree_ms": 625
+  },
+  {
+   "texte": "Ajoute",
+   "debut_ms": 3899,
+   "duree_ms": 448
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4361,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4443,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4606,
+   "duree_ms": 95
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 4715,
+   "duree_ms": 340
+  },
+  {
+   "texte": "secs",
+   "debut_ms": 5068,
+   "duree_ms": 245
+  },
+  {
+   "texte": "là",
+   "debut_ms": 5326,
+   "duree_ms": 122
+  },
+  {
+   "texte": "où",
+   "debut_ms": 5462,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5530,
+   "duree_ms": 82
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 5625,
+   "duree_ms": 394
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 6033,
+   "duree_ms": 326
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 6372,
+   "duree_ms": 489
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-06-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après sept à dix jours, ils ont appris : on retire le papier, les mangeoires suffisent.",
+ "texte_prononce": "Après sept à dix jours, ils ont appris : on retire le papier, les mangeoires suffisent.",
+ "substitutions": [],
+ "duree_ms": 6168,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "sept",
+   "debut_ms": 498,
+   "duree_ms": 231
+  },
+  {
+   "texte": "à",
+   "debut_ms": 743,
+   "duree_ms": 54
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 811,
+   "duree_ms": 177
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 1001,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 1694,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 1871,
+   "duree_ms": 122
+  },
+  {
+   "texte": "appris",
+   "debut_ms": 2007,
+   "duree_ms": 435
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2699,
+   "duree_ms": 41
+  },
+  {
+   "texte": "retire",
+   "debut_ms": 2754,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3093,
+   "duree_ms": 95
+  },
+  {
+   "texte": "papier",
+   "debut_ms": 3202,
+   "duree_ms": 476
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4045,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mangeoires",
+   "debut_ms": 4180,
+   "duree_ms": 394
+  },
+  {
+   "texte": "suffisent",
+   "debut_ms": 4588,
+   "duree_ms": 625
+  }
+ ]
+}

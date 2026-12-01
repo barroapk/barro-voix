@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cinquante mètres carrés, c'est dix fois plus que nécessaire. Avec dix poulets par mètre carré, cinq mètres carrés suffisent.",
+ "texte_prononce": "Cinquante mètres carrés, c'est dix fois plus que nécessaire. Avec dix poulets par mètre carré, cinq mètres carrés suffisent.",
+ "substitutions": [],
+ "duree_ms": 8904,
+ "reperes": [
+  {
+   "texte": "Cinquante",
+   "debut_ms": 104,
+   "duree_ms": 557
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 675,
+   "duree_ms": 340
+  },
+  {
+   "texte": "carrés",
+   "debut_ms": 1028,
+   "duree_ms": 394
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1748,
+   "duree_ms": 136
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 1898,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 2061,
+   "duree_ms": 204
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2278,
+   "duree_ms": 272
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2564,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nécessaire",
+   "debut_ms": 2672,
+   "duree_ms": 788
+  },
+  {
+   "texte": "Avec",
+   "debut_ms": 4416,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 4742,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4905,
+   "duree_ms": 258
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5177,
+   "duree_ms": 204
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 5394,
+   "duree_ms": 326
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 5734,
+   "duree_ms": 380
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 6427,
+   "duree_ms": 231
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 6671,
+   "duree_ms": 340
+  },
+  {
+   "texte": "carrés",
+   "debut_ms": 7024,
+   "duree_ms": 272
+  },
+  {
+   "texte": "suffisent",
+   "debut_ms": 7310,
+   "duree_ms": 639
+  }
+ ]
+}

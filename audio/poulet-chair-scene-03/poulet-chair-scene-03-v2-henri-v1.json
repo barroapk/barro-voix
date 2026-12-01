@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Commençons par la place. Pour un petit poulailler ouvert, on vise environ dix poulets par mètre carré.",
+ "texte_prononce": "Commençons par la place. Pour un petit poulailler ouvert, on vise environ dix poulets par mètre carré.",
+ "substitutions": [],
+ "duree_ms": 6768,
+ "reperes": [
+  {
+   "texte": "Commençons",
+   "debut_ms": 100,
+   "duree_ms": 512
+  },
+  {
+   "texte": "par",
+   "debut_ms": 625,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 812,
+   "duree_ms": 88
+  },
+  {
+   "texte": "place",
+   "debut_ms": 912,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 2350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2562,
+   "duree_ms": 50
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 2625,
+   "duree_ms": 275
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2912,
+   "duree_ms": 388
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 3312,
+   "duree_ms": 388
+  },
+  {
+   "texte": "on",
+   "debut_ms": 4012,
+   "duree_ms": 50
+  },
+  {
+   "texte": "vise",
+   "debut_ms": 4075,
+   "duree_ms": 212
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 4300,
+   "duree_ms": 300
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 4612,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4762,
+   "duree_ms": 250
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5025,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 5212,
+   "duree_ms": 288
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 5512,
+   "duree_ms": 375
+  }
+ ]
+}

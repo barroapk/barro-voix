@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle est la bonne aération pour le poulailler ?",
+ "texte_prononce": "Quelle est la bonne aération pour le poulailler ?",
+ "substitutions": [],
+ "duree_ms": 2760,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "est",
+   "debut_ms": 300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 450,
+   "duree_ms": 212
+  },
+  {
+   "texte": "aération",
+   "debut_ms": 675,
+   "duree_ms": 450
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1138,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1300,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 1388,
+   "duree_ms": 488
+  }
+ ]
+}

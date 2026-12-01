@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si on serre trop les poulets, il fait trop chaud, les maladies passent plus vite, et les poulets grandissent mal.",
+ "texte_prononce": "Si on serre trop les poulets, il fait trop chaud, les maladies passent plus vite, et les poulets grandissent mal.",
+ "substitutions": [],
+ "duree_ms": 6264,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "on",
+   "debut_ms": 375,
+   "duree_ms": 75
+  },
+  {
+   "texte": "serre",
+   "debut_ms": 462,
+   "duree_ms": 212
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 688,
+   "duree_ms": 175
+  },
+  {
+   "texte": "les",
+   "debut_ms": 875,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 988,
+   "duree_ms": 375
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1812,
+   "duree_ms": 125
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1950,
+   "duree_ms": 212
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 2175,
+   "duree_ms": 300
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2775,
+   "duree_ms": 75
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 2862,
+   "duree_ms": 338
+  },
+  {
+   "texte": "passent",
+   "debut_ms": 3212,
+   "duree_ms": 225
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3450,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 3612,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4212,
+   "duree_ms": 25
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4250,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4362,
+   "duree_ms": 225
+  },
+  {
+   "texte": "grandissent",
+   "debut_ms": 4600,
+   "duree_ms": 412
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 5025,
+   "duree_ms": 375
+  }
+ ]
+}

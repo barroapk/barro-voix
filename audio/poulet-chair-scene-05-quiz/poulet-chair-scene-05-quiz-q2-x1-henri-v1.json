@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à une famille autour du feu par une nuit froide : tout le monde se rapproche de la chaleur. Les poussins font pareil.",
+ "texte_prononce": "Pense à une famille autour du feu par une nuit froide : tout le monde se rapproche de la chaleur. Les poussins font pareil.",
+ "substitutions": [],
+ "duree_ms": 7920,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "à",
+   "debut_ms": 403,
+   "duree_ms": 54
+  },
+  {
+   "texte": "une",
+   "debut_ms": 471,
+   "duree_ms": 122
+  },
+  {
+   "texte": "famille",
+   "debut_ms": 607,
+   "duree_ms": 353
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 974,
+   "duree_ms": 312
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1300,
+   "duree_ms": 122
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 1436,
+   "duree_ms": 204
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1653,
+   "duree_ms": 163
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1830,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 1939,
+   "duree_ms": 177
+  },
+  {
+   "texte": "froide",
+   "debut_ms": 2129,
+   "duree_ms": 435
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2795,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2930,
+   "duree_ms": 68
+  },
+  {
+   "texte": "monde",
+   "debut_ms": 3012,
+   "duree_ms": 204
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3229,
+   "duree_ms": 136
+  },
+  {
+   "texte": "rapproche",
+   "debut_ms": 3379,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3773,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3895,
+   "duree_ms": 95
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 4004,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 5557,
+   "duree_ms": 217
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 5788,
+   "duree_ms": 367
+  },
+  {
+   "texte": "font",
+   "debut_ms": 6168,
+   "duree_ms": 190
+  },
+  {
+   "texte": "pareil",
+   "debut_ms": 6372,
+   "duree_ms": 584
+  }
+ ]
+}

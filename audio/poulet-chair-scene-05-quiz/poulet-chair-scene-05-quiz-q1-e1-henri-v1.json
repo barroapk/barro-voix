@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle température faut-il la première semaine ?",
+ "texte_prononce": "Quelle température faut-il la première semaine ?",
+ "substitutions": [],
+ "duree_ms": 3072,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "température",
+   "debut_ms": 312,
+   "duree_ms": 600
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 925,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1262,
+   "duree_ms": 88
+  },
+  {
+   "texte": "première",
+   "debut_ms": 1362,
+   "duree_ms": 338
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 1712,
+   "duree_ms": 475
+  }
+ ]
+}

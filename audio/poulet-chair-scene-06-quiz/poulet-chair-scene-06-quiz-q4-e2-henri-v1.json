@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce qui arrête l'eau dans l'abreuvoir fait avec un bidon ?",
+ "texte_prononce": "Qu'est-ce qui arrête l'eau dans l'abreuvoir fait avec un bidon ?",
+ "substitutions": [],
+ "duree_ms": 3216,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 350,
+   "duree_ms": 150
+  },
+  {
+   "texte": "arrête",
+   "debut_ms": 512,
+   "duree_ms": 250
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 775,
+   "duree_ms": 125
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 912,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'abreuvoir",
+   "debut_ms": 1025,
+   "duree_ms": 425
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1462,
+   "duree_ms": 150
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1625,
+   "duree_ms": 238
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1875,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 1950,
+   "duree_ms": 388
+  }
+ ]
+}

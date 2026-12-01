@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le bon équilibre : des ouvertures pour que l'air se renouvelle, et une protection à la hauteur des poussins.",
+ "texte_prononce": "Le bon équilibre : des ouvertures pour que l'air se renouvelle, et une protection à la hauteur des poussins.",
+ "substitutions": [],
+ "duree_ms": 6408,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 349,
+   "duree_ms": 177
+  },
+  {
+   "texte": "équilibre",
+   "debut_ms": 539,
+   "duree_ms": 543
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1273,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ouvertures",
+   "debut_ms": 1422,
+   "duree_ms": 571
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2007,
+   "duree_ms": 190
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2210,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 2346,
+   "duree_ms": 163
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2523,
+   "duree_ms": 122
+  },
+  {
+   "texte": "renouvelle",
+   "debut_ms": 2659,
+   "duree_ms": 516
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3569,
+   "duree_ms": 54
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3637,
+   "duree_ms": 122
+  },
+  {
+   "texte": "protection",
+   "debut_ms": 3773,
+   "duree_ms": 571
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4357,
+   "duree_ms": 68
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4439,
+   "duree_ms": 109
+  },
+  {
+   "texte": "hauteur",
+   "debut_ms": 4561,
+   "duree_ms": 299
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4873,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 4982,
+   "duree_ms": 476
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand ils ont trop chaud, c'est l'inverse : ils s'éloignent de la lampe, le bec ouvert.",
+ "texte_prononce": "Quand ils ont trop chaud, c'est l'inverse : ils s'éloignent de la lampe, le bec ouvert.",
+ "substitutions": [],
+ "duree_ms": 5640,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 308,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 539,
+   "duree_ms": 136
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 689,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 933,
+   "duree_ms": 312
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1545,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'inverse",
+   "debut_ms": 1680,
+   "duree_ms": 530
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2401,
+   "duree_ms": 149
+  },
+  {
+   "texte": "s'éloignent",
+   "debut_ms": 2564,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2985,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3093,
+   "duree_ms": 82
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 3189,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3814,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 3936,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 4167,
+   "duree_ms": 503
+  }
+ ]
+}

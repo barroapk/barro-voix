@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Combien de mètres carrés pour une bande de cinquante poulets ?",
+ "texte_prononce": "Combien de mètres carrés pour une bande de cinquante poulets ?",
+ "substitutions": [],
+ "duree_ms": 3408,
+ "reperes": [
+  {
+   "texte": "Combien",
+   "debut_ms": 100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 450,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 550,
+   "duree_ms": 300
+  },
+  {
+   "texte": "carrés",
+   "debut_ms": 862,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1150,
+   "duree_ms": 162
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1325,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 1450,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1662,
+   "duree_ms": 125
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 1800,
+   "duree_ms": 362
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2175,
+   "duree_ms": 362
+  }
+ ]
+}

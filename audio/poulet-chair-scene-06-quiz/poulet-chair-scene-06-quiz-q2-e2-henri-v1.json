@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'aliment de démarrage se donne comment ?",
+ "texte_prononce": "L'aliment de démarrage se donne comment ?",
+ "substitutions": [],
+ "duree_ms": 2736,
+ "reperes": [
+  {
+   "texte": "L'aliment",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "de",
+   "debut_ms": 562,
+   "duree_ms": 112
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 688,
+   "duree_ms": 438
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1138,
+   "duree_ms": 112
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1262,
+   "duree_ms": 188
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 1462,
+   "duree_ms": 412
+  }
+ ]
+}

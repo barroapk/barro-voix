@@ -1,0 +1,37 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle épaisseur de litière faut-il ?",
+ "texte_prononce": "Quelle épaisseur de litière faut-il ?",
+ "substitutions": [],
+ "duree_ms": 2616,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "épaisseur",
+   "debut_ms": 312,
+   "duree_ms": 425
+  },
+  {
+   "texte": "de",
+   "debut_ms": 750,
+   "duree_ms": 88
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 850,
+   "duree_ms": 338
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 1200,
+   "duree_ms": 525
+  }
+ ]
+}

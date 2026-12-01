@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Par exemple, un espace de deux mètres sur deux mètres et demi donne exactement cinq mètres carrés.",
+ "texte_prononce": "Par exemple, un espace de deux mètres sur deux mètres et demi donne exactement cinq mètres carrés.",
+ "substitutions": [],
+ "duree_ms": 5616,
+ "reperes": [
+  {
+   "texte": "Par",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 300,
+   "duree_ms": 425
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1075,
+   "duree_ms": 50
+  },
+  {
+   "texte": "espace",
+   "debut_ms": 1138,
+   "duree_ms": 400
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1550,
+   "duree_ms": 138
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1700,
+   "duree_ms": 125
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 1838,
+   "duree_ms": 338
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2188,
+   "duree_ms": 162
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2362,
+   "duree_ms": 138
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 2512,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2800,
+   "duree_ms": 38
+  },
+  {
+   "texte": "demi",
+   "debut_ms": 2850,
+   "duree_ms": 250
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 3112,
+   "duree_ms": 188
+  },
+  {
+   "texte": "exactement",
+   "debut_ms": 3312,
+   "duree_ms": 500
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 3825,
+   "duree_ms": 225
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 4062,
+   "duree_ms": 275
+  },
+  {
+   "texte": "carrés",
+   "debut_ms": 4350,
+   "duree_ms": 388
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une farine mouillée se gâte et colle. L'aliment de démarrage se donne sec, en miettes.",
+ "texte_prononce": "Une farine mouillée se gâte et colle. L'aliment de démarrage se donne sec, en miettes.",
+ "substitutions": [],
+ "duree_ms": 6600,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "farine",
+   "debut_ms": 335,
+   "duree_ms": 340
+  },
+  {
+   "texte": "mouillée",
+   "debut_ms": 689,
+   "duree_ms": 272
+  },
+  {
+   "texte": "se",
+   "debut_ms": 974,
+   "duree_ms": 136
+  },
+  {
+   "texte": "gâte",
+   "debut_ms": 1123,
+   "duree_ms": 245
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1382,
+   "duree_ms": 54
+  },
+  {
+   "texte": "colle",
+   "debut_ms": 1449,
+   "duree_ms": 503
+  },
+  {
+   "texte": "L'aliment",
+   "debut_ms": 2894,
+   "duree_ms": 489
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3397,
+   "duree_ms": 136
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 3546,
+   "duree_ms": 489
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4049,
+   "duree_ms": 136
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 4198,
+   "duree_ms": 217
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 4429,
+   "duree_ms": 326
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5027,
+   "duree_ms": 54
+  },
+  {
+   "texte": "miettes",
+   "debut_ms": 5095,
+   "duree_ms": 557
+  }
+ ]
+}

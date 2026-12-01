@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens la règle simple : bois blanc, oui ; bois rouge, non. Le bois rouge peut être nocif pour les poussins.",
+ "texte_prononce": "Retiens la règle simple : bois blanc, oui ; bois rouge, non. Le bois rouge peut être nocif pour les poussins.",
+ "substitutions": [],
+ "duree_ms": 8256,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "la",
+   "debut_ms": 580,
+   "duree_ms": 82
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 675,
+   "duree_ms": 312
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 1001,
+   "duree_ms": 353
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 1545,
+   "duree_ms": 204
+  },
+  {
+   "texte": "blanc",
+   "debut_ms": 1762,
+   "duree_ms": 285
+  },
+  {
+   "texte": "oui",
+   "debut_ms": 2373,
+   "duree_ms": 217
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 2835,
+   "duree_ms": 190
+  },
+  {
+   "texte": "rouge",
+   "debut_ms": 3039,
+   "duree_ms": 367
+  },
+  {
+   "texte": "non",
+   "debut_ms": 3718,
+   "duree_ms": 258
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4932,
+   "duree_ms": 217
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 5163,
+   "duree_ms": 190
+  },
+  {
+   "texte": "rouge",
+   "debut_ms": 5367,
+   "duree_ms": 231
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 5611,
+   "duree_ms": 149
+  },
+  {
+   "texte": "être",
+   "debut_ms": 5774,
+   "duree_ms": 312
+  },
+  {
+   "texte": "nocif",
+   "debut_ms": 6101,
+   "duree_ms": 435
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6549,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6726,
+   "duree_ms": 82
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 6821,
+   "duree_ms": 476
+  }
+ ]
+}

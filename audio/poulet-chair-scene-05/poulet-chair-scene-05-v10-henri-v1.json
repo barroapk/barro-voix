@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dernier conseil : un cercle de carton autour de la zone de démarrage. Il évite les courants d'air et l'entassement dans les coins.",
+ "texte_prononce": "Dernier conseil : un cercle de carton autour de la zone de démarrage. Il évite les courants d'air et l'entassement dans les coins.",
+ "substitutions": [],
+ "duree_ms": 7608,
+ "reperes": [
+  {
+   "texte": "Dernier",
+   "debut_ms": 100,
+   "duree_ms": 400
+  },
+  {
+   "texte": "conseil",
+   "debut_ms": 512,
+   "duree_ms": 500
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1225,
+   "duree_ms": 75
+  },
+  {
+   "texte": "cercle",
+   "debut_ms": 1312,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1650,
+   "duree_ms": 112
+  },
+  {
+   "texte": "carton",
+   "debut_ms": 1775,
+   "duree_ms": 362
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 2150,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2438,
+   "duree_ms": 75
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2525,
+   "duree_ms": 100
+  },
+  {
+   "texte": "zone",
+   "debut_ms": 2638,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2862,
+   "duree_ms": 112
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 2988,
+   "duree_ms": 650
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4512,
+   "duree_ms": 188
+  },
+  {
+   "texte": "évite",
+   "debut_ms": 4712,
+   "duree_ms": 262
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4988,
+   "duree_ms": 88
+  },
+  {
+   "texte": "courants",
+   "debut_ms": 5088,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 5412,
+   "duree_ms": 212
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5638,
+   "duree_ms": 25
+  },
+  {
+   "texte": "l'entassement",
+   "debut_ms": 5675,
+   "duree_ms": 500
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 6188,
+   "duree_ms": 100
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6300,
+   "duree_ms": 88
+  },
+  {
+   "texte": "coins",
+   "debut_ms": 6400,
+   "duree_ms": 338
+  }
+ ]
+}

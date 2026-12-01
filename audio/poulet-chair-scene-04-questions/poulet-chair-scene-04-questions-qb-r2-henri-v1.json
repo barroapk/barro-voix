@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-04-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tu ne sais pas quel bois c'est, demande au vendeur. Dans le doute, n'utilise pas ces copeaux.",
+ "texte_prononce": "Si tu ne sais pas quel bois c'est, demande au vendeur. Dans le doute, n'utilise pas ces copeaux.",
+ "substitutions": [],
+ "duree_ms": 7296,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 376,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 512,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 648,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 797,
+   "duree_ms": 136
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 947,
+   "duree_ms": 231
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 1191,
+   "duree_ms": 231
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1436,
+   "duree_ms": 285
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 1993,
+   "duree_ms": 380
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2387,
+   "duree_ms": 54
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 2455,
+   "duree_ms": 639
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4049,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4307,
+   "duree_ms": 95
+  },
+  {
+   "texte": "doute",
+   "debut_ms": 4416,
+   "duree_ms": 312
+  },
+  {
+   "texte": "n'utilise",
+   "debut_ms": 5041,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5516,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 5679,
+   "duree_ms": 122
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 5815,
+   "duree_ms": 516
+  }
+ ]
+}

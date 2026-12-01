@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Des copeaux secs, c'est justement ce qu'on veut. Le seul piège, c'est le bois rouge, nocif pour les poussins.",
+ "texte_prononce": "Des copeaux secs, c'est justement ce qu'on veut. Le seul piège, c'est le bois rouge, nocif pour les poussins.",
+ "substitutions": [],
+ "duree_ms": 8112,
+ "reperes": [
+  {
+   "texte": "Des",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 335,
+   "duree_ms": 340
+  },
+  {
+   "texte": "secs",
+   "debut_ms": 689,
+   "duree_ms": 367
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1368,
+   "duree_ms": 163
+  },
+  {
+   "texte": "justement",
+   "debut_ms": 1545,
+   "duree_ms": 448
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2007,
+   "duree_ms": 149
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 2170,
+   "duree_ms": 163
+  },
+  {
+   "texte": "veut",
+   "debut_ms": 2346,
+   "duree_ms": 285
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3587,
+   "duree_ms": 231
+  },
+  {
+   "texte": "seul",
+   "debut_ms": 3832,
+   "duree_ms": 231
+  },
+  {
+   "texte": "piège",
+   "debut_ms": 4076,
+   "duree_ms": 421
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4823,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4986,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 5109,
+   "duree_ms": 190
+  },
+  {
+   "texte": "rouge",
+   "debut_ms": 5312,
+   "duree_ms": 367
+  },
+  {
+   "texte": "nocif",
+   "debut_ms": 5978,
+   "duree_ms": 421
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6413,
+   "duree_ms": 177
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6603,
+   "duree_ms": 82
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 6698,
+   "duree_ms": 462
+  }
+ ]
+}

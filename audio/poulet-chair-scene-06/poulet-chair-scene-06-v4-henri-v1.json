@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'aliment de démarrage se donne en miettes. Les sept à dix premiers jours, pose-en aussi sur du papier au sol, en plus des mangeoires.",
+ "texte_prononce": "L'aliment de démarrage se donne en miettes. Les sept à dix premiers jours, pose-en aussi sur du papier au sol, en plus des mangeoires.",
+ "substitutions": [],
+ "duree_ms": 8424,
+ "reperes": [
+  {
+   "texte": "L'aliment",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "de",
+   "debut_ms": 562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 700,
+   "duree_ms": 462
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1175,
+   "duree_ms": 138
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1325,
+   "duree_ms": 188
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1525,
+   "duree_ms": 62
+  },
+  {
+   "texte": "miettes",
+   "debut_ms": 1600,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 2988,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sept",
+   "debut_ms": 3212,
+   "duree_ms": 238
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3462,
+   "duree_ms": 38
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 3512,
+   "duree_ms": 138
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 3662,
+   "duree_ms": 300
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 3975,
+   "duree_ms": 338
+  },
+  {
+   "texte": "pose-en",
+   "debut_ms": 4612,
+   "duree_ms": 275
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 4900,
+   "duree_ms": 262
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 5175,
+   "duree_ms": 162
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5350,
+   "duree_ms": 100
+  },
+  {
+   "texte": "papier",
+   "debut_ms": 5462,
+   "duree_ms": 338
+  },
+  {
+   "texte": "au",
+   "debut_ms": 5812,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 5888,
+   "duree_ms": 300
+  },
+  {
+   "texte": "en",
+   "debut_ms": 6462,
+   "duree_ms": 62
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6538,
+   "duree_ms": 238
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6788,
+   "duree_ms": 112
+  },
+  {
+   "texte": "mangeoires",
+   "debut_ms": 6912,
+   "duree_ms": 638
+  }
+ ]
+}

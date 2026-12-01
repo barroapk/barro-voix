@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-04",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trois : on lave à l'eau savonneuse. Quatre : on désinfecte. Cinq : on laisse bien sécher.",
+ "texte_prononce": "Trois : on lave à l'eau savonneuse. Quatre : on désinfecte. Cinq : on laisse bien sécher.",
+ "substitutions": [],
+ "duree_ms": 7200,
+ "reperes": [
+  {
+   "texte": "Trois",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "on",
+   "debut_ms": 625,
+   "duree_ms": 62
+  },
+  {
+   "texte": "lave",
+   "debut_ms": 700,
+   "duree_ms": 188
+  },
+  {
+   "texte": "à",
+   "debut_ms": 900,
+   "duree_ms": 25
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 938,
+   "duree_ms": 112
+  },
+  {
+   "texte": "savonneuse",
+   "debut_ms": 1062,
+   "duree_ms": 675
+  },
+  {
+   "texte": "Quatre",
+   "debut_ms": 2612,
+   "duree_ms": 325
+  },
+  {
+   "texte": "on",
+   "debut_ms": 3088,
+   "duree_ms": 50
+  },
+  {
+   "texte": "désinfecte",
+   "debut_ms": 3150,
+   "duree_ms": 750
+  },
+  {
+   "texte": "Cinq",
+   "debut_ms": 4775,
+   "duree_ms": 400
+  },
+  {
+   "texte": "on",
+   "debut_ms": 5350,
+   "duree_ms": 50
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 5412,
+   "duree_ms": 188
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5612,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sécher",
+   "debut_ms": 5825,
+   "duree_ms": 488
+  }
+ ]
+}

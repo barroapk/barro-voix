@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le carton bloque aussi les courants d'air à la hauteur des poussins, là où ils en ont le plus besoin.",
+ "texte_prononce": "Le carton bloque aussi les courants d'air à la hauteur des poussins, là où ils en ont le plus besoin.",
+ "substitutions": [],
+ "duree_ms": 6000,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "carton",
+   "debut_ms": 335,
+   "duree_ms": 394
+  },
+  {
+   "texte": "bloque",
+   "debut_ms": 743,
+   "duree_ms": 285
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 1042,
+   "duree_ms": 258
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1314,
+   "duree_ms": 82
+  },
+  {
+   "texte": "courants",
+   "debut_ms": 1409,
+   "duree_ms": 326
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 1748,
+   "duree_ms": 231
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1993,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2034,
+   "duree_ms": 109
+  },
+  {
+   "texte": "hauteur",
+   "debut_ms": 2156,
+   "duree_ms": 299
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2468,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2591,
+   "duree_ms": 476
+  },
+  {
+   "texte": "là",
+   "debut_ms": 3447,
+   "duree_ms": 204
+  },
+  {
+   "texte": "où",
+   "debut_ms": 3664,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 3746,
+   "duree_ms": 136
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3895,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 4058,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4208,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4343,
+   "duree_ms": 177
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 4534,
+   "duree_ms": 516
+  }
+ ]
+}

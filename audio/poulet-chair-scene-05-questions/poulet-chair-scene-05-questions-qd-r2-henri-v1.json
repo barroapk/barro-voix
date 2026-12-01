@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-05-questions",
+ "segment": "qd-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les poussins te le disent : serrés sous la lampe, ils ont froid ; bien répartis, tout va bien.",
+ "texte_prononce": "Les poussins te le disent : serrés sous la lampe, ils ont froid ; bien répartis, tout va bien.",
+ "substitutions": [],
+ "duree_ms": 6408,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 349,
+   "duree_ms": 353
+  },
+  {
+   "texte": "te",
+   "debut_ms": 716,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 838,
+   "duree_ms": 109
+  },
+  {
+   "texte": "disent",
+   "debut_ms": 960,
+   "duree_ms": 380
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 1572,
+   "duree_ms": 299
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 1884,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2034,
+   "duree_ms": 95
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 2142,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2781,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 2958,
+   "duree_ms": 136
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 3107,
+   "duree_ms": 367
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 3691,
+   "duree_ms": 217
+  },
+  {
+   "texte": "répartis",
+   "debut_ms": 3922,
+   "duree_ms": 571
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4819,
+   "duree_ms": 149
+  },
+  {
+   "texte": "va",
+   "debut_ms": 4982,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5132,
+   "duree_ms": 340
+  }
+ ]
+}

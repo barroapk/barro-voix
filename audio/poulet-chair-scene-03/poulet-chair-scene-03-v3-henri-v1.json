@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Fais le calcul avec moi. Cinquante poulets divisés par dix, cela fait cinq mètres carrés.",
+ "texte_prononce": "Fais le calcul avec moi. Cinquante poulets divisés par dix, cela fait cinq mètres carrés.",
+ "substitutions": [],
+ "duree_ms": 6480,
+ "reperes": [
+  {
+   "texte": "Fais",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 325,
+   "duree_ms": 88
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 425,
+   "duree_ms": 400
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 838,
+   "duree_ms": 225
+  },
+  {
+   "texte": "moi",
+   "debut_ms": 1075,
+   "duree_ms": 350
+  },
+  {
+   "texte": "Cinquante",
+   "debut_ms": 2288,
+   "duree_ms": 488
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2788,
+   "duree_ms": 212
+  },
+  {
+   "texte": "divisés",
+   "debut_ms": 3012,
+   "duree_ms": 400
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3425,
+   "duree_ms": 188
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 3625,
+   "duree_ms": 412
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 4288,
+   "duree_ms": 262
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4562,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 4725,
+   "duree_ms": 200
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 4938,
+   "duree_ms": 275
+  },
+  {
+   "texte": "carrés",
+   "debut_ms": 5225,
+   "duree_ms": 388
+  }
+ ]
+}

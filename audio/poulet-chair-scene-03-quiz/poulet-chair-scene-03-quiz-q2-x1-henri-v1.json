@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à un taxi-brousse trop plein en pleine journée. Il fait chaud, on respire mal, et si quelqu'un tousse, tout le monde l'attrape.",
+ "texte_prononce": "Pense à un taxi-brousse trop plein en pleine journée. Il fait chaud, on respire mal, et si quelqu'un tousse, tout le monde l'attrape.",
+ "substitutions": [],
+ "duree_ms": 8880,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 417,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 498,
+   "duree_ms": 54
+  },
+  {
+   "texte": "taxi-brousse",
+   "debut_ms": 566,
+   "duree_ms": 693
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1273,
+   "duree_ms": 217
+  },
+  {
+   "texte": "plein",
+   "debut_ms": 1504,
+   "duree_ms": 231
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1748,
+   "duree_ms": 82
+  },
+  {
+   "texte": "pleine",
+   "debut_ms": 1843,
+   "duree_ms": 217
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 2074,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3519,
+   "duree_ms": 217
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 3750,
+   "duree_ms": 177
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 3940,
+   "duree_ms": 326
+  },
+  {
+   "texte": "on",
+   "debut_ms": 4497,
+   "duree_ms": 41
+  },
+  {
+   "texte": "respire",
+   "debut_ms": 4552,
+   "duree_ms": 380
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 4946,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5584,
+   "duree_ms": 54
+  },
+  {
+   "texte": "si",
+   "debut_ms": 5652,
+   "duree_ms": 163
+  },
+  {
+   "texte": "quelqu'un",
+   "debut_ms": 5829,
+   "duree_ms": 394
+  },
+  {
+   "texte": "tousse",
+   "debut_ms": 6236,
+   "duree_ms": 476
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 6984,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7120,
+   "duree_ms": 68
+  },
+  {
+   "texte": "monde",
+   "debut_ms": 7201,
+   "duree_ms": 177
+  },
+  {
+   "texte": "l'attrape",
+   "debut_ms": 7391,
+   "duree_ms": 530
+  }
+ ]
+}

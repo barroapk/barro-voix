@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle est la dernière étape du nettoyage ?",
+ "texte_prononce": "Quelle est la dernière étape du nettoyage ?",
+ "substitutions": [],
+ "duree_ms": 2784,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "est",
+   "debut_ms": 312,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 350,
+   "duree_ms": 88
+  },
+  {
+   "texte": "dernière",
+   "debut_ms": 450,
+   "duree_ms": 350
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 812,
+   "duree_ms": 262
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1088,
+   "duree_ms": 100
+  },
+  {
+   "texte": "nettoyage",
+   "debut_ms": 1200,
+   "duree_ms": 700
+  }
+ ]
+}

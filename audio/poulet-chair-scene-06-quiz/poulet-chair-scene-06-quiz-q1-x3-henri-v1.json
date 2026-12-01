@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avec la chaleur, ils boivent encore plus. Vérifie tes abreuvoirs plusieurs fois par jour.",
+ "texte_prononce": "Avec la chaleur, ils boivent encore plus. Vérifie tes abreuvoirs plusieurs fois par jour.",
+ "substitutions": [],
+ "duree_ms": 7272,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "la",
+   "debut_ms": 471,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 621,
+   "duree_ms": 516
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 1477,
+   "duree_ms": 95
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 1585,
+   "duree_ms": 231
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1830,
+   "duree_ms": 299
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2142,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Vérifie",
+   "debut_ms": 3709,
+   "duree_ms": 557
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4280,
+   "duree_ms": 122
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 4416,
+   "duree_ms": 516
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 4946,
+   "duree_ms": 421
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 5380,
+   "duree_ms": 204
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5598,
+   "duree_ms": 190
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 5802,
+   "duree_ms": 516
+  }
+ ]
+}

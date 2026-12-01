@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-05-questions",
+ "segment": "qd-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Souvent oui, la première semaine : les nuits sont plus fraîches que les journées. Regarde tes poussins pendant la nuit pour décider.",
+ "texte_prononce": "Souvent oui, la première semaine : les nuits sont plus fraîches que les journées. Regarde tes poussins pendant la nuit pour décider.",
+ "substitutions": [],
+ "duree_ms": 8640,
+ "reperes": [
+  {
+   "texte": "Souvent",
+   "debut_ms": 104,
+   "duree_ms": 421
+  },
+  {
+   "texte": "oui",
+   "debut_ms": 539,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1191,
+   "duree_ms": 177
+  },
+  {
+   "texte": "première",
+   "debut_ms": 1382,
+   "duree_ms": 380
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 1776,
+   "duree_ms": 448
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2496,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nuits",
+   "debut_ms": 2604,
+   "duree_ms": 177
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2795,
+   "duree_ms": 177
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2985,
+   "duree_ms": 190
+  },
+  {
+   "texte": "fraîches",
+   "debut_ms": 3189,
+   "duree_ms": 299
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3501,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3637,
+   "duree_ms": 109
+  },
+  {
+   "texte": "journées",
+   "debut_ms": 3759,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Regarde",
+   "debut_ms": 5177,
+   "duree_ms": 530
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 5720,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 5856,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 6250,
+   "duree_ms": 285
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6549,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 6644,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6875,
+   "duree_ms": 177
+  },
+  {
+   "texte": "décider",
+   "debut_ms": 7065,
+   "duree_ms": 611
+  }
+ ]
+}

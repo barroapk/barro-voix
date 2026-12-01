@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "D'abord, de l'eau propre, dès l'arrivée des poussins. Les poulets boivent un virgule six à deux fois plus qu'ils ne mangent.",
+ "texte_prononce": "D'abord, de l'eau propre, dès l'arrivée des poussins. Les poulets boivent un virgule six à deux fois plus qu'ils ne mangent.",
+ "substitutions": [],
+ "duree_ms": 7464,
+ "reperes": [
+  {
+   "texte": "D'abord",
+   "debut_ms": 100,
+   "duree_ms": 588
+  },
+  {
+   "texte": "de",
+   "debut_ms": 938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1050,
+   "duree_ms": 112
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1175,
+   "duree_ms": 350
+  },
+  {
+   "texte": "dès",
+   "debut_ms": 1800,
+   "duree_ms": 112
+  },
+  {
+   "texte": "l'arrivée",
+   "debut_ms": 1925,
+   "duree_ms": 350
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2412,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 3738,
+   "duree_ms": 212
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3962,
+   "duree_ms": 238
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 4212,
+   "duree_ms": 250
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4475,
+   "duree_ms": 62
+  },
+  {
+   "texte": "virgule",
+   "debut_ms": 4550,
+   "duree_ms": 325
+  },
+  {
+   "texte": "six",
+   "debut_ms": 4888,
+   "duree_ms": 262
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5162,
+   "duree_ms": 62
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5238,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 5438,
+   "duree_ms": 188
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5638,
+   "duree_ms": 150
+  },
+  {
+   "texte": "qu'ils",
+   "debut_ms": 5800,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 6000,
+   "duree_ms": 112
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 6125,
+   "duree_ms": 462
+  }
+ ]
+}

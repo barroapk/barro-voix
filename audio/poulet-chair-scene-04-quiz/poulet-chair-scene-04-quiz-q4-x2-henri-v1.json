@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La litière absorbe l'humidité et isole les poussins du sol. Une couche régulière fait le travail partout pareil.",
+ "texte_prononce": "La litière absorbe l'humidité et isole les poussins du sol. Une couche régulière fait le travail partout pareil.",
+ "substitutions": [],
+ "duree_ms": 7848,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 308,
+   "duree_ms": 367
+  },
+  {
+   "texte": "absorbe",
+   "debut_ms": 689,
+   "duree_ms": 435
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 1137,
+   "duree_ms": 598
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1748,
+   "duree_ms": 54
+  },
+  {
+   "texte": "isole",
+   "debut_ms": 1816,
+   "duree_ms": 353
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2183,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2305,
+   "duree_ms": 340
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2659,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 2822,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 4239,
+   "duree_ms": 204
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 4457,
+   "duree_ms": 285
+  },
+  {
+   "texte": "régulière",
+   "debut_ms": 4755,
+   "duree_ms": 503
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 5272,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5435,
+   "duree_ms": 109
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 5557,
+   "duree_ms": 394
+  },
+  {
+   "texte": "partout",
+   "debut_ms": 5965,
+   "duree_ms": 340
+  },
+  {
+   "texte": "pareil",
+   "debut_ms": 6318,
+   "duree_ms": 584
+  }
+ ]
+}

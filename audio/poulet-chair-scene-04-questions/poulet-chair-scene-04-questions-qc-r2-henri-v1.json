@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-04-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans la prochaine leçon, tu apprendras à lire ces signes : serrés, éloignés, ou bien répartis.",
+ "texte_prononce": "Dans la prochaine leçon, tu apprendras à lire ces signes : serrés, éloignés, ou bien répartis.",
+ "substitutions": [],
+ "duree_ms": 6864,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 335,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 458,
+   "duree_ms": 408
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 879,
+   "duree_ms": 448
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1694,
+   "duree_ms": 149
+  },
+  {
+   "texte": "apprendras",
+   "debut_ms": 1857,
+   "duree_ms": 462
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2333,
+   "duree_ms": 41
+  },
+  {
+   "texte": "lire",
+   "debut_ms": 2387,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 2604,
+   "duree_ms": 136
+  },
+  {
+   "texte": "signes",
+   "debut_ms": 2754,
+   "duree_ms": 408
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 3379,
+   "duree_ms": 408
+  },
+  {
+   "texte": "éloignés",
+   "debut_ms": 4153,
+   "duree_ms": 516
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4982,
+   "duree_ms": 68
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5064,
+   "duree_ms": 190
+  },
+  {
+   "texte": "répartis",
+   "debut_ms": 5267,
+   "duree_ms": 652
+  }
+ ]
+}

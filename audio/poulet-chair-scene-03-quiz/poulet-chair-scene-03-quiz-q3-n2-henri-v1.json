@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le grillage ne sert pas à nourrir. Il protège les poulets des chats, des serpents et des voleurs.",
+ "texte_prononce": "Le grillage ne sert pas à nourrir. Il protège les poulets des chats, des serpents et des voleurs.",
+ "substitutions": [],
+ "duree_ms": 7104,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "grillage",
+   "debut_ms": 335,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 757,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 933,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1164,
+   "duree_ms": 136
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1314,
+   "duree_ms": 122
+  },
+  {
+   "texte": "nourrir",
+   "debut_ms": 1449,
+   "duree_ms": 571
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 2962,
+   "duree_ms": 217
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 3193,
+   "duree_ms": 435
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3641,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3777,
+   "duree_ms": 245
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4035,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chats",
+   "debut_ms": 4198,
+   "duree_ms": 272
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4810,
+   "duree_ms": 149
+  },
+  {
+   "texte": "serpents",
+   "debut_ms": 4973,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5394,
+   "duree_ms": 54
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5462,
+   "duree_ms": 95
+  },
+  {
+   "texte": "voleurs",
+   "debut_ms": 5571,
+   "duree_ms": 571
+  }
+ ]
+}

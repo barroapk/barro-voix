@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En saison chaude, la chaleur du dehors suffit souvent dès la troisième semaine. Regarde toujours tes poussins pour décider.",
+ "texte_prononce": "En saison chaude, la chaleur du dehors suffit souvent dès la troisième semaine. Regarde toujours tes poussins pour décider.",
+ "substitutions": [],
+ "duree_ms": 8544,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 295,
+   "duree_ms": 380
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 689,
+   "duree_ms": 394
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1463,
+   "duree_ms": 190
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1667,
+   "duree_ms": 326
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2007,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dehors",
+   "debut_ms": 2142,
+   "duree_ms": 299
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 2455,
+   "duree_ms": 367
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 2835,
+   "duree_ms": 299
+  },
+  {
+   "texte": "dès",
+   "debut_ms": 3148,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3270,
+   "duree_ms": 109
+  },
+  {
+   "texte": "troisième",
+   "debut_ms": 3392,
+   "duree_ms": 421
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 3827,
+   "duree_ms": 543
+  },
+  {
+   "texte": "Regarde",
+   "debut_ms": 5312,
+   "duree_ms": 543
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 5870,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6264,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 6413,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6807,
+   "duree_ms": 177
+  },
+  {
+   "texte": "décider",
+   "debut_ms": 6997,
+   "duree_ms": 598
+  }
+ ]
+}

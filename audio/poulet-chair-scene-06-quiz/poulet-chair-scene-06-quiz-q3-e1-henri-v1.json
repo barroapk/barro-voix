@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour cinquante poussins, combien d'abreuvoirs ronds au minimum ?",
+ "texte_prononce": "Pour cinquante poussins, combien d'abreuvoirs ronds au minimum ?",
+ "substitutions": [],
+ "duree_ms": 3960,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 325,
+   "duree_ms": 375
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 712,
+   "duree_ms": 412
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1425,
+   "duree_ms": 325
+  },
+  {
+   "texte": "d'abreuvoirs",
+   "debut_ms": 1762,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ronds",
+   "debut_ms": 2238,
+   "duree_ms": 138
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2388,
+   "duree_ms": 50
+  },
+  {
+   "texte": "minimum",
+   "debut_ms": 2450,
+   "duree_ms": 625
+  }
+ ]
+}

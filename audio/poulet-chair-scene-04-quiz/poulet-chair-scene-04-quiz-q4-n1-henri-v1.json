@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un millimètre, c'est presque rien : la litière n'absorberait pas l'humidité et ne protégerait pas du sol.",
+ "texte_prononce": "Un millimètre, c'est presque rien : la litière n'absorberait pas l'humidité et ne protégerait pas du sol.",
+ "substitutions": [],
+ "duree_ms": 6504,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "millimètre",
+   "debut_ms": 295,
+   "duree_ms": 571
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1191,
+   "duree_ms": 149
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 1354,
+   "duree_ms": 367
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1735,
+   "duree_ms": 326
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2265,
+   "duree_ms": 122
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 2401,
+   "duree_ms": 353
+  },
+  {
+   "texte": "n'absorberait",
+   "debut_ms": 2767,
+   "duree_ms": 571
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3352,
+   "duree_ms": 136
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 3501,
+   "duree_ms": 543
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4058,
+   "duree_ms": 41
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4112,
+   "duree_ms": 122
+  },
+  {
+   "texte": "protégerait",
+   "debut_ms": 4248,
+   "duree_ms": 516
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4778,
+   "duree_ms": 149
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4941,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 5091,
+   "duree_ms": 462
+  }
+ ]
+}

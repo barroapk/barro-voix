@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est trop tard : le sol serait encore froid et refroidirait les poussins. On allume vingt-quatre heures avant.",
+ "texte_prononce": "C'est trop tard : le sol serait encore froid et refroidirait les poussins. On allume vingt-quatre heures avant.",
+ "substitutions": [],
+ "duree_ms": 7176,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 362,
+   "duree_ms": 217
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 593,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1164,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 1300,
+   "duree_ms": 258
+  },
+  {
+   "texte": "serait",
+   "debut_ms": 1572,
+   "duree_ms": 258
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1843,
+   "duree_ms": 394
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 2251,
+   "duree_ms": 299
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2564,
+   "duree_ms": 41
+  },
+  {
+   "texte": "refroidirait",
+   "debut_ms": 2618,
+   "duree_ms": 639
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3270,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 3379,
+   "duree_ms": 489
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4823,
+   "duree_ms": 163
+  },
+  {
+   "texte": "allume",
+   "debut_ms": 5000,
+   "duree_ms": 272
+  },
+  {
+   "texte": "vingt-quatre",
+   "debut_ms": 5285,
+   "duree_ms": 503
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 5802,
+   "duree_ms": 95
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 5910,
+   "duree_ms": 312
+  }
+ ]
+}

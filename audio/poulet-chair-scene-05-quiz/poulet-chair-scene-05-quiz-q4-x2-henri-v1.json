@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En grandissant, les poussins se couvrent de plumes et gardent mieux leur chaleur. Ils ont donc besoin de moins de chauffage.",
+ "texte_prononce": "En grandissant, les poussins se couvrent de plumes et gardent mieux leur chaleur. Ils ont donc besoin de moins de chauffage.",
+ "substitutions": [],
+ "duree_ms": 8160,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "grandissant",
+   "debut_ms": 295,
+   "duree_ms": 639
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1341,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 1490,
+   "duree_ms": 367
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1871,
+   "duree_ms": 149
+  },
+  {
+   "texte": "couvrent",
+   "debut_ms": 2034,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2360,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plumes",
+   "debut_ms": 2496,
+   "duree_ms": 231
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2740,
+   "duree_ms": 54
+  },
+  {
+   "texte": "gardent",
+   "debut_ms": 2808,
+   "duree_ms": 299
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 3121,
+   "duree_ms": 163
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 3297,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 3447,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Ils",
+   "debut_ms": 5000,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 5231,
+   "duree_ms": 136
+  },
+  {
+   "texte": "donc",
+   "debut_ms": 5380,
+   "duree_ms": 245
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 5639,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6033,
+   "duree_ms": 109
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 6155,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6332,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chauffage",
+   "debut_ms": 6495,
+   "duree_ms": 707
+  }
+ ]
+}

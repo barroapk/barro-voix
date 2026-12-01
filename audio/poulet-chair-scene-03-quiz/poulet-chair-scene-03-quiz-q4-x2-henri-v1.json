@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'air qui circule emporte la chaleur et l'humidité. Mais un courant d'air direct sur les poussins les refroidit et les rend malades.",
+ "texte_prononce": "L'air qui circule emporte la chaleur et l'humidité. Mais un courant d'air direct sur les poussins les refroidit et les rend malades.",
+ "substitutions": [],
+ "duree_ms": 8064,
+ "reperes": [
+  {
+   "texte": "L'air",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 403,
+   "duree_ms": 163
+  },
+  {
+   "texte": "circule",
+   "debut_ms": 580,
+   "duree_ms": 380
+  },
+  {
+   "texte": "emporte",
+   "debut_ms": 974,
+   "duree_ms": 380
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1368,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1504,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1884,
+   "duree_ms": 27
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 1925,
+   "duree_ms": 734
+  },
+  {
+   "texte": "Mais",
+   "debut_ms": 3601,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3818,
+   "duree_ms": 122
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 3954,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 4280,
+   "duree_ms": 190
+  },
+  {
+   "texte": "direct",
+   "debut_ms": 4484,
+   "duree_ms": 462
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4959,
+   "duree_ms": 136
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5109,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 5231,
+   "duree_ms": 367
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5611,
+   "duree_ms": 95
+  },
+  {
+   "texte": "refroidit",
+   "debut_ms": 5720,
+   "duree_ms": 571
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6304,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6345,
+   "duree_ms": 82
+  },
+  {
+   "texte": "rend",
+   "debut_ms": 6440,
+   "duree_ms": 122
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 6576,
+   "duree_ms": 530
+  }
+ ]
+}

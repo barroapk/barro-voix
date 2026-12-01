@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-03-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vérifie ton grillage régulièrement. Un seul trou suffit pour qu'un prédateur entre pendant la nuit.",
+ "texte_prononce": "Vérifie ton grillage régulièrement. Un seul trou suffit pour qu'un prédateur entre pendant la nuit.",
+ "substitutions": [],
+ "duree_ms": 6984,
+ "reperes": [
+  {
+   "texte": "Vérifie",
+   "debut_ms": 104,
+   "duree_ms": 571
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 689,
+   "duree_ms": 163
+  },
+  {
+   "texte": "grillage",
+   "debut_ms": 865,
+   "duree_ms": 435
+  },
+  {
+   "texte": "régulièrement",
+   "debut_ms": 1314,
+   "duree_ms": 747
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3003,
+   "duree_ms": 204
+  },
+  {
+   "texte": "seul",
+   "debut_ms": 3220,
+   "duree_ms": 245
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 3478,
+   "duree_ms": 204
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 3696,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4090,
+   "duree_ms": 217
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 4321,
+   "duree_ms": 177
+  },
+  {
+   "texte": "prédateur",
+   "debut_ms": 4511,
+   "duree_ms": 543
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 5068,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 5326,
+   "duree_ms": 272
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5611,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 5707,
+   "duree_ms": 326
+  }
+ ]
+}

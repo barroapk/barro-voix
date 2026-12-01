@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Imagine un espace de deux mètres sur deux mètres et demi. Deux fois deux et demi, cela fait cinq mètres carrés : la bonne taille pour cinquante poulets.",
+ "texte_prononce": "Imagine un espace de deux mètres sur deux mètres et demi. Deux fois deux et demi, cela fait cinq mètres carrés : la bonne taille pour cinquante poulets.",
+ "substitutions": [],
+ "duree_ms": 9648,
+ "reperes": [
+  {
+   "texte": "Imagine",
+   "debut_ms": 104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "un",
+   "debut_ms": 634,
+   "duree_ms": 41
+  },
+  {
+   "texte": "espace",
+   "debut_ms": 689,
+   "duree_ms": 448
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1151,
+   "duree_ms": 149
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1314,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 1463,
+   "duree_ms": 367
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1843,
+   "duree_ms": 163
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2020,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 2170,
+   "duree_ms": 285
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2468,
+   "duree_ms": 27
+  },
+  {
+   "texte": "demi",
+   "debut_ms": 2509,
+   "duree_ms": 421
+  },
+  {
+   "texte": "Deux",
+   "debut_ms": 3886,
+   "duree_ms": 312
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 4212,
+   "duree_ms": 190
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 4416,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4606,
+   "duree_ms": 68
+  },
+  {
+   "texte": "demi",
+   "debut_ms": 4688,
+   "duree_ms": 367
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 5394,
+   "duree_ms": 272
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 5679,
+   "duree_ms": 177
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 5870,
+   "duree_ms": 231
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 6114,
+   "duree_ms": 312
+  },
+  {
+   "texte": "carrés",
+   "debut_ms": 6440,
+   "duree_ms": 380
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7065,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 7201,
+   "duree_ms": 231
+  },
+  {
+   "texte": "taille",
+   "debut_ms": 7446,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 7704,
+   "duree_ms": 190
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 7908,
+   "duree_ms": 394
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 8315,
+   "duree_ms": 394
+  }
+ ]
+}

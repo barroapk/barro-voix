@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens bien ces règles. L'air doit circuler, mais sans courant d'air direct sur les poussins.",
+ "texte_prononce": "Retiens bien ces règles. L'air doit circuler, mais sans courant d'air direct sur les poussins.",
+ "substitutions": [],
+ "duree_ms": 6288,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 562,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 775,
+   "duree_ms": 125
+  },
+  {
+   "texte": "règles",
+   "debut_ms": 912,
+   "duree_ms": 388
+  },
+  {
+   "texte": "L'air",
+   "debut_ms": 2175,
+   "duree_ms": 238
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 2425,
+   "duree_ms": 175
+  },
+  {
+   "texte": "circuler",
+   "debut_ms": 2612,
+   "duree_ms": 550
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 3475,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 3638,
+   "duree_ms": 175
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 3825,
+   "duree_ms": 300
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 4138,
+   "duree_ms": 175
+  },
+  {
+   "texte": "direct",
+   "debut_ms": 4325,
+   "duree_ms": 412
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4750,
+   "duree_ms": 138
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4900,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 4988,
+   "duree_ms": 438
+  }
+ ]
+}

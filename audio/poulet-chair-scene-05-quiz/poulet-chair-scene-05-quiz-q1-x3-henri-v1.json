@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mesure au bord de la source de chaleur, à la hauteur des poussins : c'est là qu'ils vivent.",
+ "texte_prononce": "Mesure au bord de la source de chaleur, à la hauteur des poussins : c'est là qu'ils vivent.",
+ "substitutions": [],
+ "duree_ms": 5568,
+ "reperes": [
+  {
+   "texte": "Mesure",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "au",
+   "debut_ms": 580,
+   "duree_ms": 82
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 675,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 920,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1015,
+   "duree_ms": 109
+  },
+  {
+   "texte": "source",
+   "debut_ms": 1137,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1409,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1572,
+   "duree_ms": 489
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2360,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2401,
+   "duree_ms": 109
+  },
+  {
+   "texte": "hauteur",
+   "debut_ms": 2523,
+   "duree_ms": 312
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2849,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2971,
+   "duree_ms": 476
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3664,
+   "duree_ms": 149
+  },
+  {
+   "texte": "là",
+   "debut_ms": 3827,
+   "duree_ms": 95
+  },
+  {
+   "texte": "qu'ils",
+   "debut_ms": 3936,
+   "duree_ms": 231
+  },
+  {
+   "texte": "vivent",
+   "debut_ms": 4180,
+   "duree_ms": 435
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-04-questions",
+ "segment": "qd-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Assez épaisse, la litière absorbe l'humidité des fientes et isole les poussins du sol froid. Trop fine, elle se mouille vite.",
+ "texte_prononce": "Assez épaisse, la litière absorbe l'humidité des fientes et isole les poussins du sol froid. Trop fine, elle se mouille vite.",
+ "substitutions": [],
+ "duree_ms": 8904,
+ "reperes": [
+  {
+   "texte": "Assez",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "épaisse",
+   "debut_ms": 458,
+   "duree_ms": 625
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1449,
+   "duree_ms": 149
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 1612,
+   "duree_ms": 367
+  },
+  {
+   "texte": "absorbe",
+   "debut_ms": 1993,
+   "duree_ms": 421
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 2428,
+   "duree_ms": 516
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2958,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fientes",
+   "debut_ms": 3093,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3447,
+   "duree_ms": 41
+  },
+  {
+   "texte": "isole",
+   "debut_ms": 3501,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3827,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 3949,
+   "duree_ms": 353
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4316,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 4452,
+   "duree_ms": 231
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 4697,
+   "duree_ms": 421
+  },
+  {
+   "texte": "Trop",
+   "debut_ms": 6060,
+   "duree_ms": 231
+  },
+  {
+   "texte": "fine",
+   "debut_ms": 6304,
+   "duree_ms": 340
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 6957,
+   "duree_ms": 163
+  },
+  {
+   "texte": "se",
+   "debut_ms": 7133,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mouille",
+   "debut_ms": 7283,
+   "duree_ms": 177
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 7473,
+   "duree_ms": 476
+  }
+ ]
+}

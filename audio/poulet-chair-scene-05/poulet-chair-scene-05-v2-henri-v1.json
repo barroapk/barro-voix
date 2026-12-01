@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La première semaine, il faut trente-deux à trente-cinq degrés, au bord de la source de chaleur.",
+ "texte_prononce": "La première semaine, il faut trente-deux à trente-cinq degrés, au bord de la source de chaleur.",
+ "substitutions": [],
+ "duree_ms": 5640,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "première",
+   "debut_ms": 312,
+   "duree_ms": 338
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 662,
+   "duree_ms": 412
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1550,
+   "duree_ms": 138
+  },
+  {
+   "texte": "trente-deux",
+   "debut_ms": 1700,
+   "duree_ms": 325
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2038,
+   "duree_ms": 75
+  },
+  {
+   "texte": "trente-cinq",
+   "debut_ms": 2125,
+   "duree_ms": 450
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 2588,
+   "duree_ms": 412
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3325,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 3400,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3638,
+   "duree_ms": 75
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3725,
+   "duree_ms": 88
+  },
+  {
+   "texte": "source",
+   "debut_ms": 3825,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4062,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 4212,
+   "duree_ms": 550
+  }
+ ]
+}

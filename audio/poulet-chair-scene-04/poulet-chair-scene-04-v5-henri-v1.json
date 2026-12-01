@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-04",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La dernière étape compte beaucoup : un poulailler humide attire les microbes. On attend qu'il soit bien sec.",
+ "texte_prononce": "La dernière étape compte beaucoup : un poulailler humide attire les microbes. On attend qu'il soit bien sec.",
+ "substitutions": [],
+ "duree_ms": 6864,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "dernière",
+   "debut_ms": 312,
+   "duree_ms": 338
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 662,
+   "duree_ms": 275
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 950,
+   "duree_ms": 238
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1200,
+   "duree_ms": 412
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1825,
+   "duree_ms": 62
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 1900,
+   "duree_ms": 400
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 2312,
+   "duree_ms": 262
+  },
+  {
+   "texte": "attire",
+   "debut_ms": 2588,
+   "duree_ms": 238
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2838,
+   "duree_ms": 62
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 2912,
+   "duree_ms": 625
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4400,
+   "duree_ms": 138
+  },
+  {
+   "texte": "attend",
+   "debut_ms": 4550,
+   "duree_ms": 288
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 4850,
+   "duree_ms": 212
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 5075,
+   "duree_ms": 162
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5250,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 5462,
+   "duree_ms": 512
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est l'inverse : il faut un bouchon bien fermé. S'il est ouvert, l'air entre et l'eau déborde.",
+ "texte_prononce": "C'est l'inverse : il faut un bouchon bien fermé. S'il est ouvert, l'air entre et l'eau déborde.",
+ "substitutions": [],
+ "duree_ms": 6960,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'inverse",
+   "debut_ms": 349,
+   "duree_ms": 530
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1096,
+   "duree_ms": 122
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1232,
+   "duree_ms": 190
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1436,
+   "duree_ms": 82
+  },
+  {
+   "texte": "bouchon",
+   "debut_ms": 1531,
+   "duree_ms": 353
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1898,
+   "duree_ms": 204
+  },
+  {
+   "texte": "fermé",
+   "debut_ms": 2115,
+   "duree_ms": 489
+  },
+  {
+   "texte": "S'il",
+   "debut_ms": 3560,
+   "duree_ms": 299
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3872,
+   "duree_ms": 41
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 3927,
+   "duree_ms": 516
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 4783,
+   "duree_ms": 190
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 4986,
+   "duree_ms": 231
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5231,
+   "duree_ms": 27
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5272,
+   "duree_ms": 122
+  },
+  {
+   "texte": "déborde",
+   "debut_ms": 5408,
+   "duree_ms": 598
+  }
+ ]
+}

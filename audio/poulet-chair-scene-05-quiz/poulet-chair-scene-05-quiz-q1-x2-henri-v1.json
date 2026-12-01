@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, on baisse d'environ trois degrés par semaine : vingt-neuf à trente-deux la deuxième, vingt-six à vingt-neuf la troisième.",
+ "texte_prononce": "Ensuite, on baisse d'environ trois degrés par semaine : vingt-neuf à trente-deux la deuxième, vingt-six à vingt-neuf la troisième.",
+ "substitutions": [],
+ "duree_ms": 7872,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 104,
+   "duree_ms": 530
+  },
+  {
+   "texte": "on",
+   "debut_ms": 947,
+   "duree_ms": 68
+  },
+  {
+   "texte": "baisse",
+   "debut_ms": 1028,
+   "duree_ms": 204
+  },
+  {
+   "texte": "d'environ",
+   "debut_ms": 1246,
+   "duree_ms": 435
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1694,
+   "duree_ms": 217
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 1925,
+   "duree_ms": 312
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2251,
+   "duree_ms": 204
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 2468,
+   "duree_ms": 448
+  },
+  {
+   "texte": "vingt-neuf",
+   "debut_ms": 3189,
+   "duree_ms": 476
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3678,
+   "duree_ms": 68
+  },
+  {
+   "texte": "trente-deux",
+   "debut_ms": 3759,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4112,
+   "duree_ms": 95
+  },
+  {
+   "texte": "deuxième",
+   "debut_ms": 4221,
+   "duree_ms": 503
+  },
+  {
+   "texte": "vingt-six",
+   "debut_ms": 5036,
+   "duree_ms": 503
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5553,
+   "duree_ms": 68
+  },
+  {
+   "texte": "vingt-neuf",
+   "debut_ms": 5634,
+   "duree_ms": 462
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6110,
+   "duree_ms": 122
+  },
+  {
+   "texte": "troisième",
+   "debut_ms": 6246,
+   "duree_ms": 666
+  }
+ ]
+}

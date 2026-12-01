@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-05-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pose un thermomètre au bord de la source de chaleur, à la hauteur des poussins, pas en hauteur près du toit.",
+ "texte_prononce": "Pose un thermomètre au bord de la source de chaleur, à la hauteur des poussins, pas en hauteur près du toit.",
+ "substitutions": [],
+ "duree_ms": 6456,
+ "reperes": [
+  {
+   "texte": "Pose",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "un",
+   "debut_ms": 376,
+   "duree_ms": 54
+  },
+  {
+   "texte": "thermomètre",
+   "debut_ms": 444,
+   "duree_ms": 584
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1042,
+   "duree_ms": 54
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 1110,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1354,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1449,
+   "duree_ms": 109
+  },
+  {
+   "texte": "source",
+   "debut_ms": 1572,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1843,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 2007,
+   "duree_ms": 489
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2808,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2849,
+   "duree_ms": 109
+  },
+  {
+   "texte": "hauteur",
+   "debut_ms": 2971,
+   "duree_ms": 299
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3284,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 3392,
+   "duree_ms": 476
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4180,
+   "duree_ms": 136
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4330,
+   "duree_ms": 163
+  },
+  {
+   "texte": "hauteur",
+   "debut_ms": 4507,
+   "duree_ms": 299
+  },
+  {
+   "texte": "près",
+   "debut_ms": 4819,
+   "duree_ms": 163
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4996,
+   "duree_ms": 122
+  },
+  {
+   "texte": "toit",
+   "debut_ms": 5132,
+   "duree_ms": 380
+  }
+ ]
+}

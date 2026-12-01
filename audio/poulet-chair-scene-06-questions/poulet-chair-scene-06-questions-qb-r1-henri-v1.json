@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-06-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les premiers jours, les poussins ne connaissent pas encore les mangeoires. Sur le papier, ils voient l'aliment tout de suite et commencent à manger.",
+ "texte_prononce": "Les premiers jours, les poussins ne connaissent pas encore les mangeoires. Sur le papier, ils voient l'aliment tout de suite et commencent à manger.",
+ "substitutions": [],
+ "duree_ms": 9240,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 349,
+   "duree_ms": 340
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 702,
+   "duree_ms": 353
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1436,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 1572,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1925,
+   "duree_ms": 95
+  },
+  {
+   "texte": "connaissent",
+   "debut_ms": 2034,
+   "duree_ms": 367
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2414,
+   "duree_ms": 136
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2564,
+   "duree_ms": 340
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2917,
+   "duree_ms": 82
+  },
+  {
+   "texte": "mangeoires",
+   "debut_ms": 3012,
+   "duree_ms": 693
+  },
+  {
+   "texte": "Sur",
+   "debut_ms": 4647,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4932,
+   "duree_ms": 95
+  },
+  {
+   "texte": "papier",
+   "debut_ms": 5041,
+   "duree_ms": 516
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 5910,
+   "duree_ms": 136
+  },
+  {
+   "texte": "voient",
+   "debut_ms": 6060,
+   "duree_ms": 136
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 6209,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 6603,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6793,
+   "duree_ms": 136
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 6943,
+   "duree_ms": 245
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7201,
+   "duree_ms": 41
+  },
+  {
+   "texte": "commencent",
+   "debut_ms": 7255,
+   "duree_ms": 421
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7690,
+   "duree_ms": 68
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 7772,
+   "duree_ms": 516
+  }
+ ]
+}

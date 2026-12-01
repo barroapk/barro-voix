@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-05-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Souviens-toi des trois signes : serrés, froid ; loin, bec ouvert, trop chaud ; répartis, tout va bien.",
+ "texte_prononce": "Souviens-toi des trois signes : serrés, froid ; loin, bec ouvert, trop chaud ; répartis, tout va bien.",
+ "substitutions": [],
+ "duree_ms": 7704,
+ "reperes": [
+  {
+   "texte": "Souviens-toi",
+   "debut_ms": 104,
+   "duree_ms": 639
+  },
+  {
+   "texte": "des",
+   "debut_ms": 757,
+   "duree_ms": 109
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 879,
+   "duree_ms": 245
+  },
+  {
+   "texte": "signes",
+   "debut_ms": 1137,
+   "duree_ms": 380
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 1708,
+   "duree_ms": 408
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 2414,
+   "duree_ms": 340
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 2944,
+   "duree_ms": 312
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 3555,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 3786,
+   "duree_ms": 421
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 4479,
+   "duree_ms": 217
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 4710,
+   "duree_ms": 326
+  },
+  {
+   "texte": "répartis",
+   "debut_ms": 5240,
+   "duree_ms": 557
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 6096,
+   "duree_ms": 149
+  },
+  {
+   "texte": "va",
+   "debut_ms": 6259,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 6409,
+   "duree_ms": 340
+  }
+ ]
+}

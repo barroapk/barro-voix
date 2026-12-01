@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une seule nuit sans protection peut coûter plusieurs poulets. Le grillage, c'est l'assurance de ta bande.",
+ "texte_prononce": "Une seule nuit sans protection peut coûter plusieurs poulets. Le grillage, c'est l'assurance de ta bande.",
+ "substitutions": [],
+ "duree_ms": 7368,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "seule",
+   "debut_ms": 335,
+   "duree_ms": 231
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 580,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 757,
+   "duree_ms": 177
+  },
+  {
+   "texte": "protection",
+   "debut_ms": 947,
+   "duree_ms": 584
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1545,
+   "duree_ms": 149
+  },
+  {
+   "texte": "coûter",
+   "debut_ms": 1708,
+   "duree_ms": 326
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 2047,
+   "duree_ms": 435
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2496,
+   "duree_ms": 408
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3845,
+   "duree_ms": 217
+  },
+  {
+   "texte": "grillage",
+   "debut_ms": 4076,
+   "duree_ms": 584
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4973,
+   "duree_ms": 163
+  },
+  {
+   "texte": "l'assurance",
+   "debut_ms": 5149,
+   "duree_ms": 503
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5666,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 5815,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5965,
+   "duree_ms": 448
+  }
+ ]
+}

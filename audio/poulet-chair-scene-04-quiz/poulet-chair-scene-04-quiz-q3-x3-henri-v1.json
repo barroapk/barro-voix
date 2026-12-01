@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense au linge : tu ne le ranges pas mouillé, sinon il sent mauvais. Le poulailler, c'est pareil.",
+ "texte_prononce": "Pense au linge : tu ne le ranges pas mouillé, sinon il sent mauvais. Le poulailler, c'est pareil.",
+ "substitutions": [],
+ "duree_ms": 7224,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "au",
+   "debut_ms": 417,
+   "duree_ms": 68
+  },
+  {
+   "texte": "linge",
+   "debut_ms": 498,
+   "duree_ms": 408
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1110,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1259,
+   "duree_ms": 82
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1354,
+   "duree_ms": 95
+  },
+  {
+   "texte": "ranges",
+   "debut_ms": 1463,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1708,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mouillé",
+   "debut_ms": 1857,
+   "duree_ms": 408
+  },
+  {
+   "texte": "sinon",
+   "debut_ms": 2550,
+   "duree_ms": 312
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2876,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 3012,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mauvais",
+   "debut_ms": 3189,
+   "duree_ms": 408
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4538,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 4783,
+   "duree_ms": 503
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5571,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pareil",
+   "debut_ms": 5720,
+   "duree_ms": 557
+  }
+ ]
+}

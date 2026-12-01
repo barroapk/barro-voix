@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non, le bidon est encore plein. L'eau s'arrête parce que l'air ne peut plus entrer par le trou.",
+ "texte_prononce": "Non, le bidon est encore plein. L'eau s'arrête parce que l'air ne peut plus entrer par le trou.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 811,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 947,
+   "duree_ms": 285
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1246,
+   "duree_ms": 68
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1327,
+   "duree_ms": 394
+  },
+  {
+   "texte": "plein",
+   "debut_ms": 1735,
+   "duree_ms": 326
+  },
+  {
+   "texte": "L'eau",
+   "debut_ms": 3016,
+   "duree_ms": 245
+  },
+  {
+   "texte": "s'arrête",
+   "debut_ms": 3274,
+   "duree_ms": 340
+  },
+  {
+   "texte": "parce",
+   "debut_ms": 3628,
+   "duree_ms": 258
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3899,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 4022,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4198,
+   "duree_ms": 122
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 4334,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4497,
+   "duree_ms": 163
+  },
+  {
+   "texte": "entrer",
+   "debut_ms": 4674,
+   "duree_ms": 353
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5041,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5217,
+   "duree_ms": 82
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 5312,
+   "duree_ms": 326
+  }
+ ]
+}

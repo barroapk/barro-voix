@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-03-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trop de poulets dans le poulailler, qu'est-ce que cela donne ?",
+ "texte_prononce": "Trop de poulets dans le poulailler, qu'est-ce que cela donne ?",
+ "substitutions": [],
+ "duree_ms": 3600,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 462,
+   "duree_ms": 250
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 725,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 850,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 962,
+   "duree_ms": 462
+  },
+  {
+   "texte": "qu'est-ce",
+   "debut_ms": 1725,
+   "duree_ms": 212
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1950,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 2100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 2338,
+   "duree_ms": 375
+  }
+ ]
+}

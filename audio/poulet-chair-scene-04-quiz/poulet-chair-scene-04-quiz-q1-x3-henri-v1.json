@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-04-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une bonne litière, c'est des copeaux de bois blanc, bien secs, en couche régulière d'environ cinq centimètres.",
+ "texte_prononce": "Une bonne litière, c'est des copeaux de bois blanc, bien secs, en couche régulière d'environ cinq centimètres.",
+ "substitutions": [],
+ "duree_ms": 7224,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 349,
+   "duree_ms": 204
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 566,
+   "duree_ms": 557
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1409,
+   "duree_ms": 136
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1558,
+   "duree_ms": 109
+  },
+  {
+   "texte": "copeaux",
+   "debut_ms": 1680,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2034,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 2170,
+   "duree_ms": 204
+  },
+  {
+   "texte": "blanc",
+   "debut_ms": 2387,
+   "duree_ms": 299
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 3053,
+   "duree_ms": 245
+  },
+  {
+   "texte": "secs",
+   "debut_ms": 3311,
+   "duree_ms": 326
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3977,
+   "duree_ms": 68
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 4058,
+   "duree_ms": 272
+  },
+  {
+   "texte": "régulière",
+   "debut_ms": 4343,
+   "duree_ms": 476
+  },
+  {
+   "texte": "d'environ",
+   "debut_ms": 4833,
+   "duree_ms": 421
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 5267,
+   "duree_ms": 231
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 5512,
+   "duree_ms": 747
+  }
+ ]
+}

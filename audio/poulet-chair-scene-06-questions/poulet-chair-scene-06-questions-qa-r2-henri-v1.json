@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-06-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Lave les abreuvoirs chaque jour : un abreuvoir sale devient vite un nid à microbes.",
+ "texte_prononce": "Lave les abreuvoirs chaque jour : un abreuvoir sale devient vite un nid à microbes.",
+ "substitutions": [],
+ "duree_ms": 5352,
+ "reperes": [
+  {
+   "texte": "Lave",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 417,
+   "duree_ms": 122
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 553,
+   "duree_ms": 530
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1096,
+   "duree_ms": 245
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1354,
+   "duree_ms": 353
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1939,
+   "duree_ms": 41
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 1993,
+   "duree_ms": 516
+  },
+  {
+   "texte": "sale",
+   "debut_ms": 2523,
+   "duree_ms": 245
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 2781,
+   "duree_ms": 353
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 3148,
+   "duree_ms": 245
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3406,
+   "duree_ms": 54
+  },
+  {
+   "texte": "nid",
+   "debut_ms": 3474,
+   "duree_ms": 177
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3664,
+   "duree_ms": 41
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 3718,
+   "duree_ms": 679
+  }
+ ]
+}

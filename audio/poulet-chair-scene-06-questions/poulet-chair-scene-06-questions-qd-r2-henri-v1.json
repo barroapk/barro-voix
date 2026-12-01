@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-06-questions",
+ "segment": "qd-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On change toujours progressivement, sur quelques jours, en mélangeant l'ancien et le nouveau. Nous verrons tout cela dans le module deux.",
+ "texte_prononce": "On change toujours progressivement, sur quelques jours, en mélangeant l'ancien et le nouveau. Nous verrons tout cela dans le module deux.",
+ "substitutions": [],
+ "duree_ms": 8640,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "change",
+   "debut_ms": 295,
+   "duree_ms": 340
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 648,
+   "duree_ms": 380
+  },
+  {
+   "texte": "progressivement",
+   "debut_ms": 1042,
+   "duree_ms": 774
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2142,
+   "duree_ms": 163
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 2319,
+   "duree_ms": 367
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 2699,
+   "duree_ms": 340
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3352,
+   "duree_ms": 41
+  },
+  {
+   "texte": "mélangeant",
+   "debut_ms": 3406,
+   "duree_ms": 435
+  },
+  {
+   "texte": "l'ancien",
+   "debut_ms": 3854,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4235,
+   "duree_ms": 27
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4276,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 4371,
+   "duree_ms": 530
+  },
+  {
+   "texte": "Nous",
+   "debut_ms": 5842,
+   "duree_ms": 204
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 6060,
+   "duree_ms": 272
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 6345,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 6576,
+   "duree_ms": 258
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 6848,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6984,
+   "duree_ms": 68
+  },
+  {
+   "texte": "module",
+   "debut_ms": 7065,
+   "duree_ms": 326
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 7405,
+   "duree_ms": 299
+  }
+ ]
+}

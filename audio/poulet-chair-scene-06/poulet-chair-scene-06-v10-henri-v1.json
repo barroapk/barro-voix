@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-06",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le bord de l'assiette doit être plus haut que le trou. Lave et remplis ton abreuvoir chaque jour.",
+ "texte_prononce": "Le bord de l'assiette doit être plus haut que le trou. Lave et remplis ton abreuvoir chaque jour.",
+ "substitutions": [],
+ "duree_ms": 6072,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 338,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 550,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'assiette",
+   "debut_ms": 650,
+   "duree_ms": 338
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 1000,
+   "duree_ms": 162
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1175,
+   "duree_ms": 312
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1500,
+   "duree_ms": 162
+  },
+  {
+   "texte": "haut",
+   "debut_ms": 1675,
+   "duree_ms": 75
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1762,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1888,
+   "duree_ms": 88
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 1988,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Lave",
+   "debut_ms": 3162,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3462,
+   "duree_ms": 50
+  },
+  {
+   "texte": "remplis",
+   "debut_ms": 3525,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3875,
+   "duree_ms": 138
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 4025,
+   "duree_ms": 438
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 4475,
+   "duree_ms": 212
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 4700,
+   "duree_ms": 500
+  }
+ ]
+}

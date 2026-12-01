@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Combien d'abreuvoirs faut-il au moins pour cinquante poussins ?",
+ "texte_prononce": "Combien d'abreuvoirs faut-il au moins pour cinquante poussins ?",
+ "substitutions": [],
+ "duree_ms": 3432,
+ "reperes": [
+  {
+   "texte": "Combien",
+   "debut_ms": 100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "d'abreuvoirs",
+   "debut_ms": 450,
+   "duree_ms": 425
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 888,
+   "duree_ms": 362
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1262,
+   "duree_ms": 38
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1312,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1525,
+   "duree_ms": 188
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 1725,
+   "duree_ms": 362
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2100,
+   "duree_ms": 438
+  }
+ ]
+}

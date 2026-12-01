@@ -1,0 +1,187 @@
+{
+ "scene": "poulet-chair-scene-03",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chez toi, mesure ton espace, multiplie la longueur par la largeur, puis multiplie par dix : tu sauras combien de poulets il peut accueillir. Dans la prochaine leçon, nous verrons comment nettoyer et préparer la litière.",
+ "texte_prononce": "Chez toi, mesure ton espace, multiplie la longueur par la largeur, puis multiplie par dix : tu sauras combien de poulets il peut accueillir. Dans la prochaine leçon, nous verrons comment nettoyer et préparer la litière.",
+ "substitutions": [],
+ "duree_ms": 13152,
+ "reperes": [
+  {
+   "texte": "Chez",
+   "debut_ms": 100,
+   "duree_ms": 250
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 362,
+   "duree_ms": 288
+  },
+  {
+   "texte": "mesure",
+   "debut_ms": 962,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "espace",
+   "debut_ms": 1412,
+   "duree_ms": 612
+  },
+  {
+   "texte": "multiplie",
+   "debut_ms": 2300,
+   "duree_ms": 475
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2788,
+   "duree_ms": 88
+  },
+  {
+   "texte": "longueur",
+   "debut_ms": 2888,
+   "duree_ms": 375
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3275,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3425,
+   "duree_ms": 50
+  },
+  {
+   "texte": "largeur",
+   "debut_ms": 3488,
+   "duree_ms": 538
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 4300,
+   "duree_ms": 150
+  },
+  {
+   "texte": "multiplie",
+   "debut_ms": 4462,
+   "duree_ms": 475
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4950,
+   "duree_ms": 162
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 5125,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5688,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sauras",
+   "debut_ms": 5850,
+   "duree_ms": 238
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 6100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6450,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 6550,
+   "duree_ms": 250
+  },
+  {
+   "texte": "il",
+   "debut_ms": 6812,
+   "duree_ms": 100
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 6925,
+   "duree_ms": 125
+  },
+  {
+   "texte": "accueillir",
+   "debut_ms": 7062,
+   "duree_ms": 650
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 8575,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8788,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 8900,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 9300,
+   "duree_ms": 400
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 10000,
+   "duree_ms": 100
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 10112,
+   "duree_ms": 238
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 10362,
+   "duree_ms": 262
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 10638,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 11062,
+   "duree_ms": 62
+  },
+  {
+   "texte": "préparer",
+   "debut_ms": 11138,
+   "duree_ms": 438
+  },
+  {
+   "texte": "la",
+   "debut_ms": 11588,
+   "duree_ms": 62
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 11662,
+   "duree_ms": 600
+  }
+ ]
+}

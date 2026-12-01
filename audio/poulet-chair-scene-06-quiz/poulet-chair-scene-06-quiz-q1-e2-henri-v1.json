@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poulet boit-il plus ou moins qu'il ne mange ?",
+ "texte_prononce": "Un poulet boit-il plus ou moins qu'il ne mange ?",
+ "substitutions": [],
+ "duree_ms": 3000,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 288,
+   "duree_ms": 250
+  },
+  {
+   "texte": "boit-il",
+   "debut_ms": 550,
+   "duree_ms": 300
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 862,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1038,
+   "duree_ms": 112
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1162,
+   "duree_ms": 188
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 1362,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1562,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 1662,
+   "duree_ms": 462
+  }
+ ]
+}

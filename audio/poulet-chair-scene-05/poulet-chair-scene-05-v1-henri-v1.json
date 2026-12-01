@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-05",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Un poussin d'un jour ne sait pas encore se réchauffer tout seul. Aujourd'hui, nous allons voir comment lui donner la bonne chaleur.",
+ "texte_prononce": "Bonjour ! Un poussin d'un jour ne sait pas encore se réchauffer tout seul. Aujourd'hui, nous allons voir comment lui donner la bonne chaleur.",
+ "substitutions": [],
+ "duree_ms": 9336,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1650,
+   "duree_ms": 175
+  },
+  {
+   "texte": "poussin",
+   "debut_ms": 1838,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 2162,
+   "duree_ms": 150
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 2325,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2538,
+   "duree_ms": 100
+  },
+  {
+   "texte": "sait",
+   "debut_ms": 2650,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2788,
+   "duree_ms": 138
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2938,
+   "duree_ms": 362
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3312,
+   "duree_ms": 112
+  },
+  {
+   "texte": "réchauffer",
+   "debut_ms": 3438,
+   "duree_ms": 475
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 3925,
+   "duree_ms": 175
+  },
+  {
+   "texte": "seul",
+   "debut_ms": 4112,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5400,
+   "duree_ms": 588
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 6288,
+   "duree_ms": 125
+  },
+  {
+   "texte": "allons",
+   "debut_ms": 6425,
+   "duree_ms": 225
+  },
+  {
+   "texte": "voir",
+   "debut_ms": 6662,
+   "duree_ms": 225
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 6900,
+   "duree_ms": 275
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 7188,
+   "duree_ms": 138
+  },
+  {
+   "texte": "donner",
+   "debut_ms": 7338,
+   "duree_ms": 225
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 7688,
+   "duree_ms": 188
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 7888,
+   "duree_ms": 588
+  }
+ ]
+}

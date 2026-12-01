@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avec deux de chaque, les poussins se bousculent moins, et les plus faibles arrivent aussi à boire et à manger.",
+ "texte_prononce": "Avec deux de chaque, les poussins se bousculent moins, et les plus faibles arrivent aussi à boire et à manger.",
+ "substitutions": [],
+ "duree_ms": 6552,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 458,
+   "duree_ms": 136
+  },
+  {
+   "texte": "de",
+   "debut_ms": 607,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 770,
+   "duree_ms": 380
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1531,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 1694,
+   "duree_ms": 353
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2061,
+   "duree_ms": 149
+  },
+  {
+   "texte": "bousculent",
+   "debut_ms": 2224,
+   "duree_ms": 421
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2659,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3352,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3392,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3515,
+   "duree_ms": 177
+  },
+  {
+   "texte": "faibles",
+   "debut_ms": 3705,
+   "duree_ms": 299
+  },
+  {
+   "texte": "arrivent",
+   "debut_ms": 4017,
+   "duree_ms": 258
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 4289,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4602,
+   "duree_ms": 54
+  },
+  {
+   "texte": "boire",
+   "debut_ms": 4670,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4941,
+   "duree_ms": 82
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5036,
+   "duree_ms": 54
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 5104,
+   "duree_ms": 503
+  }
+ ]
+}

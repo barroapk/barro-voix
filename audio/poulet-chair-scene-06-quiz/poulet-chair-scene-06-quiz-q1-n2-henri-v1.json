@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-06-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le poulet boit toute la journée. Il lui faut de l'eau propre en permanence.",
+ "texte_prononce": "Le poulet boit toute la journée. Il lui faut de l'eau propre en permanence.",
+ "substitutions": [],
+ "duree_ms": 5760,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 349,
+   "duree_ms": 272
+  },
+  {
+   "texte": "boit",
+   "debut_ms": 634,
+   "duree_ms": 204
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 852,
+   "duree_ms": 231
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1096,
+   "duree_ms": 95
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 1205,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 2636,
+   "duree_ms": 204
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 2853,
+   "duree_ms": 149
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 3016,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3207,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 3329,
+   "duree_ms": 136
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 3478,
+   "duree_ms": 326
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3818,
+   "duree_ms": 68
+  },
+  {
+   "texte": "permanence",
+   "debut_ms": 3899,
+   "duree_ms": 897
+  }
+ ]
+}
