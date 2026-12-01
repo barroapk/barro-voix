@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Premiers gestes face à des poulets qui ont trop chaud ?",
+ "texte_prononce": "Premiers gestes face à des poulets qui ont trop chaud ?",
+ "substitutions": [],
+ "duree_ms": 3120,
+ "reperes": [
+  {
+   "texte": "Premiers",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "gestes",
+   "debut_ms": 438,
+   "duree_ms": 300
+  },
+  {
+   "texte": "face",
+   "debut_ms": 750,
+   "duree_ms": 225
+  },
+  {
+   "texte": "à",
+   "debut_ms": 988,
+   "duree_ms": 50
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1162,
+   "duree_ms": 250
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1425,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 1612,
+   "duree_ms": 75
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1700,
+   "duree_ms": 200
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 1912,
+   "duree_ms": 338
+  }
+ ]
+}

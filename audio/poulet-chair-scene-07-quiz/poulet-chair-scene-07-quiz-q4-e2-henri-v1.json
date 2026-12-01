@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour cent kilos d'aliment, quelle quantité de sel ne faut-il pas dépasser ?",
+ "texte_prononce": "Pour cent kilos d'aliment, quelle quantité de sel ne faut-il pas dépasser ?",
+ "substitutions": [],
+ "duree_ms": 4464,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 462,
+   "duree_ms": 250
+  },
+  {
+   "texte": "d'aliment",
+   "debut_ms": 725,
+   "duree_ms": 425
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 1438,
+   "duree_ms": 175
+  },
+  {
+   "texte": "quantité",
+   "debut_ms": 1625,
+   "duree_ms": 425
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2062,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sel",
+   "debut_ms": 2212,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 2525,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2850,
+   "duree_ms": 125
+  },
+  {
+   "texte": "dépasser",
+   "debut_ms": 2988,
+   "duree_ms": 588
+  }
+ ]
+}

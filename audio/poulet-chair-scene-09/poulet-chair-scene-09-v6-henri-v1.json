@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde comment fait Awa. Elle pose chaque poulet dans un seau accroché à la balance, doucement, sans lui faire mal.",
+ "texte_prononce": "Regarde comment fait Awa. Elle pose chaque poulet dans un seau accroché à la balance, doucement, sans lui faire mal.",
+ "substitutions": [],
+ "duree_ms": 7560,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 600,
+   "duree_ms": 275
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 888,
+   "duree_ms": 200
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 1100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 2312,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 2525,
+   "duree_ms": 200
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2738,
+   "duree_ms": 212
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2962,
+   "duree_ms": 238
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3212,
+   "duree_ms": 125
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3350,
+   "duree_ms": 150
+  },
+  {
+   "texte": "seau",
+   "debut_ms": 3512,
+   "duree_ms": 162
+  },
+  {
+   "texte": "accroché",
+   "debut_ms": 3688,
+   "duree_ms": 450
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4150,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4200,
+   "duree_ms": 88
+  },
+  {
+   "texte": "balance",
+   "debut_ms": 4300,
+   "duree_ms": 562
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 5075,
+   "duree_ms": 475
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 5838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 5975,
+   "duree_ms": 150
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 6138,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 6325,
+   "duree_ms": 362
+  }
+ ]
+}

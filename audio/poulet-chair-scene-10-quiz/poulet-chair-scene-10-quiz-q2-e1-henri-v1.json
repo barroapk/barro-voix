@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En saison chaude, quand faut-il donner l'aliment ?",
+ "texte_prononce": "En saison chaude, quand faut-il donner l'aliment ?",
+ "substitutions": [],
+ "duree_ms": 3336,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 262,
+   "duree_ms": 338
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 612,
+   "duree_ms": 362
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 1275,
+   "duree_ms": 150
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 1438,
+   "duree_ms": 350
+  },
+  {
+   "texte": "donner",
+   "debut_ms": 1800,
+   "duree_ms": 212
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 2025,
+   "duree_ms": 450
+  }
+ ]
+}

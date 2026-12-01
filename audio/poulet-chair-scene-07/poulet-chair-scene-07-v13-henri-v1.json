@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v13",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens trois règles de sécurité : des ingrédients jamais moisis, la farine de poisson ajoutée petit à petit, et ta formule vérifiée par un technicien d'élevage.",
+ "texte_prononce": "Retiens trois règles de sécurité : des ingrédients jamais moisis, la farine de poisson ajoutée petit à petit, et ta formule vérifiée par un technicien d'élevage.",
+ "substitutions": [],
+ "duree_ms": 9288,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 412
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 525,
+   "duree_ms": 175
+  },
+  {
+   "texte": "règles",
+   "debut_ms": 712,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 962,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sécurité",
+   "debut_ms": 1100,
+   "duree_ms": 700
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ingrédients",
+   "debut_ms": 2125,
+   "duree_ms": 450
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 2588,
+   "duree_ms": 250
+  },
+  {
+   "texte": "moisis",
+   "debut_ms": 2850,
+   "duree_ms": 375
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3575,
+   "duree_ms": 162
+  },
+  {
+   "texte": "farine",
+   "debut_ms": 3750,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4050,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poisson",
+   "debut_ms": 4175,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ajoutée",
+   "debut_ms": 4538,
+   "duree_ms": 362
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 4912,
+   "duree_ms": 250
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5175,
+   "duree_ms": 125
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 5312,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6050,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 6112,
+   "duree_ms": 138
+  },
+  {
+   "texte": "formule",
+   "debut_ms": 6262,
+   "duree_ms": 350
+  },
+  {
+   "texte": "vérifiée",
+   "debut_ms": 6625,
+   "duree_ms": 438
+  },
+  {
+   "texte": "par",
+   "debut_ms": 7075,
+   "duree_ms": 150
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7238,
+   "duree_ms": 50
+  },
+  {
+   "texte": "technicien",
+   "debut_ms": 7300,
+   "duree_ms": 488
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 7800,
+   "duree_ms": 612
+  }
+ ]
+}

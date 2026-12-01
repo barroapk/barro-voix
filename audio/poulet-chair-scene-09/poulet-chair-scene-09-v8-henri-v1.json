@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, compare ton poids moyen au tableau de poids donné par ton vendeur de poussins.",
+ "texte_prononce": "Ensuite, compare ton poids moyen au tableau de poids donné par ton vendeur de poussins.",
+ "substitutions": [],
+ "duree_ms": 4968,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 512
+  },
+  {
+   "texte": "compare",
+   "debut_ms": 888,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1225,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 1400,
+   "duree_ms": 175
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 1588,
+   "duree_ms": 275
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1875,
+   "duree_ms": 62
+  },
+  {
+   "texte": "tableau",
+   "debut_ms": 1950,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2262,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 2388,
+   "duree_ms": 188
+  },
+  {
+   "texte": "donné",
+   "debut_ms": 2588,
+   "duree_ms": 262
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2862,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3050,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 3200,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3525,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 3650,
+   "duree_ms": 425
+  }
+ ]
+}

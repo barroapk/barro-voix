@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quoi sert le cahier d'élevage ?",
+ "texte_prononce": "À quoi sert le cahier d'élevage ?",
+ "substitutions": [],
+ "duree_ms": 2544,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 262,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 475,
+   "duree_ms": 188
+  },
+  {
+   "texte": "le",
+   "debut_ms": 675,
+   "duree_ms": 88
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 775,
+   "duree_ms": 250
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 1038,
+   "duree_ms": 612
+  }
+ ]
+}

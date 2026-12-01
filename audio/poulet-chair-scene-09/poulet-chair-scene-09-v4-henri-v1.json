@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, on calcule le poids moyen : c'est le poids d'un poulet ordinaire de ta bande. On additionne les dix poids, puis on divise par dix.",
+ "texte_prononce": "Ensuite, on calcule le poids moyen : c'est le poids d'un poulet ordinaire de ta bande. On additionne les dix poids, puis on divise par dix.",
+ "substitutions": [],
+ "duree_ms": 8568,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "on",
+   "debut_ms": 862,
+   "duree_ms": 50
+  },
+  {
+   "texte": "calcule",
+   "debut_ms": 925,
+   "duree_ms": 388
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1325,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 1438,
+   "duree_ms": 162
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 1612,
+   "duree_ms": 388
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2200,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 2450,
+   "duree_ms": 162
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 2625,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2762,
+   "duree_ms": 238
+  },
+  {
+   "texte": "ordinaire",
+   "debut_ms": 3012,
+   "duree_ms": 375
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3400,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3512,
+   "duree_ms": 125
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 3650,
+   "duree_ms": 425
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4950,
+   "duree_ms": 138
+  },
+  {
+   "texte": "additionne",
+   "debut_ms": 5100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5562,
+   "duree_ms": 88
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 5662,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 5812,
+   "duree_ms": 288
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 6400,
+   "duree_ms": 175
+  },
+  {
+   "texte": "on",
+   "debut_ms": 6588,
+   "duree_ms": 62
+  },
+  {
+   "texte": "divise",
+   "debut_ms": 6662,
+   "duree_ms": 338
+  },
+  {
+   "texte": "par",
+   "debut_ms": 7012,
+   "duree_ms": 150
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 7175,
+   "duree_ms": 525
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-08",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand il fait vingt et un degrés, un poulet boit deux fois plus qu'il ne mange. À trente-huit degrés, il peut boire jusqu'à huit fois plus.",
+ "texte_prononce": "Quand il fait vingt et un degrés, un poulet boit deux fois plus qu'il ne mange. À trente-huit degrés, il peut boire jusqu'à huit fois plus.",
+ "substitutions": [],
+ "duree_ms": 8352,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "il",
+   "debut_ms": 275,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 475,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vingt",
+   "debut_ms": 625,
+   "duree_ms": 138
+  },
+  {
+   "texte": "et",
+   "debut_ms": 775,
+   "duree_ms": 175
+  },
+  {
+   "texte": "un",
+   "debut_ms": 962,
+   "duree_ms": 50
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 1025,
+   "duree_ms": 412
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1775,
+   "duree_ms": 62
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1850,
+   "duree_ms": 250
+  },
+  {
+   "texte": "boit",
+   "debut_ms": 2112,
+   "duree_ms": 162
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2288,
+   "duree_ms": 162
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 2462,
+   "duree_ms": 175
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2650,
+   "duree_ms": 150
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 2812,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3012,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 3112,
+   "duree_ms": 462
+  },
+  {
+   "texte": "À",
+   "debut_ms": 4450,
+   "duree_ms": 150
+  },
+  {
+   "texte": "trente-huit",
+   "debut_ms": 4612,
+   "duree_ms": 350
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 4975,
+   "duree_ms": 438
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5750,
+   "duree_ms": 125
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 5888,
+   "duree_ms": 138
+  },
+  {
+   "texte": "boire",
+   "debut_ms": 6038,
+   "duree_ms": 188
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 6238,
+   "duree_ms": 325
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 6575,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 6725,
+   "duree_ms": 188
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6925,
+   "duree_ms": 550
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-10",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Enfin, pour les repas : pas de repas aux heures les plus chaudes. Nourris tes poulets tôt le matin et le soir.",
+ "texte_prononce": "Enfin, pour les repas : pas de repas aux heures les plus chaudes. Nourris tes poulets tôt le matin et le soir.",
+ "substitutions": [],
+ "duree_ms": 7080,
+ "reperes": [
+  {
+   "texte": "Enfin",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 900,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1062,
+   "duree_ms": 62
+  },
+  {
+   "texte": "repas",
+   "debut_ms": 1138,
+   "duree_ms": 375
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1738,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1888,
+   "duree_ms": 88
+  },
+  {
+   "texte": "repas",
+   "debut_ms": 1988,
+   "duree_ms": 275
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 2275,
+   "duree_ms": 75
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 2362,
+   "duree_ms": 175
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2550,
+   "duree_ms": 88
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2650,
+   "duree_ms": 175
+  },
+  {
+   "texte": "chaudes",
+   "debut_ms": 2838,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Nourris",
+   "debut_ms": 4138,
+   "duree_ms": 350
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4500,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4650,
+   "duree_ms": 262
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 4925,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5088,
+   "duree_ms": 75
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 5175,
+   "duree_ms": 350
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5538,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5575,
+   "duree_ms": 112
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 5700,
+   "duree_ms": 488
+  }
+ ]
+}

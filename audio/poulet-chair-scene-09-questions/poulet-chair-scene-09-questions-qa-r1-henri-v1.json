@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-09-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une simple balance à crochet suffit, avec un seau ou un sac pour tenir le poulet. Pèse d'abord le seau vide pour retirer son poids.",
+ "texte_prononce": "Une simple balance à crochet suffit, avec un seau ou un sac pour tenir le poulet. Pèse d'abord le seau vide pour retirer son poids.",
+ "substitutions": [],
+ "duree_ms": 8736,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 335,
+   "duree_ms": 340
+  },
+  {
+   "texte": "balance",
+   "debut_ms": 689,
+   "duree_ms": 367
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1069,
+   "duree_ms": 68
+  },
+  {
+   "texte": "crochet",
+   "debut_ms": 1151,
+   "duree_ms": 394
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 1558,
+   "duree_ms": 448
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2333,
+   "duree_ms": 326
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2672,
+   "duree_ms": 95
+  },
+  {
+   "texte": "seau",
+   "debut_ms": 2781,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2985,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3093,
+   "duree_ms": 82
+  },
+  {
+   "texte": "sac",
+   "debut_ms": 3189,
+   "duree_ms": 285
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3488,
+   "duree_ms": 190
+  },
+  {
+   "texte": "tenir",
+   "debut_ms": 3691,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4004,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 4112,
+   "duree_ms": 408
+  },
+  {
+   "texte": "Pèse",
+   "debut_ms": 5462,
+   "duree_ms": 217
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 5693,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6060,
+   "duree_ms": 122
+  },
+  {
+   "texte": "seau",
+   "debut_ms": 6196,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 6372,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6603,
+   "duree_ms": 190
+  },
+  {
+   "texte": "retirer",
+   "debut_ms": 6807,
+   "duree_ms": 421
+  },
+  {
+   "texte": "son",
+   "debut_ms": 7242,
+   "duree_ms": 177
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 7432,
+   "duree_ms": 353
+  }
+ ]
+}

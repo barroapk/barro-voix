@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-09-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Parce qu'un poulet qui vient de manger et de boire pèse plus lourd. À la même heure, tes pesées se comparent vraiment.",
+ "texte_prononce": "Parce qu'un poulet qui vient de manger et de boire pèse plus lourd. À la même heure, tes pesées se comparent vraiment.",
+ "substitutions": [],
+ "duree_ms": 7560,
+ "reperes": [
+  {
+   "texte": "Parce",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 417,
+   "duree_ms": 163
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 593,
+   "duree_ms": 272
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 879,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 1055,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1246,
+   "duree_ms": 95
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 1354,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1748,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1803,
+   "duree_ms": 122
+  },
+  {
+   "texte": "boire",
+   "debut_ms": 1939,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pèse",
+   "debut_ms": 2183,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2428,
+   "duree_ms": 149
+  },
+  {
+   "texte": "lourd",
+   "debut_ms": 2591,
+   "duree_ms": 476
+  },
+  {
+   "texte": "À",
+   "debut_ms": 4008,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4171,
+   "duree_ms": 95
+  },
+  {
+   "texte": "même",
+   "debut_ms": 4280,
+   "duree_ms": 217
+  },
+  {
+   "texte": "heure",
+   "debut_ms": 4511,
+   "duree_ms": 285
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 5122,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pesées",
+   "debut_ms": 5272,
+   "duree_ms": 340
+  },
+  {
+   "texte": "se",
+   "debut_ms": 5625,
+   "duree_ms": 136
+  },
+  {
+   "texte": "comparent",
+   "debut_ms": 5774,
+   "duree_ms": 353
+  },
+  {
+   "texte": "vraiment",
+   "debut_ms": 6141,
+   "duree_ms": 476
+  }
+ ]
+}

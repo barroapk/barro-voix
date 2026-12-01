@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à un enfant : un bébé ne mange pas comme un adolescent. Le poussin, c'est pareil : chaque âge a son aliment.",
+ "texte_prononce": "Pense à un enfant : un bébé ne mange pas comme un adolescent. Le poussin, c'est pareil : chaque âge a son aliment.",
+ "substitutions": [],
+ "duree_ms": 8088,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 430,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 512,
+   "duree_ms": 68
+  },
+  {
+   "texte": "enfant",
+   "debut_ms": 593,
+   "duree_ms": 516
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1341,
+   "duree_ms": 54
+  },
+  {
+   "texte": "bébé",
+   "debut_ms": 1409,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1694,
+   "duree_ms": 109
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 1816,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2074,
+   "duree_ms": 149
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 2238,
+   "duree_ms": 231
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2482,
+   "duree_ms": 41
+  },
+  {
+   "texte": "adolescent",
+   "debut_ms": 2536,
+   "duree_ms": 652
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4144,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poussin",
+   "debut_ms": 4389,
+   "duree_ms": 435
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5122,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pareil",
+   "debut_ms": 5299,
+   "duree_ms": 421
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 5938,
+   "duree_ms": 299
+  },
+  {
+   "texte": "âge",
+   "debut_ms": 6250,
+   "duree_ms": 163
+  },
+  {
+   "texte": "a",
+   "debut_ms": 6427,
+   "duree_ms": 68
+  },
+  {
+   "texte": "son",
+   "debut_ms": 6508,
+   "duree_ms": 149
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 6671,
+   "duree_ms": 462
+  }
+ ]
+}

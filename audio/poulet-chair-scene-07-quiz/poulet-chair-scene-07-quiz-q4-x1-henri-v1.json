@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans la formule, la ligne de cinq kilos regroupe le C M V, le sel et les coquillages. Le sel n'en est qu'une toute petite partie.",
+ "texte_prononce": "Dans la formule, la ligne de cinq kilos regroupe le C M V, le sel et les coquillages. Le sel n'en est qu'une toute petite partie.",
+ "substitutions": [],
+ "duree_ms": 9192,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "la",
+   "debut_ms": 349,
+   "duree_ms": 109
+  },
+  {
+   "texte": "formule",
+   "debut_ms": 471,
+   "duree_ms": 476
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1327,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ligne",
+   "debut_ms": 1449,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1721,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 1884,
+   "duree_ms": 204
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 2102,
+   "duree_ms": 285
+  },
+  {
+   "texte": "regroupe",
+   "debut_ms": 2401,
+   "duree_ms": 380
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2795,
+   "duree_ms": 136
+  },
+  {
+   "texte": "C",
+   "debut_ms": 2944,
+   "duree_ms": 149
+  },
+  {
+   "texte": "M",
+   "debut_ms": 3107,
+   "duree_ms": 136
+  },
+  {
+   "texte": "V",
+   "debut_ms": 3257,
+   "duree_ms": 231
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3827,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sel",
+   "debut_ms": 3990,
+   "duree_ms": 231
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4235,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4276,
+   "duree_ms": 82
+  },
+  {
+   "texte": "coquillages",
+   "debut_ms": 4371,
+   "duree_ms": 815
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 6141,
+   "duree_ms": 245
+  },
+  {
+   "texte": "sel",
+   "debut_ms": 6399,
+   "duree_ms": 217
+  },
+  {
+   "texte": "n'en",
+   "debut_ms": 6630,
+   "duree_ms": 122
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6766,
+   "duree_ms": 109
+  },
+  {
+   "texte": "qu'une",
+   "debut_ms": 6889,
+   "duree_ms": 245
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 7147,
+   "duree_ms": 245
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 7405,
+   "duree_ms": 312
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 7731,
+   "duree_ms": 516
+  }
+ ]
+}

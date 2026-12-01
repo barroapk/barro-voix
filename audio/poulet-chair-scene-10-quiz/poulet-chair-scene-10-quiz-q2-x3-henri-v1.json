@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Garde toujours l'eau à volonté, même quand il n'y a pas de repas.",
+ "texte_prononce": "Garde toujours l'eau à volonté, même quand il n'y a pas de repas.",
+ "substitutions": [],
+ "duree_ms": 4536,
+ "reperes": [
+  {
+   "texte": "Garde",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 471,
+   "duree_ms": 380
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 865,
+   "duree_ms": 136
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1015,
+   "duree_ms": 54
+  },
+  {
+   "texte": "volonté",
+   "debut_ms": 1083,
+   "duree_ms": 584
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1993,
+   "duree_ms": 245
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 2251,
+   "duree_ms": 163
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2428,
+   "duree_ms": 217
+  },
+  {
+   "texte": "n'y",
+   "debut_ms": 2659,
+   "duree_ms": 122
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2795,
+   "duree_ms": 68
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2876,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3039,
+   "duree_ms": 95
+  },
+  {
+   "texte": "repas",
+   "debut_ms": 3148,
+   "duree_ms": 421
+  }
+ ]
+}

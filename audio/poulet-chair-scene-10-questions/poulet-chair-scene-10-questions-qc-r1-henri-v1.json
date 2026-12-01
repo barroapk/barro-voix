@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-10-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mets-le vite à l'ombre, dans un endroit aéré, avec de l'eau fraîche à côté de son bec. Ne le force pas à boire.",
+ "texte_prononce": "Mets-le vite à l'ombre, dans un endroit aéré, avec de l'eau fraîche à côté de son bec. Ne le force pas à boire.",
+ "substitutions": [],
+ "duree_ms": 8304,
+ "reperes": [
+  {
+   "texte": "Mets-le",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 471,
+   "duree_ms": 231
+  },
+  {
+   "texte": "à",
+   "debut_ms": 716,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 770,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1436,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1572,
+   "duree_ms": 136
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 1721,
+   "duree_ms": 326
+  },
+  {
+   "texte": "aéré",
+   "debut_ms": 2061,
+   "duree_ms": 421
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2808,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3093,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 3202,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 3352,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3678,
+   "duree_ms": 68
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 3759,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4085,
+   "duree_ms": 136
+  },
+  {
+   "texte": "son",
+   "debut_ms": 4235,
+   "duree_ms": 149
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 4398,
+   "duree_ms": 530
+  },
+  {
+   "texte": "Ne",
+   "debut_ms": 5883,
+   "duree_ms": 190
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6087,
+   "duree_ms": 109
+  },
+  {
+   "texte": "force",
+   "debut_ms": 6209,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 6522,
+   "duree_ms": 149
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6685,
+   "duree_ms": 136
+  },
+  {
+   "texte": "boire",
+   "debut_ms": 6834,
+   "duree_ms": 503
+  }
+ ]
+}

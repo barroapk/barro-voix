@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Jusqu'à quel âge donne-t-on l'aliment de démarrage ?",
+ "texte_prononce": "Jusqu'à quel âge donne-t-on l'aliment de démarrage ?",
+ "substitutions": [],
+ "duree_ms": 3216,
+ "reperes": [
+  {
+   "texte": "Jusqu'à",
+   "debut_ms": 100,
+   "duree_ms": 425
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 538,
+   "duree_ms": 188
+  },
+  {
+   "texte": "âge",
+   "debut_ms": 738,
+   "duree_ms": 125
+  },
+  {
+   "texte": "donne-t-on",
+   "debut_ms": 875,
+   "duree_ms": 312
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 1200,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 1662,
+   "duree_ms": 662
+  }
+ ]
+}

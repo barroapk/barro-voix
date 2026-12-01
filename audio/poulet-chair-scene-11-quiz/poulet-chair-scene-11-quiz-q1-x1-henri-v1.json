@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cinq choses chaque jour : les morts, l'aliment donné, l'eau bue, la température, et tes remarques.",
+ "texte_prononce": "Cinq choses chaque jour : les morts, l'aliment donné, l'eau bue, la température, et tes remarques.",
+ "substitutions": [],
+ "duree_ms": 7080,
+ "reperes": [
+  {
+   "texte": "Cinq",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "choses",
+   "debut_ms": 458,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 702,
+   "duree_ms": 217
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 933,
+   "duree_ms": 367
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1490,
+   "duree_ms": 95
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 1599,
+   "duree_ms": 326
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 2224,
+   "duree_ms": 367
+  },
+  {
+   "texte": "donné",
+   "debut_ms": 2604,
+   "duree_ms": 380
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 3311,
+   "duree_ms": 149
+  },
+  {
+   "texte": "bue",
+   "debut_ms": 3474,
+   "duree_ms": 190
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3990,
+   "duree_ms": 163
+  },
+  {
+   "texte": "température",
+   "debut_ms": 4167,
+   "duree_ms": 802
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5281,
+   "duree_ms": 41
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 5335,
+   "duree_ms": 122
+  },
+  {
+   "texte": "remarques",
+   "debut_ms": 5471,
+   "duree_ms": 639
+  }
+ ]
+}

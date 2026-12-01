@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cette semaine, pèse dix poulets et calcule leur poids moyen. Dans la prochaine leçon, nous verrons comment protéger tes poulets de la chaleur.",
+ "texte_prononce": "Cette semaine, pèse dix poulets et calcule leur poids moyen. Dans la prochaine leçon, nous verrons comment protéger tes poulets de la chaleur.",
+ "substitutions": [],
+ "duree_ms": 8352,
+ "reperes": [
+  {
+   "texte": "Cette",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 412,
+   "duree_ms": 412
+  },
+  {
+   "texte": "pèse",
+   "debut_ms": 1150,
+   "duree_ms": 188
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 1350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1500,
+   "duree_ms": 250
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1762,
+   "duree_ms": 50
+  },
+  {
+   "texte": "calcule",
+   "debut_ms": 1825,
+   "duree_ms": 412
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 2250,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 2400,
+   "duree_ms": 162
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 2575,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 3850,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4062,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 4175,
+   "duree_ms": 400
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 4588,
+   "duree_ms": 400
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 5275,
+   "duree_ms": 100
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 5388,
+   "duree_ms": 212
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 5612,
+   "duree_ms": 275
+  },
+  {
+   "texte": "protéger",
+   "debut_ms": 5900,
+   "duree_ms": 450
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6362,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 6500,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6750,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6850,
+   "duree_ms": 88
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 6950,
+   "duree_ms": 538
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-10-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ouvre les côtés pour laisser passer l'air, et fais de l'ombre sur le toit, par exemple avec des branchages ou des nattes.",
+ "texte_prononce": "Ouvre les côtés pour laisser passer l'air, et fais de l'ombre sur le toit, par exemple avec des branchages ou des nattes.",
+ "substitutions": [],
+ "duree_ms": 7104,
+ "reperes": [
+  {
+   "texte": "Ouvre",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 417,
+   "duree_ms": 82
+  },
+  {
+   "texte": "côtés",
+   "debut_ms": 512,
+   "duree_ms": 340
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 865,
+   "duree_ms": 190
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 1069,
+   "duree_ms": 258
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 1341,
+   "duree_ms": 340
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 1694,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2373,
+   "duree_ms": 54
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 2441,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2604,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 2727,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 3093,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3243,
+   "duree_ms": 95
+  },
+  {
+   "texte": "toit",
+   "debut_ms": 3352,
+   "duree_ms": 326
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4017,
+   "duree_ms": 163
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 4194,
+   "duree_ms": 421
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4629,
+   "duree_ms": 190
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4833,
+   "duree_ms": 122
+  },
+  {
+   "texte": "branchages",
+   "debut_ms": 4968,
+   "duree_ms": 489
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5471,
+   "duree_ms": 54
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5539,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nattes",
+   "debut_ms": 5648,
+   "duree_ms": 489
+  }
+ ]
+}

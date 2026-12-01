@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque semaine, pèse dix poulets au hasard et note leur poids moyen.",
+ "texte_prononce": "Chaque semaine, pèse dix poulets au hasard et note leur poids moyen.",
+ "substitutions": [],
+ "duree_ms": 4416,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 471,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pèse",
+   "debut_ms": 1286,
+   "duree_ms": 204
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 1504,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1667,
+   "duree_ms": 245
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1925,
+   "duree_ms": 95
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 2034,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2360,
+   "duree_ms": 27
+  },
+  {
+   "texte": "note",
+   "debut_ms": 2401,
+   "duree_ms": 245
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 2659,
+   "duree_ms": 163
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 2835,
+   "duree_ms": 177
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 3026,
+   "duree_ms": 448
+  }
+ ]
+}

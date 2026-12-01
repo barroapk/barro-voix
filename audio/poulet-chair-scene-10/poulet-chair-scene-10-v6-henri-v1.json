@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-10",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, ouvre le poulailler pour faire passer l'air, et ne dérange pas les poulets aux heures chaudes.",
+ "texte_prononce": "Ensuite, ouvre le poulailler pour faire passer l'air, et ne dérange pas les poulets aux heures chaudes.",
+ "substitutions": [],
+ "duree_ms": 5544,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ouvre",
+   "debut_ms": 900,
+   "duree_ms": 188
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1100,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 1200,
+   "duree_ms": 375
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1588,
+   "duree_ms": 188
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 1788,
+   "duree_ms": 200
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 2000,
+   "duree_ms": 300
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 2312,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2938,
+   "duree_ms": 38
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2988,
+   "duree_ms": 112
+  },
+  {
+   "texte": "dérange",
+   "debut_ms": 3112,
+   "duree_ms": 350
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3475,
+   "duree_ms": 112
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3600,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3712,
+   "duree_ms": 238
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 3962,
+   "duree_ms": 75
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 4050,
+   "duree_ms": 188
+  },
+  {
+   "texte": "chaudes",
+   "debut_ms": 4250,
+   "duree_ms": 400
+  }
+ ]
+}

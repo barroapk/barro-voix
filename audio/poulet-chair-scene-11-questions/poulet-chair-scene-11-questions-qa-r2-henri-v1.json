@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-11-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux aussi faire une photo de tes sacs et de ton thermomètre : la date de la photo te sert de repère.",
+ "texte_prononce": "Tu peux aussi faire une photo de tes sacs et de ton thermomètre : la date de la photo te sert de repère.",
+ "substitutions": [],
+ "duree_ms": 6168,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 295,
+   "duree_ms": 149
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 458,
+   "duree_ms": 285
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 757,
+   "duree_ms": 217
+  },
+  {
+   "texte": "une",
+   "debut_ms": 988,
+   "duree_ms": 122
+  },
+  {
+   "texte": "photo",
+   "debut_ms": 1123,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1449,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1585,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 1748,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2020,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2074,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2210,
+   "duree_ms": 136
+  },
+  {
+   "texte": "thermomètre",
+   "debut_ms": 2360,
+   "duree_ms": 652
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3216,
+   "duree_ms": 109
+  },
+  {
+   "texte": "date",
+   "debut_ms": 3338,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3528,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3637,
+   "duree_ms": 109
+  },
+  {
+   "texte": "photo",
+   "debut_ms": 3759,
+   "duree_ms": 326
+  },
+  {
+   "texte": "te",
+   "debut_ms": 4099,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 4276,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4466,
+   "duree_ms": 95
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 4574,
+   "duree_ms": 625
+  }
+ ]
+}

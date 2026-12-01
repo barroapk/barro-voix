@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si le poids est trop bas, vérifie quatre choses : l'eau, l'aliment, la chaleur, et la santé des poulets.",
+ "texte_prononce": "Si le poids est trop bas, vérifie quatre choses : l'eau, l'aliment, la chaleur, et la santé des poulets.",
+ "substitutions": [],
+ "duree_ms": 6624,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "le",
+   "debut_ms": 338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 450,
+   "duree_ms": 200
+  },
+  {
+   "texte": "est",
+   "debut_ms": 662,
+   "duree_ms": 50
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 725,
+   "duree_ms": 212
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 950,
+   "duree_ms": 200
+  },
+  {
+   "texte": "vérifie",
+   "debut_ms": 1400,
+   "duree_ms": 400
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 1812,
+   "duree_ms": 338
+  },
+  {
+   "texte": "choses",
+   "debut_ms": 2162,
+   "duree_ms": 350
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2700,
+   "duree_ms": 188
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 3138,
+   "duree_ms": 425
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3875,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 4012,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4800,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4838,
+   "duree_ms": 100
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 4950,
+   "duree_ms": 300
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5262,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 5388,
+   "duree_ms": 362
+  }
+ ]
+}

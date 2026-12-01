@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-11",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : ce qui n'est pas écrit est vite oublié. Le cahier te montre ce qui marche, et ce qui coûte.",
+ "texte_prononce": "Retiens : ce qui n'est pas écrit est vite oublié. Le cahier te montre ce qui marche, et ce qui coûte.",
+ "substitutions": [],
+ "duree_ms": 6984,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 838,
+   "duree_ms": 138
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 1125,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "écrit",
+   "debut_ms": 1412,
+   "duree_ms": 350
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1775,
+   "duree_ms": 50
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1838,
+   "duree_ms": 212
+  },
+  {
+   "texte": "oublié",
+   "debut_ms": 2062,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3375,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 3588,
+   "duree_ms": 262
+  },
+  {
+   "texte": "te",
+   "debut_ms": 3862,
+   "duree_ms": 112
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 3988,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4350,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4475,
+   "duree_ms": 150
+  },
+  {
+   "texte": "marche",
+   "debut_ms": 4638,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5275,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 5338,
+   "duree_ms": 125
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5475,
+   "duree_ms": 138
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 5625,
+   "duree_ms": 462
+  }
+ ]
+}

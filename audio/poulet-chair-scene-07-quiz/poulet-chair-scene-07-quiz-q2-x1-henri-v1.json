@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à un changement de plat : on goûte d'abord un peu, puis on s'habitue. Le poulet a besoin du même temps.",
+ "texte_prononce": "Pense à un changement de plat : on goûte d'abord un peu, puis on s'habitue. Le poulet a besoin du même temps.",
+ "substitutions": [],
+ "duree_ms": 7392,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "à",
+   "debut_ms": 403,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 485,
+   "duree_ms": 82
+  },
+  {
+   "texte": "changement",
+   "debut_ms": 580,
+   "duree_ms": 394
+  },
+  {
+   "texte": "de",
+   "debut_ms": 988,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plat",
+   "debut_ms": 1137,
+   "duree_ms": 258
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1585,
+   "duree_ms": 68
+  },
+  {
+   "texte": "goûte",
+   "debut_ms": 1667,
+   "duree_ms": 204
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 1884,
+   "duree_ms": 326
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2224,
+   "duree_ms": 54
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 2292,
+   "duree_ms": 258
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 2849,
+   "duree_ms": 163
+  },
+  {
+   "texte": "on",
+   "debut_ms": 3026,
+   "duree_ms": 149
+  },
+  {
+   "texte": "s'habitue",
+   "debut_ms": 3189,
+   "duree_ms": 584
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4728,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 4973,
+   "duree_ms": 285
+  },
+  {
+   "texte": "a",
+   "debut_ms": 5272,
+   "duree_ms": 68
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 5353,
+   "duree_ms": 367
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5734,
+   "duree_ms": 122
+  },
+  {
+   "texte": "même",
+   "debut_ms": 5870,
+   "duree_ms": 231
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 6114,
+   "duree_ms": 312
+  }
+ ]
+}

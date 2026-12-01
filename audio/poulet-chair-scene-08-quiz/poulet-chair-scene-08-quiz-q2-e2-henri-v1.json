@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Par forte chaleur, le poulet boit-il plus ou moins ?",
+ "texte_prononce": "Par forte chaleur, le poulet boit-il plus ou moins ?",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "Par",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "forte",
+   "debut_ms": 300,
+   "duree_ms": 238
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 550,
+   "duree_ms": 438
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1412,
+   "duree_ms": 238
+  },
+  {
+   "texte": "boit-il",
+   "debut_ms": 1662,
+   "duree_ms": 300
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1975,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2138,
+   "duree_ms": 112
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2262,
+   "duree_ms": 338
+  }
+ ]
+}

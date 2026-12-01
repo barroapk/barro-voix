@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-08",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Aujourd'hui, parlons de l'eau. Quand il fait très chaud, un poulet peut boire jusqu'à huit fois plus qu'il ne mange.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, parlons de l'eau. Quand il fait très chaud, un poulet peut boire jusqu'à huit fois plus qu'il ne mange.",
+ "substitutions": [],
+ "duree_ms": 8640,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 1650,
+   "duree_ms": 625
+  },
+  {
+   "texte": "parlons",
+   "debut_ms": 2550,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2850,
+   "duree_ms": 112
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2975,
+   "duree_ms": 262
+  },
+  {
+   "texte": "Quand",
+   "debut_ms": 4100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4275,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4475,
+   "duree_ms": 150
+  },
+  {
+   "texte": "très",
+   "debut_ms": 4638,
+   "duree_ms": 212
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 4862,
+   "duree_ms": 300
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5438,
+   "duree_ms": 50
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 5500,
+   "duree_ms": 250
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 5762,
+   "duree_ms": 150
+  },
+  {
+   "texte": "boire",
+   "debut_ms": 5925,
+   "duree_ms": 200
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 6138,
+   "duree_ms": 325
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 6475,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 6625,
+   "duree_ms": 188
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6825,
+   "duree_ms": 150
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 6988,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7188,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 7288,
+   "duree_ms": 462
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque semaine, le même jour et à la même heure, pèse dix poulets pris au hasard.",
+ "texte_prononce": "Chaque semaine, le même jour et à la même heure, pèse dix poulets pris au hasard.",
+ "substitutions": [],
+ "duree_ms": 5017,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 438,
+   "duree_ms": 412
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1162,
+   "duree_ms": 88
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1262,
+   "duree_ms": 200
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1475,
+   "duree_ms": 238
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1725,
+   "duree_ms": 50
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1788,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1838,
+   "duree_ms": 88
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1938,
+   "duree_ms": 200
+  },
+  {
+   "texte": "heure",
+   "debut_ms": 2150,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pèse",
+   "debut_ms": 2712,
+   "duree_ms": 188
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 2912,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3075,
+   "duree_ms": 238
+  },
+  {
+   "texte": "pris",
+   "debut_ms": 3325,
+   "duree_ms": 200
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3538,
+   "duree_ms": 88
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 3638,
+   "duree_ms": 512
+  }
+ ]
+}

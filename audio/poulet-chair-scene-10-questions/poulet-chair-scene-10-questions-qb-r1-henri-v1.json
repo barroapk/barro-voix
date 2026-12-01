@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-10-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La nuit, l'air est plus frais : c'est le bon moment pour que les poulets mangent et récupèrent.",
+ "texte_prononce": "La nuit, l'air est plus frais : c'est le bon moment pour que les poulets mangent et récupèrent.",
+ "substitutions": [],
+ "duree_ms": 5688,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 322,
+   "duree_ms": 258
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 988,
+   "duree_ms": 217
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1218,
+   "duree_ms": 54
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1286,
+   "duree_ms": 190
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 1490,
+   "duree_ms": 312
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2102,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2238,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 2360,
+   "duree_ms": 163
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 2536,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2849,
+   "duree_ms": 217
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3080,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3216,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3338,
+   "duree_ms": 258
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 3610,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3882,
+   "duree_ms": 41
+  },
+  {
+   "texte": "récupèrent",
+   "debut_ms": 3936,
+   "duree_ms": 788
+  }
+ ]
+}

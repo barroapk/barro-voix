@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-08-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mets les abreuvoirs à l'ombre, loin des tôles chaudes, et remplis-les le matin avec de l'eau fraîche. Par forte chaleur, change l'eau plus souvent.",
+ "texte_prononce": "Mets les abreuvoirs à l'ombre, loin des tôles chaudes, et remplis-les le matin avec de l'eau fraîche. Par forte chaleur, change l'eau plus souvent.",
+ "substitutions": [],
+ "duree_ms": 9408,
+ "reperes": [
+  {
+   "texte": "Mets",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "les",
+   "debut_ms": 322,
+   "duree_ms": 95
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 430,
+   "duree_ms": 530
+  },
+  {
+   "texte": "à",
+   "debut_ms": 974,
+   "duree_ms": 27
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1015,
+   "duree_ms": 340
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 1708,
+   "duree_ms": 204
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1925,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tôles",
+   "debut_ms": 2061,
+   "duree_ms": 245
+  },
+  {
+   "texte": "chaudes",
+   "debut_ms": 2319,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3053,
+   "duree_ms": 68
+  },
+  {
+   "texte": "remplis-les",
+   "debut_ms": 3134,
+   "duree_ms": 435
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3583,
+   "duree_ms": 95
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 3691,
+   "duree_ms": 340
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4045,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4262,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 4371,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 4507,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Par",
+   "debut_ms": 6073,
+   "duree_ms": 204
+  },
+  {
+   "texte": "forte",
+   "debut_ms": 6291,
+   "duree_ms": 258
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 6562,
+   "duree_ms": 476
+  },
+  {
+   "texte": "change",
+   "debut_ms": 7351,
+   "duree_ms": 299
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 7663,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 7812,
+   "duree_ms": 190
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 8016,
+   "duree_ms": 435
+  }
+ ]
+}

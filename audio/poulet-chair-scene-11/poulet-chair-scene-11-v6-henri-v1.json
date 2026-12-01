@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-11",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un jour, elle voit que ses poulets boivent moins. Grâce à son cahier, elle comprend vite : l'eau était trop chaude. Elle déplace alors les abreuvoirs à l'ombre.",
+ "texte_prononce": "Un jour, elle voit que ses poulets boivent moins. Grâce à son cahier, elle comprend vite : l'eau était trop chaude. Elle déplace alors les abreuvoirs à l'ombre.",
+ "substitutions": [],
+ "duree_ms": 10152,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 275,
+   "duree_ms": 325
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 938,
+   "duree_ms": 75
+  },
+  {
+   "texte": "voit",
+   "debut_ms": 1025,
+   "duree_ms": 162
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1200,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1362,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1500,
+   "duree_ms": 250
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 1762,
+   "duree_ms": 200
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1975,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Grâce",
+   "debut_ms": 3150,
+   "duree_ms": 375
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3538,
+   "duree_ms": 62
+  },
+  {
+   "texte": "son",
+   "debut_ms": 3612,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 3775,
+   "duree_ms": 400
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 4500,
+   "duree_ms": 150
+  },
+  {
+   "texte": "comprend",
+   "debut_ms": 4662,
+   "duree_ms": 350
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 5025,
+   "duree_ms": 275
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5475,
+   "duree_ms": 100
+  },
+  {
+   "texte": "était",
+   "debut_ms": 5588,
+   "duree_ms": 175
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 5775,
+   "duree_ms": 200
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 5988,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 7288,
+   "duree_ms": 188
+  },
+  {
+   "texte": "déplace",
+   "debut_ms": 7488,
+   "duree_ms": 412
+  },
+  {
+   "texte": "alors",
+   "debut_ms": 7912,
+   "duree_ms": 225
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8150,
+   "duree_ms": 88
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 8250,
+   "duree_ms": 488
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8750,
+   "duree_ms": 25
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 8788,
+   "duree_ms": 500
+  }
+ ]
+}

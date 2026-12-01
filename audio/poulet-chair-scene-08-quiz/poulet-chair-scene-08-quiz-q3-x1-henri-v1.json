@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à ton propre verre : tu ne boirais pas dans un verre sale depuis un mois. Le poulet non plus.",
+ "texte_prononce": "Pense à ton propre verre : tu ne boirais pas dans un verre sale depuis un mois. Le poulet non plus.",
+ "substitutions": [],
+ "duree_ms": 6744,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "à",
+   "debut_ms": 403,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 485,
+   "duree_ms": 163
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 661,
+   "duree_ms": 367
+  },
+  {
+   "texte": "verre",
+   "debut_ms": 1042,
+   "duree_ms": 353
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1585,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1721,
+   "duree_ms": 109
+  },
+  {
+   "texte": "boirais",
+   "debut_ms": 1843,
+   "duree_ms": 272
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2129,
+   "duree_ms": 149
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2292,
+   "duree_ms": 136
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2441,
+   "duree_ms": 163
+  },
+  {
+   "texte": "verre",
+   "debut_ms": 2618,
+   "duree_ms": 204
+  },
+  {
+   "texte": "sale",
+   "debut_ms": 2835,
+   "duree_ms": 231
+  },
+  {
+   "texte": "depuis",
+   "debut_ms": 3080,
+   "duree_ms": 353
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3447,
+   "duree_ms": 68
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 3528,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4837,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 5082,
+   "duree_ms": 245
+  },
+  {
+   "texte": "non",
+   "debut_ms": 5340,
+   "duree_ms": 163
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5516,
+   "duree_ms": 272
+  }
+ ]
+}

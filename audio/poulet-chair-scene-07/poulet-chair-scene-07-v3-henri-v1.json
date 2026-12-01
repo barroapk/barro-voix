@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le deuxième, c'est l'aliment de croissance, celui qui fait grandir les poulets, de dix à vingt-deux jours.",
+ "texte_prononce": "Le deuxième, c'est l'aliment de croissance, celui qui fait grandir les poulets, de dix à vingt-deux jours.",
+ "substitutions": [],
+ "duree_ms": 6456,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "deuxième",
+   "debut_ms": 312,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1050,
+   "duree_ms": 125
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 1188,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1512,
+   "duree_ms": 100
+  },
+  {
+   "texte": "croissance",
+   "debut_ms": 1625,
+   "duree_ms": 700
+  },
+  {
+   "texte": "celui",
+   "debut_ms": 2600,
+   "duree_ms": 312
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2925,
+   "duree_ms": 150
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 3088,
+   "duree_ms": 125
+  },
+  {
+   "texte": "grandir",
+   "debut_ms": 3225,
+   "duree_ms": 362
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3600,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3700,
+   "duree_ms": 350
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 4438,
+   "duree_ms": 238
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4688,
+   "duree_ms": 62
+  },
+  {
+   "texte": "vingt-deux",
+   "debut_ms": 4762,
+   "duree_ms": 338
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 5112,
+   "duree_ms": 462
+  }
+ ]
+}

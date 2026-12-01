@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un abreuvoir propre, c'est moins de maladies, et des poulets qui boivent avec plaisir.",
+ "texte_prononce": "Un abreuvoir propre, c'est moins de maladies, et des poulets qui boivent avec plaisir.",
+ "substitutions": [],
+ "duree_ms": 5520,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 281,
+   "duree_ms": 503
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 797,
+   "duree_ms": 380
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1490,
+   "duree_ms": 136
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1640,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1843,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 1952,
+   "duree_ms": 489
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2822,
+   "duree_ms": 54
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2890,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3026,
+   "duree_ms": 272
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3311,
+   "duree_ms": 163
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 3488,
+   "duree_ms": 231
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3732,
+   "duree_ms": 190
+  },
+  {
+   "texte": "plaisir",
+   "debut_ms": 3936,
+   "duree_ms": 639
+  }
+ ]
+}

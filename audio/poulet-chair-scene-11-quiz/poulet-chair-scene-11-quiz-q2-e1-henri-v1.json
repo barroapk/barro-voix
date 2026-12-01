@@ -1,0 +1,37 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que faut-il noter chaque semaine ?",
+ "texte_prononce": "Que faut-il noter chaque semaine ?",
+ "substitutions": [],
+ "duree_ms": 2496,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 300,
+   "duree_ms": 300
+  },
+  {
+   "texte": "noter",
+   "debut_ms": 612,
+   "duree_ms": 275
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 900,
+   "duree_ms": 225
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 1138,
+   "duree_ms": 462
+  }
+ ]
+}

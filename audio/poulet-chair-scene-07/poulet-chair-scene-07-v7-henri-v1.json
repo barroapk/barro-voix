@@ -1,0 +1,162 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Range ton aliment au sec, sur des palettes, ces plateaux de bois qui le gardent loin du sol, et à l'abri des rats. Un aliment moisi rend les poulets malades.",
+ "texte_prononce": "Range ton aliment au sec, sur des palettes, ces plateaux de bois qui le gardent loin du sol, et à l'abri des rats. Un aliment moisi rend les poulets malades.",
+ "substitutions": [],
+ "duree_ms": 9384,
+ "reperes": [
+  {
+   "texte": "Range",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 438,
+   "duree_ms": 138
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 588,
+   "duree_ms": 338
+  },
+  {
+   "texte": "au",
+   "debut_ms": 938,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 1012,
+   "duree_ms": 338
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1650,
+   "duree_ms": 150
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1812,
+   "duree_ms": 88
+  },
+  {
+   "texte": "palettes",
+   "debut_ms": 1912,
+   "duree_ms": 400
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 2650,
+   "duree_ms": 162
+  },
+  {
+   "texte": "plateaux",
+   "debut_ms": 2825,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3162,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 3288,
+   "duree_ms": 188
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3488,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3638,
+   "duree_ms": 100
+  },
+  {
+   "texte": "gardent",
+   "debut_ms": 3750,
+   "duree_ms": 225
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 3988,
+   "duree_ms": 200
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4200,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 4338,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5000,
+   "duree_ms": 75
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5088,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'abri",
+   "debut_ms": 5138,
+   "duree_ms": 250
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "rats",
+   "debut_ms": 5525,
+   "duree_ms": 250
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 6638,
+   "duree_ms": 162
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 6812,
+   "duree_ms": 350
+  },
+  {
+   "texte": "moisi",
+   "debut_ms": 7175,
+   "duree_ms": 325
+  },
+  {
+   "texte": "rend",
+   "debut_ms": 7512,
+   "duree_ms": 112
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7638,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 7750,
+   "duree_ms": 225
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 7988,
+   "duree_ms": 512
+  }
+ ]
+}

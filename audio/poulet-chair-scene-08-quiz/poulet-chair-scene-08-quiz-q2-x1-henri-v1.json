@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Boire, c'est la façon du poulet de se rafraîchir. Plus il fait chaud, plus il boit.",
+ "texte_prononce": "Boire, c'est la façon du poulet de se rafraîchir. Plus il fait chaud, plus il boit.",
+ "substitutions": [],
+ "duree_ms": 6768,
+ "reperes": [
+  {
+   "texte": "Boire",
+   "debut_ms": 104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 933,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1069,
+   "duree_ms": 109
+  },
+  {
+   "texte": "façon",
+   "debut_ms": 1191,
+   "duree_ms": 340
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1545,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1694,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1979,
+   "duree_ms": 136
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2129,
+   "duree_ms": 136
+  },
+  {
+   "texte": "rafraîchir",
+   "debut_ms": 2278,
+   "duree_ms": 761
+  },
+  {
+   "texte": "Plus",
+   "debut_ms": 3995,
+   "duree_ms": 177
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4185,
+   "duree_ms": 190
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4389,
+   "duree_ms": 177
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 4579,
+   "duree_ms": 340
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5177,
+   "duree_ms": 163
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5353,
+   "duree_ms": 109
+  },
+  {
+   "texte": "boit",
+   "debut_ms": 5476,
+   "duree_ms": 340
+  }
+ ]
+}

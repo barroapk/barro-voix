@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Premier geste : l'eau fraîche, à l'ombre, dans plus d'abreuvoirs.",
+ "texte_prononce": "Premier geste : l'eau fraîche, à l'ombre, dans plus d'abreuvoirs.",
+ "substitutions": [],
+ "duree_ms": 4632,
+ "reperes": [
+  {
+   "texte": "Premier",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 485,
+   "duree_ms": 353
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1042,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 1191,
+   "duree_ms": 476
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1898,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1952,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2577,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2727,
+   "duree_ms": 163
+  },
+  {
+   "texte": "d'abreuvoirs",
+   "debut_ms": 2903,
+   "duree_ms": 774
+  }
+ ]
+}

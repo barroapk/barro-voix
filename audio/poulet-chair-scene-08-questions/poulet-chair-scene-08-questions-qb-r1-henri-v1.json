@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-08-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Note combien de litres tu verses le matin et combien il en reste le lendemain. La différence, c'est ce que tes poulets ont bu.",
+ "texte_prononce": "Note combien de litres tu verses le matin et combien il en reste le lendemain. La différence, c'est ce que tes poulets ont bu.",
+ "substitutions": [],
+ "duree_ms": 8280,
+ "reperes": [
+  {
+   "texte": "Note",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 458,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 824,
+   "duree_ms": 95
+  },
+  {
+   "texte": "litres",
+   "debut_ms": 933,
+   "duree_ms": 312
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1259,
+   "duree_ms": 122
+  },
+  {
+   "texte": "verses",
+   "debut_ms": 1395,
+   "duree_ms": 285
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1694,
+   "duree_ms": 122
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 1830,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2224,
+   "duree_ms": 54
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 2292,
+   "duree_ms": 421
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2727,
+   "duree_ms": 109
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2849,
+   "duree_ms": 54
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2917,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3229,
+   "duree_ms": 82
+  },
+  {
+   "texte": "lendemain",
+   "debut_ms": 3324,
+   "duree_ms": 489
+  },
+  {
+   "texte": "La",
+   "debut_ms": 4755,
+   "duree_ms": 217
+  },
+  {
+   "texte": "différence",
+   "debut_ms": 4986,
+   "duree_ms": 774
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 6046,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 6236,
+   "duree_ms": 149
+  },
+  {
+   "texte": "que",
+   "debut_ms": 6399,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6549,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 6698,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 6970,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bu",
+   "debut_ms": 7079,
+   "duree_ms": 245
+  }
+ ]
+}

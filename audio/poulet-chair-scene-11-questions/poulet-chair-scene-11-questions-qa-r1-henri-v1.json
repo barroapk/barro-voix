@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-11-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux faire des traits pour compter les morts, et demander à un proche de t'aider pour les chiffres. L'important, c'est de noter chaque jour.",
+ "texte_prononce": "Tu peux faire des traits pour compter les morts, et demander à un proche de t'aider pour les chiffres. L'important, c'est de noter chaque jour.",
+ "substitutions": [],
+ "duree_ms": 8880,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 295,
+   "duree_ms": 163
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 471,
+   "duree_ms": 204
+  },
+  {
+   "texte": "des",
+   "debut_ms": 689,
+   "duree_ms": 122
+  },
+  {
+   "texte": "traits",
+   "debut_ms": 824,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1069,
+   "duree_ms": 204
+  },
+  {
+   "texte": "compter",
+   "debut_ms": 1286,
+   "duree_ms": 326
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1626,
+   "duree_ms": 95
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 1735,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2428,
+   "duree_ms": 41
+  },
+  {
+   "texte": "demander",
+   "debut_ms": 2482,
+   "duree_ms": 448
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2944,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3026,
+   "duree_ms": 68
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 3107,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3420,
+   "duree_ms": 136
+  },
+  {
+   "texte": "t'aider",
+   "debut_ms": 3569,
+   "duree_ms": 285
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3868,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4045,
+   "duree_ms": 95
+  },
+  {
+   "texte": "chiffres",
+   "debut_ms": 4153,
+   "duree_ms": 503
+  },
+  {
+   "texte": "L'important",
+   "debut_ms": 5611,
+   "duree_ms": 693
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 6617,
+   "duree_ms": 122
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6753,
+   "duree_ms": 95
+  },
+  {
+   "texte": "noter",
+   "debut_ms": 6861,
+   "duree_ms": 312
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 7188,
+   "duree_ms": 231
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 7432,
+   "duree_ms": 516
+  }
+ ]
+}

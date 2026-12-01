@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un aliment moisi rend les poulets malades. S'il sent mauvais ou s'il a des taches, on ne le donne pas.",
+ "texte_prononce": "Un aliment moisi rend les poulets malades. S'il sent mauvais ou s'il a des taches, on ne le donne pas.",
+ "substitutions": [],
+ "duree_ms": 6888,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 295,
+   "duree_ms": 380
+  },
+  {
+   "texte": "moisi",
+   "debut_ms": 689,
+   "duree_ms": 353
+  },
+  {
+   "texte": "rend",
+   "debut_ms": 1055,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1191,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1314,
+   "duree_ms": 245
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 1572,
+   "duree_ms": 557
+  },
+  {
+   "texte": "S'il",
+   "debut_ms": 3084,
+   "duree_ms": 326
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 3424,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mauvais",
+   "debut_ms": 3601,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3886,
+   "duree_ms": 95
+  },
+  {
+   "texte": "s'il",
+   "debut_ms": 3995,
+   "duree_ms": 231
+  },
+  {
+   "texte": "a",
+   "debut_ms": 4239,
+   "duree_ms": 41
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4293,
+   "duree_ms": 122
+  },
+  {
+   "texte": "taches",
+   "debut_ms": 4429,
+   "duree_ms": 462
+  },
+  {
+   "texte": "on",
+   "debut_ms": 5122,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5190,
+   "duree_ms": 82
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5285,
+   "duree_ms": 95
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 5394,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5625,
+   "duree_ms": 312
+  }
+ ]
+}

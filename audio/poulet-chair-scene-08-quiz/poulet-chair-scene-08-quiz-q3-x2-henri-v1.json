@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vide l'abreuvoir, frotte-le, rince-le, puis remplis-le d'eau propre. Cela prend quelques minutes.",
+ "texte_prononce": "Vide l'abreuvoir, frotte-le, rince-le, puis remplis-le d'eau propre. Cela prend quelques minutes.",
+ "substitutions": [],
+ "duree_ms": 7728,
+ "reperes": [
+  {
+   "texte": "Vide",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "l'abreuvoir",
+   "debut_ms": 417,
+   "duree_ms": 639
+  },
+  {
+   "texte": "frotte-le",
+   "debut_ms": 1314,
+   "duree_ms": 489
+  },
+  {
+   "texte": "rince-le",
+   "debut_ms": 2129,
+   "duree_ms": 530
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 2958,
+   "duree_ms": 190
+  },
+  {
+   "texte": "remplis-le",
+   "debut_ms": 3161,
+   "duree_ms": 435
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 3610,
+   "duree_ms": 122
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 3746,
+   "duree_ms": 516
+  },
+  {
+   "texte": "Cela",
+   "debut_ms": 5204,
+   "duree_ms": 367
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 5584,
+   "duree_ms": 217
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 5815,
+   "duree_ms": 367
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 6196,
+   "duree_ms": 598
+  }
+ ]
+}

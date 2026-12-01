@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vérifie les abreuvoirs plusieurs fois par jour, et remplis-les avant qu'ils soient vides.",
+ "texte_prononce": "Vérifie les abreuvoirs plusieurs fois par jour, et remplis-les avant qu'ils soient vides.",
+ "substitutions": [],
+ "duree_ms": 5520,
+ "reperes": [
+  {
+   "texte": "Vérifie",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "les",
+   "debut_ms": 661,
+   "duree_ms": 95
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 770,
+   "duree_ms": 503
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 1286,
+   "duree_ms": 421
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 1721,
+   "duree_ms": 190
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1925,
+   "duree_ms": 204
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 2142,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2890,
+   "duree_ms": 54
+  },
+  {
+   "texte": "remplis-les",
+   "debut_ms": 2958,
+   "duree_ms": 476
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3447,
+   "duree_ms": 217
+  },
+  {
+   "texte": "qu'ils",
+   "debut_ms": 3678,
+   "duree_ms": 231
+  },
+  {
+   "texte": "soient",
+   "debut_ms": 3922,
+   "duree_ms": 190
+  },
+  {
+   "texte": "vides",
+   "debut_ms": 4126,
+   "duree_ms": 435
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-07-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Compare les prix, et vérifie toujours que rien n'est moisi ni humide avant d'acheter.",
+ "texte_prononce": "Compare les prix, et vérifie toujours que rien n'est moisi ni humide avant d'acheter.",
+ "substitutions": [],
+ "duree_ms": 5184,
+ "reperes": [
+  {
+   "texte": "Compare",
+   "debut_ms": 104,
+   "duree_ms": 394
+  },
+  {
+   "texte": "les",
+   "debut_ms": 512,
+   "duree_ms": 95
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 621,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1327,
+   "duree_ms": 68
+  },
+  {
+   "texte": "vérifie",
+   "debut_ms": 1409,
+   "duree_ms": 448
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 1871,
+   "duree_ms": 394
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2278,
+   "duree_ms": 136
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 2428,
+   "duree_ms": 190
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 2632,
+   "duree_ms": 95
+  },
+  {
+   "texte": "moisi",
+   "debut_ms": 2740,
+   "duree_ms": 326
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 3080,
+   "duree_ms": 136
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 3229,
+   "duree_ms": 258
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3501,
+   "duree_ms": 149
+  },
+  {
+   "texte": "d'acheter",
+   "debut_ms": 3664,
+   "duree_ms": 571
+  }
+ ]
+}

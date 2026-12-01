@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à goûter une marmite de riz : tu prends un peu à plusieurs endroits, pas seulement sur le dessus.",
+ "texte_prononce": "Pense à goûter une marmite de riz : tu prends un peu à plusieurs endroits, pas seulement sur le dessus.",
+ "substitutions": [],
+ "duree_ms": 6120,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "à",
+   "debut_ms": 403,
+   "duree_ms": 68
+  },
+  {
+   "texte": "goûter",
+   "debut_ms": 485,
+   "duree_ms": 326
+  },
+  {
+   "texte": "une",
+   "debut_ms": 824,
+   "duree_ms": 95
+  },
+  {
+   "texte": "marmite",
+   "debut_ms": 933,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1273,
+   "duree_ms": 122
+  },
+  {
+   "texte": "riz",
+   "debut_ms": 1409,
+   "duree_ms": 217
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1898,
+   "duree_ms": 149
+  },
+  {
+   "texte": "prends",
+   "debut_ms": 2061,
+   "duree_ms": 231
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2305,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 2387,
+   "duree_ms": 163
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2564,
+   "duree_ms": 95
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 2672,
+   "duree_ms": 421
+  },
+  {
+   "texte": "endroits",
+   "debut_ms": 3107,
+   "duree_ms": 448
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3882,
+   "duree_ms": 149
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 4045,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4411,
+   "duree_ms": 190
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4615,
+   "duree_ms": 82
+  },
+  {
+   "texte": "dessus",
+   "debut_ms": 4710,
+   "duree_ms": 448
+  }
+ ]
+}

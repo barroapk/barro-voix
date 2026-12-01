@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le soleil chauffe l'aliment et l'abîme. On le garde au sec et à l'ombre.",
+ "texte_prononce": "Le soleil chauffe l'aliment et l'abîme. On le garde au sec et à l'ombre.",
+ "substitutions": [],
+ "duree_ms": 5616,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 362,
+   "duree_ms": 326
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 702,
+   "duree_ms": 312
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 1028,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1436,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'abîme",
+   "debut_ms": 1490,
+   "duree_ms": 584
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3016,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3193,
+   "duree_ms": 122
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 3329,
+   "duree_ms": 299
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3641,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 3723,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3995,
+   "duree_ms": 82
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4090,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 4144,
+   "duree_ms": 530
+  }
+ ]
+}

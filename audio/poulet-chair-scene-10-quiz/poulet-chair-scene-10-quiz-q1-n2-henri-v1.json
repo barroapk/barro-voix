@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La faim ne fait pas ouvrir le bec. Ce sont les signes d'un poulet qui souffre du chaud.",
+ "texte_prononce": "La faim ne fait pas ouvrir le bec. Ce sont les signes d'un poulet qui souffre du chaud.",
+ "substitutions": [],
+ "duree_ms": 6288,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "faim",
+   "debut_ms": 349,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 553,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 689,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 865,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 1028,
+   "duree_ms": 340
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1382,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 1490,
+   "duree_ms": 530
+  },
+  {
+   "texte": "Ce",
+   "debut_ms": 2976,
+   "duree_ms": 258
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 3247,
+   "duree_ms": 149
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3410,
+   "duree_ms": 136
+  },
+  {
+   "texte": "signes",
+   "debut_ms": 3560,
+   "duree_ms": 272
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 3845,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 3995,
+   "duree_ms": 272
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4280,
+   "duree_ms": 177
+  },
+  {
+   "texte": "souffre",
+   "debut_ms": 4470,
+   "duree_ms": 340
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4823,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 4973,
+   "duree_ms": 367
+  }
+ ]
+}

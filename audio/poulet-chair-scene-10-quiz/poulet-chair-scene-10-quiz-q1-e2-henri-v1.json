@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bec ouvert, ailes écartées du corps : que ressent ce poulet ?",
+ "texte_prononce": "Bec ouvert, ailes écartées du corps : que ressent ce poulet ?",
+ "substitutions": [],
+ "duree_ms": 4152,
+ "reperes": [
+  {
+   "texte": "Bec",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 412,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ailes",
+   "debut_ms": 1125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "écartées",
+   "debut_ms": 1225,
+   "duree_ms": 425
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1662,
+   "duree_ms": 112
+  },
+  {
+   "texte": "corps",
+   "debut_ms": 1788,
+   "duree_ms": 350
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ressent",
+   "debut_ms": 2462,
+   "duree_ms": 275
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2750,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2900,
+   "duree_ms": 375
+  }
+ ]
+}

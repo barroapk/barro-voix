@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-09-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Demande-le au vendeur de tes poussins : chaque souche a son tableau, qui donne le poids attendu semaine après semaine.",
+ "texte_prononce": "Demande-le au vendeur de tes poussins : chaque souche a son tableau, qui donne le poids attendu semaine après semaine.",
+ "substitutions": [],
+ "duree_ms": 7032,
+ "reperes": [
+  {
+   "texte": "Demande-le",
+   "debut_ms": 104,
+   "duree_ms": 557
+  },
+  {
+   "texte": "au",
+   "debut_ms": 675,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 770,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1151,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1286,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 1436,
+   "duree_ms": 489
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2183,
+   "duree_ms": 285
+  },
+  {
+   "texte": "souche",
+   "debut_ms": 2482,
+   "duree_ms": 272
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2767,
+   "duree_ms": 68
+  },
+  {
+   "texte": "son",
+   "debut_ms": 2849,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tableau",
+   "debut_ms": 3012,
+   "duree_ms": 462
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3746,
+   "duree_ms": 163
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 3922,
+   "duree_ms": 204
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4140,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 4276,
+   "duree_ms": 204
+  },
+  {
+   "texte": "attendu",
+   "debut_ms": 4493,
+   "duree_ms": 421
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 4928,
+   "duree_ms": 326
+  },
+  {
+   "texte": "après",
+   "debut_ms": 5267,
+   "duree_ms": 285
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 5566,
+   "duree_ms": 530
+  }
+ ]
+}

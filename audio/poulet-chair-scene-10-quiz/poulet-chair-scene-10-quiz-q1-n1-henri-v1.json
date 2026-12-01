@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poulet qui a froid se serre contre les autres, ailes collées. Bec ouvert et ailes écartées, c'est la chaleur.",
+ "texte_prononce": "Un poulet qui a froid se serre contre les autres, ailes collées. Bec ouvert et ailes écartées, c'est la chaleur.",
+ "substitutions": [],
+ "duree_ms": 7752,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 308,
+   "duree_ms": 272
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 593,
+   "duree_ms": 217
+  },
+  {
+   "texte": "a",
+   "debut_ms": 824,
+   "duree_ms": 68
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 906,
+   "duree_ms": 258
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1178,
+   "duree_ms": 149
+  },
+  {
+   "texte": "serre",
+   "debut_ms": 1341,
+   "duree_ms": 190
+  },
+  {
+   "texte": "contre",
+   "debut_ms": 1545,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1871,
+   "duree_ms": 95
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 1979,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ailes",
+   "debut_ms": 2645,
+   "duree_ms": 109
+  },
+  {
+   "texte": "collées",
+   "debut_ms": 2767,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Bec",
+   "debut_ms": 4144,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 4497,
+   "duree_ms": 299
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4810,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ailes",
+   "debut_ms": 4905,
+   "duree_ms": 95
+  },
+  {
+   "texte": "écartées",
+   "debut_ms": 5014,
+   "duree_ms": 652
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5965,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6101,
+   "duree_ms": 109
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 6223,
+   "duree_ms": 598
+  }
+ ]
+}

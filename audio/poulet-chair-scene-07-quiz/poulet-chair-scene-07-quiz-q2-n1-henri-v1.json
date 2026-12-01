@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Changer d'un coup dérange le ventre des poulets : ils mangent moins pendant quelques jours. On mélange petit à petit.",
+ "texte_prononce": "Changer d'un coup dérange le ventre des poulets : ils mangent moins pendant quelques jours. On mélange petit à petit.",
+ "substitutions": [],
+ "duree_ms": 7704,
+ "reperes": [
+  {
+   "texte": "Changer",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 593,
+   "duree_ms": 149
+  },
+  {
+   "texte": "coup",
+   "debut_ms": 757,
+   "duree_ms": 149
+  },
+  {
+   "texte": "dérange",
+   "debut_ms": 920,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1286,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ventre",
+   "debut_ms": 1409,
+   "duree_ms": 312
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1735,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1857,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2523,
+   "duree_ms": 109
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 2645,
+   "duree_ms": 231
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2890,
+   "duree_ms": 204
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 3107,
+   "duree_ms": 312
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 3433,
+   "duree_ms": 380
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 3827,
+   "duree_ms": 516
+  },
+  {
+   "texte": "On",
+   "debut_ms": 5285,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mélange",
+   "debut_ms": 5462,
+   "duree_ms": 353
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 5829,
+   "duree_ms": 272
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6114,
+   "duree_ms": 136
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 6264,
+   "duree_ms": 489
+  }
+ ]
+}

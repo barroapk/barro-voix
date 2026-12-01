@@ -1,0 +1,157 @@
+{
+ "scene": "poulet-chair-scene-07-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Parce que le poulet change vite. Jeune, il construit ses muscles et a besoin de beaucoup de protéines. Plus grand, il a surtout besoin d'énergie pour prendre du poids.",
+ "texte_prononce": "Parce que le poulet change vite. Jeune, il construit ses muscles et a besoin de beaucoup de protéines. Plus grand, il a surtout besoin d'énergie pour prendre du poids.",
+ "substitutions": [],
+ "duree_ms": 11880,
+ "reperes": [
+  {
+   "texte": "Parce",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "que",
+   "debut_ms": 417,
+   "duree_ms": 95
+  },
+  {
+   "texte": "le",
+   "debut_ms": 526,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 648,
+   "duree_ms": 272
+  },
+  {
+   "texte": "change",
+   "debut_ms": 933,
+   "duree_ms": 299
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1246,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Jeune",
+   "debut_ms": 2649,
+   "duree_ms": 489
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3505,
+   "duree_ms": 122
+  },
+  {
+   "texte": "construit",
+   "debut_ms": 3641,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4130,
+   "duree_ms": 122
+  },
+  {
+   "texte": "muscles",
+   "debut_ms": 4266,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4660,
+   "duree_ms": 82
+  },
+  {
+   "texte": "a",
+   "debut_ms": 4755,
+   "duree_ms": 54
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 4823,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5245,
+   "duree_ms": 136
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 5394,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5720,
+   "duree_ms": 122
+  },
+  {
+   "texte": "protéines",
+   "debut_ms": 5856,
+   "duree_ms": 707
+  },
+  {
+   "texte": "Plus",
+   "debut_ms": 7500,
+   "duree_ms": 177
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 7690,
+   "duree_ms": 326
+  },
+  {
+   "texte": "il",
+   "debut_ms": 8397,
+   "duree_ms": 109
+  },
+  {
+   "texte": "a",
+   "debut_ms": 8519,
+   "duree_ms": 54
+  },
+  {
+   "texte": "surtout",
+   "debut_ms": 8587,
+   "duree_ms": 380
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 8981,
+   "duree_ms": 367
+  },
+  {
+   "texte": "d'énergie",
+   "debut_ms": 9361,
+   "duree_ms": 489
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 9864,
+   "duree_ms": 217
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 10095,
+   "duree_ms": 340
+  },
+  {
+   "texte": "du",
+   "debut_ms": 10448,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 10571,
+   "duree_ms": 353
+  }
+ ]
+}

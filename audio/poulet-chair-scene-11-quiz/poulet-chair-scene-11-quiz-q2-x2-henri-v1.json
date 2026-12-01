@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Semaine après semaine, tu vois si tes poulets suivent le tableau de poids du vendeur.",
+ "texte_prononce": "Semaine après semaine, tu vois si tes poulets suivent le tableau de poids du vendeur.",
+ "substitutions": [],
+ "duree_ms": 5472,
+ "reperes": [
+  {
+   "texte": "Semaine",
+   "debut_ms": 104,
+   "duree_ms": 448
+  },
+  {
+   "texte": "après",
+   "debut_ms": 566,
+   "duree_ms": 285
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 865,
+   "duree_ms": 476
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1680,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vois",
+   "debut_ms": 1830,
+   "duree_ms": 190
+  },
+  {
+   "texte": "si",
+   "debut_ms": 2034,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2210,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2360,
+   "duree_ms": 272
+  },
+  {
+   "texte": "suivent",
+   "debut_ms": 2645,
+   "duree_ms": 231
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2890,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tableau",
+   "debut_ms": 3039,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3392,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 3528,
+   "duree_ms": 190
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3732,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 3854,
+   "duree_ms": 652
+  }
+ ]
+}

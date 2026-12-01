@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une fois par semaine, quelle mesure écrire dans le cahier ?",
+ "texte_prononce": "Une fois par semaine, quelle mesure écrire dans le cahier ?",
+ "substitutions": [],
+ "duree_ms": 3840,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 300,
+   "duree_ms": 175
+  },
+  {
+   "texte": "par",
+   "debut_ms": 488,
+   "duree_ms": 188
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 688,
+   "duree_ms": 425
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 1438,
+   "duree_ms": 188
+  },
+  {
+   "texte": "mesure",
+   "debut_ms": 1638,
+   "duree_ms": 338
+  },
+  {
+   "texte": "écrire",
+   "debut_ms": 1988,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2312,
+   "duree_ms": 100
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2425,
+   "duree_ms": 88
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2525,
+   "duree_ms": 438
+  }
+ ]
+}

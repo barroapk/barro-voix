@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les rats mangent l'aliment et salissent les sacs. Range dans un endroit fermé, à l'abri.",
+ "texte_prononce": "Les rats mangent l'aliment et salissent les sacs. Range dans un endroit fermé, à l'abri.",
+ "substitutions": [],
+ "duree_ms": 6456,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "rats",
+   "debut_ms": 322,
+   "duree_ms": 109
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 444,
+   "duree_ms": 245
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 702,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1083,
+   "duree_ms": 82
+  },
+  {
+   "texte": "salissent",
+   "debut_ms": 1178,
+   "duree_ms": 380
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1572,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 1721,
+   "duree_ms": 543
+  },
+  {
+   "texte": "Range",
+   "debut_ms": 3220,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3573,
+   "duree_ms": 149
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3736,
+   "duree_ms": 122
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 3872,
+   "duree_ms": 312
+  },
+  {
+   "texte": "fermé",
+   "debut_ms": 4198,
+   "duree_ms": 476
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4959,
+   "duree_ms": 82
+  },
+  {
+   "texte": "l'abri",
+   "debut_ms": 5054,
+   "duree_ms": 448
+  }
+ ]
+}

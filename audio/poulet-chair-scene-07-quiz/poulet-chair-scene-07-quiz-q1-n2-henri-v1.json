@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trente jours, c'est bien trop long : à cet âge, le poulet mange déjà l'aliment de finition.",
+ "texte_prononce": "Trente jours, c'est bien trop long : à cet âge, le poulet mange déjà l'aliment de finition.",
+ "substitutions": [],
+ "duree_ms": 6144,
+ "reperes": [
+  {
+   "texte": "Trente",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 390,
+   "duree_ms": 367
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1055,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1205,
+   "duree_ms": 217
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1436,
+   "duree_ms": 204
+  },
+  {
+   "texte": "long",
+   "debut_ms": 1653,
+   "duree_ms": 245
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2088,
+   "duree_ms": 54
+  },
+  {
+   "texte": "cet",
+   "debut_ms": 2156,
+   "duree_ms": 258
+  },
+  {
+   "texte": "âge",
+   "debut_ms": 2428,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3093,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 3257,
+   "duree_ms": 245
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 3515,
+   "duree_ms": 231
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 3759,
+   "duree_ms": 299
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 4072,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4425,
+   "duree_ms": 136
+  },
+  {
+   "texte": "finition",
+   "debut_ms": 4574,
+   "duree_ms": 598
+  }
+ ]
+}

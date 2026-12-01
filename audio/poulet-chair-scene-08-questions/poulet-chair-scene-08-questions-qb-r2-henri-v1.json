@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-08-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si un jour ils boivent beaucoup moins que d'habitude, regarde-les de près : ils sont peut-être malades.",
+ "texte_prononce": "Si un jour ils boivent beaucoup moins que d'habitude, regarde-les de près : ils sont peut-être malades.",
+ "substitutions": [],
+ "duree_ms": 6336,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "un",
+   "debut_ms": 417,
+   "duree_ms": 82
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 512,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 757,
+   "duree_ms": 95
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 865,
+   "duree_ms": 272
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1151,
+   "duree_ms": 312
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1477,
+   "duree_ms": 217
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1708,
+   "duree_ms": 136
+  },
+  {
+   "texte": "d'habitude",
+   "debut_ms": 1857,
+   "duree_ms": 598
+  },
+  {
+   "texte": "regarde-les",
+   "debut_ms": 2781,
+   "duree_ms": 476
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3270,
+   "duree_ms": 136
+  },
+  {
+   "texte": "près",
+   "debut_ms": 3420,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 4017,
+   "duree_ms": 177
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 4208,
+   "duree_ms": 163
+  },
+  {
+   "texte": "peut-être",
+   "debut_ms": 4384,
+   "duree_ms": 462
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 4860,
+   "duree_ms": 516
+  }
+ ]
+}

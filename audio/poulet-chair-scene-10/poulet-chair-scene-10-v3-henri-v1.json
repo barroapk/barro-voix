@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-10",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ils restent couchés et mangent moins. Plus loin, à l'ombre, avec de l'air et de l'eau fraîche, d'autres poulets restent calmes.",
+ "texte_prononce": "Ils restent couchés et mangent moins. Plus loin, à l'ombre, avec de l'air et de l'eau fraîche, d'autres poulets restent calmes.",
+ "substitutions": [],
+ "duree_ms": 7512,
+ "reperes": [
+  {
+   "texte": "Ils",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 325,
+   "duree_ms": 300
+  },
+  {
+   "texte": "couchés",
+   "debut_ms": 638,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1012,
+   "duree_ms": 50
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 1075,
+   "duree_ms": 212
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1300,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Plus",
+   "debut_ms": 2475,
+   "duree_ms": 175
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 2662,
+   "duree_ms": 300
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3212,
+   "duree_ms": 75
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 3300,
+   "duree_ms": 288
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3888,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4075,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 4188,
+   "duree_ms": 175
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4375,
+   "duree_ms": 25
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 4525,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 4662,
+   "duree_ms": 450
+  },
+  {
+   "texte": "d'autres",
+   "debut_ms": 5325,
+   "duree_ms": 312
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 5650,
+   "duree_ms": 225
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 5888,
+   "duree_ms": 288
+  },
+  {
+   "texte": "calmes",
+   "debut_ms": 6188,
+   "duree_ms": 462
+  }
+ ]
+}

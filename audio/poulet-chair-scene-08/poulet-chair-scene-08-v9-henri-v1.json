@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-08",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cette semaine, note combien de litres d'eau tes poulets boivent en une journée. Dans la prochaine leçon, nous verrons comment peser tes poulets et suivre leur croissance.",
+ "texte_prononce": "Cette semaine, note combien de litres d'eau tes poulets boivent en une journée. Dans la prochaine leçon, nous verrons comment peser tes poulets et suivre leur croissance.",
+ "substitutions": [],
+ "duree_ms": 9408,
+ "reperes": [
+  {
+   "texte": "Cette",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 412,
+   "duree_ms": 412
+  },
+  {
+   "texte": "note",
+   "debut_ms": 1150,
+   "duree_ms": 212
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1375,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1712,
+   "duree_ms": 88
+  },
+  {
+   "texte": "litres",
+   "debut_ms": 1812,
+   "duree_ms": 288
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 2112,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2238,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2388,
+   "duree_ms": 262
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 2662,
+   "duree_ms": 238
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2912,
+   "duree_ms": 50
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 3125,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4450,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4662,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 4775,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 5175,
+   "duree_ms": 400
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 5875,
+   "duree_ms": 100
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 5988,
+   "duree_ms": 225
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 6225,
+   "duree_ms": 300
+  },
+  {
+   "texte": "peser",
+   "debut_ms": 6538,
+   "duree_ms": 288
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 6975,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7250,
+   "duree_ms": 62
+  },
+  {
+   "texte": "suivre",
+   "debut_ms": 7325,
+   "duree_ms": 300
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 7638,
+   "duree_ms": 112
+  },
+  {
+   "texte": "croissance",
+   "debut_ms": 7762,
+   "duree_ms": 762
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque aliment est fait pour l'âge du poulet. Jeune, il a besoin de beaucoup de protéines, ce qui fait pousser les muscles. Plus grand, il a surtout besoin d'énergie.",
+ "texte_prononce": "Chaque aliment est fait pour l'âge du poulet. Jeune, il a besoin de beaucoup de protéines, ce qui fait pousser les muscles. Plus grand, il a surtout besoin d'énergie.",
+ "substitutions": [],
+ "duree_ms": 10752,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 450,
+   "duree_ms": 288
+  },
+  {
+   "texte": "est",
+   "debut_ms": 750,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 825,
+   "duree_ms": 150
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 988,
+   "duree_ms": 162
+  },
+  {
+   "texte": "l'âge",
+   "debut_ms": 1162,
+   "duree_ms": 175
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1350,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1475,
+   "duree_ms": 375
+  },
+  {
+   "texte": "Jeune",
+   "debut_ms": 2712,
+   "duree_ms": 450
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3488,
+   "duree_ms": 112
+  },
+  {
+   "texte": "a",
+   "debut_ms": 3612,
+   "duree_ms": 38
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 3662,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4012,
+   "duree_ms": 125
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 4150,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4450,
+   "duree_ms": 112
+  },
+  {
+   "texte": "protéines",
+   "debut_ms": 4575,
+   "duree_ms": 538
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 5412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5550,
+   "duree_ms": 162
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 5725,
+   "duree_ms": 138
+  },
+  {
+   "texte": "pousser",
+   "debut_ms": 5875,
+   "duree_ms": 288
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6175,
+   "duree_ms": 75
+  },
+  {
+   "texte": "muscles",
+   "debut_ms": 6262,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Plus",
+   "debut_ms": 7612,
+   "duree_ms": 162
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 7788,
+   "duree_ms": 300
+  },
+  {
+   "texte": "il",
+   "debut_ms": 8425,
+   "duree_ms": 100
+  },
+  {
+   "texte": "a",
+   "debut_ms": 8538,
+   "duree_ms": 50
+  },
+  {
+   "texte": "surtout",
+   "debut_ms": 8600,
+   "duree_ms": 350
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 8962,
+   "duree_ms": 338
+  },
+  {
+   "texte": "d'énergie",
+   "debut_ms": 9312,
+   "duree_ms": 562
+  }
+ ]
+}

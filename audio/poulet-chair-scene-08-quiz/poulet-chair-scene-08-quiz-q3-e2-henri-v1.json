@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quelle fréquence nettoie-t-on les abreuvoirs ?",
+ "texte_prononce": "À quelle fréquence nettoie-t-on les abreuvoirs ?",
+ "substitutions": [],
+ "duree_ms": 3144,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 262,
+   "duree_ms": 212
+  },
+  {
+   "texte": "fréquence",
+   "debut_ms": 488,
+   "duree_ms": 438
+  },
+  {
+   "texte": "nettoie-t-on",
+   "debut_ms": 938,
+   "duree_ms": 525
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1475,
+   "duree_ms": 100
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 1588,
+   "duree_ms": 675
+  }
+ ]
+}

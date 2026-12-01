@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Troisième geste : ne pas déranger les poulets aux heures chaudes. Chaque effort leur donne encore plus chaud.",
+ "texte_prononce": "Troisième geste : ne pas déranger les poulets aux heures chaudes. Chaque effort leur donne encore plus chaud.",
+ "substitutions": [],
+ "duree_ms": 6864,
+ "reperes": [
+  {
+   "texte": "Troisième",
+   "debut_ms": 104,
+   "duree_ms": 421
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 539,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1151,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1286,
+   "duree_ms": 136
+  },
+  {
+   "texte": "déranger",
+   "debut_ms": 1436,
+   "duree_ms": 421
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1871,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1979,
+   "duree_ms": 245
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 2238,
+   "duree_ms": 82
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 2333,
+   "duree_ms": 204
+  },
+  {
+   "texte": "chaudes",
+   "debut_ms": 2550,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Chaque",
+   "debut_ms": 3940,
+   "duree_ms": 367
+  },
+  {
+   "texte": "effort",
+   "debut_ms": 4321,
+   "duree_ms": 340
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 4674,
+   "duree_ms": 136
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 4823,
+   "duree_ms": 204
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 5041,
+   "duree_ms": 312
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5367,
+   "duree_ms": 190
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 5571,
+   "duree_ms": 353
+  }
+ ]
+}

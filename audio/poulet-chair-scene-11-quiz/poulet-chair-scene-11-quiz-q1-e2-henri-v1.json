@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque jour, qu'écris-tu dans ton cahier d'élevage ?",
+ "texte_prononce": "Chaque jour, qu'écris-tu dans ton cahier d'élevage ?",
+ "substitutions": [],
+ "duree_ms": 3552,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 412,
+   "duree_ms": 325
+  },
+  {
+   "texte": "qu'écris-tu",
+   "debut_ms": 1025,
+   "duree_ms": 462
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1500,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1638,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 1788,
+   "duree_ms": 262
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 2062,
+   "duree_ms": 612
+  }
+ ]
+}

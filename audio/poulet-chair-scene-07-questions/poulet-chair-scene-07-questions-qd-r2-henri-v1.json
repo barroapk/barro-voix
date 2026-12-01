@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-07-questions",
+ "segment": "qd-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Fais le calcul avec tes prix locaux. Le module trois t'apprendra à calculer tes coûts.",
+ "texte_prononce": "Fais le calcul avec tes prix locaux. Le module trois t'apprendra à calculer tes coûts.",
+ "substitutions": [],
+ "duree_ms": 6240,
+ "reperes": [
+  {
+   "texte": "Fais",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "le",
+   "debut_ms": 335,
+   "duree_ms": 95
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 444,
+   "duree_ms": 421
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 879,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1096,
+   "duree_ms": 136
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1246,
+   "duree_ms": 190
+  },
+  {
+   "texte": "locaux",
+   "debut_ms": 1449,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2894,
+   "duree_ms": 204
+  },
+  {
+   "texte": "module",
+   "debut_ms": 3111,
+   "duree_ms": 326
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 3451,
+   "duree_ms": 204
+  },
+  {
+   "texte": "t'apprendra",
+   "debut_ms": 3668,
+   "duree_ms": 557
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4239,
+   "duree_ms": 68
+  },
+  {
+   "texte": "calculer",
+   "debut_ms": 4321,
+   "duree_ms": 476
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4810,
+   "duree_ms": 149
+  },
+  {
+   "texte": "coûts",
+   "debut_ms": 4973,
+   "duree_ms": 326
+  }
+ ]
+}

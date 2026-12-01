@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-11",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour commencer, fais un tableau simple : la date, l'âge des poulets, les morts, l'aliment en kilos, l'eau en litres, la température, et une case pour tes remarques.",
+ "texte_prononce": "Pour commencer, fais un tableau simple : la date, l'âge des poulets, les morts, l'aliment en kilos, l'eau en litres, la température, et une case pour tes remarques.",
+ "substitutions": [],
+ "duree_ms": 9984,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "commencer",
+   "debut_ms": 312,
+   "duree_ms": 575
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 1175,
+   "duree_ms": 150
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1338,
+   "duree_ms": 75
+  },
+  {
+   "texte": "tableau",
+   "debut_ms": 1425,
+   "duree_ms": 312
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 1750,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2275,
+   "duree_ms": 100
+  },
+  {
+   "texte": "date",
+   "debut_ms": 2388,
+   "duree_ms": 250
+  },
+  {
+   "texte": "l'âge",
+   "debut_ms": 2988,
+   "duree_ms": 238
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3238,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3362,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4038,
+   "duree_ms": 138
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 4188,
+   "duree_ms": 288
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 4762,
+   "duree_ms": 338
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5112,
+   "duree_ms": 62
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 5188,
+   "duree_ms": 388
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5775,
+   "duree_ms": 125
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5912,
+   "duree_ms": 75
+  },
+  {
+   "texte": "litres",
+   "debut_ms": 6000,
+   "duree_ms": 288
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6588,
+   "duree_ms": 138
+  },
+  {
+   "texte": "température",
+   "debut_ms": 6738,
+   "duree_ms": 738
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7800,
+   "duree_ms": 38
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7850,
+   "duree_ms": 125
+  },
+  {
+   "texte": "case",
+   "debut_ms": 7988,
+   "duree_ms": 250
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 8250,
+   "duree_ms": 150
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 8412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "remarques",
+   "debut_ms": 8525,
+   "duree_ms": 575
+  }
+ ]
+}

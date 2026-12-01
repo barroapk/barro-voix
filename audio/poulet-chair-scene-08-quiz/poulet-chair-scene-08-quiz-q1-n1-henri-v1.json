@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non : les poulets boivent aussi le soir et la nuit. Un abreuvoir ne doit jamais être vide.",
+ "texte_prononce": "Non : les poulets boivent aussi le soir et la nuit. Un abreuvoir ne doit jamais être vide.",
+ "substitutions": [],
+ "duree_ms": 6528,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "les",
+   "debut_ms": 675,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 797,
+   "duree_ms": 272
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 1083,
+   "duree_ms": 258
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 1354,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1640,
+   "duree_ms": 136
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 1789,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2061,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2102,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 2197,
+   "duree_ms": 340
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3478,
+   "duree_ms": 163
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 3655,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4171,
+   "duree_ms": 122
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 4307,
+   "duree_ms": 163
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 4484,
+   "duree_ms": 312
+  },
+  {
+   "texte": "être",
+   "debut_ms": 4810,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 5136,
+   "duree_ms": 448
+  }
+ ]
+}

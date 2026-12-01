@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En saison chaude, ajoute des abreuvoirs et remplis-les plus souvent.",
+ "texte_prononce": "En saison chaude, ajoute des abreuvoirs et remplis-les plus souvent.",
+ "substitutions": [],
+ "duree_ms": 4656,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 295,
+   "duree_ms": 380
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 689,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ajoute",
+   "debut_ms": 1449,
+   "duree_ms": 353
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1816,
+   "duree_ms": 122
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 1952,
+   "duree_ms": 543
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2509,
+   "duree_ms": 54
+  },
+  {
+   "texte": "remplis-les",
+   "debut_ms": 2577,
+   "duree_ms": 462
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3053,
+   "duree_ms": 190
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 3257,
+   "duree_ms": 435
+  }
+ ]
+}

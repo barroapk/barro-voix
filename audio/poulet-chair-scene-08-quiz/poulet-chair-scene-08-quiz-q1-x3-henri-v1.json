@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "De l'eau propre et à volonté, c'est la première règle de l'éleveur.",
+ "texte_prononce": "De l'eau propre et à volonté, c'est la première règle de l'éleveur.",
+ "substitutions": [],
+ "duree_ms": 4536,
+ "reperes": [
+  {
+   "texte": "De",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 335,
+   "duree_ms": 122
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 471,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 824,
+   "duree_ms": 54
+  },
+  {
+   "texte": "à",
+   "debut_ms": 892,
+   "duree_ms": 54
+  },
+  {
+   "texte": "volonté",
+   "debut_ms": 960,
+   "duree_ms": 598
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1898,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2047,
+   "duree_ms": 109
+  },
+  {
+   "texte": "première",
+   "debut_ms": 2170,
+   "duree_ms": 367
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 2550,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2835,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'éleveur",
+   "debut_ms": 2944,
+   "duree_ms": 639
+  }
+ ]
+}

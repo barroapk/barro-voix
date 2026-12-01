@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'étiquette du sac te le dit toujours : démarrage, croissance ou finition. Lis-la avant de servir.",
+ "texte_prononce": "L'étiquette du sac te le dit toujours : démarrage, croissance ou finition. Lis-la avant de servir.",
+ "substitutions": [],
+ "duree_ms": 7752,
+ "reperes": [
+  {
+   "texte": "L'étiquette",
+   "debut_ms": 104,
+   "duree_ms": 611
+  },
+  {
+   "texte": "du",
+   "debut_ms": 729,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sac",
+   "debut_ms": 879,
+   "duree_ms": 258
+  },
+  {
+   "texte": "te",
+   "debut_ms": 1151,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1286,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dit",
+   "debut_ms": 1409,
+   "duree_ms": 149
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 1572,
+   "duree_ms": 530
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 2278,
+   "duree_ms": 679
+  },
+  {
+   "texte": "croissance",
+   "debut_ms": 3216,
+   "duree_ms": 530
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3759,
+   "duree_ms": 68
+  },
+  {
+   "texte": "finition",
+   "debut_ms": 3841,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Lis-la",
+   "debut_ms": 5394,
+   "duree_ms": 367
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 5774,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6005,
+   "duree_ms": 136
+  },
+  {
+   "texte": "servir",
+   "debut_ms": 6155,
+   "duree_ms": 652
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour changer d'aliment, ne change jamais d'un coup. Mélange l'ancien et le nouveau pendant quelques jours.",
+ "texte_prononce": "Pour changer d'aliment, ne change jamais d'un coup. Mélange l'ancien et le nouveau pendant quelques jours.",
+ "substitutions": [],
+ "duree_ms": 6552,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "changer",
+   "debut_ms": 325,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'aliment",
+   "debut_ms": 650,
+   "duree_ms": 438
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1325,
+   "duree_ms": 112
+  },
+  {
+   "texte": "change",
+   "debut_ms": 1450,
+   "duree_ms": 262
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 1725,
+   "duree_ms": 238
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 1975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "coup",
+   "debut_ms": 2125,
+   "duree_ms": 288
+  },
+  {
+   "texte": "Mélange",
+   "debut_ms": 3275,
+   "duree_ms": 438
+  },
+  {
+   "texte": "l'ancien",
+   "debut_ms": 3725,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4100,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4138,
+   "duree_ms": 88
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 4238,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 4525,
+   "duree_ms": 288
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 4825,
+   "duree_ms": 350
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 5188,
+   "duree_ms": 475
+  }
+ ]
+}

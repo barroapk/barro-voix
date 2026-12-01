@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tôt le matin et le soir, l'air est plus frais : le poulet mange mieux et supporte mieux la journée.",
+ "texte_prononce": "Tôt le matin et le soir, l'air est plus frais : le poulet mange mieux et supporte mieux la journée.",
+ "substitutions": [],
+ "duree_ms": 6024,
+ "reperes": [
+  {
+   "texte": "Tôt",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 295,
+   "duree_ms": 68
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 376,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 770,
+   "duree_ms": 27
+  },
+  {
+   "texte": "le",
+   "debut_ms": 811,
+   "duree_ms": 136
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 960,
+   "duree_ms": 394
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 1721,
+   "duree_ms": 204
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1939,
+   "duree_ms": 54
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2007,
+   "duree_ms": 190
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 2210,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2808,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2971,
+   "duree_ms": 245
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 3229,
+   "duree_ms": 258
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 3501,
+   "duree_ms": 204
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3718,
+   "duree_ms": 82
+  },
+  {
+   "texte": "supporte",
+   "debut_ms": 3814,
+   "duree_ms": 476
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 4303,
+   "duree_ms": 163
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4479,
+   "duree_ms": 82
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 4574,
+   "duree_ms": 489
+  }
+ ]
+}

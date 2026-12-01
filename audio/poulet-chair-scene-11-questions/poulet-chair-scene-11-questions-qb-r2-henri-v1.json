@@ -1,0 +1,67 @@
+{
+ "scene": "poulet-chair-scene-11-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sans elles, tu crois gagner plus que tu ne gagnes vraiment.",
+ "texte_prononce": "Sans elles, tu crois gagner plus que tu ne gagnes vraiment.",
+ "substitutions": [],
+ "duree_ms": 4248,
+ "reperes": [
+  {
+   "texte": "Sans",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 403,
+   "duree_ms": 326
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1110,
+   "duree_ms": 136
+  },
+  {
+   "texte": "crois",
+   "debut_ms": 1259,
+   "duree_ms": 231
+  },
+  {
+   "texte": "gagner",
+   "debut_ms": 1504,
+   "duree_ms": 326
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1843,
+   "duree_ms": 285
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2142,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2292,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2441,
+   "duree_ms": 122
+  },
+  {
+   "texte": "gagnes",
+   "debut_ms": 2577,
+   "duree_ms": 231
+  },
+  {
+   "texte": "vraiment",
+   "debut_ms": 2822,
+   "duree_ms": 476
+  }
+ ]
+}

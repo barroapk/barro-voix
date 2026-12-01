@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cela prend cinq minutes le soir, comme Awa. Et ces cinq minutes peuvent sauver ta bande.",
+ "texte_prononce": "Cela prend cinq minutes le soir, comme Awa. Et ces cinq minutes peuvent sauver ta bande.",
+ "substitutions": [],
+ "duree_ms": 6720,
+ "reperes": [
+  {
+   "texte": "Cela",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 471,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 702,
+   "duree_ms": 245
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 960,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1341,
+   "duree_ms": 136
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 1490,
+   "duree_ms": 394
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 2156,
+   "duree_ms": 217
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 2387,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 3696,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 3872,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 4035,
+   "duree_ms": 245
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 4293,
+   "duree_ms": 353
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 4660,
+   "duree_ms": 190
+  },
+  {
+   "texte": "sauver",
+   "debut_ms": 4864,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 5149,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5299,
+   "duree_ms": 462
+  }
+ ]
+}

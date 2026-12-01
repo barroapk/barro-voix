@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-08-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour traiter l'eau, demande conseil à ton vétérinaire ou à l'agent d'élevage.",
+ "texte_prononce": "Pour traiter l'eau, demande conseil à ton vétérinaire ou à l'agent d'élevage.",
+ "substitutions": [],
+ "duree_ms": 4968,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "traiter",
+   "debut_ms": 335,
+   "duree_ms": 353
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 702,
+   "duree_ms": 258
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 1218,
+   "duree_ms": 340
+  },
+  {
+   "texte": "conseil",
+   "debut_ms": 1572,
+   "duree_ms": 421
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2007,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2074,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 2238,
+   "duree_ms": 639
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2890,
+   "duree_ms": 82
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2985,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'agent",
+   "debut_ms": 3039,
+   "duree_ms": 285
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 3338,
+   "duree_ms": 666
+  }
+ ]
+}

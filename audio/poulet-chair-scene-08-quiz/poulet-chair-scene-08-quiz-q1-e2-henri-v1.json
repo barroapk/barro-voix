@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Est-ce grave qu'un abreuvoir soit vide ?",
+ "texte_prononce": "Est-ce grave qu'un abreuvoir soit vide ?",
+ "substitutions": [],
+ "duree_ms": 2664,
+ "reperes": [
+  {
+   "texte": "Est-ce",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "grave",
+   "debut_ms": 338,
+   "duree_ms": 238
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 588,
+   "duree_ms": 125
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 725,
+   "duree_ms": 450
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 1188,
+   "duree_ms": 175
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 1375,
+   "duree_ms": 412
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Fermer bloque l'air : la chaleur monte encore. Il faut au contraire ouvrir pour faire passer l'air.",
+ "texte_prononce": "Fermer bloque l'air : la chaleur monte encore. Il faut au contraire ouvrir pour faire passer l'air.",
+ "substitutions": [],
+ "duree_ms": 7128,
+ "reperes": [
+  {
+   "texte": "Fermer",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "bloque",
+   "debut_ms": 526,
+   "duree_ms": 285
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 824,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1382,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1517,
+   "duree_ms": 340
+  },
+  {
+   "texte": "monte",
+   "debut_ms": 1871,
+   "duree_ms": 245
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2129,
+   "duree_ms": 625
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3696,
+   "duree_ms": 204
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 3913,
+   "duree_ms": 163
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4090,
+   "duree_ms": 82
+  },
+  {
+   "texte": "contraire",
+   "debut_ms": 4185,
+   "duree_ms": 448
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 4647,
+   "duree_ms": 326
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4986,
+   "duree_ms": 190
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 5190,
+   "duree_ms": 204
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 5408,
+   "duree_ms": 326
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 5747,
+   "duree_ms": 421
+  }
+ ]
+}

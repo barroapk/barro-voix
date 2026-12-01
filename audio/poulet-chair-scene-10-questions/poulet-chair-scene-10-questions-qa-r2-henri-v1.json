@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-10-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ne mets pas plus de poulets que la place prévue : moins serrés, ils ont moins chaud.",
+ "texte_prononce": "Ne mets pas plus de poulets que la place prévue : moins serrés, ils ont moins chaud.",
+ "substitutions": [],
+ "duree_ms": 5184,
+ "reperes": [
+  {
+   "texte": "Ne",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "mets",
+   "debut_ms": 295,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 430,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 593,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 770,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 920,
+   "duree_ms": 258
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1191,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1314,
+   "duree_ms": 95
+  },
+  {
+   "texte": "place",
+   "debut_ms": 1422,
+   "duree_ms": 285
+  },
+  {
+   "texte": "prévue",
+   "debut_ms": 1721,
+   "duree_ms": 394
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2305,
+   "duree_ms": 190
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 2509,
+   "duree_ms": 435
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 3297,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 3488,
+   "duree_ms": 136
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 3637,
+   "duree_ms": 204
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 3854,
+   "duree_ms": 367
+  }
+ ]
+}

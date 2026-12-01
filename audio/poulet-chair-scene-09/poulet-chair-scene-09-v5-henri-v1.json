@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Exemple : tes dix poulets pèsent huit kilos en tout. Huit divisé par dix, cela fait zéro virgule huit kilo, soit huit cents grammes.",
+ "texte_prononce": "Exemple : tes dix poulets pèsent huit kilos en tout. Huit divisé par dix, cela fait zéro virgule huit kilo, soit huit cents grammes.",
+ "substitutions": [],
+ "duree_ms": 8424,
+ "reperes": [
+  {
+   "texte": "Exemple",
+   "debut_ms": 100,
+   "duree_ms": 588
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 900,
+   "duree_ms": 112
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 1025,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1188,
+   "duree_ms": 250
+  },
+  {
+   "texte": "pèsent",
+   "debut_ms": 1450,
+   "duree_ms": 225
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 1688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 1812,
+   "duree_ms": 250
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2075,
+   "duree_ms": 100
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2188,
+   "duree_ms": 288
+  },
+  {
+   "texte": "Huit",
+   "debut_ms": 3338,
+   "duree_ms": 200
+  },
+  {
+   "texte": "divisé",
+   "debut_ms": 3550,
+   "duree_ms": 400
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3962,
+   "duree_ms": 188
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 4162,
+   "duree_ms": 412
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 4812,
+   "duree_ms": 275
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 5100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "zéro",
+   "debut_ms": 5250,
+   "duree_ms": 250
+  },
+  {
+   "texte": "virgule",
+   "debut_ms": 5512,
+   "duree_ms": 325
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 5850,
+   "duree_ms": 138
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 6000,
+   "duree_ms": 375
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 6600,
+   "duree_ms": 162
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 6775,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 6925,
+   "duree_ms": 150
+  },
+  {
+   "texte": "grammes",
+   "debut_ms": 7088,
+   "duree_ms": 462
+  }
+ ]
+}

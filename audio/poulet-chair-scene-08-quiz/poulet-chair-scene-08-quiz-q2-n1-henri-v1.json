@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est l'inverse : avec la chaleur, le poulet boit beaucoup plus, jusqu'à huit fois ce qu'il mange.",
+ "texte_prononce": "C'est l'inverse : avec la chaleur, le poulet boit beaucoup plus, jusqu'à huit fois ce qu'il mange.",
+ "substitutions": [],
+ "duree_ms": 6648,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "l'inverse",
+   "debut_ms": 362,
+   "duree_ms": 503
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1110,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1341,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1490,
+   "duree_ms": 503
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2305,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2441,
+   "duree_ms": 272
+  },
+  {
+   "texte": "boit",
+   "debut_ms": 2727,
+   "duree_ms": 204
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 2944,
+   "duree_ms": 340
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3297,
+   "duree_ms": 462
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 4072,
+   "duree_ms": 353
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 4439,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 4602,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4833,
+   "duree_ms": 122
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 4968,
+   "duree_ms": 204
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 5186,
+   "duree_ms": 503
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "scene": "poulet-chair-scene-11",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Recopie ce tableau dans un cahier, et remplis ta première ligne dès ce soir. Bravo, le module deux est terminé ! Dans le prochain module, nous verrons la santé, les coûts et la vente.",
+ "texte_prononce": "Recopie ce tableau dans un cahier, et remplis ta première ligne dès ce soir. Bravo, le module deux est terminé ! Dans le prochain module, nous verrons la santé, les coûts et la vente.",
+ "substitutions": [],
+ "duree_ms": 12144,
+ "reperes": [
+  {
+   "texte": "Recopie",
+   "debut_ms": 100,
+   "duree_ms": 562
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tableau",
+   "debut_ms": 812,
+   "duree_ms": 300
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1125,
+   "duree_ms": 112
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1250,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 1412,
+   "duree_ms": 400
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2138,
+   "duree_ms": 50
+  },
+  {
+   "texte": "remplis",
+   "debut_ms": 2200,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2512,
+   "duree_ms": 125
+  },
+  {
+   "texte": "première",
+   "debut_ms": 2650,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ligne",
+   "debut_ms": 2988,
+   "duree_ms": 225
+  },
+  {
+   "texte": "dès",
+   "debut_ms": 3225,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 3488,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Bravo",
+   "debut_ms": 4838,
+   "duree_ms": 538
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5588,
+   "duree_ms": 88
+  },
+  {
+   "texte": "module",
+   "debut_ms": 5688,
+   "duree_ms": 325
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 6025,
+   "duree_ms": 162
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6200,
+   "duree_ms": 75
+  },
+  {
+   "texte": "terminé",
+   "debut_ms": 6288,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 7738,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7962,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochain",
+   "debut_ms": 8062,
+   "duree_ms": 350
+  },
+  {
+   "texte": "module",
+   "debut_ms": 8425,
+   "duree_ms": 350
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 9088,
+   "duree_ms": 100
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 9200,
+   "duree_ms": 212
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9425,
+   "duree_ms": 100
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 9538,
+   "duree_ms": 438
+  },
+  {
+   "texte": "les",
+   "debut_ms": 10300,
+   "duree_ms": 138
+  },
+  {
+   "texte": "coûts",
+   "debut_ms": 10450,
+   "duree_ms": 175
+  },
+  {
+   "texte": "et",
+   "debut_ms": 10638,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 10688,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 10825,
+   "duree_ms": 438
+  }
+ ]
+}

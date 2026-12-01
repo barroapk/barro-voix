@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Un poulet ne mange pas la même chose à cinq jours et à trente jours. Aujourd'hui, nous allons découvrir les trois aliments du poulet de chair.",
+ "texte_prononce": "Bonjour ! Un poulet ne mange pas la même chose à cinq jours et à trente jours. Aujourd'hui, nous allons découvrir les trois aliments du poulet de chair.",
+ "substitutions": [],
+ "duree_ms": 9816,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1650,
+   "duree_ms": 175
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1838,
+   "duree_ms": 238
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2088,
+   "duree_ms": 100
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 2200,
+   "duree_ms": 225
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2562,
+   "duree_ms": 88
+  },
+  {
+   "texte": "même",
+   "debut_ms": 2662,
+   "duree_ms": 212
+  },
+  {
+   "texte": "chose",
+   "debut_ms": 2888,
+   "duree_ms": 300
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3200,
+   "duree_ms": 62
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 3275,
+   "duree_ms": 238
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 3525,
+   "duree_ms": 238
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3775,
+   "duree_ms": 50
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3838,
+   "duree_ms": 62
+  },
+  {
+   "texte": "trente",
+   "debut_ms": 3912,
+   "duree_ms": 225
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 4150,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5512,
+   "duree_ms": 588
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 6412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "allons",
+   "debut_ms": 6550,
+   "duree_ms": 200
+  },
+  {
+   "texte": "découvrir",
+   "debut_ms": 6762,
+   "duree_ms": 488
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7262,
+   "duree_ms": 88
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 7362,
+   "duree_ms": 212
+  },
+  {
+   "texte": "aliments",
+   "debut_ms": 7588,
+   "duree_ms": 350
+  },
+  {
+   "texte": "du",
+   "debut_ms": 7950,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 8075,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8325,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 8475,
+   "duree_ms": 462
+  }
+ ]
+}

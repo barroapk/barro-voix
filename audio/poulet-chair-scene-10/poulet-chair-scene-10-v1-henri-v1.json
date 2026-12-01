@@ -1,0 +1,162 @@
+{
+ "scene": "poulet-chair-scene-10",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Au Burkina, la chaleur est un des grands dangers pour le poulet de chair. Aujourd'hui, tu vas apprendre à reconnaître un poulet qui souffre du chaud, et à l'aider.",
+ "texte_prononce": "Bonjour ! Au Burkina, la chaleur est un des grands dangers pour le poulet de chair. Aujourd'hui, tu vas apprendre à reconnaître un poulet qui souffre du chaud, et à l'aider.",
+ "substitutions": [],
+ "duree_ms": 11136,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Au",
+   "debut_ms": 1650,
+   "duree_ms": 150
+  },
+  {
+   "texte": "Burkina",
+   "debut_ms": 1812,
+   "duree_ms": 550
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2725,
+   "duree_ms": 162
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 2900,
+   "duree_ms": 312
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3225,
+   "duree_ms": 38
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3275,
+   "duree_ms": 150
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "grands",
+   "debut_ms": 3562,
+   "duree_ms": 200
+  },
+  {
+   "texte": "dangers",
+   "debut_ms": 3775,
+   "duree_ms": 350
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4138,
+   "duree_ms": 162
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4312,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 4400,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4625,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 4775,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 6088,
+   "duree_ms": 588
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 7025,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 7162,
+   "duree_ms": 125
+  },
+  {
+   "texte": "apprendre",
+   "debut_ms": 7300,
+   "duree_ms": 350
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7662,
+   "duree_ms": 25
+  },
+  {
+   "texte": "reconnaître",
+   "debut_ms": 7700,
+   "duree_ms": 488
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8200,
+   "duree_ms": 50
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 8262,
+   "duree_ms": 250
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 8525,
+   "duree_ms": 150
+  },
+  {
+   "texte": "souffre",
+   "debut_ms": 8688,
+   "duree_ms": 312
+  },
+  {
+   "texte": "du",
+   "debut_ms": 9012,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 9138,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9738,
+   "duree_ms": 62
+  },
+  {
+   "texte": "à",
+   "debut_ms": 9812,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'aider",
+   "debut_ms": 9862,
+   "duree_ms": 400
+  }
+ ]
+}

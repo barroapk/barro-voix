@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-08",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deuxième règle : lave les abreuvoirs chaque jour. Un abreuvoir sale se remplit vite de microbes.",
+ "texte_prononce": "Deuxième règle : lave les abreuvoirs chaque jour. Un abreuvoir sale se remplit vite de microbes.",
+ "substitutions": [],
+ "duree_ms": 6648,
+ "reperes": [
+  {
+   "texte": "Deuxième",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 562,
+   "duree_ms": 288
+  },
+  {
+   "texte": "lave",
+   "debut_ms": 1088,
+   "duree_ms": 175
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1275,
+   "duree_ms": 100
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 1388,
+   "duree_ms": 475
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1875,
+   "duree_ms": 212
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 2100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3450,
+   "duree_ms": 162
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 3625,
+   "duree_ms": 475
+  },
+  {
+   "texte": "sale",
+   "debut_ms": 4112,
+   "duree_ms": 225
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "remplit",
+   "debut_ms": 4500,
+   "duree_ms": 338
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 4850,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5038,
+   "duree_ms": 100
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 5150,
+   "duree_ms": 638
+  }
+ ]
+}

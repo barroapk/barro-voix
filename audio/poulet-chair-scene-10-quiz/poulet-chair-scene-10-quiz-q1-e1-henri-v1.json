@@ -1,0 +1,67 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poulet a le bec ouvert et les ailes écartées. Qu'a-t-il ?",
+ "texte_prononce": "Un poulet a le bec ouvert et les ailes écartées. Qu'a-t-il ?",
+ "substitutions": [],
+ "duree_ms": 4536,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 288,
+   "duree_ms": 275
+  },
+  {
+   "texte": "a",
+   "debut_ms": 575,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 625,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 750,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 962,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1250,
+   "duree_ms": 25
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1288,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ailes",
+   "debut_ms": 1400,
+   "duree_ms": 188
+  },
+  {
+   "texte": "écartées",
+   "debut_ms": 1600,
+   "duree_ms": 650
+  },
+  {
+   "texte": "Qu'a-t-il",
+   "debut_ms": 3125,
+   "duree_ms": 550
+  }
+ ]
+}

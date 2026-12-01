@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-07-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Choisis aussi une farine de poisson bien sèche, qui ne sent pas le pourri.",
+ "texte_prononce": "Choisis aussi une farine de poisson bien sèche, qui ne sent pas le pourri.",
+ "substitutions": [],
+ "duree_ms": 5017,
+ "reperes": [
+  {
+   "texte": "Choisis",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 593,
+   "duree_ms": 272
+  },
+  {
+   "texte": "une",
+   "debut_ms": 879,
+   "duree_ms": 109
+  },
+  {
+   "texte": "farine",
+   "debut_ms": 1001,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1354,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poisson",
+   "debut_ms": 1490,
+   "duree_ms": 367
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1871,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 2115,
+   "duree_ms": 476
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2903,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3053,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 3189,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3365,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3501,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pourri",
+   "debut_ms": 3623,
+   "duree_ms": 421
+  }
+ ]
+}

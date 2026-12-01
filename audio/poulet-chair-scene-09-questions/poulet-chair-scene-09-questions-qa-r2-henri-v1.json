@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-09-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pèse doucement, sans courir après les poulets : le stress leur fait perdre du poids.",
+ "texte_prononce": "Pèse doucement, sans courir après les poulets : le stress leur fait perdre du poids.",
+ "substitutions": [],
+ "duree_ms": 5304,
+ "reperes": [
+  {
+   "texte": "Pèse",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 335,
+   "duree_ms": 516
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1164,
+   "duree_ms": 149
+  },
+  {
+   "texte": "courir",
+   "debut_ms": 1327,
+   "duree_ms": 367
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1708,
+   "duree_ms": 245
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1966,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2074,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2686,
+   "duree_ms": 136
+  },
+  {
+   "texte": "stress",
+   "debut_ms": 2835,
+   "duree_ms": 353
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 3202,
+   "duree_ms": 163
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 3379,
+   "duree_ms": 149
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 3542,
+   "duree_ms": 326
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3882,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 4004,
+   "duree_ms": 353
+  }
+ ]
+}

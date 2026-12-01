@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avec tes dépenses notées, le module trois t'aidera à calculer ton bénéfice.",
+ "texte_prononce": "Avec tes dépenses notées, le module trois t'aidera à calculer ton bénéfice.",
+ "substitutions": [],
+ "duree_ms": 5448,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 458,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 593,
+   "duree_ms": 435
+  },
+  {
+   "texte": "notées",
+   "debut_ms": 1042,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1871,
+   "duree_ms": 136
+  },
+  {
+   "texte": "module",
+   "debut_ms": 2020,
+   "duree_ms": 312
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 2346,
+   "duree_ms": 204
+  },
+  {
+   "texte": "t'aidera",
+   "debut_ms": 2564,
+   "duree_ms": 340
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2917,
+   "duree_ms": 68
+  },
+  {
+   "texte": "calculer",
+   "debut_ms": 2998,
+   "duree_ms": 489
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3501,
+   "duree_ms": 163
+  },
+  {
+   "texte": "bénéfice",
+   "debut_ms": 3678,
+   "duree_ms": 815
+  }
+ ]
+}

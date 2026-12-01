@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Maintenant, un atelier : fabriquer soi-même son aliment. Voici un exemple de formule pour cent kilos, publiée par le réseau des chambres d'agriculture du Niger.",
+ "texte_prononce": "Maintenant, un atelier : fabriquer soi-même son aliment. Voici un exemple de formule pour cent kilos, publiée par le réseau des chambres d'agriculture du Niger.",
+ "substitutions": [],
+ "duree_ms": 10248,
+ "reperes": [
+  {
+   "texte": "Maintenant",
+   "debut_ms": 100,
+   "duree_ms": 588
+  },
+  {
+   "texte": "un",
+   "debut_ms": 988,
+   "duree_ms": 38
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 1038,
+   "duree_ms": 525
+  },
+  {
+   "texte": "fabriquer",
+   "debut_ms": 1775,
+   "duree_ms": 450
+  },
+  {
+   "texte": "soi-même",
+   "debut_ms": 2238,
+   "duree_ms": 375
+  },
+  {
+   "texte": "son",
+   "debut_ms": 2625,
+   "duree_ms": 138
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 2775,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Voici",
+   "debut_ms": 4075,
+   "duree_ms": 475
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4562,
+   "duree_ms": 50
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 4625,
+   "duree_ms": 475
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5112,
+   "duree_ms": 125
+  },
+  {
+   "texte": "formule",
+   "debut_ms": 5250,
+   "duree_ms": 388
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 5650,
+   "duree_ms": 175
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 5838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 5975,
+   "duree_ms": 388
+  },
+  {
+   "texte": "publiée",
+   "debut_ms": 6612,
+   "duree_ms": 388
+  },
+  {
+   "texte": "par",
+   "debut_ms": 7012,
+   "duree_ms": 175
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7200,
+   "duree_ms": 75
+  },
+  {
+   "texte": "réseau",
+   "debut_ms": 7288,
+   "duree_ms": 275
+  },
+  {
+   "texte": "des",
+   "debut_ms": 7575,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chambres",
+   "debut_ms": 7712,
+   "duree_ms": 350
+  },
+  {
+   "texte": "d'agriculture",
+   "debut_ms": 8075,
+   "duree_ms": 625
+  },
+  {
+   "texte": "du",
+   "debut_ms": 8712,
+   "duree_ms": 100
+  },
+  {
+   "texte": "Niger",
+   "debut_ms": 8825,
+   "duree_ms": 550
+  }
+ ]
+}

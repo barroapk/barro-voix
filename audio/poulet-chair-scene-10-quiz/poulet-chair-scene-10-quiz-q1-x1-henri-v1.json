@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le poulet ne transpire pas comme nous. Pour se rafraîchir, il respire vite, bec ouvert, et écarte ses ailes pour laisser passer l'air.",
+ "texte_prononce": "Le poulet ne transpire pas comme nous. Pour se rafraîchir, il respire vite, bec ouvert, et écarte ses ailes pour laisser passer l'air.",
+ "substitutions": [],
+ "duree_ms": 9576,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 349,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 607,
+   "duree_ms": 122
+  },
+  {
+   "texte": "transpire",
+   "debut_ms": 743,
+   "duree_ms": 489
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1246,
+   "duree_ms": 149
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1409,
+   "duree_ms": 245
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 1667,
+   "duree_ms": 272
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 2880,
+   "duree_ms": 231
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3125,
+   "duree_ms": 122
+  },
+  {
+   "texte": "rafraîchir",
+   "debut_ms": 3261,
+   "duree_ms": 707
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4321,
+   "duree_ms": 136
+  },
+  {
+   "texte": "respire",
+   "debut_ms": 4470,
+   "duree_ms": 380
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 4864,
+   "duree_ms": 299
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 5543,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 5788,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6590,
+   "duree_ms": 41
+  },
+  {
+   "texte": "écarte",
+   "debut_ms": 6644,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 7038,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ailes",
+   "debut_ms": 7174,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 7432,
+   "duree_ms": 177
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 7622,
+   "duree_ms": 258
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 7894,
+   "duree_ms": 312
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 8220,
+   "duree_ms": 421
+  }
+ ]
+}

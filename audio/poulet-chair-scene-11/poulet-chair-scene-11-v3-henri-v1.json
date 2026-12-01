@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-11",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque semaine, note le poids moyen de tes dix poulets.",
+ "texte_prononce": "Chaque semaine, note le poids moyen de tes dix poulets.",
+ "substitutions": [],
+ "duree_ms": 3648,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 438,
+   "duree_ms": 425
+  },
+  {
+   "texte": "note",
+   "debut_ms": 1188,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1412,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 1538,
+   "duree_ms": 188
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 1738,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2038,
+   "duree_ms": 100
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2150,
+   "duree_ms": 112
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 2275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2412,
+   "duree_ms": 362
+  }
+ ]
+}

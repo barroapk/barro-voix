@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour passer d'un aliment à l'autre, que faut-il faire ?",
+ "texte_prononce": "Pour passer d'un aliment à l'autre, que faut-il faire ?",
+ "substitutions": [],
+ "duree_ms": 3528,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 312,
+   "duree_ms": 300
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 625,
+   "duree_ms": 100
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 738,
+   "duree_ms": 338
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1088,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'autre",
+   "debut_ms": 1138,
+   "duree_ms": 325
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1775,
+   "duree_ms": 125
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 1912,
+   "duree_ms": 312
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2238,
+   "duree_ms": 400
+  }
+ ]
+}

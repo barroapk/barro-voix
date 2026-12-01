@@ -1,0 +1,162 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deux mots d'abord. Le tourteau, c'est ce qui reste des graines de soja ou d'arachide après en avoir tiré l'huile. Le son de blé, c'est l'enveloppe des grains de blé.",
+ "texte_prononce": "Deux mots d'abord. Le tourteau, c'est ce qui reste des graines de soja ou d'arachide après en avoir tiré l'huile. Le son de blé, c'est l'enveloppe des grains de blé.",
+ "substitutions": [],
+ "duree_ms": 10536,
+ "reperes": [
+  {
+   "texte": "Deux",
+   "debut_ms": 100,
+   "duree_ms": 250
+  },
+  {
+   "texte": "mots",
+   "debut_ms": 362,
+   "duree_ms": 112
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 488,
+   "duree_ms": 600
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 1950,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tourteau",
+   "debut_ms": 2162,
+   "duree_ms": 450
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3050,
+   "duree_ms": 138
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3200,
+   "duree_ms": 162
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 3375,
+   "duree_ms": 275
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3662,
+   "duree_ms": 100
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 3775,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4050,
+   "duree_ms": 138
+  },
+  {
+   "texte": "soja",
+   "debut_ms": 4200,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4525,
+   "duree_ms": 75
+  },
+  {
+   "texte": "d'arachide",
+   "debut_ms": 4612,
+   "duree_ms": 500
+  },
+  {
+   "texte": "après",
+   "debut_ms": 5125,
+   "duree_ms": 250
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5388,
+   "duree_ms": 75
+  },
+  {
+   "texte": "avoir",
+   "debut_ms": 5475,
+   "duree_ms": 275
+  },
+  {
+   "texte": "tiré",
+   "debut_ms": 5762,
+   "duree_ms": 275
+  },
+  {
+   "texte": "l'huile",
+   "debut_ms": 6050,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 7300,
+   "duree_ms": 212
+  },
+  {
+   "texte": "son",
+   "debut_ms": 7525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "blé",
+   "debut_ms": 7812,
+   "duree_ms": 300
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 8412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "l'enveloppe",
+   "debut_ms": 8550,
+   "duree_ms": 362
+  },
+  {
+   "texte": "des",
+   "debut_ms": 8925,
+   "duree_ms": 100
+  },
+  {
+   "texte": "grains",
+   "debut_ms": 9038,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9238,
+   "duree_ms": 100
+  },
+  {
+   "texte": "blé",
+   "debut_ms": 9350,
+   "duree_ms": 325
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-11-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Choisis l'outil que tu utiliseras vraiment, chaque soir.",
+ "texte_prononce": "Choisis l'outil que tu utiliseras vraiment, chaque soir.",
+ "substitutions": [],
+ "duree_ms": 4272,
+ "reperes": [
+  {
+   "texte": "Choisis",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "l'outil",
+   "debut_ms": 593,
+   "duree_ms": 299
+  },
+  {
+   "texte": "que",
+   "debut_ms": 906,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1069,
+   "duree_ms": 149
+  },
+  {
+   "texte": "utiliseras",
+   "debut_ms": 1232,
+   "duree_ms": 530
+  },
+  {
+   "texte": "vraiment",
+   "debut_ms": 1776,
+   "duree_ms": 462
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2564,
+   "duree_ms": 245
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 2822,
+   "duree_ms": 489
+  }
+ ]
+}

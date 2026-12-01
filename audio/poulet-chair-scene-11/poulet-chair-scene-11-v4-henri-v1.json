@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-11",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Et chaque dépense, même petite, avec sa date : aliment, vaccins, transport, litière.",
+ "texte_prononce": "Et chaque dépense, même petite, avec sa date : aliment, vaccins, transport, litière.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 262,
+   "duree_ms": 212
+  },
+  {
+   "texte": "dépense",
+   "debut_ms": 488,
+   "duree_ms": 575
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1350,
+   "duree_ms": 238
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 1600,
+   "duree_ms": 362
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2250,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 2475,
+   "duree_ms": 112
+  },
+  {
+   "texte": "date",
+   "debut_ms": 2600,
+   "duree_ms": 225
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 3075,
+   "duree_ms": 362
+  },
+  {
+   "texte": "vaccins",
+   "debut_ms": 3650,
+   "duree_ms": 425
+  },
+  {
+   "texte": "transport",
+   "debut_ms": 4300,
+   "duree_ms": 550
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 5100,
+   "duree_ms": 588
+  }
+ ]
+}

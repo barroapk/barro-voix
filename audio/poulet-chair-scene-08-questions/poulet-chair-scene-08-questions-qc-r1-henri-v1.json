@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-08-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Donne aux poulets une eau que tu boirais toi-même. Si elle est trouble, laisse-la reposer et prends l'eau claire du dessus.",
+ "texte_prononce": "Donne aux poulets une eau que tu boirais toi-même. Si elle est trouble, laisse-la reposer et prends l'eau claire du dessus.",
+ "substitutions": [],
+ "duree_ms": 7632,
+ "reperes": [
+  {
+   "texte": "Donne",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 458,
+   "duree_ms": 68
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 539,
+   "duree_ms": 299
+  },
+  {
+   "texte": "une",
+   "debut_ms": 852,
+   "duree_ms": 136
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 1001,
+   "duree_ms": 68
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1083,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1232,
+   "duree_ms": 149
+  },
+  {
+   "texte": "boirais",
+   "debut_ms": 1395,
+   "duree_ms": 272
+  },
+  {
+   "texte": "toi-même",
+   "debut_ms": 1680,
+   "duree_ms": 652
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 3288,
+   "duree_ms": 299
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 3601,
+   "duree_ms": 82
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3696,
+   "duree_ms": 41
+  },
+  {
+   "texte": "trouble",
+   "debut_ms": 3750,
+   "duree_ms": 353
+  },
+  {
+   "texte": "laisse-la",
+   "debut_ms": 4497,
+   "duree_ms": 367
+  },
+  {
+   "texte": "reposer",
+   "debut_ms": 4878,
+   "duree_ms": 489
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5380,
+   "duree_ms": 82
+  },
+  {
+   "texte": "prends",
+   "debut_ms": 5476,
+   "duree_ms": 204
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5693,
+   "duree_ms": 122
+  },
+  {
+   "texte": "claire",
+   "debut_ms": 5829,
+   "duree_ms": 245
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6087,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dessus",
+   "debut_ms": 6209,
+   "duree_ms": 489
+  }
+ ]
+}

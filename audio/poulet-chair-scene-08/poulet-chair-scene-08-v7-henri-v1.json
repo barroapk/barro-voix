@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-08",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Troisième règle : garde l'eau à l'ombre, sous vingt-cinq degrés si possible. Une eau chaude, les poulets en boivent moins.",
+ "texte_prononce": "Troisième règle : garde l'eau à l'ombre, sous vingt-cinq degrés si possible. Une eau chaude, les poulets en boivent moins.",
+ "substitutions": [],
+ "duree_ms": 7536,
+ "reperes": [
+  {
+   "texte": "Troisième",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 550,
+   "duree_ms": 275
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 1038,
+   "duree_ms": 262
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1312,
+   "duree_ms": 150
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1475,
+   "duree_ms": 50
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1538,
+   "duree_ms": 362
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 2175,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vingt-cinq",
+   "debut_ms": 2312,
+   "duree_ms": 400
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 2725,
+   "duree_ms": 300
+  },
+  {
+   "texte": "si",
+   "debut_ms": 3038,
+   "duree_ms": 150
+  },
+  {
+   "texte": "possible",
+   "debut_ms": 3200,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 4638,
+   "duree_ms": 200
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 4850,
+   "duree_ms": 62
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 4925,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5600,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 5750,
+   "duree_ms": 238
+  },
+  {
+   "texte": "en",
+   "debut_ms": 6000,
+   "duree_ms": 100
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 6112,
+   "duree_ms": 225
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 6350,
+   "duree_ms": 325
+  }
+ ]
+}

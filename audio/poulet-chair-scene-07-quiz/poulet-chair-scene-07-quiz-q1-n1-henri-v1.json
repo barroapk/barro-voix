@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trois jours, c'est trop court : les poussins ont encore besoin de cet aliment très riche jusqu'à environ dix jours.",
+ "texte_prononce": "Trois jours, c'est trop court : les poussins ont encore besoin de cet aliment très riche jusqu'à environ dix jours.",
+ "substitutions": [],
+ "duree_ms": 6960,
+ "reperes": [
+  {
+   "texte": "Trois",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 376,
+   "duree_ms": 367
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1055,
+   "duree_ms": 136
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1205,
+   "duree_ms": 217
+  },
+  {
+   "texte": "court",
+   "debut_ms": 1436,
+   "duree_ms": 394
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2047,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2170,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 2536,
+   "duree_ms": 82
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2632,
+   "duree_ms": 408
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 3053,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3433,
+   "duree_ms": 122
+  },
+  {
+   "texte": "cet",
+   "debut_ms": 3569,
+   "duree_ms": 204
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 3786,
+   "duree_ms": 312
+  },
+  {
+   "texte": "très",
+   "debut_ms": 4112,
+   "duree_ms": 217
+  },
+  {
+   "texte": "riche",
+   "debut_ms": 4343,
+   "duree_ms": 217
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 4574,
+   "duree_ms": 367
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 4955,
+   "duree_ms": 353
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 5322,
+   "duree_ms": 163
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 5498,
+   "duree_ms": 516
+  }
+ ]
+}

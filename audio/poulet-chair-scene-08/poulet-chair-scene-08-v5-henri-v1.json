@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-08",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Par forte chaleur, ils peuvent boire jusqu'à huit fois ce qu'ils mangent : avec cinq kilos d'aliment, jusqu'à quarante litres.",
+ "texte_prononce": "Par forte chaleur, ils peuvent boire jusqu'à huit fois ce qu'ils mangent : avec cinq kilos d'aliment, jusqu'à quarante litres.",
+ "substitutions": [],
+ "duree_ms": 6793,
+ "reperes": [
+  {
+   "texte": "Par",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "forte",
+   "debut_ms": 300,
+   "duree_ms": 238
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 550,
+   "duree_ms": 450
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 1325,
+   "duree_ms": 88
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 1425,
+   "duree_ms": 200
+  },
+  {
+   "texte": "boire",
+   "debut_ms": 1638,
+   "duree_ms": 188
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 1838,
+   "duree_ms": 338
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 2188,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 2338,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qu'ils",
+   "debut_ms": 2675,
+   "duree_ms": 188
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 2875,
+   "duree_ms": 350
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3462,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 3675,
+   "duree_ms": 188
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 3875,
+   "duree_ms": 225
+  },
+  {
+   "texte": "d'aliment",
+   "debut_ms": 4112,
+   "duree_ms": 425
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 4838,
+   "duree_ms": 300
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 5150,
+   "duree_ms": 338
+  },
+  {
+   "texte": "litres",
+   "debut_ms": 5500,
+   "duree_ms": 412
+  }
+ ]
+}

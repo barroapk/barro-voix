@@ -1,0 +1,157 @@
+{
+ "scene": "poulet-chair-scene-10",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Demain, vers quatorze heures, observe tes poulets et note les signes de chaleur que tu vois. Dans la prochaine leçon, nous verrons comment tenir un cahier pour ton élevage.",
+ "texte_prononce": "Demain, vers quatorze heures, observe tes poulets et note les signes de chaleur que tu vois. Dans la prochaine leçon, nous verrons comment tenir un cahier pour ton élevage.",
+ "substitutions": [],
+ "duree_ms": 10032,
+ "reperes": [
+  {
+   "texte": "Demain",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 825,
+   "duree_ms": 188
+  },
+  {
+   "texte": "quatorze",
+   "debut_ms": 1025,
+   "duree_ms": 438
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 1475,
+   "duree_ms": 250
+  },
+  {
+   "texte": "observe",
+   "debut_ms": 2025,
+   "duree_ms": 350
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2388,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2512,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2800,
+   "duree_ms": 50
+  },
+  {
+   "texte": "note",
+   "debut_ms": 2862,
+   "duree_ms": 238
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3112,
+   "duree_ms": 112
+  },
+  {
+   "texte": "signes",
+   "debut_ms": 3238,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3500,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 3650,
+   "duree_ms": 300
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4088,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vois",
+   "debut_ms": 4225,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 5412,
+   "duree_ms": 212
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5638,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 5738,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6125,
+   "duree_ms": 400
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 6825,
+   "duree_ms": 112
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 6950,
+   "duree_ms": 238
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 7200,
+   "duree_ms": 288
+  },
+  {
+   "texte": "tenir",
+   "debut_ms": 7500,
+   "duree_ms": 300
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7812,
+   "duree_ms": 62
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 7888,
+   "duree_ms": 288
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 8188,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 8375,
+   "duree_ms": 138
+  },
+  {
+   "texte": "élevage",
+   "debut_ms": 8525,
+   "duree_ms": 612
+  }
+ ]
+}

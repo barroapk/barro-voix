@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au hasard, cela veut dire sans choisir : pas seulement les plus gros, ni les plus petits. Comme ça, ton résultat ressemble à toute la bande.",
+ "texte_prononce": "Au hasard, cela veut dire sans choisir : pas seulement les plus gros, ni les plus petits. Comme ça, ton résultat ressemble à toute la bande.",
+ "substitutions": [],
+ "duree_ms": 9072,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 262,
+   "duree_ms": 425
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 950,
+   "duree_ms": 225
+  },
+  {
+   "texte": "veut",
+   "debut_ms": 1188,
+   "duree_ms": 138
+  },
+  {
+   "texte": "dire",
+   "debut_ms": 1338,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1538,
+   "duree_ms": 125
+  },
+  {
+   "texte": "choisir",
+   "debut_ms": 1675,
+   "duree_ms": 562
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2425,
+   "duree_ms": 138
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 2575,
+   "duree_ms": 300
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2888,
+   "duree_ms": 100
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3000,
+   "duree_ms": 162
+  },
+  {
+   "texte": "gros",
+   "debut_ms": 3175,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 3750,
+   "duree_ms": 112
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3875,
+   "duree_ms": 88
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3975,
+   "duree_ms": 162
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 4150,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Comme",
+   "debut_ms": 5462,
+   "duree_ms": 238
+  },
+  {
+   "texte": "ça",
+   "debut_ms": 5712,
+   "duree_ms": 250
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 6262,
+   "duree_ms": 125
+  },
+  {
+   "texte": "résultat",
+   "debut_ms": 6400,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ressemble",
+   "debut_ms": 6875,
+   "duree_ms": 450
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7338,
+   "duree_ms": 62
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 7412,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7625,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 7750,
+   "duree_ms": 438
+  }
+ ]
+}

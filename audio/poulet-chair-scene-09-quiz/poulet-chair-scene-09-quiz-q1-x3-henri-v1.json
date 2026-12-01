@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Même jour, même heure chaque semaine : comme ça, tes résultats se comparent bien.",
+ "texte_prononce": "Même jour, même heure chaque semaine : comme ça, tes résultats se comparent bien.",
+ "substitutions": [],
+ "duree_ms": 5784,
+ "reperes": [
+  {
+   "texte": "Même",
+   "debut_ms": 104,
+   "duree_ms": 326
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 444,
+   "duree_ms": 367
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1151,
+   "duree_ms": 217
+  },
+  {
+   "texte": "heure",
+   "debut_ms": 1382,
+   "duree_ms": 109
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1504,
+   "duree_ms": 245
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 1762,
+   "duree_ms": 435
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 2428,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ça",
+   "debut_ms": 2686,
+   "duree_ms": 272
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 3297,
+   "duree_ms": 122
+  },
+  {
+   "texte": "résultats",
+   "debut_ms": 3433,
+   "duree_ms": 503
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3949,
+   "duree_ms": 136
+  },
+  {
+   "texte": "comparent",
+   "debut_ms": 4099,
+   "duree_ms": 408
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 4520,
+   "duree_ms": 326
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un mois, c'est beaucoup trop long : en un jour déjà, l'abreuvoir se salit et les microbes s'y installent.",
+ "texte_prononce": "Un mois, c'est beaucoup trop long : en un jour déjà, l'abreuvoir se salit et les microbes s'y installent.",
+ "substitutions": [],
+ "duree_ms": 6720,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 308,
+   "duree_ms": 299
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 933,
+   "duree_ms": 136
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1083,
+   "duree_ms": 312
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1409,
+   "duree_ms": 204
+  },
+  {
+   "texte": "long",
+   "debut_ms": 1626,
+   "duree_ms": 245
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2061,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2142,
+   "duree_ms": 163
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 2319,
+   "duree_ms": 217
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 2550,
+   "duree_ms": 421
+  },
+  {
+   "texte": "l'abreuvoir",
+   "debut_ms": 3338,
+   "duree_ms": 571
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3922,
+   "duree_ms": 149
+  },
+  {
+   "texte": "salit",
+   "debut_ms": 4085,
+   "duree_ms": 299
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4398,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4439,
+   "duree_ms": 95
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 4547,
+   "duree_ms": 435
+  },
+  {
+   "texte": "s'y",
+   "debut_ms": 4996,
+   "duree_ms": 177
+  },
+  {
+   "texte": "installent",
+   "debut_ms": 5186,
+   "duree_ms": 584
+  }
+ ]
+}

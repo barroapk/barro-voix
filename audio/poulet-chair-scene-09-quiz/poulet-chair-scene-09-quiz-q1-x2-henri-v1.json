@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dix poulets pris au hasard, c'est assez pour connaître toute la bande, sans y passer la journée.",
+ "texte_prononce": "Dix poulets pris au hasard, c'est assez pour connaître toute la bande, sans y passer la journée.",
+ "substitutions": [],
+ "duree_ms": 6072,
+ "reperes": [
+  {
+   "texte": "Dix",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 362,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pris",
+   "debut_ms": 634,
+   "duree_ms": 217
+  },
+  {
+   "texte": "au",
+   "debut_ms": 865,
+   "duree_ms": 82
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 960,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1721,
+   "duree_ms": 122
+  },
+  {
+   "texte": "assez",
+   "debut_ms": 1857,
+   "duree_ms": 326
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2197,
+   "duree_ms": 204
+  },
+  {
+   "texte": "connaître",
+   "debut_ms": 2414,
+   "duree_ms": 476
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 2903,
+   "duree_ms": 231
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3148,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 3284,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 3936,
+   "duree_ms": 163
+  },
+  {
+   "texte": "y",
+   "debut_ms": 4112,
+   "duree_ms": 136
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 4262,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4574,
+   "duree_ms": 68
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 4656,
+   "duree_ms": 476
+  }
+ ]
+}

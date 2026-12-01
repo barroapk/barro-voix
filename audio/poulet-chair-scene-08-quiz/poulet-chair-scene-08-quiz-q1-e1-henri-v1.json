@@ -1,0 +1,37 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un abreuvoir vide, qu'en penser ?",
+ "texte_prononce": "Un abreuvoir vide, qu'en penser ?",
+ "substitutions": [],
+ "duree_ms": 2808,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 262,
+   "duree_ms": 438
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 712,
+   "duree_ms": 288
+  },
+  {
+   "texte": "qu'en",
+   "debut_ms": 1262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "penser",
+   "debut_ms": 1412,
+   "duree_ms": 500
+  }
+ ]
+}

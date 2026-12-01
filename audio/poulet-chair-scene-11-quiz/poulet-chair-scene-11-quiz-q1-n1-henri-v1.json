@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les ventes viennent à la fin. Chaque jour, on note les morts, l'aliment, l'eau, la température et ses remarques.",
+ "texte_prononce": "Les ventes viennent à la fin. Chaque jour, on note les morts, l'aliment, l'eau, la température et ses remarques.",
+ "substitutions": [],
+ "duree_ms": 8256,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ventes",
+   "debut_ms": 335,
+   "duree_ms": 258
+  },
+  {
+   "texte": "viennent",
+   "debut_ms": 607,
+   "duree_ms": 245
+  },
+  {
+   "texte": "à",
+   "debut_ms": 865,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 906,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 1042,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Chaque",
+   "debut_ms": 2310,
+   "duree_ms": 326
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 2649,
+   "duree_ms": 367
+  },
+  {
+   "texte": "on",
+   "debut_ms": 3274,
+   "duree_ms": 54
+  },
+  {
+   "texte": "note",
+   "debut_ms": 3342,
+   "duree_ms": 231
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3587,
+   "duree_ms": 82
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 3682,
+   "duree_ms": 326
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 4307,
+   "duree_ms": 489
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5109,
+   "duree_ms": 231
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5639,
+   "duree_ms": 122
+  },
+  {
+   "texte": "température",
+   "debut_ms": 5774,
+   "duree_ms": 666
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6454,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 6522,
+   "duree_ms": 122
+  },
+  {
+   "texte": "remarques",
+   "debut_ms": 6658,
+   "duree_ms": 639
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle note chaque poids dans son cahier, en retirant le poids du seau. Puis elle fait le calcul.",
+ "texte_prononce": "Elle note chaque poids dans son cahier, en retirant le poids du seau. Puis elle fait le calcul.",
+ "substitutions": [],
+ "duree_ms": 6144,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "note",
+   "debut_ms": 275,
+   "duree_ms": 188
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 475,
+   "duree_ms": 212
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 700,
+   "duree_ms": 175
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 888,
+   "duree_ms": 112
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1012,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 1162,
+   "duree_ms": 388
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1850,
+   "duree_ms": 50
+  },
+  {
+   "texte": "retirant",
+   "debut_ms": 1912,
+   "duree_ms": 375
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2300,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 2412,
+   "duree_ms": 162
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2588,
+   "duree_ms": 125
+  },
+  {
+   "texte": "seau",
+   "debut_ms": 2725,
+   "duree_ms": 338
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 3938,
+   "duree_ms": 200
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 4150,
+   "duree_ms": 212
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4375,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4525,
+   "duree_ms": 88
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 4625,
+   "duree_ms": 638
+  }
+ ]
+}

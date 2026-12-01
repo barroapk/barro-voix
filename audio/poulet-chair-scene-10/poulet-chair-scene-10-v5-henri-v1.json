@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-10",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour les aider, commence par l'eau : plus d'abreuvoirs, et une eau fraîche, à l'ombre.",
+ "texte_prononce": "Pour les aider, commence par l'eau : plus d'abreuvoirs, et une eau fraîche, à l'ombre.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "les",
+   "debut_ms": 300,
+   "duree_ms": 75
+  },
+  {
+   "texte": "aider",
+   "debut_ms": 388,
+   "duree_ms": 388
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 1038,
+   "duree_ms": 362
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1412,
+   "duree_ms": 162
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1588,
+   "duree_ms": 212
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1962,
+   "duree_ms": 150
+  },
+  {
+   "texte": "d'abreuvoirs",
+   "debut_ms": 2125,
+   "duree_ms": 600
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3025,
+   "duree_ms": 50
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3088,
+   "duree_ms": 112
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 3212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 3288,
+   "duree_ms": 438
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3925,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 3975,
+   "duree_ms": 488
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si le poids moyen baisse ou stagne, ton cahier t'aide à trouver pourquoi.",
+ "texte_prononce": "Si le poids moyen baisse ou stagne, ton cahier t'aide à trouver pourquoi.",
+ "substitutions": [],
+ "duree_ms": 4752,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "le",
+   "debut_ms": 376,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 498,
+   "duree_ms": 190
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 702,
+   "duree_ms": 326
+  },
+  {
+   "texte": "baisse",
+   "debut_ms": 1042,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1286,
+   "duree_ms": 82
+  },
+  {
+   "texte": "stagne",
+   "debut_ms": 1382,
+   "duree_ms": 435
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2156,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2319,
+   "duree_ms": 312
+  },
+  {
+   "texte": "t'aide",
+   "debut_ms": 2645,
+   "duree_ms": 217
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2876,
+   "duree_ms": 41
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 2930,
+   "duree_ms": 326
+  },
+  {
+   "texte": "pourquoi",
+   "debut_ms": 3270,
+   "duree_ms": 543
+  }
+ ]
+}

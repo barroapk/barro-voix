@@ -1,0 +1,167 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v14",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Voici la formule au tableau. Pour débuter, le plus prudent est d'acheter l'aliment de démarrage tout prêt, car les poussins sont fragiles, et de fabriquer toi-même la croissance et la finition.",
+ "texte_prononce": "Voici la formule au tableau. Pour débuter, le plus prudent est d'acheter l'aliment de démarrage tout prêt, car les poussins sont fragiles, et de fabriquer toi-même la croissance et la finition.",
+ "substitutions": [],
+ "duree_ms": 11160,
+ "reperes": [
+  {
+   "texte": "Voici",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "la",
+   "debut_ms": 588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "formule",
+   "debut_ms": 700,
+   "duree_ms": 375
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1088,
+   "duree_ms": 50
+  },
+  {
+   "texte": "tableau",
+   "debut_ms": 1150,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 2475,
+   "duree_ms": 200
+  },
+  {
+   "texte": "débuter",
+   "debut_ms": 2688,
+   "duree_ms": 500
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3675,
+   "duree_ms": 175
+  },
+  {
+   "texte": "prudent",
+   "debut_ms": 3862,
+   "duree_ms": 312
+  },
+  {
+   "texte": "est",
+   "debut_ms": 4188,
+   "duree_ms": 62
+  },
+  {
+   "texte": "d'acheter",
+   "debut_ms": 4262,
+   "duree_ms": 338
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 4612,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4950,
+   "duree_ms": 100
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 5062,
+   "duree_ms": 438
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5512,
+   "duree_ms": 162
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 5688,
+   "duree_ms": 312
+  },
+  {
+   "texte": "car",
+   "debut_ms": 6312,
+   "duree_ms": 162
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6488,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 6575,
+   "duree_ms": 350
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 6938,
+   "duree_ms": 150
+  },
+  {
+   "texte": "fragiles",
+   "debut_ms": 7100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7925,
+   "duree_ms": 38
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7975,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fabriquer",
+   "debut_ms": 8112,
+   "duree_ms": 438
+  },
+  {
+   "texte": "toi-même",
+   "debut_ms": 8562,
+   "duree_ms": 350
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8925,
+   "duree_ms": 100
+  },
+  {
+   "texte": "croissance",
+   "debut_ms": 9038,
+   "duree_ms": 512
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9562,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9612,
+   "duree_ms": 100
+  },
+  {
+   "texte": "finition",
+   "debut_ms": 9725,
+   "duree_ms": 550
+  }
+ ]
+}

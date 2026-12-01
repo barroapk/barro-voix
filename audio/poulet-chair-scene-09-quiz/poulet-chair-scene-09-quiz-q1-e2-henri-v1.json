@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour suivre la croissance, combien de poulets pèse-t-on ?",
+ "texte_prononce": "Pour suivre la croissance, combien de poulets pèse-t-on ?",
+ "substitutions": [],
+ "duree_ms": 3696,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "suivre",
+   "debut_ms": 325,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 600,
+   "duree_ms": 75
+  },
+  {
+   "texte": "croissance",
+   "debut_ms": 688,
+   "duree_ms": 688
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1662,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1962,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2062,
+   "duree_ms": 238
+  },
+  {
+   "texte": "pèse-t-on",
+   "debut_ms": 2312,
+   "duree_ms": 500
+  }
+ ]
+}

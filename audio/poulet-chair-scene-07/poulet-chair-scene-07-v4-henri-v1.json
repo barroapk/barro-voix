@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le troisième, c'est l'aliment de finition, le dernier avant la vente, de vingt-deux jours jusqu'à la vente.",
+ "texte_prononce": "Le troisième, c'est l'aliment de finition, le dernier avant la vente, de vingt-deux jours jusqu'à la vente.",
+ "substitutions": [],
+ "duree_ms": 6312,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "troisième",
+   "debut_ms": 312,
+   "duree_ms": 475
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1062,
+   "duree_ms": 125
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 1200,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1538,
+   "duree_ms": 125
+  },
+  {
+   "texte": "finition",
+   "debut_ms": 1675,
+   "duree_ms": 550
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2512,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dernier",
+   "debut_ms": 2625,
+   "duree_ms": 300
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 2938,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3125,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 3250,
+   "duree_ms": 362
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3875,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vingt-deux",
+   "debut_ms": 4025,
+   "duree_ms": 338
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 4375,
+   "duree_ms": 188
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 4575,
+   "duree_ms": 300
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4888,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 4988,
+   "duree_ms": 438
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v15",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, lis l'étiquette de tes sacs : elle dit si c'est du démarrage, de la croissance ou de la finition. Dans la prochaine leçon, nous verrons l'eau, la base de tout.",
+ "texte_prononce": "Avant la prochaine leçon, lis l'étiquette de tes sacs : elle dit si c'est du démarrage, de la croissance ou de la finition. Dans la prochaine leçon, nous verrons l'eau, la base de tout.",
+ "substitutions": [],
+ "duree_ms": 10848,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 275
+  },
+  {
+   "texte": "la",
+   "debut_ms": 388,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 412
+  },
+  {
+   "texte": "lis",
+   "debut_ms": 1638,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'étiquette",
+   "debut_ms": 1750,
+   "duree_ms": 425
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2188,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 2462,
+   "duree_ms": 312
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "dit",
+   "debut_ms": 3088,
+   "duree_ms": 150
+  },
+  {
+   "texte": "si",
+   "debut_ms": 3250,
+   "duree_ms": 162
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 3675,
+   "duree_ms": 625
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4700,
+   "duree_ms": 88
+  },
+  {
+   "texte": "croissance",
+   "debut_ms": 4800,
+   "duree_ms": 488
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5300,
+   "duree_ms": 50
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5362,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5462,
+   "duree_ms": 88
+  },
+  {
+   "texte": "finition",
+   "debut_ms": 5562,
+   "duree_ms": 550
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 6988,
+   "duree_ms": 212
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7212,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 7325,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 7725,
+   "duree_ms": 412
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 8388,
+   "duree_ms": 112
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 8512,
+   "duree_ms": 238
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 8762,
+   "duree_ms": 238
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "base",
+   "debut_ms": 9350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9562,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 9712,
+   "duree_ms": 262
+  }
+ ]
+}

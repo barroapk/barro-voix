@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une ligne par jour : au bout de six semaines, tu as toute l'histoire de ta bande.",
+ "texte_prononce": "Une ligne par jour : au bout de six semaines, tu as toute l'histoire de ta bande.",
+ "substitutions": [],
+ "duree_ms": 5352,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ligne",
+   "debut_ms": 308,
+   "duree_ms": 231
+  },
+  {
+   "texte": "par",
+   "debut_ms": 553,
+   "duree_ms": 190
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 757,
+   "duree_ms": 367
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1327,
+   "duree_ms": 68
+  },
+  {
+   "texte": "bout",
+   "debut_ms": 1409,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1572,
+   "duree_ms": 149
+  },
+  {
+   "texte": "six",
+   "debut_ms": 1735,
+   "duree_ms": 177
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 1925,
+   "duree_ms": 462
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2713,
+   "duree_ms": 163
+  },
+  {
+   "texte": "as",
+   "debut_ms": 2890,
+   "duree_ms": 95
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 2998,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'histoire",
+   "debut_ms": 3243,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3664,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3786,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 3936,
+   "duree_ms": 462
+  }
+ ]
+}

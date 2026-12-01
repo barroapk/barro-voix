@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comment bien garder tes sacs d'aliment ?",
+ "texte_prononce": "Comment bien garder tes sacs d'aliment ?",
+ "substitutions": [],
+ "duree_ms": 2664,
+ "reperes": [
+  {
+   "texte": "Comment",
+   "debut_ms": 100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 425,
+   "duree_ms": 188
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 625,
+   "duree_ms": 300
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 938,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 1088,
+   "duree_ms": 212
+  },
+  {
+   "texte": "d'aliment",
+   "debut_ms": 1312,
+   "duree_ms": 475
+  }
+ ]
+}

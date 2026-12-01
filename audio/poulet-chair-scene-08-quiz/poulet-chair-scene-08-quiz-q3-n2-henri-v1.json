@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un abreuvoir jamais lavé devient un nid à microbes. On le lave chaque jour.",
+ "texte_prononce": "Un abreuvoir jamais lavé devient un nid à microbes. On le lave chaque jour.",
+ "substitutions": [],
+ "duree_ms": 5832,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 281,
+   "duree_ms": 489
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 784,
+   "duree_ms": 285
+  },
+  {
+   "texte": "lavé",
+   "debut_ms": 1083,
+   "duree_ms": 258
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 1354,
+   "duree_ms": 367
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1735,
+   "duree_ms": 54
+  },
+  {
+   "texte": "nid",
+   "debut_ms": 1803,
+   "duree_ms": 177
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1993,
+   "duree_ms": 41
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 2047,
+   "duree_ms": 679
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3668,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3832,
+   "duree_ms": 82
+  },
+  {
+   "texte": "lave",
+   "debut_ms": 3927,
+   "duree_ms": 163
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 4103,
+   "duree_ms": 245
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 4361,
+   "duree_ms": 530
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le cahier montre ce qui marche et ce qui coûte. Tu sais exactement combien ta bande t'a coûté.",
+ "texte_prononce": "Le cahier montre ce qui marche et ce qui coûte. Tu sais exactement combien ta bande t'a coûté.",
+ "substitutions": [],
+ "duree_ms": 6888,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 335,
+   "duree_ms": 285
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 634,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1028,
+   "duree_ms": 122
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1164,
+   "duree_ms": 163
+  },
+  {
+   "texte": "marche",
+   "debut_ms": 1341,
+   "duree_ms": 299
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1653,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1735,
+   "duree_ms": 122
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1871,
+   "duree_ms": 177
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 2061,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 3519,
+   "duree_ms": 190
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 3723,
+   "duree_ms": 149
+  },
+  {
+   "texte": "exactement",
+   "debut_ms": 3886,
+   "duree_ms": 584
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 4484,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 4878,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5027,
+   "duree_ms": 231
+  },
+  {
+   "texte": "t'a",
+   "debut_ms": 5272,
+   "duree_ms": 122
+  },
+  {
+   "texte": "coûté",
+   "debut_ms": 5408,
+   "duree_ms": 530
+  }
+ ]
+}

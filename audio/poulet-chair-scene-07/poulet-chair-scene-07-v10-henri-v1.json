@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pèse cinquante kilos de maïs écrasé, vingt-cinq kilos de tourteau, dix kilos de son de blé et huit kilos de farine de poisson.",
+ "texte_prononce": "Pèse cinquante kilos de maïs écrasé, vingt-cinq kilos de tourteau, dix kilos de son de blé et huit kilos de farine de poisson.",
+ "substitutions": [],
+ "duree_ms": 7128,
+ "reperes": [
+  {
+   "texte": "Pèse",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 325,
+   "duree_ms": 375
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 712,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 975,
+   "duree_ms": 88
+  },
+  {
+   "texte": "maïs",
+   "debut_ms": 1075,
+   "duree_ms": 288
+  },
+  {
+   "texte": "écrasé",
+   "debut_ms": 1375,
+   "duree_ms": 550
+  },
+  {
+   "texte": "vingt-cinq",
+   "debut_ms": 2188,
+   "duree_ms": 375
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 2575,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2825,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tourteau",
+   "debut_ms": 2950,
+   "duree_ms": 475
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 3712,
+   "duree_ms": 125
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 3850,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4125,
+   "duree_ms": 125
+  },
+  {
+   "texte": "son",
+   "debut_ms": 4262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4412,
+   "duree_ms": 112
+  },
+  {
+   "texte": "blé",
+   "debut_ms": 4538,
+   "duree_ms": 175
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4725,
+   "duree_ms": 50
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 4788,
+   "duree_ms": 150
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 4950,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5238,
+   "duree_ms": 125
+  },
+  {
+   "texte": "farine",
+   "debut_ms": 5375,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5700,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poisson",
+   "debut_ms": 5812,
+   "duree_ms": 438
+  }
+ ]
+}

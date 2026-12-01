@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-10",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Digérer donne chaud au poulet. En mangeant à la fraîcheur, il supporte mieux le milieu de la journée.",
+ "texte_prononce": "Digérer donne chaud au poulet. En mangeant à la fraîcheur, il supporte mieux le milieu de la journée.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Digérer",
+   "debut_ms": 100,
+   "duree_ms": 512
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 625,
+   "duree_ms": 188
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 825,
+   "duree_ms": 200
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1038,
+   "duree_ms": 62
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1112,
+   "duree_ms": 375
+  },
+  {
+   "texte": "En",
+   "debut_ms": 2350,
+   "duree_ms": 162
+  },
+  {
+   "texte": "mangeant",
+   "debut_ms": 2525,
+   "duree_ms": 338
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2875,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2925,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fraîcheur",
+   "debut_ms": 3038,
+   "duree_ms": 575
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3938,
+   "duree_ms": 138
+  },
+  {
+   "texte": "supporte",
+   "debut_ms": 4088,
+   "duree_ms": 412
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 4512,
+   "duree_ms": 175
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4700,
+   "duree_ms": 75
+  },
+  {
+   "texte": "milieu",
+   "debut_ms": 4788,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5088,
+   "duree_ms": 75
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5175,
+   "duree_ms": 75
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 5262,
+   "duree_ms": 438
+  }
+ ]
+}

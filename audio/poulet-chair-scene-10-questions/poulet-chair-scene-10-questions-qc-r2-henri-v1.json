@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-10-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si plusieurs poulets tombent ou meurent, appelle vite le vétérinaire ou l'agent d'élevage.",
+ "texte_prononce": "Si plusieurs poulets tombent ou meurent, appelle vite le vétérinaire ou l'agent d'élevage.",
+ "substitutions": [],
+ "duree_ms": 5472,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 376,
+   "duree_ms": 462
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 852,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tombent",
+   "debut_ms": 1123,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1395,
+   "duree_ms": 41
+  },
+  {
+   "texte": "meurent",
+   "debut_ms": 1449,
+   "duree_ms": 340
+  },
+  {
+   "texte": "appelle",
+   "debut_ms": 2142,
+   "duree_ms": 299
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 2455,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2713,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 2835,
+   "duree_ms": 639
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3488,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'agent",
+   "debut_ms": 3542,
+   "duree_ms": 285
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 3841,
+   "duree_ms": 679
+  }
+ ]
+}

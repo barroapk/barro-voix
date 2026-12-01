@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à toi par une journée chaude sans eau : tu n'as plus envie de manger, tu te sens mal. Le poulet aussi.",
+ "texte_prononce": "Pense à toi par une journée chaude sans eau : tu n'as plus envie de manger, tu te sens mal. Le poulet aussi.",
+ "substitutions": [],
+ "duree_ms": 7704,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "à",
+   "debut_ms": 403,
+   "duree_ms": 68
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 485,
+   "duree_ms": 204
+  },
+  {
+   "texte": "par",
+   "debut_ms": 702,
+   "duree_ms": 177
+  },
+  {
+   "texte": "une",
+   "debut_ms": 892,
+   "duree_ms": 95
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 1001,
+   "duree_ms": 353
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 1368,
+   "duree_ms": 258
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1640,
+   "duree_ms": 177
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 1830,
+   "duree_ms": 285
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2292,
+   "duree_ms": 136
+  },
+  {
+   "texte": "n'as",
+   "debut_ms": 2441,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2591,
+   "duree_ms": 163
+  },
+  {
+   "texte": "envie",
+   "debut_ms": 2767,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3066,
+   "duree_ms": 109
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 3189,
+   "duree_ms": 462
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3963,
+   "duree_ms": 136
+  },
+  {
+   "texte": "te",
+   "debut_ms": 4112,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sens",
+   "debut_ms": 4276,
+   "duree_ms": 149
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 4439,
+   "duree_ms": 408
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 5788,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 6033,
+   "duree_ms": 258
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 6304,
+   "duree_ms": 448
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un changement doux, c'est un poulet qui continue de bien manger et de bien grandir.",
+ "texte_prononce": "Un changement doux, c'est un poulet qui continue de bien manger et de bien grandir.",
+ "substitutions": [],
+ "duree_ms": 5184,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "changement",
+   "debut_ms": 308,
+   "duree_ms": 408
+  },
+  {
+   "texte": "doux",
+   "debut_ms": 729,
+   "duree_ms": 217
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1273,
+   "duree_ms": 136
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1422,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1585,
+   "duree_ms": 272
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1871,
+   "duree_ms": 163
+  },
+  {
+   "texte": "continue",
+   "debut_ms": 2047,
+   "duree_ms": 421
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2482,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2618,
+   "duree_ms": 204
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 2835,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3202,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3257,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 3406,
+   "duree_ms": 190
+  },
+  {
+   "texte": "grandir",
+   "debut_ms": 3610,
+   "duree_ms": 625
+  }
+ ]
+}

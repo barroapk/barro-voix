@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une palette garde les sacs loin du sol : l'humidité ne monte pas, et l'aliment ne moisit pas.",
+ "texte_prononce": "Une palette garde les sacs loin du sol : l'humidité ne monte pas, et l'aliment ne moisit pas.",
+ "substitutions": [],
+ "duree_ms": 5880,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "palette",
+   "debut_ms": 335,
+   "duree_ms": 326
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 675,
+   "duree_ms": 272
+  },
+  {
+   "texte": "les",
+   "debut_ms": 960,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 1083,
+   "duree_ms": 258
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 1354,
+   "duree_ms": 217
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1585,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 1735,
+   "duree_ms": 326
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 2265,
+   "duree_ms": 489
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2767,
+   "duree_ms": 122
+  },
+  {
+   "texte": "monte",
+   "debut_ms": 2903,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3161,
+   "duree_ms": 231
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3759,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 3814,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4194,
+   "duree_ms": 82
+  },
+  {
+   "texte": "moisit",
+   "debut_ms": 4289,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4615,
+   "duree_ms": 299
+  }
+ ]
+}

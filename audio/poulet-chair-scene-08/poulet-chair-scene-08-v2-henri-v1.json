@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-08",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Première règle : de l'eau propre, à volonté. Un abreuvoir ne doit jamais être vide, ni le jour, ni la nuit.",
+ "texte_prononce": "Première règle : de l'eau propre, à volonté. Un abreuvoir ne doit jamais être vide, ni le jour, ni la nuit.",
+ "substitutions": [],
+ "duree_ms": 7584,
+ "reperes": [
+  {
+   "texte": "Première",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 475,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 938,
+   "duree_ms": 112
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1062,
+   "duree_ms": 112
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1188,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1738,
+   "duree_ms": 38
+  },
+  {
+   "texte": "volonté",
+   "debut_ms": 1788,
+   "duree_ms": 588
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3238,
+   "duree_ms": 150
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 3400,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 4000,
+   "duree_ms": 150
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 4162,
+   "duree_ms": 288
+  },
+  {
+   "texte": "être",
+   "debut_ms": 4462,
+   "duree_ms": 300
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 4775,
+   "duree_ms": 275
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 5325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5462,
+   "duree_ms": 112
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 5588,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 6200,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6325,
+   "duree_ms": 75
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 6412,
+   "duree_ms": 300
+  }
+ ]
+}

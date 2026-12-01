@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mélange tout sur une bâche propre, jusqu'à ce que la couleur soit partout la même. Puis range l'aliment dans des sacs propres, au sec.",
+ "texte_prononce": "Mélange tout sur une bâche propre, jusqu'à ce que la couleur soit partout la même. Puis range l'aliment dans des sacs propres, au sec.",
+ "substitutions": [],
+ "duree_ms": 8208,
+ "reperes": [
+  {
+   "texte": "Mélange",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 562,
+   "duree_ms": 175
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 750,
+   "duree_ms": 162
+  },
+  {
+   "texte": "une",
+   "debut_ms": 925,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bâche",
+   "debut_ms": 1038,
+   "duree_ms": 238
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1288,
+   "duree_ms": 338
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 1962,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2300,
+   "duree_ms": 138
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2450,
+   "duree_ms": 100
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2562,
+   "duree_ms": 75
+  },
+  {
+   "texte": "couleur",
+   "debut_ms": 2650,
+   "duree_ms": 325
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 2988,
+   "duree_ms": 162
+  },
+  {
+   "texte": "partout",
+   "debut_ms": 3162,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3488,
+   "duree_ms": 100
+  },
+  {
+   "texte": "même",
+   "debut_ms": 3600,
+   "duree_ms": 400
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 4875,
+   "duree_ms": 200
+  },
+  {
+   "texte": "range",
+   "debut_ms": 5088,
+   "duree_ms": 200
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 5300,
+   "duree_ms": 338
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5650,
+   "duree_ms": 112
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5775,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 5900,
+   "duree_ms": 200
+  },
+  {
+   "texte": "propres",
+   "debut_ms": 6112,
+   "duree_ms": 300
+  },
+  {
+   "texte": "au",
+   "debut_ms": 6712,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 6788,
+   "duree_ms": 525
+  }
+ ]
+}

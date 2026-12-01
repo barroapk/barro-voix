@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En cas de doute, demande à un technicien d'élevage de vérifier ta formule avant de la donner à tes poulets.",
+ "texte_prononce": "En cas de doute, demande à un technicien d'élevage de vérifier ta formule avant de la donner à tes poulets.",
+ "substitutions": [],
+ "duree_ms": 6216,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "cas",
+   "debut_ms": 295,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 485,
+   "duree_ms": 122
+  },
+  {
+   "texte": "doute",
+   "debut_ms": 621,
+   "duree_ms": 285
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 1259,
+   "duree_ms": 380
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1653,
+   "duree_ms": 54
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1721,
+   "duree_ms": 54
+  },
+  {
+   "texte": "technicien",
+   "debut_ms": 1789,
+   "duree_ms": 543
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 2346,
+   "duree_ms": 394
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2754,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vérifier",
+   "debut_ms": 2890,
+   "duree_ms": 448
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3352,
+   "duree_ms": 149
+  },
+  {
+   "texte": "formule",
+   "debut_ms": 3515,
+   "duree_ms": 394
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3922,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4099,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4221,
+   "duree_ms": 95
+  },
+  {
+   "texte": "donner",
+   "debut_ms": 4330,
+   "duree_ms": 285
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4629,
+   "duree_ms": 68
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4710,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4860,
+   "duree_ms": 408
+  }
+ ]
+}

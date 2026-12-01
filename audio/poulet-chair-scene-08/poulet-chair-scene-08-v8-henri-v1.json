@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-08",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Et un poulet qui boit moins mange moins, et grandit moins. L'eau, c'est vraiment la base de tout.",
+ "texte_prononce": "Et un poulet qui boit moins mange moins, et grandit moins. L'eau, c'est vraiment la base de tout.",
+ "substitutions": [],
+ "duree_ms": 6192,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "un",
+   "debut_ms": 275,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 362,
+   "duree_ms": 250
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 625,
+   "duree_ms": 162
+  },
+  {
+   "texte": "boit",
+   "debut_ms": 800,
+   "duree_ms": 175
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 988,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 1175,
+   "duree_ms": 225
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1412,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1975,
+   "duree_ms": 50
+  },
+  {
+   "texte": "grandit",
+   "debut_ms": 2038,
+   "duree_ms": 325
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2375,
+   "duree_ms": 312
+  },
+  {
+   "texte": "L'eau",
+   "debut_ms": 3550,
+   "duree_ms": 325
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4112,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vraiment",
+   "debut_ms": 4250,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "base",
+   "debut_ms": 4688,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4900,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5050,
+   "duree_ms": 262
+  }
+ ]
+}

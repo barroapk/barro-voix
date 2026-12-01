@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Par forte chaleur, à quel moment nourrir les poulets ?",
+ "texte_prononce": "Par forte chaleur, à quel moment nourrir les poulets ?",
+ "substitutions": [],
+ "duree_ms": 3456,
+ "reperes": [
+  {
+   "texte": "Par",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "forte",
+   "debut_ms": 300,
+   "duree_ms": 250
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 562,
+   "duree_ms": 438
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1262,
+   "duree_ms": 38
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 1312,
+   "duree_ms": 200
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 1525,
+   "duree_ms": 250
+  },
+  {
+   "texte": "nourrir",
+   "debut_ms": 1788,
+   "duree_ms": 288
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2088,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2188,
+   "duree_ms": 375
+  }
+ ]
+}

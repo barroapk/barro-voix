@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-07",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le premier, tu le connais déjà : l'aliment de démarrage, de zéro à dix jours.",
+ "texte_prononce": "Le premier, tu le connais déjà : l'aliment de démarrage, de zéro à dix jours.",
+ "substitutions": [],
+ "duree_ms": 5496,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 325,
+   "duree_ms": 425
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1062,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1188,
+   "duree_ms": 100
+  },
+  {
+   "texte": "connais",
+   "debut_ms": 1300,
+   "duree_ms": 250
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 1562,
+   "duree_ms": 400
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 2138,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2462,
+   "duree_ms": 112
+  },
+  {
+   "texte": "démarrage",
+   "debut_ms": 2588,
+   "duree_ms": 638
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3438,
+   "duree_ms": 138
+  },
+  {
+   "texte": "zéro",
+   "debut_ms": 3588,
+   "duree_ms": 300
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3900,
+   "duree_ms": 62
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 3975,
+   "duree_ms": 150
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 4138,
+   "duree_ms": 488
+  }
+ ]
+}

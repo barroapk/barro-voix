@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-11-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les deux marchent. Le cahier ne tombe jamais en panne de batterie ; le téléphone fait les calculs pour toi.",
+ "texte_prononce": "Les deux marchent. Le cahier ne tombe jamais en panne de batterie ; le téléphone fait les calculs pour toi.",
+ "substitutions": [],
+ "duree_ms": 7440,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 349,
+   "duree_ms": 149
+  },
+  {
+   "texte": "marchent",
+   "debut_ms": 512,
+   "duree_ms": 557
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2024,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2255,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2541,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tombe",
+   "debut_ms": 2704,
+   "duree_ms": 231
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 2948,
+   "duree_ms": 326
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3288,
+   "duree_ms": 109
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 3410,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3682,
+   "duree_ms": 122
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 3818,
+   "duree_ms": 435
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4552,
+   "duree_ms": 122
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4688,
+   "duree_ms": 516
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 5217,
+   "duree_ms": 149
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5380,
+   "duree_ms": 82
+  },
+  {
+   "texte": "calculs",
+   "debut_ms": 5476,
+   "duree_ms": 435
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 5924,
+   "duree_ms": 204
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 6141,
+   "duree_ms": 353
+  }
+ ]
+}

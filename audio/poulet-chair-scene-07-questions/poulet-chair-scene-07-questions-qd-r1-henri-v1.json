@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-07-questions",
+ "segment": "qd-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Souvent, quand on trouve les ingrédients près de chez soi. Mais cela demande du temps, une balance, et beaucoup de soin.",
+ "texte_prononce": "Souvent, quand on trouve les ingrédients près de chez soi. Mais cela demande du temps, une balance, et beaucoup de soin.",
+ "substitutions": [],
+ "duree_ms": 8544,
+ "reperes": [
+  {
+   "texte": "Souvent",
+   "debut_ms": 104,
+   "duree_ms": 530
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 974,
+   "duree_ms": 149
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1137,
+   "duree_ms": 149
+  },
+  {
+   "texte": "trouve",
+   "debut_ms": 1300,
+   "duree_ms": 258
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1572,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ingrédients",
+   "debut_ms": 1708,
+   "duree_ms": 516
+  },
+  {
+   "texte": "près",
+   "debut_ms": 2238,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2441,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 2604,
+   "duree_ms": 163
+  },
+  {
+   "texte": "soi",
+   "debut_ms": 2781,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Mais",
+   "debut_ms": 4090,
+   "duree_ms": 258
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 4361,
+   "duree_ms": 272
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 4647,
+   "duree_ms": 340
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5000,
+   "duree_ms": 136
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 5149,
+   "duree_ms": 272
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5734,
+   "duree_ms": 109
+  },
+  {
+   "texte": "balance",
+   "debut_ms": 5856,
+   "duree_ms": 571
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6698,
+   "duree_ms": 54
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 6766,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7079,
+   "duree_ms": 149
+  },
+  {
+   "texte": "soin",
+   "debut_ms": 7242,
+   "duree_ms": 353
+  }
+ ]
+}

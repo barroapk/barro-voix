@@ -1,0 +1,162 @@
+{
+ "scene": "poulet-chair-scene-11",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Un éleveur qui écrit tout sait pourquoi il gagne ou perd de l'argent. Aujourd'hui, le cahier d'élevage : un cahier où l'on note, chaque jour, la vie de sa bande.",
+ "texte_prononce": "Bonjour ! Un éleveur qui écrit tout sait pourquoi il gagne ou perd de l'argent. Aujourd'hui, le cahier d'élevage : un cahier où l'on note, chaque jour, la vie de sa bande.",
+ "substitutions": [],
+ "duree_ms": 11496,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1650,
+   "duree_ms": 150
+  },
+  {
+   "texte": "éleveur",
+   "debut_ms": 1812,
+   "duree_ms": 362
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2188,
+   "duree_ms": 175
+  },
+  {
+   "texte": "écrit",
+   "debut_ms": 2375,
+   "duree_ms": 288
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2675,
+   "duree_ms": 175
+  },
+  {
+   "texte": "sait",
+   "debut_ms": 2862,
+   "duree_ms": 138
+  },
+  {
+   "texte": "pourquoi",
+   "debut_ms": 3012,
+   "duree_ms": 375
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "gagne",
+   "debut_ms": 3525,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3800,
+   "duree_ms": 75
+  },
+  {
+   "texte": "perd",
+   "debut_ms": 3888,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4088,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 4188,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5488,
+   "duree_ms": 588
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6438,
+   "duree_ms": 125
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 6575,
+   "duree_ms": 250
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 6838,
+   "duree_ms": 538
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7588,
+   "duree_ms": 50
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 7650,
+   "duree_ms": 312
+  },
+  {
+   "texte": "où",
+   "debut_ms": 7975,
+   "duree_ms": 50
+  },
+  {
+   "texte": "l'on",
+   "debut_ms": 8038,
+   "duree_ms": 125
+  },
+  {
+   "texte": "note",
+   "debut_ms": 8175,
+   "duree_ms": 288
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 8775,
+   "duree_ms": 238
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 9025,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9638,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vie",
+   "debut_ms": 9762,
+   "duree_ms": 125
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9900,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 10038,
+   "duree_ms": 125
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 10175,
+   "duree_ms": 438
+  }
+ ]
+}

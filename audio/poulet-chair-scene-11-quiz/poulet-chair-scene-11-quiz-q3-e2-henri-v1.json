@@ -1,0 +1,37 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi tenir un cahier d'élevage ?",
+ "texte_prononce": "Pourquoi tenir un cahier d'élevage ?",
+ "substitutions": [],
+ "duree_ms": 2640,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "tenir",
+   "debut_ms": 475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 800,
+   "duree_ms": 62
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 875,
+   "duree_ms": 250
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 1138,
+   "duree_ms": 625
+  }
+ ]
+}

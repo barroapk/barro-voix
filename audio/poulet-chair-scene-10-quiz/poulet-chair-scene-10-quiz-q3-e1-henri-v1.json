@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tes poulets souffrent du chaud. Que faire en premier ?",
+ "texte_prononce": "Tes poulets souffrent du chaud. Que faire en premier ?",
+ "substitutions": [],
+ "duree_ms": 4008,
+ "reperes": [
+  {
+   "texte": "Tes",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 275,
+   "duree_ms": 250
+  },
+  {
+   "texte": "souffrent",
+   "debut_ms": 538,
+   "duree_ms": 325
+  },
+  {
+   "texte": "du",
+   "debut_ms": 875,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 1012,
+   "duree_ms": 338
+  },
+  {
+   "texte": "Que",
+   "debut_ms": 2225,
+   "duree_ms": 188
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2425,
+   "duree_ms": 175
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2612,
+   "duree_ms": 62
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 2688,
+   "duree_ms": 438
+  }
+ ]
+}

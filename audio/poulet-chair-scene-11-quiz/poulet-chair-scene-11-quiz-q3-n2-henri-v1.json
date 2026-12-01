@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au contraire : sans cahier, tu ne sais pas pourquoi tu gagnes ou tu perds de l'argent.",
+ "texte_prononce": "Au contraire : sans cahier, tu ne sais pas pourquoi tu gagnes ou tu perds de l'argent.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "contraire",
+   "debut_ms": 267,
+   "duree_ms": 571
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1028,
+   "duree_ms": 136
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 1178,
+   "duree_ms": 421
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1939,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2074,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 2197,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2346,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pourquoi",
+   "debut_ms": 2509,
+   "duree_ms": 394
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2917,
+   "duree_ms": 149
+  },
+  {
+   "texte": "gagnes",
+   "debut_ms": 3080,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3379,
+   "duree_ms": 54
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3447,
+   "duree_ms": 149
+  },
+  {
+   "texte": "perds",
+   "debut_ms": 3610,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3827,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 3936,
+   "duree_ms": 448
+  }
+ ]
+}

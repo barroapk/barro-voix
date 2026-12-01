@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-10-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Laisse toujours de l'eau propre la nuit, et un peu de lumière douce s'ils doivent manger.",
+ "texte_prononce": "Laisse toujours de l'eau propre la nuit, et un peu de lumière douce s'ils doivent manger.",
+ "substitutions": [],
+ "duree_ms": 5184,
+ "reperes": [
+  {
+   "texte": "Laisse",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 430,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 811,
+   "duree_ms": 82
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 906,
+   "duree_ms": 122
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1042,
+   "duree_ms": 326
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1382,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 1477,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2183,
+   "duree_ms": 82
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2278,
+   "duree_ms": 82
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 2373,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2550,
+   "duree_ms": 95
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 2659,
+   "duree_ms": 340
+  },
+  {
+   "texte": "douce",
+   "debut_ms": 3012,
+   "duree_ms": 258
+  },
+  {
+   "texte": "s'ils",
+   "debut_ms": 3284,
+   "duree_ms": 217
+  },
+  {
+   "texte": "doivent",
+   "debut_ms": 3515,
+   "duree_ms": 217
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 3746,
+   "duree_ms": 503
+  }
+ ]
+}

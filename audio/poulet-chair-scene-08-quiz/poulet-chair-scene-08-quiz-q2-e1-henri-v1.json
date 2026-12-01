@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand il fait très chaud, comment boit le poulet ?",
+ "texte_prononce": "Quand il fait très chaud, comment boit le poulet ?",
+ "substitutions": [],
+ "duree_ms": 3216,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "il",
+   "debut_ms": 275,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 475,
+   "duree_ms": 150
+  },
+  {
+   "texte": "très",
+   "debut_ms": 638,
+   "duree_ms": 212
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 862,
+   "duree_ms": 288
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 1400,
+   "duree_ms": 275
+  },
+  {
+   "texte": "boit",
+   "debut_ms": 1688,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1850,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1950,
+   "duree_ms": 375
+  }
+ ]
+}

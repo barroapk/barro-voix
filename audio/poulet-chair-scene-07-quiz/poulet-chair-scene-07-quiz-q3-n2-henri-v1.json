@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Par terre, l'humidité monte dans les sacs et l'aliment moisit. Les rats y ont aussi accès.",
+ "texte_prononce": "Par terre, l'humidité monte dans les sacs et l'aliment moisit. Les rats y ont aussi accès.",
+ "substitutions": [],
+ "duree_ms": 6600,
+ "reperes": [
+  {
+   "texte": "Par",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 335,
+   "duree_ms": 380
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 1042,
+   "duree_ms": 516
+  },
+  {
+   "texte": "monte",
+   "debut_ms": 1572,
+   "duree_ms": 231
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1816,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1952,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 2088,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2373,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 2428,
+   "duree_ms": 367
+  },
+  {
+   "texte": "moisit",
+   "debut_ms": 2808,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 4212,
+   "duree_ms": 204
+  },
+  {
+   "texte": "rats",
+   "debut_ms": 4429,
+   "duree_ms": 149
+  },
+  {
+   "texte": "y",
+   "debut_ms": 4592,
+   "duree_ms": 95
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 4701,
+   "duree_ms": 68
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 4783,
+   "duree_ms": 380
+  },
+  {
+   "texte": "accès",
+   "debut_ms": 5177,
+   "duree_ms": 476
+  }
+ ]
+}

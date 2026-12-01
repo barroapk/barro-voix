@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-08-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À vingt et un degrés, deux fois ce qu'il mange ; à trente-huit degrés, jusqu'à huit fois.",
+ "texte_prononce": "À vingt et un degrés, deux fois ce qu'il mange ; à trente-huit degrés, jusqu'à huit fois.",
+ "substitutions": [],
+ "duree_ms": 6072,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "vingt",
+   "debut_ms": 295,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 485,
+   "duree_ms": 177
+  },
+  {
+   "texte": "un",
+   "debut_ms": 675,
+   "duree_ms": 54
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 743,
+   "duree_ms": 462
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1558,
+   "duree_ms": 204
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 1776,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1993,
+   "duree_ms": 122
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 2129,
+   "duree_ms": 204
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 2346,
+   "duree_ms": 408
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2944,
+   "duree_ms": 41
+  },
+  {
+   "texte": "trente-huit",
+   "debut_ms": 2998,
+   "duree_ms": 380
+  },
+  {
+   "texte": "degrés",
+   "debut_ms": 3392,
+   "duree_ms": 448
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 4208,
+   "duree_ms": 353
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 4574,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 4738,
+   "duree_ms": 394
+  }
+ ]
+}

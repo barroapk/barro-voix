@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-10-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Midi, c'est le moment le plus chaud : manger et digérer donne encore plus chaud au poulet.",
+ "texte_prononce": "Midi, c'est le moment le plus chaud : manger et digérer donne encore plus chaud au poulet.",
+ "substitutions": [],
+ "duree_ms": 5640,
+ "reperes": [
+  {
+   "texte": "Midi",
+   "debut_ms": 104,
+   "duree_ms": 503
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 947,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1096,
+   "duree_ms": 82
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 1191,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1449,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1585,
+   "duree_ms": 204
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 1803,
+   "duree_ms": 326
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 2333,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2713,
+   "duree_ms": 41
+  },
+  {
+   "texte": "digérer",
+   "debut_ms": 2767,
+   "duree_ms": 462
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 3243,
+   "duree_ms": 204
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 3460,
+   "duree_ms": 326
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3800,
+   "duree_ms": 177
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 3990,
+   "duree_ms": 204
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4208,
+   "duree_ms": 68
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 4289,
+   "duree_ms": 408
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-09-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Peser seulement les plus gros donne un résultat trop beau. On prend dix poulets au hasard.",
+ "texte_prononce": "Peser seulement les plus gros donne un résultat trop beau. On prend dix poulets au hasard.",
+ "substitutions": [],
+ "duree_ms": 6120,
+ "reperes": [
+  {
+   "texte": "Peser",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 471,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 797,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 947,
+   "duree_ms": 177
+  },
+  {
+   "texte": "gros",
+   "debut_ms": 1137,
+   "duree_ms": 204
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1354,
+   "duree_ms": 217
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1585,
+   "duree_ms": 68
+  },
+  {
+   "texte": "résultat",
+   "debut_ms": 1667,
+   "duree_ms": 489
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 2170,
+   "duree_ms": 217
+  },
+  {
+   "texte": "beau",
+   "debut_ms": 2401,
+   "duree_ms": 312
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3655,
+   "duree_ms": 177
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 3845,
+   "duree_ms": 231
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 4090,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4239,
+   "duree_ms": 258
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4511,
+   "duree_ms": 95
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 4620,
+   "duree_ms": 557
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-08-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une eau plus fraîche, les poulets la boivent plus volontiers : ils supportent mieux la chaleur.",
+ "texte_prononce": "Une eau plus fraîche, les poulets la boivent plus volontiers : ils supportent mieux la chaleur.",
+ "substitutions": [],
+ "duree_ms": 5712,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 322,
+   "duree_ms": 68
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 403,
+   "duree_ms": 190
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 607,
+   "duree_ms": 503
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1463,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1626,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1857,
+   "duree_ms": 95
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 1966,
+   "duree_ms": 245
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2224,
+   "duree_ms": 149
+  },
+  {
+   "texte": "volontiers",
+   "debut_ms": 2387,
+   "duree_ms": 611
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 3216,
+   "duree_ms": 163
+  },
+  {
+   "texte": "supportent",
+   "debut_ms": 3392,
+   "duree_ms": 448
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 3854,
+   "duree_ms": 163
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4031,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 4167,
+   "duree_ms": 598
+  }
+ ]
+}

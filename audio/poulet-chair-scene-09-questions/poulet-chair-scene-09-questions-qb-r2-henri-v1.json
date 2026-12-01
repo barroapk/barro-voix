@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-09-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Garde-le dans ton cahier, et écris tes poids juste à côté pour comparer d'un coup d'œil.",
+ "texte_prononce": "Garde-le dans ton cahier, et écris tes poids juste à côté pour comparer d'un coup d'œil.",
+ "substitutions": [],
+ "duree_ms": 5568,
+ "reperes": [
+  {
+   "texte": "Garde-le",
+   "debut_ms": 104,
+   "duree_ms": 448
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 566,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 702,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 865,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1680,
+   "duree_ms": 68
+  },
+  {
+   "texte": "écris",
+   "debut_ms": 1762,
+   "duree_ms": 272
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2047,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 2197,
+   "duree_ms": 204
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 2414,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2740,
+   "duree_ms": 54
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 2808,
+   "duree_ms": 340
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3161,
+   "duree_ms": 217
+  },
+  {
+   "texte": "comparer",
+   "debut_ms": 3392,
+   "duree_ms": 435
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 3841,
+   "duree_ms": 136
+  },
+  {
+   "texte": "coup",
+   "debut_ms": 3990,
+   "duree_ms": 149
+  },
+  {
+   "texte": "d'œil",
+   "debut_ms": 4153,
+   "duree_ms": 448
+  }
+ ]
+}

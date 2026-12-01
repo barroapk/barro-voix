@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Par exemple : un jour trois quarts d'ancien et un quart de nouveau, puis moitié-moitié, puis tout nouveau.",
+ "texte_prononce": "Par exemple : un jour trois quarts d'ancien et un quart de nouveau, puis moitié-moitié, puis tout nouveau.",
+ "substitutions": [],
+ "duree_ms": 6504,
+ "reperes": [
+  {
+   "texte": "Par",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 322,
+   "duree_ms": 462
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1015,
+   "duree_ms": 68
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1096,
+   "duree_ms": 204
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1314,
+   "duree_ms": 204
+  },
+  {
+   "texte": "quarts",
+   "debut_ms": 1531,
+   "duree_ms": 231
+  },
+  {
+   "texte": "d'ancien",
+   "debut_ms": 1776,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2197,
+   "duree_ms": 82
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2292,
+   "duree_ms": 82
+  },
+  {
+   "texte": "quart",
+   "debut_ms": 2387,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2645,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 2754,
+   "duree_ms": 448
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 3447,
+   "duree_ms": 163
+  },
+  {
+   "texte": "moitié-moitié",
+   "debut_ms": 3623,
+   "duree_ms": 774
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 4683,
+   "duree_ms": 190
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4887,
+   "duree_ms": 149
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 5050,
+   "duree_ms": 516
+  }
+ ]
+}

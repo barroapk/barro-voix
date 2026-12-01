@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-09",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Pour savoir si tes poulets grandissent assez vite, il n'y a qu'un moyen sûr : la balance.",
+ "texte_prononce": "Bonjour ! Pour savoir si tes poulets grandissent assez vite, il n'y a qu'un moyen sûr : la balance.",
+ "substitutions": [],
+ "duree_ms": 6840,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 1650,
+   "duree_ms": 212
+  },
+  {
+   "texte": "savoir",
+   "debut_ms": 1875,
+   "duree_ms": 338
+  },
+  {
+   "texte": "si",
+   "debut_ms": 2225,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2375,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2512,
+   "duree_ms": 238
+  },
+  {
+   "texte": "grandissent",
+   "debut_ms": 2762,
+   "duree_ms": 400
+  },
+  {
+   "texte": "assez",
+   "debut_ms": 3175,
+   "duree_ms": 238
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 3425,
+   "duree_ms": 250
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4000,
+   "duree_ms": 75
+  },
+  {
+   "texte": "n'y",
+   "debut_ms": 4088,
+   "duree_ms": 112
+  },
+  {
+   "texte": "a",
+   "debut_ms": 4212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 4288,
+   "duree_ms": 162
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 4462,
+   "duree_ms": 300
+  },
+  {
+   "texte": "sûr",
+   "debut_ms": 4775,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5225,
+   "duree_ms": 88
+  },
+  {
+   "texte": "balance",
+   "debut_ms": 5325,
+   "duree_ms": 638
+  }
+ ]
+}

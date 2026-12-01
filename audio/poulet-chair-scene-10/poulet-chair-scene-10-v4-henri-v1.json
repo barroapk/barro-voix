@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-10",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens les signes de la chaleur : bec ouvert, respiration rapide, ailes écartées, poulets couchés qui mangent moins.",
+ "texte_prononce": "Retiens les signes de la chaleur : bec ouvert, respiration rapide, ailes écartées, poulets couchés qui mangent moins.",
+ "substitutions": [],
+ "duree_ms": 7128,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 412
+  },
+  {
+   "texte": "les",
+   "debut_ms": 525,
+   "duree_ms": 100
+  },
+  {
+   "texte": "signes",
+   "debut_ms": 638,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 900,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1000,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1125,
+   "duree_ms": 462
+  },
+  {
+   "texte": "bec",
+   "debut_ms": 1775,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 1975,
+   "duree_ms": 412
+  },
+  {
+   "texte": "respiration",
+   "debut_ms": 2688,
+   "duree_ms": 612
+  },
+  {
+   "texte": "rapide",
+   "debut_ms": 3312,
+   "duree_ms": 425
+  },
+  {
+   "texte": "ailes",
+   "debut_ms": 4025,
+   "duree_ms": 112
+  },
+  {
+   "texte": "écartées",
+   "debut_ms": 4150,
+   "duree_ms": 575
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 5012,
+   "duree_ms": 212
+  },
+  {
+   "texte": "couchés",
+   "debut_ms": 5238,
+   "duree_ms": 338
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5588,
+   "duree_ms": 138
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 5738,
+   "duree_ms": 200
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 5950,
+   "duree_ms": 312
+  }
+ ]
+}

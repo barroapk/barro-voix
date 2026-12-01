@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Jamais : un poulet sans aliment perd du poids. On passe d'un aliment à l'autre en mélangeant.",
+ "texte_prononce": "Jamais : un poulet sans aliment perd du poids. On passe d'un aliment à l'autre en mélangeant.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Jamais",
+   "debut_ms": 104,
+   "duree_ms": 530
+  },
+  {
+   "texte": "un",
+   "debut_ms": 906,
+   "duree_ms": 68
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 988,
+   "duree_ms": 272
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1273,
+   "duree_ms": 177
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 1463,
+   "duree_ms": 408
+  },
+  {
+   "texte": "perd",
+   "debut_ms": 1884,
+   "duree_ms": 204
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2102,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 2238,
+   "duree_ms": 353
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3546,
+   "duree_ms": 190
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 3750,
+   "duree_ms": 258
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 4022,
+   "duree_ms": 136
+  },
+  {
+   "texte": "aliment",
+   "debut_ms": 4171,
+   "duree_ms": 408
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4592,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'autre",
+   "debut_ms": 4660,
+   "duree_ms": 285
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4959,
+   "duree_ms": 41
+  },
+  {
+   "texte": "mélangeant",
+   "debut_ms": 5014,
+   "duree_ms": 611
+  }
+ ]
+}

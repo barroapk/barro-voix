@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cinq kilos de sel, c'est vingt fois trop : ce serait dangereux pour les poulets. Le maximum, c'est un quart de kilo.",
+ "texte_prononce": "Cinq kilos de sel, c'est vingt fois trop : ce serait dangereux pour les poulets. Le maximum, c'est un quart de kilo.",
+ "substitutions": [],
+ "duree_ms": 8280,
+ "reperes": [
+  {
+   "texte": "Cinq",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 417,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 675,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sel",
+   "debut_ms": 838,
+   "duree_ms": 326
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1531,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vingt",
+   "debut_ms": 1680,
+   "duree_ms": 163
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 1857,
+   "duree_ms": 217
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 2088,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2604,
+   "duree_ms": 149
+  },
+  {
+   "texte": "serait",
+   "debut_ms": 2767,
+   "duree_ms": 258
+  },
+  {
+   "texte": "dangereux",
+   "debut_ms": 3039,
+   "duree_ms": 340
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3392,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3569,
+   "duree_ms": 82
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3664,
+   "duree_ms": 408
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 5014,
+   "duree_ms": 190
+  },
+  {
+   "texte": "maximum",
+   "debut_ms": 5217,
+   "duree_ms": 679
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 6196,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6332,
+   "duree_ms": 163
+  },
+  {
+   "texte": "quart",
+   "debut_ms": 6508,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6753,
+   "duree_ms": 122
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 6889,
+   "duree_ms": 448
+  }
+ ]
+}

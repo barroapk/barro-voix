@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-07-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un quart de kilo, c'est deux cent cinquante grammes. Pèse-le à part, avec soin.",
+ "texte_prononce": "Un quart de kilo, c'est deux cent cinquante grammes. Pèse-le à part, avec soin.",
+ "substitutions": [],
+ "duree_ms": 6288,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "quart",
+   "debut_ms": 308,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 566,
+   "duree_ms": 122
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 702,
+   "duree_ms": 408
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1341,
+   "duree_ms": 136
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1490,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 1667,
+   "duree_ms": 136
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 1816,
+   "duree_ms": 394
+  },
+  {
+   "texte": "grammes",
+   "debut_ms": 2224,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Pèse-le",
+   "debut_ms": 3668,
+   "duree_ms": 394
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4076,
+   "duree_ms": 82
+  },
+  {
+   "texte": "part",
+   "debut_ms": 4171,
+   "duree_ms": 272
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4755,
+   "duree_ms": 217
+  },
+  {
+   "texte": "soin",
+   "debut_ms": 4986,
+   "duree_ms": 367
+  }
+ ]
+}

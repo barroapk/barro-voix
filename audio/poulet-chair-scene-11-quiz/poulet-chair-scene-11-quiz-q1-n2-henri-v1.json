@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-11-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sans notes, on oublie vite. Chaque jour, quelques lignes suffisent pour suivre sa bande.",
+ "texte_prononce": "Sans notes, on oublie vite. Chaque jour, quelques lignes suffisent pour suivre sa bande.",
+ "substitutions": [],
+ "duree_ms": 7008,
+ "reperes": [
+  {
+   "texte": "Sans",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "notes",
+   "debut_ms": 417,
+   "duree_ms": 285
+  },
+  {
+   "texte": "on",
+   "debut_ms": 960,
+   "duree_ms": 54
+  },
+  {
+   "texte": "oublie",
+   "debut_ms": 1028,
+   "duree_ms": 299
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1341,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Chaque",
+   "debut_ms": 2772,
+   "duree_ms": 340
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 3125,
+   "duree_ms": 367
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 3818,
+   "duree_ms": 326
+  },
+  {
+   "texte": "lignes",
+   "debut_ms": 4158,
+   "duree_ms": 231
+  },
+  {
+   "texte": "suffisent",
+   "debut_ms": 4402,
+   "duree_ms": 448
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4864,
+   "duree_ms": 190
+  },
+  {
+   "texte": "suivre",
+   "debut_ms": 5068,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 5435,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5584,
+   "duree_ms": 462
+  }
+ ]
+}

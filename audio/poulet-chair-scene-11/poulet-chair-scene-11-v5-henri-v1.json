@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-11",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa. Chaque soir, elle prend cinq minutes pour remplir son cahier.",
+ "texte_prononce": "Regarde Awa. Chaque soir, elle prend cinq minutes pour remplir son cahier.",
+ "substitutions": [],
+ "duree_ms": 5736,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 612,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Chaque",
+   "debut_ms": 1788,
+   "duree_ms": 325
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 2125,
+   "duree_ms": 362
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2838,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 2950,
+   "duree_ms": 188
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 3150,
+   "duree_ms": 225
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 3388,
+   "duree_ms": 338
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3738,
+   "duree_ms": 150
+  },
+  {
+   "texte": "remplir",
+   "debut_ms": 3900,
+   "duree_ms": 375
+  },
+  {
+   "texte": "son",
+   "debut_ms": 4288,
+   "duree_ms": 125
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 4425,
+   "duree_ms": 450
+  }
+ ]
+}
