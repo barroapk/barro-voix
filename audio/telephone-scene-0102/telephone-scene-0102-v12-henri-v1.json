@@ -1,0 +1,172 @@
+{
+ "scene": "telephone-scene-0102",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, regarde des photos d'un téléphone ouvert, et nomme chaque pièce à voix haute. Dans la prochaine leçon, nous verrons les outils du réparateur, et comment travailler sans danger.",
+ "texte_prononce": "Avant la prochaine leçon, regarde des photos d'un téléphone ouvert, et nomme chaque pièce à voix haute. Dans la prochaine leçon, nous verrons les outils du réparateur, et comment travailler sans danger.",
+ "substitutions": [],
+ "duree_ms": 11424,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 400
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 1612,
+   "duree_ms": 350
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1975,
+   "duree_ms": 100
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 2088,
+   "duree_ms": 288
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 2388,
+   "duree_ms": 125
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2525,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 3012,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3675,
+   "duree_ms": 50
+  },
+  {
+   "texte": "nomme",
+   "debut_ms": 3738,
+   "duree_ms": 200
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3950,
+   "duree_ms": 262
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 4225,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4525,
+   "duree_ms": 50
+  },
+  {
+   "texte": "voix",
+   "debut_ms": 4588,
+   "duree_ms": 175
+  },
+  {
+   "texte": "haute",
+   "debut_ms": 4775,
+   "duree_ms": 350
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 5988,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6175,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 6275,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6662,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7300,
+   "duree_ms": 88
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 7400,
+   "duree_ms": 225
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7638,
+   "duree_ms": 100
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 7750,
+   "duree_ms": 275
+  },
+  {
+   "texte": "du",
+   "debut_ms": 8038,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 8150,
+   "duree_ms": 750
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9150,
+   "duree_ms": 38
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 9200,
+   "duree_ms": 262
+  },
+  {
+   "texte": "travailler",
+   "debut_ms": 9475,
+   "duree_ms": 438
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 9925,
+   "duree_ms": 162
+  },
+  {
+   "texte": "danger",
+   "debut_ms": 10100,
+   "duree_ms": 462
+  }
+ ]
+}

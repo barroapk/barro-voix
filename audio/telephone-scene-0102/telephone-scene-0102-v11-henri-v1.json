@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0102",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : l'écran affiche, la batterie donne l'énergie, la carte mère commande, et les nappes relient le tout.",
+ "texte_prononce": "Retiens : l'écran affiche, la batterie donne l'énergie, la carte mère commande, et les nappes relient le tout.",
+ "substitutions": [],
+ "duree_ms": 6840,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 538
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 900,
+   "duree_ms": 362
+  },
+  {
+   "texte": "affiche",
+   "debut_ms": 1275,
+   "duree_ms": 512
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2075,
+   "duree_ms": 125
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 2212,
+   "duree_ms": 325
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 2550,
+   "duree_ms": 200
+  },
+  {
+   "texte": "l'énergie",
+   "debut_ms": 2762,
+   "duree_ms": 538
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3625,
+   "duree_ms": 125
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 3762,
+   "duree_ms": 300
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 4075,
+   "duree_ms": 200
+  },
+  {
+   "texte": "commande",
+   "debut_ms": 4288,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5000,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5050,
+   "duree_ms": 62
+  },
+  {
+   "texte": "nappes",
+   "debut_ms": 5125,
+   "duree_ms": 212
+  },
+  {
+   "texte": "relient",
+   "debut_ms": 5350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5700,
+   "duree_ms": 275
+  }
+ ]
+}

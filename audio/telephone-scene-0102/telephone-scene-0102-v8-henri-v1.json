@@ -1,0 +1,137 @@
+{
+ "scene": "telephone-scene-0102",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Près du connecteur, il montre le micro, qui prend ta voix quand tu parles, et le haut-parleur, qui fait sortir le son et la sonnerie.",
+ "texte_prononce": "Près du connecteur, il montre le micro, qui prend ta voix quand tu parles, et le haut-parleur, qui fait sortir le son et la sonnerie.",
+ "substitutions": [],
+ "duree_ms": 7680,
+ "reperes": [
+  {
+   "texte": "Près",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "du",
+   "debut_ms": 312,
+   "duree_ms": 125
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 450,
+   "duree_ms": 638
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1362,
+   "duree_ms": 88
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 1462,
+   "duree_ms": 250
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1725,
+   "duree_ms": 75
+  },
+  {
+   "texte": "micro",
+   "debut_ms": 1812,
+   "duree_ms": 438
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2550,
+   "duree_ms": 138
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 2700,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2888,
+   "duree_ms": 138
+  },
+  {
+   "texte": "voix",
+   "debut_ms": 3038,
+   "duree_ms": 188
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 3238,
+   "duree_ms": 150
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3400,
+   "duree_ms": 138
+  },
+  {
+   "texte": "parles",
+   "debut_ms": 3550,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4125,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4175,
+   "duree_ms": 88
+  },
+  {
+   "texte": "haut-parleur",
+   "debut_ms": 4275,
+   "duree_ms": 575
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5062,
+   "duree_ms": 162
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 5238,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sortir",
+   "debut_ms": 5400,
+   "duree_ms": 412
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5825,
+   "duree_ms": 125
+  },
+  {
+   "texte": "son",
+   "debut_ms": 5962,
+   "duree_ms": 200
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6175,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sonnerie",
+   "debut_ms": 6350,
+   "duree_ms": 450
+  }
+ ]
+}

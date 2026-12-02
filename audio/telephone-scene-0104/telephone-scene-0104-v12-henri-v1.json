@@ -1,0 +1,182 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bravo, tu as fini le premier module ! Avant le prochain module, entraîne-toi à remplir une fiche avec le téléphone d'un proche. Dans le prochain module, nous verrons les pannes courantes, et comment les réparer.",
+ "texte_prononce": "Bravo, tu as fini le premier module ! Avant le prochain module, entraîne-toi à remplir une fiche avec le téléphone d'un proche. Dans le prochain module, nous verrons les pannes courantes, et comment les réparer.",
+ "substitutions": [],
+ "duree_ms": 13008,
+ "reperes": [
+  {
+   "texte": "Bravo",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 875,
+   "duree_ms": 162
+  },
+  {
+   "texte": "as",
+   "debut_ms": 1050,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fini",
+   "debut_ms": 1125,
+   "duree_ms": 262
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1400,
+   "duree_ms": 125
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 1538,
+   "duree_ms": 300
+  },
+  {
+   "texte": "module",
+   "debut_ms": 1850,
+   "duree_ms": 525
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 3238,
+   "duree_ms": 262
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3512,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochain",
+   "debut_ms": 3625,
+   "duree_ms": 325
+  },
+  {
+   "texte": "module",
+   "debut_ms": 3962,
+   "duree_ms": 350
+  },
+  {
+   "texte": "entraîne-toi",
+   "debut_ms": 4625,
+   "duree_ms": 512
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5150,
+   "duree_ms": 62
+  },
+  {
+   "texte": "remplir",
+   "debut_ms": 5225,
+   "duree_ms": 400
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5638,
+   "duree_ms": 112
+  },
+  {
+   "texte": "fiche",
+   "debut_ms": 5762,
+   "duree_ms": 275
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 6050,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6275,
+   "duree_ms": 88
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 6375,
+   "duree_ms": 462
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 6850,
+   "duree_ms": 112
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 6975,
+   "duree_ms": 538
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 8375,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochain",
+   "debut_ms": 8700,
+   "duree_ms": 350
+  },
+  {
+   "texte": "module",
+   "debut_ms": 9062,
+   "duree_ms": 362
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 9688,
+   "duree_ms": 88
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 9788,
+   "duree_ms": 225
+  },
+  {
+   "texte": "les",
+   "debut_ms": 10025,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pannes",
+   "debut_ms": 10150,
+   "duree_ms": 225
+  },
+  {
+   "texte": "courantes",
+   "debut_ms": 10388,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 11188,
+   "duree_ms": 50
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 11250,
+   "duree_ms": 262
+  },
+  {
+   "texte": "les",
+   "debut_ms": 11525,
+   "duree_ms": 75
+  },
+  {
+   "texte": "réparer",
+   "debut_ms": 11612,
+   "duree_ms": 525
+  }
+ ]
+}

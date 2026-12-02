@@ -1,0 +1,122 @@
+{
+ "scene": "telephone-scene-0102",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En haut, il y a les caméras : derrière pour les photos, devant pour les appels vidéo. Leur petite vitre se raye facilement.",
+ "texte_prononce": "En haut, il y a les caméras : derrière pour les photos, devant pour les appels vidéo. Leur petite vitre se raye facilement.",
+ "substitutions": [],
+ "duree_ms": 8040,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "haut",
+   "debut_ms": 288,
+   "duree_ms": 162
+  },
+  {
+   "texte": "il",
+   "debut_ms": 738,
+   "duree_ms": 75
+  },
+  {
+   "texte": "y",
+   "debut_ms": 825,
+   "duree_ms": 88
+  },
+  {
+   "texte": "a",
+   "debut_ms": 925,
+   "duree_ms": 25
+  },
+  {
+   "texte": "les",
+   "debut_ms": 962,
+   "duree_ms": 75
+  },
+  {
+   "texte": "caméras",
+   "debut_ms": 1050,
+   "duree_ms": 500
+  },
+  {
+   "texte": "derrière",
+   "debut_ms": 1825,
+   "duree_ms": 412
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2250,
+   "duree_ms": 138
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2400,
+   "duree_ms": 75
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 2488,
+   "duree_ms": 438
+  },
+  {
+   "texte": "devant",
+   "debut_ms": 3175,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3500,
+   "duree_ms": 162
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3675,
+   "duree_ms": 50
+  },
+  {
+   "texte": "appels",
+   "debut_ms": 3738,
+   "duree_ms": 338
+  },
+  {
+   "texte": "vidéo",
+   "debut_ms": 4088,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Leur",
+   "debut_ms": 5450,
+   "duree_ms": 212
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 5675,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vitre",
+   "debut_ms": 6000,
+   "duree_ms": 325
+  },
+  {
+   "texte": "se",
+   "debut_ms": 6338,
+   "duree_ms": 112
+  },
+  {
+   "texte": "raye",
+   "debut_ms": 6462,
+   "duree_ms": 100
+  },
+  {
+   "texte": "facilement",
+   "debut_ms": 6575,
+   "duree_ms": 588
+  }
+ ]
+}

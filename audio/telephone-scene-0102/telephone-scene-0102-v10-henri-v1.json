@@ -1,0 +1,127 @@
+{
+ "scene": "telephone-scene-0102",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque panne vient d'une pièce. Le téléphone ne charge plus : on pense au connecteur. On n'entend plus son correspondant : on pense au haut-parleur.",
+ "texte_prononce": "Chaque panne vient d'une pièce. Le téléphone ne charge plus : on pense au connecteur. On n'entend plus son correspondant : on pense au haut-parleur.",
+ "substitutions": [],
+ "duree_ms": 9816,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 438,
+   "duree_ms": 225
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 675,
+   "duree_ms": 150
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 838,
+   "duree_ms": 162
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1012,
+   "duree_ms": 550
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2425,
+   "duree_ms": 188
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2625,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 3238,
+   "duree_ms": 300
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3550,
+   "duree_ms": 238
+  },
+  {
+   "texte": "on",
+   "debut_ms": 4050,
+   "duree_ms": 88
+  },
+  {
+   "texte": "pense",
+   "debut_ms": 4150,
+   "duree_ms": 262
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4425,
+   "duree_ms": 38
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 4475,
+   "duree_ms": 700
+  },
+  {
+   "texte": "On",
+   "debut_ms": 6050,
+   "duree_ms": 138
+  },
+  {
+   "texte": "n'entend",
+   "debut_ms": 6200,
+   "duree_ms": 312
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6525,
+   "duree_ms": 200
+  },
+  {
+   "texte": "son",
+   "debut_ms": 6738,
+   "duree_ms": 150
+  },
+  {
+   "texte": "correspondant",
+   "debut_ms": 6900,
+   "duree_ms": 712
+  },
+  {
+   "texte": "on",
+   "debut_ms": 7850,
+   "duree_ms": 75
+  },
+  {
+   "texte": "pense",
+   "debut_ms": 7938,
+   "duree_ms": 275
+  },
+  {
+   "texte": "au",
+   "debut_ms": 8225,
+   "duree_ms": 50
+  },
+  {
+   "texte": "haut-parleur",
+   "debut_ms": 8288,
+   "duree_ms": 650
+  }
+ ]
+}
