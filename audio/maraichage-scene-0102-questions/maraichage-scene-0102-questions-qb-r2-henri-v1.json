@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0102-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tu n'as pas le choix, demande conseil à l'agent d'agriculture de ta zone.",
+ "texte_prononce": "Si tu n'as pas le choix, demande conseil à l'agent d'agriculture de ta zone.",
+ "substitutions": [],
+ "duree_ms": 5112,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 362,
+   "duree_ms": 136
+  },
+  {
+   "texte": "n'as",
+   "debut_ms": 512,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 648,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 784,
+   "duree_ms": 122
+  },
+  {
+   "texte": "choix",
+   "debut_ms": 920,
+   "duree_ms": 353
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 1626,
+   "duree_ms": 312
+  },
+  {
+   "texte": "conseil",
+   "debut_ms": 1952,
+   "duree_ms": 421
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2387,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'agent",
+   "debut_ms": 2441,
+   "duree_ms": 272
+  },
+  {
+   "texte": "d'agriculture",
+   "debut_ms": 2727,
+   "duree_ms": 693
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3433,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3555,
+   "duree_ms": 149
+  },
+  {
+   "texte": "zone",
+   "debut_ms": 3718,
+   "duree_ms": 448
+  }
+ ]
+}

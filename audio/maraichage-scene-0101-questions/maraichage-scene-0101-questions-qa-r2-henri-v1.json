@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0101-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Commence petit, puis agrandis ton jardin avec l'argent de tes premières ventes.",
+ "texte_prononce": "Commence petit, puis agrandis ton jardin avec l'argent de tes premières ventes.",
+ "substitutions": [],
+ "duree_ms": 5280,
+ "reperes": [
+  {
+   "texte": "Commence",
+   "debut_ms": 104,
+   "duree_ms": 435
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 553,
+   "duree_ms": 435
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 1341,
+   "duree_ms": 149
+  },
+  {
+   "texte": "agrandis",
+   "debut_ms": 1504,
+   "duree_ms": 448
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1966,
+   "duree_ms": 149
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 2129,
+   "duree_ms": 408
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2550,
+   "duree_ms": 245
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 2808,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3175,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 3311,
+   "duree_ms": 136
+  },
+  {
+   "texte": "premières",
+   "debut_ms": 3460,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ventes",
+   "debut_ms": 3854,
+   "duree_ms": 476
+  }
+ ]
+}

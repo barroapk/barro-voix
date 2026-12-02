@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : un petit jardin bien tenu rapporte plus qu'un grand jardin mal soigné.",
+ "texte_prononce": "Retiens : un petit jardin bien tenu rapporte plus qu'un grand jardin mal soigné.",
+ "substitutions": [],
+ "duree_ms": 5112,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 562
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1000,
+   "duree_ms": 75
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1088,
+   "duree_ms": 250
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1350,
+   "duree_ms": 388
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1750,
+   "duree_ms": 212
+  },
+  {
+   "texte": "tenu",
+   "debut_ms": 1975,
+   "duree_ms": 238
+  },
+  {
+   "texte": "rapporte",
+   "debut_ms": 2225,
+   "duree_ms": 412
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2650,
+   "duree_ms": 188
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 2850,
+   "duree_ms": 175
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 3038,
+   "duree_ms": 200
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 3250,
+   "duree_ms": 338
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 3600,
+   "duree_ms": 162
+  },
+  {
+   "texte": "soigné",
+   "debut_ms": 3775,
+   "duree_ms": 462
+  }
+ ]
+}

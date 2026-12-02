@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0103-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Arrose-le un peu plus souvent pendant les grosses chaleurs.",
+ "texte_prononce": "Arrose-le un peu plus souvent pendant les grosses chaleurs.",
+ "substitutions": [],
+ "duree_ms": 3888,
+ "reperes": [
+  {
+   "texte": "Arrose-le",
+   "debut_ms": 104,
+   "duree_ms": 598
+  },
+  {
+   "texte": "un",
+   "debut_ms": 716,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 797,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 960,
+   "duree_ms": 204
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1178,
+   "duree_ms": 394
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 1585,
+   "duree_ms": 285
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1884,
+   "duree_ms": 95
+  },
+  {
+   "texte": "grosses",
+   "debut_ms": 1993,
+   "duree_ms": 299
+  },
+  {
+   "texte": "chaleurs",
+   "debut_ms": 2305,
+   "duree_ms": 625
+  }
+ ]
+}

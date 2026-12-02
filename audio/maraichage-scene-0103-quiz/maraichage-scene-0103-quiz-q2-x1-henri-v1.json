@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les petites bêtes qui font le compost ont besoin d'eau et d'air.",
+ "texte_prononce": "Les petites bêtes qui font le compost ont besoin d'eau et d'air.",
+ "substitutions": [],
+ "duree_ms": 4128,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 349,
+   "duree_ms": 353
+  },
+  {
+   "texte": "bêtes",
+   "debut_ms": 716,
+   "duree_ms": 245
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 974,
+   "duree_ms": 149
+  },
+  {
+   "texte": "font",
+   "debut_ms": 1137,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1300,
+   "duree_ms": 109
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 1422,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 1939,
+   "duree_ms": 82
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 2034,
+   "duree_ms": 367
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 2414,
+   "duree_ms": 163
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2591,
+   "duree_ms": 68
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 2672,
+   "duree_ms": 503
+  }
+ ]
+}

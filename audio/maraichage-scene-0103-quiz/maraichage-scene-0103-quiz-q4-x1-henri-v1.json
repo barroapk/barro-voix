@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il faut environ deux mois et demi.",
+ "texte_prononce": "Il faut environ deux mois et demi.",
+ "substitutions": [],
+ "duree_ms": 2808,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 335,
+   "duree_ms": 177
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 526,
+   "duree_ms": 421
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 960,
+   "duree_ms": 177
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 1151,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1382,
+   "duree_ms": 54
+  },
+  {
+   "texte": "demi",
+   "debut_ms": 1449,
+   "duree_ms": 421
+  }
+ ]
+}

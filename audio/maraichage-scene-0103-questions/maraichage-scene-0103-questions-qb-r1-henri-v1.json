@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0103-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Couvre ton tas avec de la paille, des feuilles de palmier ou des branches. Il gardera son humidité.",
+ "texte_prononce": "Couvre ton tas avec de la paille, des feuilles de palmier ou des branches. Il gardera son humidité.",
+ "substitutions": [],
+ "duree_ms": 7416,
+ "reperes": [
+  {
+   "texte": "Couvre",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 498,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 689,
+   "duree_ms": 163
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 865,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1123,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1232,
+   "duree_ms": 109
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 1354,
+   "duree_ms": 408
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2115,
+   "duree_ms": 163
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 2292,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2536,
+   "duree_ms": 136
+  },
+  {
+   "texte": "palmier",
+   "debut_ms": 2686,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3107,
+   "duree_ms": 68
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3189,
+   "duree_ms": 109
+  },
+  {
+   "texte": "branches",
+   "debut_ms": 3311,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4851,
+   "duree_ms": 204
+  },
+  {
+   "texte": "gardera",
+   "debut_ms": 5068,
+   "duree_ms": 489
+  },
+  {
+   "texte": "son",
+   "debut_ms": 5571,
+   "duree_ms": 149
+  },
+  {
+   "texte": "humidité",
+   "debut_ms": 5734,
+   "duree_ms": 734
+  }
+ ]
+}

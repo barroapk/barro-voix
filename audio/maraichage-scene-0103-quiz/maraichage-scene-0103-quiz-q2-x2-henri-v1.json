@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trop d'eau chasse l'air, pas assez d'eau les arrête.",
+ "texte_prononce": "Trop d'eau chasse l'air, pas assez d'eau les arrête.",
+ "substitutions": [],
+ "duree_ms": 3864,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 335,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chasse",
+   "debut_ms": 498,
+   "duree_ms": 285
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 797,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1504,
+   "duree_ms": 149
+  },
+  {
+   "texte": "assez",
+   "debut_ms": 1667,
+   "duree_ms": 340
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 2020,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2156,
+   "duree_ms": 95
+  },
+  {
+   "texte": "arrête",
+   "debut_ms": 2265,
+   "duree_ms": 639
+  }
+ ]
+}

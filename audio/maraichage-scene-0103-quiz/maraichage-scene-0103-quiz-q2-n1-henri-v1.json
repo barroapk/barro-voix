@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un tas trempé manque d'air : il pourrit mal et sent mauvais.",
+ "texte_prononce": "Un tas trempé manque d'air : il pourrit mal et sent mauvais.",
+ "substitutions": [],
+ "duree_ms": 4128,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 281,
+   "duree_ms": 163
+  },
+  {
+   "texte": "trempé",
+   "debut_ms": 458,
+   "duree_ms": 380
+  },
+  {
+   "texte": "manque",
+   "debut_ms": 852,
+   "duree_ms": 245
+  },
+  {
+   "texte": "d'air",
+   "debut_ms": 1110,
+   "duree_ms": 340
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1776,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pourrit",
+   "debut_ms": 1898,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 2224,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2455,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 2536,
+   "duree_ms": 177
+  },
+  {
+   "texte": "mauvais",
+   "debut_ms": 2727,
+   "duree_ms": 448
+  }
+ ]
+}

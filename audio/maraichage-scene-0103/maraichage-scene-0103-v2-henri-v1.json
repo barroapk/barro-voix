@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avec du compost, la terre garde mieux l'eau, et tes légumes poussent plus forts. Et il ne coûte presque rien.",
+ "texte_prononce": "Avec du compost, la terre garde mieux l'eau, et tes légumes poussent plus forts. Et il ne coûte presque rien.",
+ "substitutions": [],
+ "duree_ms": 7056,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "du",
+   "debut_ms": 425,
+   "duree_ms": 100
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 538,
+   "duree_ms": 512
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1438,
+   "duree_ms": 200
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 1650,
+   "duree_ms": 275
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 1938,
+   "duree_ms": 188
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2138,
+   "duree_ms": 238
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2588,
+   "duree_ms": 75
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2812,
+   "duree_ms": 338
+  },
+  {
+   "texte": "poussent",
+   "debut_ms": 3162,
+   "duree_ms": 212
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3388,
+   "duree_ms": 175
+  },
+  {
+   "texte": "forts",
+   "debut_ms": 3575,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 4900,
+   "duree_ms": 125
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5038,
+   "duree_ms": 88
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5138,
+   "duree_ms": 112
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 5262,
+   "duree_ms": 225
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 5500,
+   "duree_ms": 338
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 5850,
+   "duree_ms": 325
+  }
+ ]
+}

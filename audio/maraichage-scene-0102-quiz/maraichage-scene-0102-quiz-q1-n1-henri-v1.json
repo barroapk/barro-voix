@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À l'ombre, les légumes manquent de lumière : ils restent petits et donnent peu.",
+ "texte_prononce": "À l'ombre, les légumes manquent de lumière : ils restent petits et donnent peu.",
+ "substitutions": [],
+ "duree_ms": 5160,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 267,
+   "duree_ms": 367
+  },
+  {
+   "texte": "les",
+   "debut_ms": 988,
+   "duree_ms": 122
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1123,
+   "duree_ms": 340
+  },
+  {
+   "texte": "manquent",
+   "debut_ms": 1477,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1748,
+   "duree_ms": 109
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 1871,
+   "duree_ms": 530
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2713,
+   "duree_ms": 136
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 2862,
+   "duree_ms": 326
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 3202,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3596,
+   "duree_ms": 54
+  },
+  {
+   "texte": "donnent",
+   "debut_ms": 3664,
+   "duree_ms": 231
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3909,
+   "duree_ms": 299
+  }
+ ]
+}

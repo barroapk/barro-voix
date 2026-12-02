@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La pépinière, c'est quoi ?",
+ "texte_prononce": "La pépinière, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2496,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 325,
+   "duree_ms": 588
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1150,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1288,
+   "duree_ms": 325
+  }
+ ]
+}

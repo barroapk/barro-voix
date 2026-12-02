@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Recouvre-les d'une fine couche de terre, à peine un demi-centimètre. Puis arrose doucement, avec un arrosoir à pomme fine.",
+ "texte_prononce": "Recouvre-les d'une fine couche de terre, à peine un demi-centimètre. Puis arrose doucement, avec un arrosoir à pomme fine.",
+ "substitutions": [],
+ "duree_ms": 8064,
+ "reperes": [
+  {
+   "texte": "Recouvre-les",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 750,
+   "duree_ms": 175
+  },
+  {
+   "texte": "fine",
+   "debut_ms": 938,
+   "duree_ms": 212
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 1162,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1400,
+   "duree_ms": 138
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1550,
+   "duree_ms": 350
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2150,
+   "duree_ms": 62
+  },
+  {
+   "texte": "peine",
+   "debut_ms": 2225,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2450,
+   "duree_ms": 62
+  },
+  {
+   "texte": "demi-centimètre",
+   "debut_ms": 2525,
+   "duree_ms": 988
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 4388,
+   "duree_ms": 188
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 4588,
+   "duree_ms": 338
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 4938,
+   "duree_ms": 488
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 5650,
+   "duree_ms": 250
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5912,
+   "duree_ms": 62
+  },
+  {
+   "texte": "arrosoir",
+   "debut_ms": 5988,
+   "duree_ms": 462
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6462,
+   "duree_ms": 50
+  },
+  {
+   "texte": "pomme",
+   "debut_ms": 6525,
+   "duree_ms": 200
+  },
+  {
+   "texte": "fine",
+   "debut_ms": 6738,
+   "duree_ms": 462
+  }
+ ]
+}

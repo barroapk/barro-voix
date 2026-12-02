@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Et des légumes non vendus à temps s'abîment.",
+ "texte_prononce": "Et des légumes non vendus à temps s'abîment.",
+ "substitutions": [],
+ "duree_ms": 3120,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "des",
+   "debut_ms": 281,
+   "duree_ms": 122
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 417,
+   "duree_ms": 367
+  },
+  {
+   "texte": "non",
+   "debut_ms": 797,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 960,
+   "duree_ms": 353
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1327,
+   "duree_ms": 68
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 1409,
+   "duree_ms": 163
+  },
+  {
+   "texte": "s'abîment",
+   "debut_ms": 1585,
+   "duree_ms": 598
+  }
+ ]
+}

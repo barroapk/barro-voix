@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Attention : ne mets ni plastique, ni verre, ni restes de viande. Ils ne pourrissent pas bien, et ils attirent les chiens.",
+ "texte_prononce": "Attention : ne mets ni plastique, ni verre, ni restes de viande. Ils ne pourrissent pas bien, et ils attirent les chiens.",
+ "substitutions": [],
+ "duree_ms": 7968,
+ "reperes": [
+  {
+   "texte": "Attention",
+   "debut_ms": 100,
+   "duree_ms": 600
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 938,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mets",
+   "debut_ms": 1038,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 1162,
+   "duree_ms": 150
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 1325,
+   "duree_ms": 562
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 2112,
+   "duree_ms": 162
+  },
+  {
+   "texte": "verre",
+   "debut_ms": 2288,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 2812,
+   "duree_ms": 138
+  },
+  {
+   "texte": "restes",
+   "debut_ms": 2962,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3262,
+   "duree_ms": 112
+  },
+  {
+   "texte": "viande",
+   "debut_ms": 3388,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Ils",
+   "debut_ms": 4712,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pourrissent",
+   "debut_ms": 5000,
+   "duree_ms": 325
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5488,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6050,
+   "duree_ms": 75
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 6138,
+   "duree_ms": 125
+  },
+  {
+   "texte": "attirent",
+   "debut_ms": 6275,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6638,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chiens",
+   "debut_ms": 6775,
+   "duree_ms": 312
+  }
+ ]
+}

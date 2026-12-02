@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On bêche, puis on casse les mottes.",
+ "texte_prononce": "On bêche, puis on casse les mottes.",
+ "substitutions": [],
+ "duree_ms": 3096,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "bêche",
+   "debut_ms": 281,
+   "duree_ms": 421
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 933,
+   "duree_ms": 217
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1164,
+   "duree_ms": 82
+  },
+  {
+   "texte": "casse",
+   "debut_ms": 1259,
+   "duree_ms": 258
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1531,
+   "duree_ms": 109
+  },
+  {
+   "texte": "mottes",
+   "debut_ms": 1653,
+   "duree_ms": 489
+  }
+ ]
+}

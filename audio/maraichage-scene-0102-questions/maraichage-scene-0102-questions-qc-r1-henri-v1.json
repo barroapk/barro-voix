@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0102-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le chef de quartier, la mairie, ou un groupement de maraîchers connaissent souvent les parcelles libres près de l'eau.",
+ "texte_prononce": "Le chef de quartier, la mairie, ou un groupement de maraîchers connaissent souvent les parcelles libres près de l'eau.",
+ "substitutions": [],
+ "duree_ms": 7008,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "chef",
+   "debut_ms": 362,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 607,
+   "duree_ms": 122
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 743,
+   "duree_ms": 543
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1626,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mairie",
+   "debut_ms": 1803,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2550,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2659,
+   "duree_ms": 82
+  },
+  {
+   "texte": "groupement",
+   "debut_ms": 2754,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3175,
+   "duree_ms": 109
+  },
+  {
+   "texte": "maraîchers",
+   "debut_ms": 3297,
+   "duree_ms": 435
+  },
+  {
+   "texte": "connaissent",
+   "debut_ms": 3746,
+   "duree_ms": 408
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 4167,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4479,
+   "duree_ms": 109
+  },
+  {
+   "texte": "parcelles",
+   "debut_ms": 4602,
+   "duree_ms": 462
+  },
+  {
+   "texte": "libres",
+   "debut_ms": 5077,
+   "duree_ms": 340
+  },
+  {
+   "texte": "près",
+   "debut_ms": 5430,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5634,
+   "duree_ms": 136
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5784,
+   "duree_ms": 285
+  }
+ ]
+}

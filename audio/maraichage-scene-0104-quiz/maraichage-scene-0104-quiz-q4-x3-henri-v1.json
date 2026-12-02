@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque nouvelle culture, on en remet un peu.",
+ "texte_prononce": "Chaque nouvelle culture, on en remet un peu.",
+ "substitutions": [],
+ "duree_ms": 3528,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "nouvelle",
+   "debut_ms": 458,
+   "duree_ms": 340
+  },
+  {
+   "texte": "culture",
+   "debut_ms": 811,
+   "duree_ms": 571
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1626,
+   "duree_ms": 54
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1694,
+   "duree_ms": 136
+  },
+  {
+   "texte": "remet",
+   "debut_ms": 1843,
+   "duree_ms": 299
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2156,
+   "duree_ms": 95
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 2265,
+   "duree_ms": 312
+  }
+ ]
+}

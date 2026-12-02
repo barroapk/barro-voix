@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour la tomate, quand repiquer ?",
+ "texte_prononce": "Pour la tomate, quand repiquer ?",
+ "substitutions": [],
+ "duree_ms": 2664,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 300,
+   "duree_ms": 88
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 400,
+   "duree_ms": 462
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 1062,
+   "duree_ms": 162
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 1238,
+   "duree_ms": 550
+  }
+ ]
+}

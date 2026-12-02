@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pieds nus ou chaussés, le poids tasse la terre de la même façon.",
+ "texte_prononce": "Pieds nus ou chaussés, le poids tasse la terre de la même façon.",
+ "substitutions": [],
+ "duree_ms": 4296,
+ "reperes": [
+  {
+   "texte": "Pieds",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "nus",
+   "debut_ms": 362,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 526,
+   "duree_ms": 82
+  },
+  {
+   "texte": "chaussés",
+   "debut_ms": 621,
+   "duree_ms": 516
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1504,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 1626,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tasse",
+   "debut_ms": 1816,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2088,
+   "duree_ms": 149
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2251,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2482,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2577,
+   "duree_ms": 82
+  },
+  {
+   "texte": "même",
+   "debut_ms": 2672,
+   "duree_ms": 190
+  },
+  {
+   "texte": "façon",
+   "debut_ms": 2876,
+   "duree_ms": 462
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non, le maraîcher vend ce qu'il cultive : des légumes frais.",
+ "texte_prononce": "Non, le maraîcher vend ce qu'il cultive : des légumes frais.",
+ "substitutions": [],
+ "duree_ms": 4608,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "le",
+   "debut_ms": 824,
+   "duree_ms": 82
+  },
+  {
+   "texte": "maraîcher",
+   "debut_ms": 920,
+   "duree_ms": 448
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 1382,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1585,
+   "duree_ms": 149
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 1748,
+   "duree_ms": 204
+  },
+  {
+   "texte": "cultive",
+   "debut_ms": 1966,
+   "duree_ms": 598
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2808,
+   "duree_ms": 136
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2958,
+   "duree_ms": 312
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 3284,
+   "duree_ms": 380
+  }
+ ]
+}

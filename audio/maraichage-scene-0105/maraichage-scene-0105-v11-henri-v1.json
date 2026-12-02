@@ -1,0 +1,167 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bravo, tu as fini le premier module ! Tu sais choisir ton terrain, faire ton compost, préparer tes planches et ta pépinière. Dans le prochain module, nous cultiverons et soignerons tes légumes.",
+ "texte_prononce": "Bravo, tu as fini le premier module ! Tu sais choisir ton terrain, faire ton compost, préparer tes planches et ta pépinière. Dans le prochain module, nous cultiverons et soignerons tes légumes.",
+ "substitutions": [],
+ "duree_ms": 12744,
+ "reperes": [
+  {
+   "texte": "Bravo",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 875,
+   "duree_ms": 162
+  },
+  {
+   "texte": "as",
+   "debut_ms": 1050,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fini",
+   "debut_ms": 1125,
+   "duree_ms": 262
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1400,
+   "duree_ms": 125
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 1538,
+   "duree_ms": 300
+  },
+  {
+   "texte": "module",
+   "debut_ms": 1850,
+   "duree_ms": 525
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 3238,
+   "duree_ms": 175
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 3425,
+   "duree_ms": 138
+  },
+  {
+   "texte": "choisir",
+   "debut_ms": 3575,
+   "duree_ms": 400
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3988,
+   "duree_ms": 150
+  },
+  {
+   "texte": "terrain",
+   "debut_ms": 4150,
+   "duree_ms": 350
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 4812,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 5038,
+   "duree_ms": 138
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 5188,
+   "duree_ms": 538
+  },
+  {
+   "texte": "préparer",
+   "debut_ms": 5962,
+   "duree_ms": 438
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6412,
+   "duree_ms": 150
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 6575,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6912,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 6975,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 7112,
+   "duree_ms": 675
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 8650,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8862,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochain",
+   "debut_ms": 8975,
+   "duree_ms": 350
+  },
+  {
+   "texte": "module",
+   "debut_ms": 9338,
+   "duree_ms": 412
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 10038,
+   "duree_ms": 100
+  },
+  {
+   "texte": "cultiverons",
+   "debut_ms": 10150,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 10725,
+   "duree_ms": 75
+  },
+  {
+   "texte": "soignerons",
+   "debut_ms": 10812,
+   "duree_ms": 400
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 11225,
+   "duree_ms": 138
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 11375,
+   "duree_ms": 500
+  }
+ ]
+}

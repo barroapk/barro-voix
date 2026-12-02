@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La longueur, elle, dépend de ton terrain.",
+ "texte_prononce": "La longueur, elle, dépend de ton terrain.",
+ "substitutions": [],
+ "duree_ms": 3720,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "longueur",
+   "debut_ms": 335,
+   "duree_ms": 530
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1191,
+   "duree_ms": 272
+  },
+  {
+   "texte": "dépend",
+   "debut_ms": 1776,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2115,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2238,
+   "duree_ms": 149
+  },
+  {
+   "texte": "terrain",
+   "debut_ms": 2401,
+   "duree_ms": 380
+  }
+ ]
+}

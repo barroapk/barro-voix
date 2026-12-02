@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le plant grandit ensuite en pépinière, quatre à six semaines.",
+ "texte_prononce": "Le plant grandit ensuite en pépinière, quatre à six semaines.",
+ "substitutions": [],
+ "duree_ms": 4584,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 349,
+   "duree_ms": 245
+  },
+  {
+   "texte": "grandit",
+   "debut_ms": 607,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ensuite",
+   "debut_ms": 974,
+   "duree_ms": 380
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1368,
+   "duree_ms": 68
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 1449,
+   "duree_ms": 707
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 2509,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2835,
+   "duree_ms": 54
+  },
+  {
+   "texte": "six",
+   "debut_ms": 2903,
+   "duree_ms": 163
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 3080,
+   "duree_ms": 543
+  }
+ ]
+}

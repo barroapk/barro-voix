@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À midi, le soleil brûle le jeune plant, qui n'a pas encore de racines installées.",
+ "texte_prononce": "À midi, le soleil brûle le jeune plant, qui n'a pas encore de racines installées.",
+ "substitutions": [],
+ "duree_ms": 5784,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "midi",
+   "debut_ms": 281,
+   "duree_ms": 421
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1028,
+   "duree_ms": 163
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 1205,
+   "duree_ms": 380
+  },
+  {
+   "texte": "brûle",
+   "debut_ms": 1599,
+   "duree_ms": 231
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1843,
+   "duree_ms": 95
+  },
+  {
+   "texte": "jeune",
+   "debut_ms": 1952,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 2197,
+   "duree_ms": 326
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2862,
+   "duree_ms": 149
+  },
+  {
+   "texte": "n'a",
+   "debut_ms": 3026,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3175,
+   "duree_ms": 163
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 3352,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3746,
+   "duree_ms": 95
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 3854,
+   "duree_ms": 353
+  },
+  {
+   "texte": "installées",
+   "debut_ms": 4221,
+   "duree_ms": 611
+  }
+ ]
+}

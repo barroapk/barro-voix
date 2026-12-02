@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0104-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Arrose-la bien la veille : le lendemain, elle sera plus facile à bêcher.",
+ "texte_prononce": "Arrose-la bien la veille : le lendemain, elle sera plus facile à bêcher.",
+ "substitutions": [],
+ "duree_ms": 5017,
+ "reperes": [
+  {
+   "texte": "Arrose-la",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 661,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 892,
+   "duree_ms": 109
+  },
+  {
+   "texte": "veille",
+   "debut_ms": 1015,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1599,
+   "duree_ms": 109
+  },
+  {
+   "texte": "lendemain",
+   "debut_ms": 1721,
+   "duree_ms": 462
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2523,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sera",
+   "debut_ms": 2659,
+   "duree_ms": 245
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2917,
+   "duree_ms": 177
+  },
+  {
+   "texte": "facile",
+   "debut_ms": 3107,
+   "duree_ms": 394
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3515,
+   "duree_ms": 41
+  },
+  {
+   "texte": "bêcher",
+   "debut_ms": 3569,
+   "duree_ms": 503
+  }
+ ]
+}

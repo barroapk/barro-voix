@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On ne cache rien : retourner fait entrer l'air, et le compost se fait plus vite.",
+ "texte_prononce": "On ne cache rien : retourner fait entrer l'air, et le compost se fait plus vite.",
+ "substitutions": [],
+ "duree_ms": 5616,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 267,
+   "duree_ms": 122
+  },
+  {
+   "texte": "cache",
+   "debut_ms": 403,
+   "duree_ms": 258
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 675,
+   "duree_ms": 326
+  },
+  {
+   "texte": "retourner",
+   "debut_ms": 1286,
+   "duree_ms": 476
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1776,
+   "duree_ms": 136
+  },
+  {
+   "texte": "entrer",
+   "debut_ms": 1925,
+   "duree_ms": 353
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 2292,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2985,
+   "duree_ms": 27
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3026,
+   "duree_ms": 95
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 3134,
+   "duree_ms": 530
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3678,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 3827,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3963,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 4180,
+   "duree_ms": 489
+  }
+ ]
+}

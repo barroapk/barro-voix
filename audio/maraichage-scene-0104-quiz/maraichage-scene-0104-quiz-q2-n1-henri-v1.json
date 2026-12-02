@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les pieds tassent la terre : l'eau entre mal et les racines poussent mal.",
+ "texte_prononce": "Les pieds tassent la terre : l'eau entre mal et les racines poussent mal.",
+ "substitutions": [],
+ "duree_ms": 4704,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pieds",
+   "debut_ms": 335,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tassent",
+   "debut_ms": 607,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 879,
+   "duree_ms": 149
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1042,
+   "duree_ms": 408
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1789,
+   "duree_ms": 149
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 1952,
+   "duree_ms": 272
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 2238,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2509,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2550,
+   "duree_ms": 95
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 2659,
+   "duree_ms": 421
+  },
+  {
+   "texte": "poussent",
+   "debut_ms": 3093,
+   "duree_ms": 231
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 3338,
+   "duree_ms": 421
+  }
+ ]
+}

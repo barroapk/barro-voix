@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'air et l'eau y circulent bien, et les racines y entrent facilement.",
+ "texte_prononce": "L'air et l'eau y circulent bien, et les racines y entrent facilement.",
+ "substitutions": [],
+ "duree_ms": 4392,
+ "reperes": [
+  {
+   "texte": "L'air",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 485,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 539,
+   "duree_ms": 149
+  },
+  {
+   "texte": "y",
+   "debut_ms": 702,
+   "duree_ms": 82
+  },
+  {
+   "texte": "circulent",
+   "debut_ms": 797,
+   "duree_ms": 408
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1218,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1871,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1911,
+   "duree_ms": 109
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 2034,
+   "duree_ms": 394
+  },
+  {
+   "texte": "y",
+   "debut_ms": 2441,
+   "duree_ms": 95
+  },
+  {
+   "texte": "entrent",
+   "debut_ms": 2550,
+   "duree_ms": 245
+  },
+  {
+   "texte": "facilement",
+   "debut_ms": 2808,
+   "duree_ms": 625
+  }
+ ]
+}

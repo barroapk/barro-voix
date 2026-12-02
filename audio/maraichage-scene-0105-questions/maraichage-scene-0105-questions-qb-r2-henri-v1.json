@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0105-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Nous verrons le semis direct dans le prochain module.",
+ "texte_prononce": "Nous verrons le semis direct dans le prochain module.",
+ "substitutions": [],
+ "duree_ms": 3672,
+ "reperes": [
+  {
+   "texte": "Nous",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 308,
+   "duree_ms": 258
+  },
+  {
+   "texte": "le",
+   "debut_ms": 580,
+   "duree_ms": 136
+  },
+  {
+   "texte": "semis",
+   "debut_ms": 729,
+   "duree_ms": 258
+  },
+  {
+   "texte": "direct",
+   "debut_ms": 1001,
+   "duree_ms": 489
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1504,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1626,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prochain",
+   "debut_ms": 1748,
+   "duree_ms": 353
+  },
+  {
+   "texte": "module",
+   "debut_ms": 2115,
+   "duree_ms": 598
+  }
+ ]
+}

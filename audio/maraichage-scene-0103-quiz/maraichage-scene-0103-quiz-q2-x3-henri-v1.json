@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le bon repère : une éponge qu'on vient d'essorer.",
+ "texte_prononce": "Le bon repère : une éponge qu'on vient d'essorer.",
+ "substitutions": [],
+ "duree_ms": 3816,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 349,
+   "duree_ms": 177
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 539,
+   "duree_ms": 543
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1449,
+   "duree_ms": 122
+  },
+  {
+   "texte": "éponge",
+   "debut_ms": 1585,
+   "duree_ms": 380
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 1979,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 2142,
+   "duree_ms": 163
+  },
+  {
+   "texte": "d'essorer",
+   "debut_ms": 2319,
+   "duree_ms": 557
+  }
+ ]
+}

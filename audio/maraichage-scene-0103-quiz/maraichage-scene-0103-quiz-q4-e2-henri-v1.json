@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand le compost est-il prêt ?",
+ "texte_prononce": "Quand le compost est-il prêt ?",
+ "substitutions": [],
+ "duree_ms": 2232,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "le",
+   "debut_ms": 275,
+   "duree_ms": 75
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 362,
+   "duree_ms": 438
+  },
+  {
+   "texte": "est-il",
+   "debut_ms": 812,
+   "duree_ms": 225
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 1050,
+   "duree_ms": 300
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Choisis les légumes que les gens achètent tous les jours : la tomate, l'oignon, le chou, la laitue et le gombo.",
+ "texte_prononce": "Choisis les légumes que les gens achètent tous les jours : la tomate, l'oignon, le chou, la laitue et le gombo.",
+ "substitutions": [],
+ "duree_ms": 6912,
+ "reperes": [
+  {
+   "texte": "Choisis",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "les",
+   "debut_ms": 562,
+   "duree_ms": 88
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 662,
+   "duree_ms": 362
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1038,
+   "duree_ms": 125
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1175,
+   "duree_ms": 112
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 1300,
+   "duree_ms": 175
+  },
+  {
+   "texte": "achètent",
+   "debut_ms": 1488,
+   "duree_ms": 362
+  },
+  {
+   "texte": "tous",
+   "debut_ms": 1862,
+   "duree_ms": 138
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2012,
+   "duree_ms": 112
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 2138,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2725,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 2862,
+   "duree_ms": 475
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 3538,
+   "duree_ms": 412
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4188,
+   "duree_ms": 162
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 4362,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4950,
+   "duree_ms": 125
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 5088,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5438,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5488,
+   "duree_ms": 88
+  },
+  {
+   "texte": "gombo",
+   "debut_ms": 5588,
+   "duree_ms": 462
+  }
+ ]
+}

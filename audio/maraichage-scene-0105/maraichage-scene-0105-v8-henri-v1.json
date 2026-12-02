@@ -1,0 +1,127 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour la tomate, on repique après quatre à six semaines de pépinière, quand le plant a quelques vraies feuilles et qu'il est solide.",
+ "texte_prononce": "Pour la tomate, on repique après quatre à six semaines de pépinière, quand le plant a quelques vraies feuilles et qu'il est solide.",
+ "substitutions": [],
+ "duree_ms": 6912,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 288,
+   "duree_ms": 100
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 400,
+   "duree_ms": 438
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1150,
+   "duree_ms": 38
+  },
+  {
+   "texte": "repique",
+   "debut_ms": 1200,
+   "duree_ms": 362
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1575,
+   "duree_ms": 250
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 1838,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2138,
+   "duree_ms": 50
+  },
+  {
+   "texte": "six",
+   "debut_ms": 2200,
+   "duree_ms": 175
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 2388,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2700,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 2825,
+   "duree_ms": 650
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 3762,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3900,
+   "duree_ms": 125
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 4038,
+   "duree_ms": 225
+  },
+  {
+   "texte": "a",
+   "debut_ms": 4275,
+   "duree_ms": 62
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 4350,
+   "duree_ms": 325
+  },
+  {
+   "texte": "vraies",
+   "debut_ms": 4688,
+   "duree_ms": 188
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 4888,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5162,
+   "duree_ms": 50
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 5225,
+   "duree_ms": 200
+  },
+  {
+   "texte": "est",
+   "debut_ms": 5438,
+   "duree_ms": 50
+  },
+  {
+   "texte": "solide",
+   "debut_ms": 5500,
+   "duree_ms": 538
+  }
+ ]
+}

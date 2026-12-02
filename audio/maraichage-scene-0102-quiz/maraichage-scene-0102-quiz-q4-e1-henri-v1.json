@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quoi sert la clôture ?",
+ "texte_prononce": "À quoi sert la clôture ?",
+ "substitutions": [],
+ "duree_ms": 2208,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 250,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 475,
+   "duree_ms": 162
+  },
+  {
+   "texte": "la",
+   "debut_ms": 650,
+   "duree_ms": 88
+  },
+  {
+   "texte": "clôture",
+   "debut_ms": 750,
+   "duree_ms": 575
+  }
+ ]
+}

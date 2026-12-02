@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand on commence, combien de légumes faut-il choisir ?",
+ "texte_prononce": "Quand on commence, combien de légumes faut-il choisir ?",
+ "substitutions": [],
+ "duree_ms": 3768,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "on",
+   "debut_ms": 275,
+   "duree_ms": 150
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 438,
+   "duree_ms": 550
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1262,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1600,
+   "duree_ms": 100
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1712,
+   "duree_ms": 300
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 2025,
+   "duree_ms": 300
+  },
+  {
+   "texte": "choisir",
+   "debut_ms": 2338,
+   "duree_ms": 550
+  }
+ ]
+}

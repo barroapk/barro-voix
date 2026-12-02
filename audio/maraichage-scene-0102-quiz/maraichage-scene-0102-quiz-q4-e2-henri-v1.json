@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi poser une clôture autour du jardin ?",
+ "texte_prononce": "Pourquoi poser une clôture autour du jardin ?",
+ "substitutions": [],
+ "duree_ms": 2976,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "poser",
+   "debut_ms": 462,
+   "duree_ms": 275
+  },
+  {
+   "texte": "une",
+   "debut_ms": 750,
+   "duree_ms": 125
+  },
+  {
+   "texte": "clôture",
+   "debut_ms": 888,
+   "duree_ms": 400
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 1300,
+   "duree_ms": 250
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1675,
+   "duree_ms": 425
+  }
+ ]
+}

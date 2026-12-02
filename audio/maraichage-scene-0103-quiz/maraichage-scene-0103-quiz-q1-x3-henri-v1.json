@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il coûte presque rien : juste ton travail.",
+ "texte_prononce": "Il coûte presque rien : juste ton travail.",
+ "substitutions": [],
+ "duree_ms": 3624,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 335,
+   "duree_ms": 258
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 607,
+   "duree_ms": 380
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1001,
+   "duree_ms": 326
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 1558,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1925,
+   "duree_ms": 122
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 2061,
+   "duree_ms": 625
+  }
+ ]
+}

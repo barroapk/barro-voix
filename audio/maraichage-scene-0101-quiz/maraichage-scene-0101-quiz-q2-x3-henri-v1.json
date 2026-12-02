@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est pour cela que l'eau est la clé du maraîchage.",
+ "texte_prononce": "C'est pour cela que l'eau est la clé du maraîchage.",
+ "substitutions": [],
+ "duree_ms": 3456,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 376,
+   "duree_ms": 231
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 621,
+   "duree_ms": 231
+  },
+  {
+   "texte": "que",
+   "debut_ms": 865,
+   "duree_ms": 163
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1042,
+   "duree_ms": 177
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1232,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1286,
+   "duree_ms": 136
+  },
+  {
+   "texte": "clé",
+   "debut_ms": 1436,
+   "duree_ms": 204
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1653,
+   "duree_ms": 109
+  },
+  {
+   "texte": "maraîchage",
+   "debut_ms": 1776,
+   "duree_ms": 734
+  }
+ ]
+}

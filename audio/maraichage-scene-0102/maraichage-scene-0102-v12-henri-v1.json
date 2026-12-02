@@ -1,0 +1,137 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, fais le test de la poignée de terre sur ton terrain. Dans la prochaine leçon, nous verrons comment nourrir la terre.",
+ "texte_prononce": "Avant la prochaine leçon, fais le test de la poignée de terre sur ton terrain. Dans la prochaine leçon, nous verrons comment nourrir la terre.",
+ "substitutions": [],
+ "duree_ms": 8376,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 275
+  },
+  {
+   "texte": "la",
+   "debut_ms": 388,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 500,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 900,
+   "duree_ms": 375
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 1550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1688,
+   "duree_ms": 100
+  },
+  {
+   "texte": "test",
+   "debut_ms": 1800,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2112,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2212,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poignée",
+   "debut_ms": 2312,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2625,
+   "duree_ms": 138
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2775,
+   "duree_ms": 250
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 3038,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3238,
+   "duree_ms": 138
+  },
+  {
+   "texte": "terrain",
+   "debut_ms": 3388,
+   "duree_ms": 350
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4600,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4800,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 4900,
+   "duree_ms": 362
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 5275,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 5912,
+   "duree_ms": 100
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 6025,
+   "duree_ms": 262
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 6300,
+   "duree_ms": 262
+  },
+  {
+   "texte": "nourrir",
+   "debut_ms": 6575,
+   "duree_ms": 300
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6888,
+   "duree_ms": 112
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 7012,
+   "duree_ms": 475
+  }
+ ]
+}

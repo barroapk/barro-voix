@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est trop : on mélange une couche raisonnable à la terre, pas un tas.",
+ "texte_prononce": "C'est trop : on mélange une couche raisonnable à la terre, pas un tas.",
+ "substitutions": [],
+ "duree_ms": 4896,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 376,
+   "duree_ms": 367
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1042,
+   "duree_ms": 41
+  },
+  {
+   "texte": "mélange",
+   "debut_ms": 1096,
+   "duree_ms": 408
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1517,
+   "duree_ms": 122
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 1653,
+   "duree_ms": 272
+  },
+  {
+   "texte": "raisonnable",
+   "debut_ms": 1939,
+   "duree_ms": 557
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2509,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2550,
+   "duree_ms": 122
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2686,
+   "duree_ms": 394
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3352,
+   "duree_ms": 136
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3501,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 3678,
+   "duree_ms": 272
+  }
+ ]
+}

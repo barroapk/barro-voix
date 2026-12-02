@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le premier est à l'ombre d'un grand manguier. Le second est au soleil, à quelques pas d'un puits. Elle choisit le second, sans hésiter.",
+ "texte_prononce": "Le premier est à l'ombre d'un grand manguier. Le second est au soleil, à quelques pas d'un puits. Elle choisit le second, sans hésiter.",
+ "substitutions": [],
+ "duree_ms": 9336,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 325,
+   "duree_ms": 325
+  },
+  {
+   "texte": "est",
+   "debut_ms": 662,
+   "duree_ms": 62
+  },
+  {
+   "texte": "à",
+   "debut_ms": 738,
+   "duree_ms": 150
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 900,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 1225,
+   "duree_ms": 138
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 1375,
+   "duree_ms": 188
+  },
+  {
+   "texte": "manguier",
+   "debut_ms": 1575,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2925,
+   "duree_ms": 212
+  },
+  {
+   "texte": "second",
+   "debut_ms": 3150,
+   "duree_ms": 300
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3462,
+   "duree_ms": 62
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3538,
+   "duree_ms": 138
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 3688,
+   "duree_ms": 475
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4412,
+   "duree_ms": 62
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 4488,
+   "duree_ms": 338
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 4975,
+   "duree_ms": 125
+  },
+  {
+   "texte": "puits",
+   "debut_ms": 5112,
+   "duree_ms": 338
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 6312,
+   "duree_ms": 212
+  },
+  {
+   "texte": "choisit",
+   "debut_ms": 6538,
+   "duree_ms": 362
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "second",
+   "debut_ms": 7050,
+   "duree_ms": 350
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 7700,
+   "duree_ms": 150
+  },
+  {
+   "texte": "hésiter",
+   "debut_ms": 7862,
+   "duree_ms": 588
+  }
+ ]
+}

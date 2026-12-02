@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Six mois, c'est beaucoup trop : le plant deviendrait trop grand et trop serré.",
+ "texte_prononce": "Six mois, c'est beaucoup trop : le plant deviendrait trop grand et trop serré.",
+ "substitutions": [],
+ "duree_ms": 5232,
+ "reperes": [
+  {
+   "texte": "Six",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 376,
+   "duree_ms": 272
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1015,
+   "duree_ms": 149
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1178,
+   "duree_ms": 312
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1504,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2142,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 2278,
+   "duree_ms": 177
+  },
+  {
+   "texte": "deviendrait",
+   "debut_ms": 2468,
+   "duree_ms": 503
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 2985,
+   "duree_ms": 245
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 3243,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3528,
+   "duree_ms": 82
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 3623,
+   "duree_ms": 204
+  },
+  {
+   "texte": "serré",
+   "debut_ms": 3841,
+   "duree_ms": 448
+  }
+ ]
+}

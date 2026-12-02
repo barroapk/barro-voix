@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans un creux, l'eau stagne après la pluie, et les racines pourrissent.",
+ "texte_prononce": "Dans un creux, l'eau stagne après la pluie, et les racines pourrissent.",
+ "substitutions": [],
+ "duree_ms": 5040,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "un",
+   "debut_ms": 349,
+   "duree_ms": 163
+  },
+  {
+   "texte": "creux",
+   "debut_ms": 526,
+   "duree_ms": 326
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1205,
+   "duree_ms": 163
+  },
+  {
+   "texte": "stagne",
+   "debut_ms": 1382,
+   "duree_ms": 380
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1776,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2034,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pluie",
+   "debut_ms": 2170,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2890,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2944,
+   "duree_ms": 82
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 3039,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pourrissent",
+   "debut_ms": 3433,
+   "duree_ms": 652
+  }
+ ]
+}

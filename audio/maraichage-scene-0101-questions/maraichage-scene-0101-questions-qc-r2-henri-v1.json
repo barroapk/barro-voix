@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0101-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour avoir de l'argent régulièrement, mélange un légume rapide et un légume plus long.",
+ "texte_prononce": "Pour avoir de l'argent régulièrement, mélange un légume rapide et un légume plus long.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "avoir",
+   "debut_ms": 362,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 648,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 757,
+   "duree_ms": 353
+  },
+  {
+   "texte": "régulièrement",
+   "debut_ms": 1123,
+   "duree_ms": 679
+  },
+  {
+   "texte": "mélange",
+   "debut_ms": 2156,
+   "duree_ms": 367
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2536,
+   "duree_ms": 68
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 2618,
+   "duree_ms": 326
+  },
+  {
+   "texte": "rapide",
+   "debut_ms": 2958,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3392,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3474,
+   "duree_ms": 68
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 3555,
+   "duree_ms": 353
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3922,
+   "duree_ms": 204
+  },
+  {
+   "texte": "long",
+   "debut_ms": 4140,
+   "duree_ms": 245
+  }
+ ]
+}

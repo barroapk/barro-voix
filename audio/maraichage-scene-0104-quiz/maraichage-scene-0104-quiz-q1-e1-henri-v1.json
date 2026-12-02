@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle largeur pour une planche ?",
+ "texte_prononce": "Quelle largeur pour une planche ?",
+ "substitutions": [],
+ "duree_ms": 2496,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "largeur",
+   "debut_ms": 312,
+   "duree_ms": 438
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 762,
+   "duree_ms": 162
+  },
+  {
+   "texte": "une",
+   "debut_ms": 938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1050,
+   "duree_ms": 575
+  }
+ ]
+}

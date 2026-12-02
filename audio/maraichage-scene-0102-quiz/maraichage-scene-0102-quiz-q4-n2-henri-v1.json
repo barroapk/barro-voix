@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La clôture ne doit pas faire d'ombre : elle protège, sans cacher le soleil.",
+ "texte_prononce": "La clôture ne doit pas faire d'ombre : elle protège, sans cacher le soleil.",
+ "substitutions": [],
+ "duree_ms": 5352,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "clôture",
+   "debut_ms": 322,
+   "duree_ms": 421
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 757,
+   "duree_ms": 95
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 865,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1028,
+   "duree_ms": 149
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 1191,
+   "duree_ms": 258
+  },
+  {
+   "texte": "d'ombre",
+   "debut_ms": 1463,
+   "duree_ms": 353
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2115,
+   "duree_ms": 122
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 2251,
+   "duree_ms": 611
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 3080,
+   "duree_ms": 190
+  },
+  {
+   "texte": "cacher",
+   "debut_ms": 3284,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3651,
+   "duree_ms": 122
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 3786,
+   "duree_ms": 611
+  }
+ ]
+}

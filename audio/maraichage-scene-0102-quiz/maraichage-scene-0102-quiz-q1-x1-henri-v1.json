@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les légumes fabriquent leur nourriture avec la lumière du soleil.",
+ "texte_prononce": "Les légumes fabriquent leur nourriture avec la lumière du soleil.",
+ "substitutions": [],
+ "duree_ms": 4320,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 335,
+   "duree_ms": 353
+  },
+  {
+   "texte": "fabriquent",
+   "debut_ms": 702,
+   "duree_ms": 435
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 1151,
+   "duree_ms": 163
+  },
+  {
+   "texte": "nourriture",
+   "debut_ms": 1327,
+   "duree_ms": 557
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1898,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2156,
+   "duree_ms": 82
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 2251,
+   "duree_ms": 353
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2618,
+   "duree_ms": 136
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 2767,
+   "duree_ms": 584
+  }
+ ]
+}

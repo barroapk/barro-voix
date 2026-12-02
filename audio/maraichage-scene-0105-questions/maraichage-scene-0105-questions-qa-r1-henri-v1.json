@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0105-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans une boutique d'intrants agricoles sérieuse. Vérifie que le sachet est bien fermé, et regarde la date.",
+ "texte_prononce": "Dans une boutique d'intrants agricoles sérieuse. Vérifie que le sachet est bien fermé, et regarde la date.",
+ "substitutions": [],
+ "duree_ms": 8016,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "une",
+   "debut_ms": 349,
+   "duree_ms": 190
+  },
+  {
+   "texte": "boutique",
+   "debut_ms": 553,
+   "duree_ms": 408
+  },
+  {
+   "texte": "d'intrants",
+   "debut_ms": 974,
+   "duree_ms": 394
+  },
+  {
+   "texte": "agricoles",
+   "debut_ms": 1382,
+   "duree_ms": 557
+  },
+  {
+   "texte": "sérieuse",
+   "debut_ms": 1952,
+   "duree_ms": 666
+  },
+  {
+   "texte": "Vérifie",
+   "debut_ms": 3573,
+   "duree_ms": 516
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4103,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4239,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sachet",
+   "debut_ms": 4375,
+   "duree_ms": 367
+  },
+  {
+   "texte": "est",
+   "debut_ms": 4755,
+   "duree_ms": 82
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 4851,
+   "duree_ms": 245
+  },
+  {
+   "texte": "fermé",
+   "debut_ms": 5109,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5924,
+   "duree_ms": 41
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 5978,
+   "duree_ms": 408
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6399,
+   "duree_ms": 122
+  },
+  {
+   "texte": "date",
+   "debut_ms": 6535,
+   "duree_ms": 530
+  }
+ ]
+}

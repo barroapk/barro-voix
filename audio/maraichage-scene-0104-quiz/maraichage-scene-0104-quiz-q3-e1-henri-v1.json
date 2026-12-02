@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que veut dire ameublir la terre ?",
+ "texte_prononce": "Que veut dire ameublir la terre ?",
+ "substitutions": [],
+ "duree_ms": 2448,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "veut",
+   "debut_ms": 300,
+   "duree_ms": 125
+  },
+  {
+   "texte": "dire",
+   "debut_ms": 438,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ameublir",
+   "debut_ms": 638,
+   "duree_ms": 400
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1162,
+   "duree_ms": 425
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0102-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une eau sale peut rendre malades ceux qui mangent les légumes crus, comme la laitue. Préfère l'eau d'un puits ou d'un forage.",
+ "texte_prononce": "Une eau sale peut rendre malades ceux qui mangent les légumes crus, comme la laitue. Préfère l'eau d'un puits ou d'un forage.",
+ "substitutions": [],
+ "duree_ms": 7896,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 349,
+   "duree_ms": 82
+  },
+  {
+   "texte": "sale",
+   "debut_ms": 444,
+   "duree_ms": 285
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 743,
+   "duree_ms": 163
+  },
+  {
+   "texte": "rendre",
+   "debut_ms": 920,
+   "duree_ms": 285
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 1218,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ceux",
+   "debut_ms": 1585,
+   "duree_ms": 190
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1789,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 1966,
+   "duree_ms": 272
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2251,
+   "duree_ms": 109
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2373,
+   "duree_ms": 353
+  },
+  {
+   "texte": "crus",
+   "debut_ms": 2740,
+   "duree_ms": 312
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 3352,
+   "duree_ms": 190
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3555,
+   "duree_ms": 82
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 3651,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Préfère",
+   "debut_ms": 5027,
+   "duree_ms": 462
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5503,
+   "duree_ms": 136
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 5652,
+   "duree_ms": 177
+  },
+  {
+   "texte": "puits",
+   "debut_ms": 5842,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6101,
+   "duree_ms": 68
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 6182,
+   "duree_ms": 163
+  },
+  {
+   "texte": "forage",
+   "debut_ms": 6359,
+   "duree_ms": 584
+  }
+ ]
+}

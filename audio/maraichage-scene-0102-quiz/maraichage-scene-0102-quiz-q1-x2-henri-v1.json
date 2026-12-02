@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Plus ils ont de soleil, plus ils grandissent et donnent.",
+ "texte_prononce": "Plus ils ont de soleil, plus ils grandissent et donnent.",
+ "substitutions": [],
+ "duree_ms": 4104,
+ "reperes": [
+  {
+   "texte": "Plus",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 362,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 607,
+   "duree_ms": 136
+  },
+  {
+   "texte": "de",
+   "debut_ms": 757,
+   "duree_ms": 136
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 906,
+   "duree_ms": 557
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1735,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 1911,
+   "duree_ms": 217
+  },
+  {
+   "texte": "grandissent",
+   "debut_ms": 2142,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2618,
+   "duree_ms": 54
+  },
+  {
+   "texte": "donnent",
+   "debut_ms": 2686,
+   "duree_ms": 462
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Marcher sur la planche, est-ce un problème ?",
+ "texte_prononce": "Marcher sur la planche, est-ce un problème ?",
+ "substitutions": [],
+ "duree_ms": 3144,
+ "reperes": [
+  {
+   "texte": "Marcher",
+   "debut_ms": 100,
+   "duree_ms": 412
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 525,
+   "duree_ms": 150
+  },
+  {
+   "texte": "la",
+   "debut_ms": 688,
+   "duree_ms": 100
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 800,
+   "duree_ms": 425
+  },
+  {
+   "texte": "est-ce",
+   "debut_ms": 1475,
+   "duree_ms": 162
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1650,
+   "duree_ms": 62
+  },
+  {
+   "texte": "problème",
+   "debut_ms": 1725,
+   "duree_ms": 550
+  }
+ ]
+}

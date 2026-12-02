@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce qui est rare se vend plus cher.",
+ "texte_prononce": "Ce qui est rare se vend plus cher.",
+ "substitutions": [],
+ "duree_ms": 2808,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 335,
+   "duree_ms": 190
+  },
+  {
+   "texte": "est",
+   "debut_ms": 539,
+   "duree_ms": 68
+  },
+  {
+   "texte": "rare",
+   "debut_ms": 621,
+   "duree_ms": 231
+  },
+  {
+   "texte": "se",
+   "debut_ms": 865,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 1015,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1178,
+   "duree_ms": 190
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1382,
+   "duree_ms": 476
+  }
+ ]
+}

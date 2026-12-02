@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Prépare une petite planche, avec une terre fine et du compost bien mûr. Trace de petits sillons, peu profonds, et sème les graines dedans.",
+ "texte_prononce": "Prépare une petite planche, avec une terre fine et du compost bien mûr. Trace de petits sillons, peu profonds, et sème les graines dedans.",
+ "substitutions": [],
+ "duree_ms": 8857,
+ "reperes": [
+  {
+   "texte": "Prépare",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "une",
+   "debut_ms": 488,
+   "duree_ms": 125
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 625,
+   "duree_ms": 275
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 912,
+   "duree_ms": 462
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1675,
+   "duree_ms": 225
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1912,
+   "duree_ms": 112
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2038,
+   "duree_ms": 212
+  },
+  {
+   "texte": "fine",
+   "debut_ms": 2262,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2538,
+   "duree_ms": 38
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 2700,
+   "duree_ms": 475
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 3188,
+   "duree_ms": 212
+  },
+  {
+   "texte": "mûr",
+   "debut_ms": 3412,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Trace",
+   "debut_ms": 4700,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5000,
+   "duree_ms": 112
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 5125,
+   "duree_ms": 262
+  },
+  {
+   "texte": "sillons",
+   "debut_ms": 5400,
+   "duree_ms": 350
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 5988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "profonds",
+   "debut_ms": 6125,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6862,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sème",
+   "debut_ms": 6950,
+   "duree_ms": 225
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7188,
+   "duree_ms": 100
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 7300,
+   "duree_ms": 262
+  },
+  {
+   "texte": "dedans",
+   "debut_ms": 7575,
+   "duree_ms": 400
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comment reconnaître un compost prêt ?",
+ "texte_prononce": "Comment reconnaître un compost prêt ?",
+ "substitutions": [],
+ "duree_ms": 2640,
+ "reperes": [
+  {
+   "texte": "Comment",
+   "debut_ms": 100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "reconnaître",
+   "debut_ms": 425,
+   "duree_ms": 500
+  },
+  {
+   "texte": "un",
+   "debut_ms": 938,
+   "duree_ms": 38
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 988,
+   "duree_ms": 462
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 1462,
+   "duree_ms": 312
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu travailles sans jamais tasser la terre.",
+ "texte_prononce": "Tu travailles sans jamais tasser la terre.",
+ "substitutions": [],
+ "duree_ms": 3120,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "travailles",
+   "debut_ms": 281,
+   "duree_ms": 421
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 716,
+   "duree_ms": 177
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 906,
+   "duree_ms": 340
+  },
+  {
+   "texte": "tasser",
+   "debut_ms": 1259,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1572,
+   "duree_ms": 109
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1694,
+   "duree_ms": 476
+  }
+ ]
+}

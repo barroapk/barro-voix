@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une terre mal préparée donne de petits légumes.",
+ "texte_prononce": "Une terre mal préparée donne de petits légumes.",
+ "substitutions": [],
+ "duree_ms": 3528,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 349,
+   "duree_ms": 217
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 580,
+   "duree_ms": 217
+  },
+  {
+   "texte": "préparée",
+   "debut_ms": 811,
+   "duree_ms": 503
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1327,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1558,
+   "duree_ms": 136
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 1708,
+   "duree_ms": 299
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2020,
+   "duree_ms": 571
+  }
+ ]
+}

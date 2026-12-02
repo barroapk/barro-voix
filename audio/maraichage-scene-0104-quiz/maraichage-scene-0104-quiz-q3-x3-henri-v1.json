@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une terre ameublie donne des légumes plus beaux.",
+ "texte_prononce": "Une terre ameublie donne des légumes plus beaux.",
+ "substitutions": [],
+ "duree_ms": 3216,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 349,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ameublie",
+   "debut_ms": 593,
+   "duree_ms": 421
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1028,
+   "duree_ms": 231
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1273,
+   "duree_ms": 109
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1395,
+   "duree_ms": 353
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1762,
+   "duree_ms": 190
+  },
+  {
+   "texte": "beaux",
+   "debut_ms": 1966,
+   "duree_ms": 312
+  }
+ ]
+}

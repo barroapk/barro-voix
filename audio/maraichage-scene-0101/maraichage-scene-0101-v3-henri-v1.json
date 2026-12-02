@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au Burkina, la saison sèche est le grand moment du maraîchage. Il y a peu de légumes, alors les prix montent pour ceux qui ont de l'eau.",
+ "texte_prononce": "Au Burkina, la saison sèche est le grand moment du maraîchage. Il y a peu de légumes, alors les prix montent pour ceux qui ont de l'eau.",
+ "substitutions": [],
+ "duree_ms": 8256,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "Burkina",
+   "debut_ms": 262,
+   "duree_ms": 550
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1125,
+   "duree_ms": 138
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 1275,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 1600,
+   "duree_ms": 250
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1862,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1912,
+   "duree_ms": 100
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 2025,
+   "duree_ms": 200
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 2238,
+   "duree_ms": 250
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2500,
+   "duree_ms": 112
+  },
+  {
+   "texte": "maraîchage",
+   "debut_ms": 2625,
+   "duree_ms": 700
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4188,
+   "duree_ms": 188
+  },
+  {
+   "texte": "y",
+   "debut_ms": 4388,
+   "duree_ms": 75
+  },
+  {
+   "texte": "a",
+   "debut_ms": 4475,
+   "duree_ms": 50
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4538,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4700,
+   "duree_ms": 100
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4812,
+   "duree_ms": 425
+  },
+  {
+   "texte": "alors",
+   "debut_ms": 5538,
+   "duree_ms": 225
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5775,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 5888,
+   "duree_ms": 188
+  },
+  {
+   "texte": "montent",
+   "debut_ms": 6088,
+   "duree_ms": 250
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ceux",
+   "debut_ms": 6562,
+   "duree_ms": 138
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 6712,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 6888,
+   "duree_ms": 62
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6962,
+   "duree_ms": 125
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 7100,
+   "duree_ms": 288
+  }
+ ]
+}

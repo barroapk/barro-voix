@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Puis on arrose doucement, avec une pomme fine.",
+ "texte_prononce": "Puis on arrose doucement, avec une pomme fine.",
+ "substitutions": [],
+ "duree_ms": 3600,
+ "reperes": [
+  {
+   "texte": "Puis",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "on",
+   "debut_ms": 308,
+   "duree_ms": 122
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 444,
+   "duree_ms": 340
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 797,
+   "duree_ms": 516
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1558,
+   "duree_ms": 245
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1816,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pomme",
+   "debut_ms": 1952,
+   "duree_ms": 231
+  },
+  {
+   "texte": "fine",
+   "debut_ms": 2197,
+   "duree_ms": 462
+  }
+ ]
+}

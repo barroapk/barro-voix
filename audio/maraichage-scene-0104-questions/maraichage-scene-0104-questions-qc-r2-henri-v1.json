@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0104-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mieux vaut peu de planches bien soignées que beaucoup de planches négligées.",
+ "texte_prononce": "Mieux vaut peu de planches bien soignées que beaucoup de planches négligées.",
+ "substitutions": [],
+ "duree_ms": 4512,
+ "reperes": [
+  {
+   "texte": "Mieux",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "vaut",
+   "debut_ms": 417,
+   "duree_ms": 136
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 566,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 757,
+   "duree_ms": 136
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 906,
+   "duree_ms": 326
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1246,
+   "duree_ms": 231
+  },
+  {
+   "texte": "soignées",
+   "debut_ms": 1490,
+   "duree_ms": 340
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1843,
+   "duree_ms": 163
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 2020,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2373,
+   "duree_ms": 136
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 2523,
+   "duree_ms": 312
+  },
+  {
+   "texte": "négligées",
+   "debut_ms": 2849,
+   "duree_ms": 693
+  }
+ ]
+}

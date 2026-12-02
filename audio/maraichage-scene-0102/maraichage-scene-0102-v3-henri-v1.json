@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deuxième règle : l'eau tout près. En saison sèche, tu arroses chaque jour. Si l'eau est loin, tu t'épuises à porter des seaux.",
+ "texte_prononce": "Deuxième règle : l'eau tout près. En saison sèche, tu arroses chaque jour. Si l'eau est loin, tu t'épuises à porter des seaux.",
+ "substitutions": [],
+ "duree_ms": 9384,
+ "reperes": [
+  {
+   "texte": "Deuxième",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 575,
+   "duree_ms": 350
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1225,
+   "duree_ms": 175
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1412,
+   "duree_ms": 150
+  },
+  {
+   "texte": "près",
+   "debut_ms": 1575,
+   "duree_ms": 350
+  },
+  {
+   "texte": "En",
+   "debut_ms": 2788,
+   "duree_ms": 162
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 2962,
+   "duree_ms": 325
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 3300,
+   "duree_ms": 400
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "arroses",
+   "debut_ms": 4125,
+   "duree_ms": 275
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 4412,
+   "duree_ms": 212
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 4638,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 6012,
+   "duree_ms": 238
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 6262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6412,
+   "duree_ms": 62
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 6488,
+   "duree_ms": 288
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 7100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "t'épuises",
+   "debut_ms": 7225,
+   "duree_ms": 425
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7662,
+   "duree_ms": 50
+  },
+  {
+   "texte": "porter",
+   "debut_ms": 7725,
+   "duree_ms": 312
+  },
+  {
+   "texte": "des",
+   "debut_ms": 8050,
+   "duree_ms": 125
+  },
+  {
+   "texte": "seaux",
+   "debut_ms": 8188,
+   "duree_ms": 325
+  }
+ ]
+}

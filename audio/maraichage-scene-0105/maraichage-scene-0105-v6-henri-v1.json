@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le moment venu, tu vas repiquer : sortir les jeunes plants de la pépinière, pour les planter dans les planches du jardin.",
+ "texte_prononce": "Le moment venu, tu vas repiquer : sortir les jeunes plants de la pépinière, pour les planter dans les planches du jardin.",
+ "substitutions": [],
+ "duree_ms": 7080,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 312,
+   "duree_ms": 262
+  },
+  {
+   "texte": "venu",
+   "debut_ms": 588,
+   "duree_ms": 338
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1238,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 1375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 1488,
+   "duree_ms": 538
+  },
+  {
+   "texte": "sortir",
+   "debut_ms": 2338,
+   "duree_ms": 375
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2725,
+   "duree_ms": 112
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 2850,
+   "duree_ms": 212
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 3075,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3275,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3375,
+   "duree_ms": 88
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 3475,
+   "duree_ms": 638
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4400,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "planter",
+   "debut_ms": 4675,
+   "duree_ms": 375
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5062,
+   "duree_ms": 112
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5188,
+   "duree_ms": 112
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 5312,
+   "duree_ms": 288
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5612,
+   "duree_ms": 112
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 5738,
+   "duree_ms": 462
+  }
+ ]
+}

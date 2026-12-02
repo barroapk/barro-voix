@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le compost ne s'achète pas : tu le fabriques toi-même, avec des restes de plantes et du fumier.",
+ "texte_prononce": "Le compost ne s'achète pas : tu le fabriques toi-même, avec des restes de plantes et du fumier.",
+ "substitutions": [],
+ "duree_ms": 6264,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 322,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 838,
+   "duree_ms": 122
+  },
+  {
+   "texte": "s'achète",
+   "debut_ms": 974,
+   "duree_ms": 394
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1382,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1911,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2047,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fabriques",
+   "debut_ms": 2170,
+   "duree_ms": 380
+  },
+  {
+   "texte": "toi-même",
+   "debut_ms": 2564,
+   "duree_ms": 530
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3433,
+   "duree_ms": 231
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3678,
+   "duree_ms": 122
+  },
+  {
+   "texte": "restes",
+   "debut_ms": 3814,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4140,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plantes",
+   "debut_ms": 4289,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4629,
+   "duree_ms": 41
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4683,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 4833,
+   "duree_ms": 476
+  }
+ ]
+}

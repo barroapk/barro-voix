@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le mot fait penser aux meubles, mais il veut dire rendre la terre légère et aérée.",
+ "texte_prononce": "Le mot fait penser aux meubles, mais il veut dire rendre la terre légère et aérée.",
+ "substitutions": [],
+ "duree_ms": 5136,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "mot",
+   "debut_ms": 322,
+   "duree_ms": 163
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 498,
+   "duree_ms": 163
+  },
+  {
+   "texte": "penser",
+   "debut_ms": 675,
+   "duree_ms": 367
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 1055,
+   "duree_ms": 82
+  },
+  {
+   "texte": "meubles",
+   "debut_ms": 1151,
+   "duree_ms": 408
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 1911,
+   "duree_ms": 95
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2020,
+   "duree_ms": 136
+  },
+  {
+   "texte": "veut",
+   "debut_ms": 2170,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dire",
+   "debut_ms": 2305,
+   "duree_ms": 217
+  },
+  {
+   "texte": "rendre",
+   "debut_ms": 2536,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2849,
+   "duree_ms": 109
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2971,
+   "duree_ms": 217
+  },
+  {
+   "texte": "légère",
+   "debut_ms": 3202,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3664,
+   "duree_ms": 68
+  },
+  {
+   "texte": "aérée",
+   "debut_ms": 3746,
+   "duree_ms": 448
+  }
+ ]
+}

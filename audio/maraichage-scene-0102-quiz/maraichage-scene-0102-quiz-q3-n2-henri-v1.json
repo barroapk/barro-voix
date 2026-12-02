@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une terre qui coule comme du sable ne garde pas l'eau : il faudra beaucoup l'enrichir.",
+ "texte_prononce": "Une terre qui coule comme du sable ne garde pas l'eau : il faudra beaucoup l'enrichir.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 335,
+   "duree_ms": 245
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 593,
+   "duree_ms": 163
+  },
+  {
+   "texte": "coule",
+   "debut_ms": 770,
+   "duree_ms": 217
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1001,
+   "duree_ms": 231
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1246,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 1395,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1748,
+   "duree_ms": 122
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 1884,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2156,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2319,
+   "duree_ms": 231
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2862,
+   "duree_ms": 109
+  },
+  {
+   "texte": "faudra",
+   "debut_ms": 2985,
+   "duree_ms": 326
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 3324,
+   "duree_ms": 326
+  },
+  {
+   "texte": "l'enrichir",
+   "debut_ms": 3664,
+   "duree_ms": 707
+  }
+ ]
+}

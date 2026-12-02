@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "fin_parfait-1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Parfait ! Tu as tout juste. Bravo !",
+ "texte_prononce": "Parfait ! Tu as tout juste. Bravo !",
+ "substitutions": [],
+ "duree_ms": 4776,
+ "reperes": [
+  {
+   "texte": "Parfait",
+   "debut_ms": 100,
+   "duree_ms": 525
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 1488,
+   "duree_ms": 188
+  },
+  {
+   "texte": "as",
+   "debut_ms": 1688,
+   "duree_ms": 75
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1775,
+   "duree_ms": 162
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 1950,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Bravo",
+   "debut_ms": 3300,
+   "duree_ms": 600
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'eau ruisselle au lieu d'entrer, et les racines restent courtes.",
+ "texte_prononce": "L'eau ruisselle au lieu d'entrer, et les racines restent courtes.",
+ "substitutions": [],
+ "duree_ms": 4320,
+ "reperes": [
+  {
+   "texte": "L'eau",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ruisselle",
+   "debut_ms": 322,
+   "duree_ms": 462
+  },
+  {
+   "texte": "au",
+   "debut_ms": 797,
+   "duree_ms": 54
+  },
+  {
+   "texte": "lieu",
+   "debut_ms": 865,
+   "duree_ms": 163
+  },
+  {
+   "texte": "d'entrer",
+   "debut_ms": 1042,
+   "duree_ms": 503
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1911,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1966,
+   "duree_ms": 109
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 2088,
+   "duree_ms": 394
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 2496,
+   "duree_ms": 326
+  },
+  {
+   "texte": "courtes",
+   "debut_ms": 2835,
+   "duree_ms": 543
+  }
+ ]
+}

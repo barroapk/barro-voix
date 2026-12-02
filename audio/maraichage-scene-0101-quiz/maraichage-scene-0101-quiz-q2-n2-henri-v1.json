@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non : en saison sèche, il y a peu de légumes, donc ceux qui ont de l'eau vendent mieux.",
+ "texte_prononce": "Non : en saison sèche, il y a peu de légumes, donc ceux qui ont de l'eau vendent mieux.",
+ "substitutions": [],
+ "duree_ms": 5736,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "en",
+   "debut_ms": 702,
+   "duree_ms": 95
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 811,
+   "duree_ms": 367
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 1191,
+   "duree_ms": 421
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1952,
+   "duree_ms": 54
+  },
+  {
+   "texte": "y",
+   "debut_ms": 2020,
+   "duree_ms": 82
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2115,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 2197,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2373,
+   "duree_ms": 95
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2482,
+   "duree_ms": 448
+  },
+  {
+   "texte": "donc",
+   "debut_ms": 3243,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ceux",
+   "debut_ms": 3515,
+   "duree_ms": 163
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3691,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 3868,
+   "duree_ms": 68
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3949,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 4085,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vendent",
+   "debut_ms": 4221,
+   "duree_ms": 217
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 4452,
+   "duree_ms": 326
+  }
+ ]
+}

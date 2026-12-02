@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Élever des poulets, c'est l'élevage. Le maraîchage, c'est la culture des légumes.",
+ "texte_prononce": "Élever des poulets, c'est l'élevage. Le maraîchage, c'est la culture des légumes.",
+ "substitutions": [],
+ "duree_ms": 6480,
+ "reperes": [
+  {
+   "texte": "Élever",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "des",
+   "debut_ms": 458,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 593,
+   "duree_ms": 394
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1232,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'élevage",
+   "debut_ms": 1395,
+   "duree_ms": 652
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2989,
+   "duree_ms": 177
+  },
+  {
+   "texte": "maraîchage",
+   "debut_ms": 3179,
+   "duree_ms": 707
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4117,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4280,
+   "duree_ms": 109
+  },
+  {
+   "texte": "culture",
+   "debut_ms": 4402,
+   "duree_ms": 448
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4864,
+   "duree_ms": 109
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4986,
+   "duree_ms": 557
+  }
+ ]
+}

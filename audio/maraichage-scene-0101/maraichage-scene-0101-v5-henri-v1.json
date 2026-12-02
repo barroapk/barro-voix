@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour débuter, ne plante pas tout. Commence par deux ou trois légumes que tu connais bien, et que ton marché demande.",
+ "texte_prononce": "Pour débuter, ne plante pas tout. Commence par deux ou trois légumes que tu connais bien, et que ton marché demande.",
+ "substitutions": [],
+ "duree_ms": 7464,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "débuter",
+   "debut_ms": 338,
+   "duree_ms": 500
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1112,
+   "duree_ms": 138
+  },
+  {
+   "texte": "plante",
+   "debut_ms": 1262,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1550,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1700,
+   "duree_ms": 288
+  },
+  {
+   "texte": "Commence",
+   "debut_ms": 2850,
+   "duree_ms": 412
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3275,
+   "duree_ms": 212
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 3500,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3650,
+   "duree_ms": 100
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 3762,
+   "duree_ms": 212
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 3988,
+   "duree_ms": 312
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4462,
+   "duree_ms": 125
+  },
+  {
+   "texte": "connais",
+   "debut_ms": 4600,
+   "duree_ms": 262
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 4875,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5450,
+   "duree_ms": 38
+  },
+  {
+   "texte": "que",
+   "debut_ms": 5500,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 5638,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 5775,
+   "duree_ms": 300
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 6088,
+   "duree_ms": 512
+  }
+ ]
+}

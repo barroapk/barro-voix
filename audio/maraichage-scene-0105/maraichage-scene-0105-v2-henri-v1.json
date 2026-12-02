@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi une pépinière : les graines sont petites et fragiles. Semées serré au même endroit, elles sont faciles à arroser et à protéger.",
+ "texte_prononce": "Pourquoi une pépinière : les graines sont petites et fragiles. Semées serré au même endroit, elles sont faciles à arroser et à protéger.",
+ "substitutions": [],
+ "duree_ms": 8520,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "une",
+   "debut_ms": 475,
+   "duree_ms": 138
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 625,
+   "duree_ms": 612
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1538,
+   "duree_ms": 88
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 1638,
+   "duree_ms": 250
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1900,
+   "duree_ms": 162
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 2075,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2450,
+   "duree_ms": 50
+  },
+  {
+   "texte": "fragiles",
+   "debut_ms": 2512,
+   "duree_ms": 600
+  },
+  {
+   "texte": "Semées",
+   "debut_ms": 3975,
+   "duree_ms": 362
+  },
+  {
+   "texte": "serré",
+   "debut_ms": 4350,
+   "duree_ms": 312
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4675,
+   "duree_ms": 62
+  },
+  {
+   "texte": "même",
+   "debut_ms": 4750,
+   "duree_ms": 175
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 4938,
+   "duree_ms": 400
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 5662,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 5788,
+   "duree_ms": 138
+  },
+  {
+   "texte": "faciles",
+   "debut_ms": 5938,
+   "duree_ms": 400
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6350,
+   "duree_ms": 50
+  },
+  {
+   "texte": "arroser",
+   "debut_ms": 6412,
+   "duree_ms": 475
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6900,
+   "duree_ms": 88
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7000,
+   "duree_ms": 62
+  },
+  {
+   "texte": "protéger",
+   "debut_ms": 7075,
+   "duree_ms": 575
+  }
+ ]
+}

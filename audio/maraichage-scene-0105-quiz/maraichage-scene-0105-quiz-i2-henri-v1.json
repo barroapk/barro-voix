@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "i2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Voyons ensemble ce que tu as retenu.",
+ "texte_prononce": "Voyons ensemble ce que tu as retenu.",
+ "substitutions": [],
+ "duree_ms": 2856,
+ "reperes": [
+  {
+   "texte": "Voyons",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 488,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1125,
+   "duree_ms": 150
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1288,
+   "duree_ms": 162
+  },
+  {
+   "texte": "as",
+   "debut_ms": 1462,
+   "duree_ms": 50
+  },
+  {
+   "texte": "retenu",
+   "debut_ms": 1525,
+   "duree_ms": 450
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une terre trop lourde ou trop sableuse s'améliore avec de la matière organique, que tu apprendras à fabriquer.",
+ "texte_prononce": "Une terre trop lourde ou trop sableuse s'améliore avec de la matière organique, que tu apprendras à fabriquer.",
+ "substitutions": [],
+ "duree_ms": 6816,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 335,
+   "duree_ms": 231
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 580,
+   "duree_ms": 217
+  },
+  {
+   "texte": "lourde",
+   "debut_ms": 811,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1110,
+   "duree_ms": 82
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1205,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sableuse",
+   "debut_ms": 1449,
+   "duree_ms": 448
+  },
+  {
+   "texte": "s'améliore",
+   "debut_ms": 1911,
+   "duree_ms": 625
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2550,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2795,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2903,
+   "duree_ms": 95
+  },
+  {
+   "texte": "matière",
+   "debut_ms": 3012,
+   "duree_ms": 353
+  },
+  {
+   "texte": "organique",
+   "debut_ms": 3379,
+   "duree_ms": 584
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4262,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4411,
+   "duree_ms": 149
+  },
+  {
+   "texte": "apprendras",
+   "debut_ms": 4574,
+   "duree_ms": 503
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5091,
+   "duree_ms": 68
+  },
+  {
+   "texte": "fabriquer",
+   "debut_ms": 5172,
+   "duree_ms": 693
+  }
+ ]
+}

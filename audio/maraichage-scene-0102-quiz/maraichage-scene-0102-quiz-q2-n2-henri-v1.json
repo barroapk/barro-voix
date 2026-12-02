@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En saison sèche, il ne pleut pas : il faut un puits, un forage ou une retenue d'eau.",
+ "texte_prononce": "En saison sèche, il ne pleut pas : il faut un puits, un forage ou une retenue d'eau.",
+ "substitutions": [],
+ "duree_ms": 5832,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 295,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 661,
+   "duree_ms": 408
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1286,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1382,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pleut",
+   "debut_ms": 1517,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1748,
+   "duree_ms": 272
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2346,
+   "duree_ms": 122
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 2482,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2699,
+   "duree_ms": 95
+  },
+  {
+   "texte": "puits",
+   "debut_ms": 2808,
+   "duree_ms": 326
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3447,
+   "duree_ms": 82
+  },
+  {
+   "texte": "forage",
+   "debut_ms": 3542,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3963,
+   "duree_ms": 68
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4045,
+   "duree_ms": 136
+  },
+  {
+   "texte": "retenue",
+   "debut_ms": 4194,
+   "duree_ms": 340
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 4547,
+   "duree_ms": 326
+  }
+ ]
+}

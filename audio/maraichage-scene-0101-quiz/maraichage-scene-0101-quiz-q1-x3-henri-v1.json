@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est un métier qu'on peut commencer petit, derrière sa maison.",
+ "texte_prononce": "C'est un métier qu'on peut commencer petit, derrière sa maison.",
+ "substitutions": [],
+ "duree_ms": 4344,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 322,
+   "duree_ms": 149
+  },
+  {
+   "texte": "métier",
+   "debut_ms": 485,
+   "duree_ms": 340
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 838,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1042,
+   "duree_ms": 149
+  },
+  {
+   "texte": "commencer",
+   "debut_ms": 1205,
+   "duree_ms": 462
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1680,
+   "duree_ms": 435
+  },
+  {
+   "texte": "derrière",
+   "debut_ms": 2414,
+   "duree_ms": 408
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 2835,
+   "duree_ms": 136
+  },
+  {
+   "texte": "maison",
+   "debut_ms": 2985,
+   "duree_ms": 421
+  }
+ ]
+}

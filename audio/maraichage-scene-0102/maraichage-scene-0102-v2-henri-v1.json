@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Première règle : le soleil. Les légumes ont besoin de beaucoup de lumière. Choisis un endroit au soleil la plus grande partie de la journée, loin des grands arbres.",
+ "texte_prononce": "Première règle : le soleil. Les légumes ont besoin de beaucoup de lumière. Choisis un endroit au soleil la plus grande partie de la journée, loin des grands arbres.",
+ "substitutions": [],
+ "duree_ms": 10920,
+ "reperes": [
+  {
+   "texte": "Première",
+   "debut_ms": 100,
+   "duree_ms": 412
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 525,
+   "duree_ms": 338
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1125,
+   "duree_ms": 162
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 1300,
+   "duree_ms": 550
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 2712,
+   "duree_ms": 200
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2925,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 3275,
+   "duree_ms": 75
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 3362,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3712,
+   "duree_ms": 125
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 3850,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4162,
+   "duree_ms": 88
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 4262,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Choisis",
+   "debut_ms": 5700,
+   "duree_ms": 488
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6200,
+   "duree_ms": 75
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 6288,
+   "duree_ms": 338
+  },
+  {
+   "texte": "au",
+   "debut_ms": 6638,
+   "duree_ms": 75
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 6725,
+   "duree_ms": 362
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 7225,
+   "duree_ms": 150
+  },
+  {
+   "texte": "grande",
+   "debut_ms": 7388,
+   "duree_ms": 238
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 7638,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7988,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8088,
+   "duree_ms": 75
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 8175,
+   "duree_ms": 412
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 8900,
+   "duree_ms": 200
+  },
+  {
+   "texte": "des",
+   "debut_ms": 9112,
+   "duree_ms": 100
+  },
+  {
+   "texte": "grands",
+   "debut_ms": 9225,
+   "duree_ms": 200
+  },
+  {
+   "texte": "arbres",
+   "debut_ms": 9438,
+   "duree_ms": 588
+  }
+ ]
+}

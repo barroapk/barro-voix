@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour arroser, où doit être l'eau ?",
+ "texte_prononce": "Pour arroser, où doit être l'eau ?",
+ "substitutions": [],
+ "duree_ms": 2640,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "arroser",
+   "debut_ms": 325,
+   "duree_ms": 475
+  },
+  {
+   "texte": "où",
+   "debut_ms": 988,
+   "duree_ms": 62
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 1062,
+   "duree_ms": 150
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1225,
+   "duree_ms": 275
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1512,
+   "duree_ms": 250
+  }
+ ]
+}

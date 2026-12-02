@@ -1,0 +1,137 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si ton sol est très sableux, fais des planches un peu creusées, pour garder l'eau. S'il est lourd et garde l'eau, fais des planches surélevées.",
+ "texte_prononce": "Si ton sol est très sableux, fais des planches un peu creusées, pour garder l'eau. S'il est lourd et garde l'eau, fais des planches surélevées.",
+ "substitutions": [],
+ "duree_ms": 8448,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 325,
+   "duree_ms": 162
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 500,
+   "duree_ms": 212
+  },
+  {
+   "texte": "est",
+   "debut_ms": 725,
+   "duree_ms": 38
+  },
+  {
+   "texte": "très",
+   "debut_ms": 775,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sableux",
+   "debut_ms": 988,
+   "duree_ms": 438
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 1712,
+   "duree_ms": 150
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1875,
+   "duree_ms": 125
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 2012,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2338,
+   "duree_ms": 62
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 2412,
+   "duree_ms": 138
+  },
+  {
+   "texte": "creusées",
+   "debut_ms": 2562,
+   "duree_ms": 438
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3288,
+   "duree_ms": 162
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 3462,
+   "duree_ms": 325
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 3800,
+   "duree_ms": 275
+  },
+  {
+   "texte": "S'il",
+   "debut_ms": 4938,
+   "duree_ms": 300
+  },
+  {
+   "texte": "est",
+   "debut_ms": 5250,
+   "duree_ms": 38
+  },
+  {
+   "texte": "lourd",
+   "debut_ms": 5300,
+   "duree_ms": 238
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5550,
+   "duree_ms": 50
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 5612,
+   "duree_ms": 262
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5888,
+   "duree_ms": 250
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 6388,
+   "duree_ms": 150
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 6688,
+   "duree_ms": 300
+  },
+  {
+   "texte": "surélevées",
+   "debut_ms": 7000,
+   "duree_ms": 575
+  }
+ ]
+}

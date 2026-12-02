@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avec un mètre, ta main atteint le milieu depuis chaque allée.",
+ "texte_prononce": "Avec un mètre, ta main atteint le milieu depuis chaque allée.",
+ "substitutions": [],
+ "duree_ms": 4176,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "un",
+   "debut_ms": 458,
+   "duree_ms": 82
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 553,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 1286,
+   "duree_ms": 136
+  },
+  {
+   "texte": "main",
+   "debut_ms": 1436,
+   "duree_ms": 163
+  },
+  {
+   "texte": "atteint",
+   "debut_ms": 1612,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1871,
+   "duree_ms": 82
+  },
+  {
+   "texte": "milieu",
+   "debut_ms": 1966,
+   "duree_ms": 299
+  },
+  {
+   "texte": "depuis",
+   "debut_ms": 2278,
+   "duree_ms": 340
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2632,
+   "duree_ms": 285
+  },
+  {
+   "texte": "allée",
+   "debut_ms": 2930,
+   "duree_ms": 299
+  }
+ ]
+}

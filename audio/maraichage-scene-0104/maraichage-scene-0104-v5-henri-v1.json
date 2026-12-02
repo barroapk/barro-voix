@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, bêche la planche et casse bien les mottes. C'est ameublir la terre : la rendre légère et aérée, pour que les racines s'y enfoncent.",
+ "texte_prononce": "Ensuite, bêche la planche et casse bien les mottes. C'est ameublir la terre : la rendre légère et aérée, pour que les racines s'y enfoncent.",
+ "substitutions": [],
+ "duree_ms": 9144,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "bêche",
+   "debut_ms": 862,
+   "duree_ms": 238
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1112,
+   "duree_ms": 125
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1250,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1588,
+   "duree_ms": 50
+  },
+  {
+   "texte": "casse",
+   "debut_ms": 1650,
+   "duree_ms": 238
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1900,
+   "duree_ms": 200
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2112,
+   "duree_ms": 75
+  },
+  {
+   "texte": "mottes",
+   "debut_ms": 2200,
+   "duree_ms": 450
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 3512,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ameublir",
+   "debut_ms": 3750,
+   "duree_ms": 438
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4200,
+   "duree_ms": 112
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 4325,
+   "duree_ms": 388
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4988,
+   "duree_ms": 150
+  },
+  {
+   "texte": "rendre",
+   "debut_ms": 5150,
+   "duree_ms": 288
+  },
+  {
+   "texte": "légère",
+   "debut_ms": 5450,
+   "duree_ms": 425
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5888,
+   "duree_ms": 75
+  },
+  {
+   "texte": "aérée",
+   "debut_ms": 5975,
+   "duree_ms": 375
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6688,
+   "duree_ms": 175
+  },
+  {
+   "texte": "que",
+   "debut_ms": 6875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7000,
+   "duree_ms": 75
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 7088,
+   "duree_ms": 350
+  },
+  {
+   "texte": "s'y",
+   "debut_ms": 7450,
+   "duree_ms": 162
+  },
+  {
+   "texte": "enfoncent",
+   "debut_ms": 7625,
+   "duree_ms": 650
+  }
+ ]
+}

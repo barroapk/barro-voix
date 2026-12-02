@@ -1,0 +1,137 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Protège la pépinière du soleil trop fort avec une ombrière légère, en paille ou en feuilles de palmier. Les graines lèvent en une semaine environ.",
+ "texte_prononce": "Protège la pépinière du soleil trop fort avec une ombrière légère, en paille ou en feuilles de palmier. Les graines lèvent en une semaine environ.",
+ "substitutions": [],
+ "duree_ms": 8448,
+ "reperes": [
+  {
+   "texte": "Protège",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "la",
+   "debut_ms": 562,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 688,
+   "duree_ms": 462
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1162,
+   "duree_ms": 125
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 1300,
+   "duree_ms": 300
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1612,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fort",
+   "debut_ms": 1812,
+   "duree_ms": 275
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ombrière",
+   "debut_ms": 2450,
+   "duree_ms": 362
+  },
+  {
+   "texte": "légère",
+   "debut_ms": 2825,
+   "duree_ms": 462
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3550,
+   "duree_ms": 75
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 3638,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3875,
+   "duree_ms": 50
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3938,
+   "duree_ms": 88
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 4038,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "palmier",
+   "debut_ms": 4412,
+   "duree_ms": 525
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 5800,
+   "duree_ms": 200
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 6012,
+   "duree_ms": 275
+  },
+  {
+   "texte": "lèvent",
+   "debut_ms": 6300,
+   "duree_ms": 212
+  },
+  {
+   "texte": "en",
+   "debut_ms": 6525,
+   "duree_ms": 75
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6612,
+   "duree_ms": 188
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 6812,
+   "duree_ms": 300
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 7125,
+   "duree_ms": 450
+  }
+ ]
+}

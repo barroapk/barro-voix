@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Où doit se trouver l'eau ?",
+ "texte_prononce": "Où doit se trouver l'eau ?",
+ "substitutions": [],
+ "duree_ms": 2016,
+ "reperes": [
+  {
+   "texte": "Où",
+   "debut_ms": 100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 250,
+   "duree_ms": 200
+  },
+  {
+   "texte": "se",
+   "debut_ms": 462,
+   "duree_ms": 112
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 588,
+   "duree_ms": 288
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 888,
+   "duree_ms": 262
+  }
+ ]
+}

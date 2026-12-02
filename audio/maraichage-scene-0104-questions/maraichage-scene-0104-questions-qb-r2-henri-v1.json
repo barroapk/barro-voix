@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0104-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque saison, le compost la rendra plus souple.",
+ "texte_prononce": "Chaque saison, le compost la rendra plus souple.",
+ "substitutions": [],
+ "duree_ms": 3912,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 471,
+   "duree_ms": 408
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1232,
+   "duree_ms": 82
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 1327,
+   "duree_ms": 489
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1830,
+   "duree_ms": 109
+  },
+  {
+   "texte": "rendra",
+   "debut_ms": 1952,
+   "duree_ms": 299
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2265,
+   "duree_ms": 190
+  },
+  {
+   "texte": "souple",
+   "debut_ms": 2468,
+   "duree_ms": 503
+  }
+ ]
+}

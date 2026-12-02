@@ -1,0 +1,157 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, va au marché et note les trois légumes que les gens achètent le plus. Dans la prochaine leçon, nous choisirons ton terrain et ton eau.",
+ "texte_prononce": "Avant la prochaine leçon, va au marché et note les trois légumes que les gens achètent le plus. Dans la prochaine leçon, nous choisirons ton terrain et ton eau.",
+ "substitutions": [],
+ "duree_ms": 9144,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 362
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 862,
+   "duree_ms": 400
+  },
+  {
+   "texte": "va",
+   "debut_ms": 1525,
+   "duree_ms": 125
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1662,
+   "duree_ms": 50
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 1725,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2100,
+   "duree_ms": 62
+  },
+  {
+   "texte": "note",
+   "debut_ms": 2175,
+   "duree_ms": 212
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2400,
+   "duree_ms": 100
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 2512,
+   "duree_ms": 212
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2738,
+   "duree_ms": 350
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3238,
+   "duree_ms": 100
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 3350,
+   "duree_ms": 162
+  },
+  {
+   "texte": "achètent",
+   "debut_ms": 3525,
+   "duree_ms": 338
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3875,
+   "duree_ms": 88
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3975,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 5350,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5538,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 5638,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6038,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 6650,
+   "duree_ms": 112
+  },
+  {
+   "texte": "choisirons",
+   "debut_ms": 6775,
+   "duree_ms": 488
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 7275,
+   "duree_ms": 150
+  },
+  {
+   "texte": "terrain",
+   "debut_ms": 7438,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7762,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 7838,
+   "duree_ms": 150
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 8000,
+   "duree_ms": 275
+  }
+ ]
+}

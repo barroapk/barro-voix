@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0103-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mieux vaut attendre. Un compost pas encore mûr peut gêner les jeunes plantes.",
+ "texte_prononce": "Mieux vaut attendre. Un compost pas encore mûr peut gêner les jeunes plantes.",
+ "substitutions": [],
+ "duree_ms": 6072,
+ "reperes": [
+  {
+   "texte": "Mieux",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "vaut",
+   "debut_ms": 403,
+   "duree_ms": 136
+  },
+  {
+   "texte": "attendre",
+   "debut_ms": 553,
+   "duree_ms": 652
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2147,
+   "duree_ms": 149
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 2310,
+   "duree_ms": 516
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2840,
+   "duree_ms": 163
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 3016,
+   "duree_ms": 394
+  },
+  {
+   "texte": "mûr",
+   "debut_ms": 3424,
+   "duree_ms": 245
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 3682,
+   "duree_ms": 190
+  },
+  {
+   "texte": "gêner",
+   "debut_ms": 3886,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4198,
+   "duree_ms": 109
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 4321,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plantes",
+   "debut_ms": 4565,
+   "duree_ms": 557
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0104-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Commence avec quelques planches, par exemple quatre à six, selon ton eau et ton temps.",
+ "texte_prononce": "Commence avec quelques planches, par exemple quatre à six, selon ton eau et ton temps.",
+ "substitutions": [],
+ "duree_ms": 5688,
+ "reperes": [
+  {
+   "texte": "Commence",
+   "debut_ms": 104,
+   "duree_ms": 435
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 553,
+   "duree_ms": 245
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 811,
+   "duree_ms": 340
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 1164,
+   "duree_ms": 489
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1871,
+   "duree_ms": 177
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 2061,
+   "duree_ms": 394
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 2468,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2795,
+   "duree_ms": 54
+  },
+  {
+   "texte": "six",
+   "debut_ms": 2862,
+   "duree_ms": 435
+  },
+  {
+   "texte": "selon",
+   "debut_ms": 3515,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3800,
+   "duree_ms": 177
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 3990,
+   "duree_ms": 190
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4194,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4276,
+   "duree_ms": 177
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 4466,
+   "duree_ms": 272
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On recouvre les graines de combien de terre ?",
+ "texte_prononce": "On recouvre les graines de combien de terre ?",
+ "substitutions": [],
+ "duree_ms": 2976,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "recouvre",
+   "debut_ms": 262,
+   "duree_ms": 488
+  },
+  {
+   "texte": "les",
+   "debut_ms": 762,
+   "duree_ms": 100
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 875,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1125,
+   "duree_ms": 112
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1250,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1675,
+   "duree_ms": 425
+  }
+ ]
+}

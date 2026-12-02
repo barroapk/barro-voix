@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ne marche jamais sur une planche. Les pieds tassent la terre, et l'eau et les racines ne passent plus.",
+ "texte_prononce": "Ne marche jamais sur une planche. Les pieds tassent la terre, et l'eau et les racines ne passent plus.",
+ "substitutions": [],
+ "duree_ms": 6432,
+ "reperes": [
+  {
+   "texte": "Ne",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "marche",
+   "debut_ms": 288,
+   "duree_ms": 262
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 562,
+   "duree_ms": 325
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 900,
+   "duree_ms": 162
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1075,
+   "duree_ms": 100
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1188,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 2612,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pieds",
+   "debut_ms": 2825,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tassent",
+   "debut_ms": 3075,
+   "duree_ms": 238
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3325,
+   "duree_ms": 138
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3475,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4188,
+   "duree_ms": 50
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 4250,
+   "duree_ms": 162
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4425,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4475,
+   "duree_ms": 88
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 4575,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4962,
+   "duree_ms": 125
+  },
+  {
+   "texte": "passent",
+   "debut_ms": 5100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5325,
+   "duree_ms": 225
+  }
+ ]
+}

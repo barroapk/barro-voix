@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En saison sèche, peu de gens peuvent arroser : les légumes deviennent rares.",
+ "texte_prononce": "En saison sèche, peu de gens peuvent arroser : les légumes deviennent rares.",
+ "substitutions": [],
+ "duree_ms": 5376,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 295,
+   "duree_ms": 367
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 675,
+   "duree_ms": 435
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1449,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1612,
+   "duree_ms": 149
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 1776,
+   "duree_ms": 177
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 1966,
+   "duree_ms": 204
+  },
+  {
+   "texte": "arroser",
+   "debut_ms": 2183,
+   "duree_ms": 571
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3053,
+   "duree_ms": 136
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 3202,
+   "duree_ms": 340
+  },
+  {
+   "texte": "deviennent",
+   "debut_ms": 3555,
+   "duree_ms": 353
+  },
+  {
+   "texte": "rares",
+   "debut_ms": 3922,
+   "duree_ms": 503
+  }
+ ]
+}

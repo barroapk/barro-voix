@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle quantité de compost par mètre carré ?",
+ "texte_prononce": "Quelle quantité de compost par mètre carré ?",
+ "substitutions": [],
+ "duree_ms": 3096,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "quantité",
+   "debut_ms": 338,
+   "duree_ms": 412
+  },
+  {
+   "texte": "de",
+   "debut_ms": 762,
+   "duree_ms": 100
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 875,
+   "duree_ms": 462
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1350,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 1538,
+   "duree_ms": 262
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 1812,
+   "duree_ms": 400
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Toutes les deux à trois semaines, retourne le tas avec la pelle : l'air entre, et le compost se fait plus vite.",
+ "texte_prononce": "Toutes les deux à trois semaines, retourne le tas avec la pelle : l'air entre, et le compost se fait plus vite.",
+ "substitutions": [],
+ "duree_ms": 6552,
+ "reperes": [
+  {
+   "texte": "Toutes",
+   "debut_ms": 100,
+   "duree_ms": 250
+  },
+  {
+   "texte": "les",
+   "debut_ms": 362,
+   "duree_ms": 88
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 462,
+   "duree_ms": 138
+  },
+  {
+   "texte": "à",
+   "debut_ms": 612,
+   "duree_ms": 88
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 712,
+   "duree_ms": 225
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 950,
+   "duree_ms": 450
+  },
+  {
+   "texte": "retourne",
+   "debut_ms": 1738,
+   "duree_ms": 362
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2112,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 2238,
+   "duree_ms": 162
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2412,
+   "duree_ms": 212
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2638,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pelle",
+   "debut_ms": 2762,
+   "duree_ms": 338
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 3350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 3562,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4150,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4188,
+   "duree_ms": 88
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 4288,
+   "duree_ms": 488
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4788,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4925,
+   "duree_ms": 125
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5062,
+   "duree_ms": 188
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 5262,
+   "duree_ms": 425
+  }
+ ]
+}

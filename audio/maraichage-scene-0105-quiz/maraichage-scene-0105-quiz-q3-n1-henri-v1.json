@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deux jours, la graine n'a même pas levé : elle lève en une semaine environ.",
+ "texte_prononce": "Deux jours, la graine n'a même pas levé : elle lève en une semaine environ.",
+ "substitutions": [],
+ "duree_ms": 5232,
+ "reperes": [
+  {
+   "texte": "Deux",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 403,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1110,
+   "duree_ms": 163
+  },
+  {
+   "texte": "graine",
+   "debut_ms": 1286,
+   "duree_ms": 285
+  },
+  {
+   "texte": "n'a",
+   "debut_ms": 1585,
+   "duree_ms": 122
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1721,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1966,
+   "duree_ms": 136
+  },
+  {
+   "texte": "levé",
+   "debut_ms": 2115,
+   "duree_ms": 367
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2781,
+   "duree_ms": 149
+  },
+  {
+   "texte": "lève",
+   "debut_ms": 2944,
+   "duree_ms": 217
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3175,
+   "duree_ms": 68
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3257,
+   "duree_ms": 190
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 3460,
+   "duree_ms": 326
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 3800,
+   "duree_ms": 489
+  }
+ ]
+}

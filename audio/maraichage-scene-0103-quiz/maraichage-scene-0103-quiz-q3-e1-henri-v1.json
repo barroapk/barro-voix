@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi retourner le tas ?",
+ "texte_prononce": "Pourquoi retourner le tas ?",
+ "substitutions": [],
+ "duree_ms": 2184,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "retourner",
+   "debut_ms": 500,
+   "duree_ms": 412
+  },
+  {
+   "texte": "le",
+   "debut_ms": 925,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 1050,
+   "duree_ms": 262
+  }
+ ]
+}

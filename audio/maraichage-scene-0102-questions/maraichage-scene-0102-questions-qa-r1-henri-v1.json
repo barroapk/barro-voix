@@ -1,0 +1,137 @@
+{
+ "scene": "maraichage-scene-0102-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un peu d'ombre le soir peut aider en saison chaude. Mais le matin et le milieu de la journée, les légumes doivent être au soleil.",
+ "texte_prononce": "Un peu d'ombre le soir peut aider en saison chaude. Mais le matin et le milieu de la journée, les légumes doivent être au soleil.",
+ "substitutions": [],
+ "duree_ms": 8520,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 295,
+   "duree_ms": 177
+  },
+  {
+   "texte": "d'ombre",
+   "debut_ms": 485,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 770,
+   "duree_ms": 122
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 906,
+   "duree_ms": 353
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1273,
+   "duree_ms": 149
+  },
+  {
+   "texte": "aider",
+   "debut_ms": 1436,
+   "duree_ms": 312
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1762,
+   "duree_ms": 82
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 1857,
+   "duree_ms": 353
+  },
+  {
+   "texte": "chaude",
+   "debut_ms": 2224,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Mais",
+   "debut_ms": 3668,
+   "duree_ms": 204
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3886,
+   "duree_ms": 95
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 3995,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4375,
+   "duree_ms": 68
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4457,
+   "duree_ms": 109
+  },
+  {
+   "texte": "milieu",
+   "debut_ms": 4579,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4878,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4973,
+   "duree_ms": 82
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 5068,
+   "duree_ms": 462
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5842,
+   "duree_ms": 122
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 5978,
+   "duree_ms": 353
+  },
+  {
+   "texte": "doivent",
+   "debut_ms": 6345,
+   "duree_ms": 231
+  },
+  {
+   "texte": "être",
+   "debut_ms": 6590,
+   "duree_ms": 285
+  },
+  {
+   "texte": "au",
+   "debut_ms": 6889,
+   "duree_ms": 54
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 6957,
+   "duree_ms": 611
+  }
+ ]
+}

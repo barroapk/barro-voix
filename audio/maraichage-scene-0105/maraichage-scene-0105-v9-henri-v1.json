@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Repique le soir, à la fraîche, et arrose tout de suite : le plant souffre beaucoup moins.",
+ "texte_prononce": "Repique le soir, à la fraîche, et arrose tout de suite : le plant souffre beaucoup moins.",
+ "substitutions": [],
+ "duree_ms": 5640,
+ "reperes": [
+  {
+   "texte": "Repique",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 575,
+   "duree_ms": 138
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 725,
+   "duree_ms": 375
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1362,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 1525,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2262,
+   "duree_ms": 75
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 2350,
+   "duree_ms": 300
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2662,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2812,
+   "duree_ms": 75
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 2900,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3450,
+   "duree_ms": 125
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 3588,
+   "duree_ms": 200
+  },
+  {
+   "texte": "souffre",
+   "debut_ms": 3800,
+   "duree_ms": 350
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 4162,
+   "duree_ms": 300
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 4475,
+   "duree_ms": 300
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On ne reconnaît plus les herbes et les feuilles du départ.",
+ "texte_prononce": "On ne reconnaît plus les herbes et les feuilles du départ.",
+ "substitutions": [],
+ "duree_ms": 3696,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 267,
+   "duree_ms": 109
+  },
+  {
+   "texte": "reconnaît",
+   "debut_ms": 390,
+   "duree_ms": 435
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 838,
+   "duree_ms": 190
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1042,
+   "duree_ms": 149
+  },
+  {
+   "texte": "herbes",
+   "debut_ms": 1205,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1545,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1599,
+   "duree_ms": 122
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 1735,
+   "duree_ms": 231
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1979,
+   "duree_ms": 95
+  },
+  {
+   "texte": "départ",
+   "debut_ms": 2088,
+   "duree_ms": 652
+  }
+ ]
+}

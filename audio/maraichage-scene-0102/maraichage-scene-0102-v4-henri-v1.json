@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'eau peut venir d'un puits, d'un forage, c'est-à-dire un trou profond creusé par une machine, ou d'une retenue d'eau, comme un barrage.",
+ "texte_prononce": "L'eau peut venir d'un puits, d'un forage, c'est-à-dire un trou profond creusé par une machine, ou d'une retenue d'eau, comme un barrage.",
+ "substitutions": [],
+ "duree_ms": 7728,
+ "reperes": [
+  {
+   "texte": "L'eau",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 350,
+   "duree_ms": 162
+  },
+  {
+   "texte": "venir",
+   "debut_ms": 525,
+   "duree_ms": 262
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "puits",
+   "debut_ms": 962,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 1612,
+   "duree_ms": 150
+  },
+  {
+   "texte": "forage",
+   "debut_ms": 1775,
+   "duree_ms": 512
+  },
+  {
+   "texte": "c'est-à-dire",
+   "debut_ms": 2550,
+   "duree_ms": 475
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3038,
+   "duree_ms": 62
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 3112,
+   "duree_ms": 188
+  },
+  {
+   "texte": "profond",
+   "debut_ms": 3312,
+   "duree_ms": 338
+  },
+  {
+   "texte": "creusé",
+   "debut_ms": 3662,
+   "duree_ms": 350
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4025,
+   "duree_ms": 138
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4175,
+   "duree_ms": 88
+  },
+  {
+   "texte": "machine",
+   "debut_ms": 4275,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4975,
+   "duree_ms": 38
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 5025,
+   "duree_ms": 175
+  },
+  {
+   "texte": "retenue",
+   "debut_ms": 5212,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 5538,
+   "duree_ms": 250
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 6038,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6238,
+   "duree_ms": 62
+  },
+  {
+   "texte": "barrage",
+   "debut_ms": 6312,
+   "duree_ms": 538
+  }
+ ]
+}

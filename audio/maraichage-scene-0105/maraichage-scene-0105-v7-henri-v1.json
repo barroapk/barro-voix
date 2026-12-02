@@ -1,0 +1,127 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Arrose matin et soir, doucement. Une à deux semaines avant de repiquer, enlève l'ombrière petit à petit : les plants s'habituent au plein soleil.",
+ "texte_prononce": "Arrose matin et soir, doucement. Une à deux semaines avant de repiquer, enlève l'ombrière petit à petit : les plants s'habituent au plein soleil.",
+ "substitutions": [],
+ "duree_ms": 9216,
+ "reperes": [
+  {
+   "texte": "Arrose",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 500,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 838,
+   "duree_ms": 75
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 925,
+   "duree_ms": 400
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 1525,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 2900,
+   "duree_ms": 188
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3100,
+   "duree_ms": 50
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 3162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 3312,
+   "duree_ms": 325
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3650,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3862,
+   "duree_ms": 88
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 3962,
+   "duree_ms": 550
+  },
+  {
+   "texte": "enlève",
+   "debut_ms": 4850,
+   "duree_ms": 262
+  },
+  {
+   "texte": "l'ombrière",
+   "debut_ms": 5125,
+   "duree_ms": 450
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 5588,
+   "duree_ms": 250
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5850,
+   "duree_ms": 125
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 5988,
+   "duree_ms": 400
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6688,
+   "duree_ms": 138
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 6838,
+   "duree_ms": 188
+  },
+  {
+   "texte": "s'habituent",
+   "debut_ms": 7038,
+   "duree_ms": 438
+  },
+  {
+   "texte": "au",
+   "debut_ms": 7488,
+   "duree_ms": 75
+  },
+  {
+   "texte": "plein",
+   "debut_ms": 7575,
+   "duree_ms": 212
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 7800,
+   "duree_ms": 538
+  }
+ ]
+}

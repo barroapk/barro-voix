@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le soir, il a la fraîcheur de la nuit pour s'installer.",
+ "texte_prononce": "Le soir, il a la fraîcheur de la nuit pour s'installer.",
+ "substitutions": [],
+ "duree_ms": 4128,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 349,
+   "duree_ms": 408
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1123,
+   "duree_ms": 109
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1246,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1286,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fraîcheur",
+   "debut_ms": 1409,
+   "duree_ms": 448
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1871,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1979,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 2074,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2346,
+   "duree_ms": 204
+  },
+  {
+   "texte": "s'installer",
+   "debut_ms": 2564,
+   "duree_ms": 611
+  }
+ ]
+}

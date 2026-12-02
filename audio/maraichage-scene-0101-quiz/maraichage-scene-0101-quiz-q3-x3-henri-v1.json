@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand tu maîtrises, tu ajoutes d'autres légumes.",
+ "texte_prononce": "Quand tu maîtrises, tu ajoutes d'autres légumes.",
+ "substitutions": [],
+ "duree_ms": 3672,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 308,
+   "duree_ms": 149
+  },
+  {
+   "texte": "maîtrises",
+   "debut_ms": 471,
+   "duree_ms": 557
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1341,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ajoutes",
+   "debut_ms": 1517,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'autres",
+   "debut_ms": 1843,
+   "duree_ms": 326
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2183,
+   "duree_ms": 543
+  }
+ ]
+}

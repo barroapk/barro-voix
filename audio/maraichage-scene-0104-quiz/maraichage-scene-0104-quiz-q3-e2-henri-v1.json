@@ -1,0 +1,27 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ameublir, c'est quoi ?",
+ "texte_prononce": "Ameublir, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2328,
+ "reperes": [
+  {
+   "texte": "Ameublir",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1125,
+   "duree_ms": 325
+  }
+ ]
+}

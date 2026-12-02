@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si : sans air, le compost est lent et sent mauvais.",
+ "texte_prononce": "Si : sans air, le compost est lent et sent mauvais.",
+ "substitutions": [],
+ "duree_ms": 4176,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 729,
+   "duree_ms": 190
+  },
+  {
+   "texte": "air",
+   "debut_ms": 933,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1626,
+   "duree_ms": 95
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 1735,
+   "duree_ms": 503
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2251,
+   "duree_ms": 41
+  },
+  {
+   "texte": "lent",
+   "debut_ms": 2305,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2496,
+   "duree_ms": 82
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 2591,
+   "duree_ms": 177
+  },
+  {
+   "texte": "mauvais",
+   "debut_ms": 2781,
+   "duree_ms": 448
+  }
+ ]
+}

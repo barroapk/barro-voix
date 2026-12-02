@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Combien de compost mettre sur une planche ?",
+ "texte_prononce": "Combien de compost mettre sur une planche ?",
+ "substitutions": [],
+ "duree_ms": 3024,
+ "reperes": [
+  {
+   "texte": "Combien",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 438,
+   "duree_ms": 75
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 525,
+   "duree_ms": 475
+  },
+  {
+   "texte": "mettre",
+   "debut_ms": 1012,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1488,
+   "duree_ms": 100
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1600,
+   "duree_ms": 562
+  }
+ ]
+}

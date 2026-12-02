@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Rassemble deux sortes de matières. Les matières vertes : herbes fraîches, épluchures, feuilles. Et les matières sèches : paille, tiges de mil, feuilles mortes.",
+ "texte_prononce": "Rassemble deux sortes de matières. Les matières vertes : herbes fraîches, épluchures, feuilles. Et les matières sèches : paille, tiges de mil, feuilles mortes.",
+ "substitutions": [],
+ "duree_ms": 11208,
+ "reperes": [
+  {
+   "texte": "Rassemble",
+   "debut_ms": 100,
+   "duree_ms": 562
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 675,
+   "duree_ms": 162
+  },
+  {
+   "texte": "sortes",
+   "debut_ms": 850,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1138,
+   "duree_ms": 88
+  },
+  {
+   "texte": "matières",
+   "debut_ms": 1238,
+   "duree_ms": 588
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 2688,
+   "duree_ms": 175
+  },
+  {
+   "texte": "matières",
+   "debut_ms": 2875,
+   "duree_ms": 388
+  },
+  {
+   "texte": "vertes",
+   "debut_ms": 3275,
+   "duree_ms": 338
+  },
+  {
+   "texte": "herbes",
+   "debut_ms": 3850,
+   "duree_ms": 200
+  },
+  {
+   "texte": "fraîches",
+   "debut_ms": 4062,
+   "duree_ms": 462
+  },
+  {
+   "texte": "épluchures",
+   "debut_ms": 4738,
+   "duree_ms": 588
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 5575,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 6888,
+   "duree_ms": 125
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7025,
+   "duree_ms": 75
+  },
+  {
+   "texte": "matières",
+   "debut_ms": 7112,
+   "duree_ms": 375
+  },
+  {
+   "texte": "sèches",
+   "debut_ms": 7500,
+   "duree_ms": 400
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 8100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "tiges",
+   "debut_ms": 8700,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8938,
+   "duree_ms": 125
+  },
+  {
+   "texte": "mil",
+   "debut_ms": 9075,
+   "duree_ms": 275
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 9662,
+   "duree_ms": 200
+  },
+  {
+   "texte": "mortes",
+   "debut_ms": 9875,
+   "duree_ms": 450
+  }
+ ]
+}

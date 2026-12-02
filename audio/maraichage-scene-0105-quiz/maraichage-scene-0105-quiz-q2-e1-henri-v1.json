@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quelle profondeur semer en pépinière ?",
+ "texte_prononce": "À quelle profondeur semer en pépinière ?",
+ "substitutions": [],
+ "duree_ms": 2856,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 238,
+   "duree_ms": 188
+  },
+  {
+   "texte": "profondeur",
+   "debut_ms": 438,
+   "duree_ms": 500
+  },
+  {
+   "texte": "semer",
+   "debut_ms": 950,
+   "duree_ms": 262
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1225,
+   "duree_ms": 75
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 1312,
+   "duree_ms": 662
+  }
+ ]
+}

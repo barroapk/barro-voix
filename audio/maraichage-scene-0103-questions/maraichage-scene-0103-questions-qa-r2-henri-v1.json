@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0103-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux aussi l'échanger contre quelques légumes : tout le monde y gagne.",
+ "texte_prononce": "Tu peux aussi l'échanger contre quelques légumes : tout le monde y gagne.",
+ "substitutions": [],
+ "duree_ms": 4608,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 308,
+   "duree_ms": 163
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 485,
+   "duree_ms": 272
+  },
+  {
+   "texte": "l'échanger",
+   "debut_ms": 770,
+   "duree_ms": 503
+  },
+  {
+   "texte": "contre",
+   "debut_ms": 1286,
+   "duree_ms": 326
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 1626,
+   "duree_ms": 340
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1979,
+   "duree_ms": 435
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2672,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2822,
+   "duree_ms": 54
+  },
+  {
+   "texte": "monde",
+   "debut_ms": 2890,
+   "duree_ms": 231
+  },
+  {
+   "texte": "y",
+   "debut_ms": 3134,
+   "duree_ms": 41
+  },
+  {
+   "texte": "gagne",
+   "debut_ms": 3189,
+   "duree_ms": 462
+  }
+ ]
+}

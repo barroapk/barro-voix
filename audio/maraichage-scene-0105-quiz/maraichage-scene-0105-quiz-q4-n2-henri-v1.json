@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le moment compte : le soir, le plant a toute la nuit pour se remettre.",
+ "texte_prononce": "Le moment compte : le soir, le plant a toute la nuit pour se remettre.",
+ "substitutions": [],
+ "duree_ms": 5232,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 335,
+   "duree_ms": 285
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 634,
+   "duree_ms": 408
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1314,
+   "duree_ms": 177
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 1504,
+   "duree_ms": 435
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2238,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 2387,
+   "duree_ms": 258
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2659,
+   "duree_ms": 82
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 2754,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3012,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 3107,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3365,
+   "duree_ms": 190
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3569,
+   "duree_ms": 109
+  },
+  {
+   "texte": "remettre",
+   "debut_ms": 3691,
+   "duree_ms": 584
+  }
+ ]
+}

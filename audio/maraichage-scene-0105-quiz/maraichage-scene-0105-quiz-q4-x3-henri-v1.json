@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On arrose tout de suite après.",
+ "texte_prononce": "On arrose tout de suite après.",
+ "substitutions": [],
+ "duree_ms": 2616,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 281,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 675,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 852,
+   "duree_ms": 95
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 960,
+   "duree_ms": 245
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1218,
+   "duree_ms": 435
+  }
+ ]
+}

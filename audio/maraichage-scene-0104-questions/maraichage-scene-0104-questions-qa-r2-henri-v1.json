@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0104-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Range tes outils à l'abri et nettoie-les : ils dureront des années.",
+ "texte_prononce": "Range tes outils à l'abri et nettoie-les : ils dureront des années.",
+ "substitutions": [],
+ "duree_ms": 4392,
+ "reperes": [
+  {
+   "texte": "Range",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 485,
+   "duree_ms": 136
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 634,
+   "duree_ms": 340
+  },
+  {
+   "texte": "à",
+   "debut_ms": 988,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'abri",
+   "debut_ms": 1055,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1436,
+   "duree_ms": 54
+  },
+  {
+   "texte": "nettoie-les",
+   "debut_ms": 1504,
+   "duree_ms": 557
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2373,
+   "duree_ms": 136
+  },
+  {
+   "texte": "dureront",
+   "debut_ms": 2523,
+   "duree_ms": 353
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2890,
+   "duree_ms": 109
+  },
+  {
+   "texte": "années",
+   "debut_ms": 3012,
+   "duree_ms": 421
+  }
+ ]
+}

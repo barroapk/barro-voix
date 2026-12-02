@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0101-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux louer ou emprunter une petite parcelle près d'un point d'eau. Demande au chef de quartier ou au groupement des maraîchers.",
+ "texte_prononce": "Tu peux louer ou emprunter une petite parcelle près d'un point d'eau. Demande au chef de quartier ou au groupement des maraîchers.",
+ "substitutions": [],
+ "duree_ms": 8016,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 308,
+   "duree_ms": 163
+  },
+  {
+   "texte": "louer",
+   "debut_ms": 485,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 743,
+   "duree_ms": 68
+  },
+  {
+   "texte": "emprunter",
+   "debut_ms": 824,
+   "duree_ms": 503
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1341,
+   "duree_ms": 163
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 1517,
+   "duree_ms": 312
+  },
+  {
+   "texte": "parcelle",
+   "debut_ms": 1843,
+   "duree_ms": 462
+  },
+  {
+   "texte": "près",
+   "debut_ms": 2319,
+   "duree_ms": 190
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 2523,
+   "duree_ms": 149
+  },
+  {
+   "texte": "point",
+   "debut_ms": 2686,
+   "duree_ms": 231
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 2930,
+   "duree_ms": 326
+  },
+  {
+   "texte": "Demande",
+   "debut_ms": 4198,
+   "duree_ms": 476
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4688,
+   "duree_ms": 82
+  },
+  {
+   "texte": "chef",
+   "debut_ms": 4783,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5041,
+   "duree_ms": 122
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 5177,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5666,
+   "duree_ms": 68
+  },
+  {
+   "texte": "au",
+   "debut_ms": 5747,
+   "duree_ms": 95
+  },
+  {
+   "texte": "groupement",
+   "debut_ms": 5856,
+   "duree_ms": 435
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6304,
+   "duree_ms": 122
+  },
+  {
+   "texte": "maraîchers",
+   "debut_ms": 6440,
+   "duree_ms": 639
+  }
+ ]
+}

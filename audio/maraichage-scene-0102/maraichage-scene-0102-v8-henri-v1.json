@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa visiter deux terrains.",
+ "texte_prononce": "Regarde Awa visiter deux terrains.",
+ "substitutions": [],
+ "duree_ms": 2664,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 600,
+   "duree_ms": 212
+  },
+  {
+   "texte": "visiter",
+   "debut_ms": 825,
+   "duree_ms": 438
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1275,
+   "duree_ms": 138
+  },
+  {
+   "texte": "terrains",
+   "debut_ms": 1425,
+   "duree_ms": 362
+  }
+ ]
+}

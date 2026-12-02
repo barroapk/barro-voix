@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : un mètre de large, des allées pour marcher, une terre ameublie et nourrie de compost.",
+ "texte_prononce": "Retiens : un mètre de large, des allées pour marcher, une terre ameublie et nourrie de compost.",
+ "substitutions": [],
+ "duree_ms": 6192,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "un",
+   "debut_ms": 938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 1050,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1350,
+   "duree_ms": 88
+  },
+  {
+   "texte": "large",
+   "debut_ms": 1450,
+   "duree_ms": 388
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2088,
+   "duree_ms": 125
+  },
+  {
+   "texte": "allées",
+   "debut_ms": 2225,
+   "duree_ms": 250
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2488,
+   "duree_ms": 188
+  },
+  {
+   "texte": "marcher",
+   "debut_ms": 2688,
+   "duree_ms": 438
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3412,
+   "duree_ms": 138
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3562,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ameublie",
+   "debut_ms": 3775,
+   "duree_ms": 425
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4212,
+   "duree_ms": 38
+  },
+  {
+   "texte": "nourrie",
+   "debut_ms": 4262,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4550,
+   "duree_ms": 88
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 4650,
+   "duree_ms": 675
+  }
+ ]
+}

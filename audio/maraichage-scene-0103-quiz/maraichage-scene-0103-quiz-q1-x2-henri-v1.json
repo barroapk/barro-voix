@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il nourrit la terre, et l'aide à garder l'eau.",
+ "texte_prononce": "Il nourrit la terre, et l'aide à garder l'eau.",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "nourrit",
+   "debut_ms": 322,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 580,
+   "duree_ms": 122
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 716,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1490,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'aide",
+   "debut_ms": 1558,
+   "duree_ms": 231
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1803,
+   "duree_ms": 54
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 1871,
+   "duree_ms": 367
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2251,
+   "duree_ms": 285
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un légume que personne n'achète ne rapporte rien. Choisis ce que ton marché demande.",
+ "texte_prononce": "Un légume que personne n'achète ne rapporte rien. Choisis ce que ton marché demande.",
+ "substitutions": [],
+ "duree_ms": 6360,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 295,
+   "duree_ms": 380
+  },
+  {
+   "texte": "que",
+   "debut_ms": 689,
+   "duree_ms": 149
+  },
+  {
+   "texte": "personne",
+   "debut_ms": 852,
+   "duree_ms": 435
+  },
+  {
+   "texte": "n'achète",
+   "debut_ms": 1300,
+   "duree_ms": 435
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1748,
+   "duree_ms": 136
+  },
+  {
+   "texte": "rapporte",
+   "debut_ms": 1898,
+   "duree_ms": 408
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 2319,
+   "duree_ms": 326
+  },
+  {
+   "texte": "Choisis",
+   "debut_ms": 3587,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4062,
+   "duree_ms": 136
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4212,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4361,
+   "duree_ms": 149
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 4524,
+   "duree_ms": 340
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 4878,
+   "duree_ms": 543
+  }
+ ]
+}
