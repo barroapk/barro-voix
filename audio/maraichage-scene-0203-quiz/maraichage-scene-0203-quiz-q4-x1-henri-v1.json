@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Certains légumes s'aident quand ils poussent ensemble.",
+ "texte_prononce": "Certains légumes s'aident quand ils poussent ensemble.",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "Certains",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 593,
+   "duree_ms": 353
+  },
+  {
+   "texte": "s'aident",
+   "debut_ms": 960,
+   "duree_ms": 272
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 1246,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 1409,
+   "duree_ms": 190
+  },
+  {
+   "texte": "poussent",
+   "debut_ms": 1612,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 1871,
+   "duree_ms": 543
+  }
+ ]
+}

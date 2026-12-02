@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu vas être en retard. Comment faire ?",
+ "texte_prononce": "Tu vas être en retard. Comment faire ?",
+ "substitutions": [],
+ "duree_ms": 3744,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "être",
+   "debut_ms": 450,
+   "duree_ms": 212
+  },
+  {
+   "texte": "en",
+   "debut_ms": 675,
+   "duree_ms": 25
+  },
+  {
+   "texte": "retard",
+   "debut_ms": 712,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Comment",
+   "debut_ms": 2138,
+   "duree_ms": 300
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2450,
+   "duree_ms": 425
+  }
+ ]
+}

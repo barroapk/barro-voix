@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'écrit-on sur l'étiquette d'un téléphone ?",
+ "texte_prononce": "Qu'écrit-on sur l'étiquette d'un téléphone ?",
+ "substitutions": [],
+ "duree_ms": 2928,
+ "reperes": [
+  {
+   "texte": "Qu'écrit-on",
+   "debut_ms": 100,
+   "duree_ms": 562
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 675,
+   "duree_ms": 175
+  },
+  {
+   "texte": "l'étiquette",
+   "debut_ms": 862,
+   "duree_ms": 450
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 1325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1462,
+   "duree_ms": 600
+  }
+ ]
+}

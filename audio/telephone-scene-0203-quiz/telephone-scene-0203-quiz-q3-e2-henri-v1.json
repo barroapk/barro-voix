@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle pièce faut-il commander ?",
+ "texte_prononce": "Quelle pièce faut-il commander ?",
+ "substitutions": [],
+ "duree_ms": 2376,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 338,
+   "duree_ms": 275
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 625,
+   "duree_ms": 325
+  },
+  {
+   "texte": "commander",
+   "debut_ms": 962,
+   "duree_ms": 538
+  }
+ ]
+}

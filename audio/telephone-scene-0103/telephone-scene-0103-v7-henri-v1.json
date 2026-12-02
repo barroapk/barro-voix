@@ -1,0 +1,127 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Issa. Un client lui apporte un téléphone dont l'écran se soulève tout seul. Issa comprend tout de suite : la batterie a gonflé.",
+ "texte_prononce": "Regarde Issa. Un client lui apporte un téléphone dont l'écran se soulève tout seul. Issa comprend tout de suite : la batterie a gonflé.",
+ "substitutions": [],
+ "duree_ms": 9336,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Issa",
+   "debut_ms": 550,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1800,
+   "duree_ms": 162
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1975,
+   "duree_ms": 300
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 2288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "apporte",
+   "debut_ms": 2412,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2762,
+   "duree_ms": 62
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2838,
+   "duree_ms": 512
+  },
+  {
+   "texte": "dont",
+   "debut_ms": 3362,
+   "duree_ms": 125
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 3500,
+   "duree_ms": 388
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3900,
+   "duree_ms": 150
+  },
+  {
+   "texte": "soulève",
+   "debut_ms": 4062,
+   "duree_ms": 312
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4388,
+   "duree_ms": 138
+  },
+  {
+   "texte": "seul",
+   "debut_ms": 4538,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Issa",
+   "debut_ms": 5850,
+   "duree_ms": 312
+  },
+  {
+   "texte": "comprend",
+   "debut_ms": 6175,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 6575,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6750,
+   "duree_ms": 100
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 6862,
+   "duree_ms": 300
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7425,
+   "duree_ms": 100
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 7538,
+   "duree_ms": 338
+  },
+  {
+   "texte": "a",
+   "debut_ms": 7888,
+   "duree_ms": 50
+  },
+  {
+   "texte": "gonflé",
+   "debut_ms": 7950,
+   "duree_ms": 525
+  }
+ ]
+}

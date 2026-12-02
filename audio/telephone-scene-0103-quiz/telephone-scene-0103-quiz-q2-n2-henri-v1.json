@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il ne charge rien : il enlève l'électricité de ton corps, par un fil relié à la terre.",
+ "texte_prononce": "Il ne charge rien : il enlève l'électricité de ton corps, par un fil relié à la terre.",
+ "substitutions": [],
+ "duree_ms": 5976,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 295,
+   "duree_ms": 122
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 430,
+   "duree_ms": 340
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 784,
+   "duree_ms": 326
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1341,
+   "duree_ms": 122
+  },
+  {
+   "texte": "enlève",
+   "debut_ms": 1477,
+   "duree_ms": 258
+  },
+  {
+   "texte": "l'électricité",
+   "debut_ms": 1748,
+   "duree_ms": 679
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2441,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2577,
+   "duree_ms": 163
+  },
+  {
+   "texte": "corps",
+   "debut_ms": 2754,
+   "duree_ms": 380
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3433,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3651,
+   "duree_ms": 82
+  },
+  {
+   "texte": "fil",
+   "debut_ms": 3746,
+   "duree_ms": 258
+  },
+  {
+   "texte": "relié",
+   "debut_ms": 4017,
+   "duree_ms": 326
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4357,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4411,
+   "duree_ms": 109
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 4534,
+   "duree_ms": 489
+  }
+ ]
+}

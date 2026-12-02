@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Surtout, il ne perce pas la batterie.",
+ "texte_prononce": "Surtout, il ne perce pas la batterie.",
+ "substitutions": [],
+ "duree_ms": 3264,
+ "reperes": [
+  {
+   "texte": "Surtout",
+   "debut_ms": 104,
+   "duree_ms": 571
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1028,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1123,
+   "duree_ms": 122
+  },
+  {
+   "texte": "perce",
+   "debut_ms": 1259,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1572,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1735,
+   "duree_ms": 95
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1843,
+   "duree_ms": 462
+  }
+ ]
+}

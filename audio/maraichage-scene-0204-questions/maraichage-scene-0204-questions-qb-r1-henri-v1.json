@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0204-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au service de l'agriculture de ta commune, ou par ton groupement de maraîchers.",
+ "texte_prononce": "Au service de l'agriculture de ta commune, ou par ton groupement de maraîchers.",
+ "substitutions": [],
+ "duree_ms": 5136,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "service",
+   "debut_ms": 267,
+   "duree_ms": 435
+  },
+  {
+   "texte": "de",
+   "debut_ms": 716,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'agriculture",
+   "debut_ms": 824,
+   "duree_ms": 693
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1531,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 1667,
+   "duree_ms": 136
+  },
+  {
+   "texte": "commune",
+   "debut_ms": 1816,
+   "duree_ms": 489
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2564,
+   "duree_ms": 68
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2645,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2849,
+   "duree_ms": 177
+  },
+  {
+   "texte": "groupement",
+   "debut_ms": 3039,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3460,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maraîchers",
+   "debut_ms": 3569,
+   "duree_ms": 611
+  }
+ ]
+}

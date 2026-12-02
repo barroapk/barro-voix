@@ -1,0 +1,142 @@
+{
+ "scene": "telephone-scene-0204",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Aujourd'hui, des pannes sans tournevis : les pannes de logiciel. Le logiciel, ce sont les programmes qui font marcher le téléphone : le système et les applications.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, des pannes sans tournevis : les pannes de logiciel. Le logiciel, ce sont les programmes qui font marcher le téléphone : le système et les applications.",
+ "substitutions": [],
+ "duree_ms": 11808,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 1600,
+   "duree_ms": 588
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2462,
+   "duree_ms": 138
+  },
+  {
+   "texte": "pannes",
+   "debut_ms": 2612,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2825,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tournevis",
+   "debut_ms": 3000,
+   "duree_ms": 625
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3862,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pannes",
+   "debut_ms": 3975,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4225,
+   "duree_ms": 88
+  },
+  {
+   "texte": "logiciel",
+   "debut_ms": 4325,
+   "duree_ms": 675
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 5862,
+   "duree_ms": 188
+  },
+  {
+   "texte": "logiciel",
+   "debut_ms": 6062,
+   "duree_ms": 650
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 7012,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 7138,
+   "duree_ms": 138
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7288,
+   "duree_ms": 88
+  },
+  {
+   "texte": "programmes",
+   "debut_ms": 7388,
+   "duree_ms": 400
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 7800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "font",
+   "debut_ms": 7962,
+   "duree_ms": 150
+  },
+  {
+   "texte": "marcher",
+   "debut_ms": 8125,
+   "duree_ms": 300
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8438,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 8550,
+   "duree_ms": 588
+  },
+  {
+   "texte": "le",
+   "debut_ms": 9438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "système",
+   "debut_ms": 9562,
+   "duree_ms": 438
+  },
+  {
+   "texte": "et",
+   "debut_ms": 10012,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 10062,
+   "duree_ms": 88
+  },
+  {
+   "texte": "applications",
+   "debut_ms": 10162,
+   "duree_ms": 750
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0301-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Garde son téléphone rangé et étiqueté. Ne le vends jamais : il ne t'appartient pas.",
+ "texte_prononce": "Garde son téléphone rangé et étiqueté. Ne le vends jamais : il ne t'appartient pas.",
+ "substitutions": [],
+ "duree_ms": 6552,
+ "reperes": [
+  {
+   "texte": "Garde",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "son",
+   "debut_ms": 485,
+   "duree_ms": 149
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 648,
+   "duree_ms": 530
+  },
+  {
+   "texte": "rangé",
+   "debut_ms": 1191,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1626,
+   "duree_ms": 95
+  },
+  {
+   "texte": "étiqueté",
+   "debut_ms": 1735,
+   "duree_ms": 666
+  },
+  {
+   "texte": "Ne",
+   "debut_ms": 3356,
+   "duree_ms": 190
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3560,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 3655,
+   "duree_ms": 149
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 3818,
+   "duree_ms": 435
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4552,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4647,
+   "duree_ms": 109
+  },
+  {
+   "texte": "t'appartient",
+   "debut_ms": 4769,
+   "duree_ms": 543
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5326,
+   "duree_ms": 285
+  }
+ ]
+}

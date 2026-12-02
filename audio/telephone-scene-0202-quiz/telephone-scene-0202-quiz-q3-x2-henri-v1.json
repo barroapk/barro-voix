@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle peut alors fumer, puis prendre feu.",
+ "texte_prononce": "Elle peut alors fumer, puis prendre feu.",
+ "substitutions": [],
+ "duree_ms": 3408,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 349,
+   "duree_ms": 177
+  },
+  {
+   "texte": "alors",
+   "debut_ms": 539,
+   "duree_ms": 258
+  },
+  {
+   "texte": "fumer",
+   "debut_ms": 811,
+   "duree_ms": 435
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 1504,
+   "duree_ms": 190
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 1708,
+   "duree_ms": 394
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 2115,
+   "duree_ms": 326
+  }
+ ]
+}

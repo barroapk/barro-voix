@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi brancher tout sur une multiprise avec protection ?",
+ "texte_prononce": "Pourquoi brancher tout sur une multiprise avec protection ?",
+ "substitutions": [],
+ "duree_ms": 3600,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "brancher",
+   "debut_ms": 475,
+   "duree_ms": 412
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 900,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1275,
+   "duree_ms": 88
+  },
+  {
+   "texte": "multiprise",
+   "debut_ms": 1375,
+   "duree_ms": 588
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1975,
+   "duree_ms": 200
+  },
+  {
+   "texte": "protection",
+   "debut_ms": 2188,
+   "duree_ms": 538
+  }
+ ]
+}

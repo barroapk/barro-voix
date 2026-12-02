@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Aujourd'hui, tu apprends à faire un diagnostic : chercher et trouver la panne, avant de réparer quoi que ce soit.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, tu apprends à faire un diagnostic : chercher et trouver la panne, avant de réparer quoi que ce soit.",
+ "substitutions": [],
+ "duree_ms": 8184,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 1600,
+   "duree_ms": 575
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2475,
+   "duree_ms": 138
+  },
+  {
+   "texte": "apprends",
+   "debut_ms": 2625,
+   "duree_ms": 275
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2912,
+   "duree_ms": 62
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2988,
+   "duree_ms": 200
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3200,
+   "duree_ms": 62
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 3275,
+   "duree_ms": 675
+  },
+  {
+   "texte": "chercher",
+   "debut_ms": 4200,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4588,
+   "duree_ms": 50
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 4650,
+   "duree_ms": 275
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4938,
+   "duree_ms": 112
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 5062,
+   "duree_ms": 325
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 5725,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5962,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réparer",
+   "debut_ms": 6075,
+   "duree_ms": 388
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 6475,
+   "duree_ms": 200
+  },
+  {
+   "texte": "que",
+   "debut_ms": 6688,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 6838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 6975,
+   "duree_ms": 338
+  }
+ ]
+}

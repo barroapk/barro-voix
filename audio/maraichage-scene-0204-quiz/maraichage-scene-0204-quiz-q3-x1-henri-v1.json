@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les pesticides chimiques sont des poisons.",
+ "texte_prononce": "Les pesticides chimiques sont des poisons.",
+ "substitutions": [],
+ "duree_ms": 3096,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "pesticides",
+   "debut_ms": 322,
+   "duree_ms": 598
+  },
+  {
+   "texte": "chimiques",
+   "debut_ms": 933,
+   "duree_ms": 421
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1368,
+   "duree_ms": 149
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1531,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poisons",
+   "debut_ms": 1653,
+   "duree_ms": 503
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Beaucoup de téléphones ont la même marque. Il faut le nom et le numéro du client.",
+ "texte_prononce": "Beaucoup de téléphones ont la même marque. Il faut le nom et le numéro du client.",
+ "substitutions": [],
+ "duree_ms": 6000,
+ "reperes": [
+  {
+   "texte": "Beaucoup",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 526,
+   "duree_ms": 122
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 661,
+   "duree_ms": 530
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 1205,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1273,
+   "duree_ms": 109
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1395,
+   "duree_ms": 217
+  },
+  {
+   "texte": "marque",
+   "debut_ms": 1626,
+   "duree_ms": 516
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3084,
+   "duree_ms": 217
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 3315,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3505,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nom",
+   "debut_ms": 3614,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3845,
+   "duree_ms": 82
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3940,
+   "duree_ms": 95
+  },
+  {
+   "texte": "numéro",
+   "debut_ms": 4049,
+   "duree_ms": 353
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4416,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4552,
+   "duree_ms": 503
+  }
+ ]
+}

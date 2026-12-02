@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0101-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chez un ancien, tu apprends les gestes, les fournisseurs et les prix du marché.",
+ "texte_prononce": "Chez un ancien, tu apprends les gestes, les fournisseurs et les prix du marché.",
+ "substitutions": [],
+ "duree_ms": 5256,
+ "reperes": [
+  {
+   "texte": "Chez",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "un",
+   "debut_ms": 376,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ancien",
+   "debut_ms": 526,
+   "duree_ms": 503
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1286,
+   "duree_ms": 149
+  },
+  {
+   "texte": "apprends",
+   "debut_ms": 1449,
+   "duree_ms": 258
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1721,
+   "duree_ms": 122
+  },
+  {
+   "texte": "gestes",
+   "debut_ms": 1857,
+   "duree_ms": 380
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2536,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fournisseurs",
+   "debut_ms": 2659,
+   "duree_ms": 639
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3311,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3365,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3488,
+   "duree_ms": 190
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3691,
+   "duree_ms": 109
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 3814,
+   "duree_ms": 503
+  }
+ ]
+}

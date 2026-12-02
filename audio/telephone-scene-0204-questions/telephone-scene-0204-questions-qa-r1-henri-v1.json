@@ -1,0 +1,132 @@
+{
+ "scene": "telephone-scene-0204-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ne réinitialise pas. Aide-le d'abord à récupérer son compte, depuis un autre téléphone ou un ordinateur, avec son numéro ou son adresse de secours.",
+ "texte_prononce": "Ne réinitialise pas. Aide-le d'abord à récupérer son compte, depuis un autre téléphone ou un ordinateur, avec son numéro ou son adresse de secours.",
+ "substitutions": [],
+ "duree_ms": 10296,
+ "reperes": [
+  {
+   "texte": "Ne",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "réinitialise",
+   "debut_ms": 335,
+   "duree_ms": 761
+  },
+  {
+   "texte": "pas.",
+   "debut_ms": 1110,
+   "duree_ms": 285
+  },
+  {
+   "texte": "Aide-le",
+   "debut_ms": 2337,
+   "duree_ms": 353
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 2704,
+   "duree_ms": 367
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3084,
+   "duree_ms": 54
+  },
+  {
+   "texte": "récupérer",
+   "debut_ms": 3152,
+   "duree_ms": 543
+  },
+  {
+   "texte": "son",
+   "debut_ms": 3709,
+   "duree_ms": 177
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 3899,
+   "duree_ms": 394
+  },
+  {
+   "texte": "depuis",
+   "debut_ms": 4552,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4878,
+   "duree_ms": 68
+  },
+  {
+   "texte": "autre",
+   "debut_ms": 4959,
+   "duree_ms": 299
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 5272,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5788,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5870,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ordinateur",
+   "debut_ms": 5938,
+   "duree_ms": 815
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 7024,
+   "duree_ms": 285
+  },
+  {
+   "texte": "son",
+   "debut_ms": 7323,
+   "duree_ms": 136
+  },
+  {
+   "texte": "numéro",
+   "debut_ms": 7473,
+   "duree_ms": 421
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 7908,
+   "duree_ms": 68
+  },
+  {
+   "texte": "son",
+   "debut_ms": 7989,
+   "duree_ms": 149
+  },
+  {
+   "texte": "adresse",
+   "debut_ms": 8152,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8533,
+   "duree_ms": 149
+  },
+  {
+   "texte": "secours",
+   "debut_ms": 8696,
+   "duree_ms": 652
+  }
+ ]
+}

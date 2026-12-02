@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0302-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Beaucoup de réparateurs le font gratuitement si le client accepte la réparation. C'est un bon moyen d'attirer des clients.",
+ "texte_prononce": "Beaucoup de réparateurs le font gratuitement si le client accepte la réparation. C'est un bon moyen d'attirer des clients.",
+ "substitutions": [],
+ "duree_ms": 8184,
+ "reperes": [
+  {
+   "texte": "Beaucoup",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 526,
+   "duree_ms": 122
+  },
+  {
+   "texte": "réparateurs",
+   "debut_ms": 661,
+   "duree_ms": 639
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1314,
+   "duree_ms": 122
+  },
+  {
+   "texte": "font",
+   "debut_ms": 1449,
+   "duree_ms": 177
+  },
+  {
+   "texte": "gratuitement",
+   "debut_ms": 1640,
+   "duree_ms": 679
+  },
+  {
+   "texte": "si",
+   "debut_ms": 2333,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2523,
+   "duree_ms": 109
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2645,
+   "duree_ms": 340
+  },
+  {
+   "texte": "accepte",
+   "debut_ms": 2998,
+   "duree_ms": 489
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3501,
+   "duree_ms": 95
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 3610,
+   "duree_ms": 707
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 5258,
+   "duree_ms": 217
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5489,
+   "duree_ms": 163
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 5666,
+   "duree_ms": 163
+  },
+  {
+   "texte": "moyen",
+   "debut_ms": 5842,
+   "duree_ms": 353
+  },
+  {
+   "texte": "d'attirer",
+   "debut_ms": 6209,
+   "duree_ms": 408
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6630,
+   "duree_ms": 122
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 6766,
+   "duree_ms": 476
+  }
+ ]
+}

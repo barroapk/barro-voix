@@ -1,0 +1,152 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le secret d'Issa, c'est l'honnêteté. Il dit toujours la vérité sur la pièce : d'origine, ou copie moins chère. Et il ne change pas le prix à la fin.",
+ "texte_prononce": "Le secret d'Issa, c'est l'honnêteté. Il dit toujours la vérité sur la pièce : d'origine, ou copie moins chère. Et il ne change pas le prix à la fin.",
+ "substitutions": [],
+ "duree_ms": 10128,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "secret",
+   "debut_ms": 325,
+   "duree_ms": 338
+  },
+  {
+   "texte": "d'Issa",
+   "debut_ms": 675,
+   "duree_ms": 412
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "l'honnêteté",
+   "debut_ms": 1412,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 2862,
+   "duree_ms": 200
+  },
+  {
+   "texte": "dit",
+   "debut_ms": 3075,
+   "duree_ms": 150
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 3238,
+   "duree_ms": 338
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3588,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vérité",
+   "debut_ms": 3688,
+   "duree_ms": 400
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4250,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 4362,
+   "duree_ms": 438
+  },
+  {
+   "texte": "d'origine",
+   "debut_ms": 5000,
+   "duree_ms": 538
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5762,
+   "duree_ms": 38
+  },
+  {
+   "texte": "copie",
+   "debut_ms": 5812,
+   "duree_ms": 300
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 6125,
+   "duree_ms": 175
+  },
+  {
+   "texte": "chère",
+   "debut_ms": 6312,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 7662,
+   "duree_ms": 125
+  },
+  {
+   "texte": "il",
+   "debut_ms": 7800,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7912,
+   "duree_ms": 112
+  },
+  {
+   "texte": "change",
+   "debut_ms": 8038,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 8325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8462,
+   "duree_ms": 112
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 8588,
+   "duree_ms": 188
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8788,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8838,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 8950,
+   "duree_ms": 312
+  }
+ ]
+}

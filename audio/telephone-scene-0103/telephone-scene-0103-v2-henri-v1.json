@@ -1,0 +1,172 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le premier outil, c'est le tournevis de précision : un petit tournevis à bout très fin, pour les toutes petites vis. Il t'en faut plusieurs formes, car les vis changent selon les marques.",
+ "texte_prononce": "Le premier outil, c'est le tournevis de précision : un petit tournevis à bout très fin, pour les toutes petites vis. Il t'en faut plusieurs formes, car les vis changent selon les marques.",
+ "substitutions": [],
+ "duree_ms": 11304,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 325,
+   "duree_ms": 288
+  },
+  {
+   "texte": "outil",
+   "debut_ms": 625,
+   "duree_ms": 338
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "tournevis",
+   "debut_ms": 1525,
+   "duree_ms": 450
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "précision",
+   "debut_ms": 2125,
+   "duree_ms": 575
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2975,
+   "duree_ms": 62
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 3050,
+   "duree_ms": 250
+  },
+  {
+   "texte": "tournevis",
+   "debut_ms": 3312,
+   "duree_ms": 538
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3862,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bout",
+   "debut_ms": 3938,
+   "duree_ms": 125
+  },
+  {
+   "texte": "très",
+   "debut_ms": 4075,
+   "duree_ms": 200
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 4288,
+   "duree_ms": 262
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4850,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5012,
+   "duree_ms": 88
+  },
+  {
+   "texte": "toutes",
+   "debut_ms": 5112,
+   "duree_ms": 225
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 5350,
+   "duree_ms": 288
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 5650,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 6988,
+   "duree_ms": 200
+  },
+  {
+   "texte": "t'en",
+   "debut_ms": 7200,
+   "duree_ms": 138
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 7350,
+   "duree_ms": 175
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 7538,
+   "duree_ms": 412
+  },
+  {
+   "texte": "formes",
+   "debut_ms": 7962,
+   "duree_ms": 438
+  },
+  {
+   "texte": "car",
+   "debut_ms": 8738,
+   "duree_ms": 188
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8938,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 9038,
+   "duree_ms": 238
+  },
+  {
+   "texte": "changent",
+   "debut_ms": 9288,
+   "duree_ms": 288
+  },
+  {
+   "texte": "selon",
+   "debut_ms": 9588,
+   "duree_ms": 250
+  },
+  {
+   "texte": "les",
+   "debut_ms": 9850,
+   "duree_ms": 88
+  },
+  {
+   "texte": "marques",
+   "debut_ms": 9950,
+   "duree_ms": 475
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "scene": "telephone-scene-0102",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite la batterie. Dans les téléphones, c'est une batterie lithium-ion : plate et rechargeable, elle garde beaucoup d'énergie dans peu de place. Elle est utile, mais fragile.",
+ "texte_prononce": "Ensuite la batterie. Dans les téléphones, c'est une batterie lithium-ion : plate et rechargeable, elle garde beaucoup d'énergie dans peu de place. Elle est utile, mais fragile.",
+ "substitutions": [],
+ "duree_ms": 11784,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "la",
+   "debut_ms": 550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 662,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 1988,
+   "duree_ms": 188
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2188,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 2300,
+   "duree_ms": 612
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3225,
+   "duree_ms": 88
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3325,
+   "duree_ms": 200
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 3538,
+   "duree_ms": 312
+  },
+  {
+   "texte": "lithium-ion",
+   "debut_ms": 3862,
+   "duree_ms": 688
+  },
+  {
+   "texte": "plate",
+   "debut_ms": 4812,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5088,
+   "duree_ms": 38
+  },
+  {
+   "texte": "rechargeable",
+   "debut_ms": 5138,
+   "duree_ms": 700
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 6162,
+   "duree_ms": 100
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 6275,
+   "duree_ms": 275
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 6562,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'énergie",
+   "debut_ms": 6888,
+   "duree_ms": 450
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 7350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 7500,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7650,
+   "duree_ms": 112
+  },
+  {
+   "texte": "place",
+   "debut_ms": 7775,
+   "duree_ms": 525
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 9162,
+   "duree_ms": 200
+  },
+  {
+   "texte": "est",
+   "debut_ms": 9375,
+   "duree_ms": 50
+  },
+  {
+   "texte": "utile",
+   "debut_ms": 9438,
+   "duree_ms": 438
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 10175,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fragile",
+   "debut_ms": 10312,
+   "duree_ms": 600
+  }
+ ]
+}

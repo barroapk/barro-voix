@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0202",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Et voici le grand secret : le paillage. Le paillage, c'est couvrir le sol de paille, d'herbes sèches ou de feuilles mortes, autour des plants.",
+ "texte_prononce": "Et voici le grand secret : le paillage. Le paillage, c'est couvrir le sol de paille, d'herbes sèches ou de feuilles mortes, autour des plants.",
+ "substitutions": [],
+ "duree_ms": 8880,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "voici",
+   "debut_ms": 225,
+   "duree_ms": 338
+  },
+  {
+   "texte": "le",
+   "debut_ms": 575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 688,
+   "duree_ms": 212
+  },
+  {
+   "texte": "secret",
+   "debut_ms": 912,
+   "duree_ms": 475
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1650,
+   "duree_ms": 112
+  },
+  {
+   "texte": "paillage",
+   "debut_ms": 1775,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3212,
+   "duree_ms": 200
+  },
+  {
+   "texte": "paillage",
+   "debut_ms": 3425,
+   "duree_ms": 525
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4188,
+   "duree_ms": 112
+  },
+  {
+   "texte": "couvrir",
+   "debut_ms": 4312,
+   "duree_ms": 338
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4662,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 4788,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5000,
+   "duree_ms": 125
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 5138,
+   "duree_ms": 338
+  },
+  {
+   "texte": "d'herbes",
+   "debut_ms": 5738,
+   "duree_ms": 250
+  },
+  {
+   "texte": "sèches",
+   "debut_ms": 6000,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6275,
+   "duree_ms": 50
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6338,
+   "duree_ms": 125
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 6475,
+   "duree_ms": 200
+  },
+  {
+   "texte": "mortes",
+   "debut_ms": 6688,
+   "duree_ms": 325
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 7288,
+   "duree_ms": 262
+  },
+  {
+   "texte": "des",
+   "debut_ms": 7562,
+   "duree_ms": 112
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 7688,
+   "duree_ms": 312
+  }
+ ]
+}

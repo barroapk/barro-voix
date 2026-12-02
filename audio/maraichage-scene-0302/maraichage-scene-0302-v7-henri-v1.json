@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0302",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa préparer son étal du samedi.",
+ "texte_prononce": "Regarde Awa préparer son étal du samedi.",
+ "substitutions": [],
+ "duree_ms": 3240,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 550,
+   "duree_ms": 200
+  },
+  {
+   "texte": "préparer",
+   "debut_ms": 762,
+   "duree_ms": 475
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1250,
+   "duree_ms": 138
+  },
+  {
+   "texte": "étal",
+   "debut_ms": 1400,
+   "duree_ms": 338
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1750,
+   "duree_ms": 125
+  },
+  {
+   "texte": "samedi",
+   "debut_ms": 1888,
+   "duree_ms": 488
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quarante, c'est le nombre de kilos, pas le prix. On divise huit mille par quarante.",
+ "texte_prononce": "Quarante, c'est le nombre de kilos, pas le prix. On divise huit mille par quarante.",
+ "substitutions": [],
+ "duree_ms": 6528,
+ "reperes": [
+  {
+   "texte": "Quarante",
+   "debut_ms": 104,
+   "duree_ms": 571
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 906,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1055,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nombre",
+   "debut_ms": 1151,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1477,
+   "duree_ms": 109
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 1599,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2278,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2414,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2536,
+   "duree_ms": 353
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3832,
+   "duree_ms": 149
+  },
+  {
+   "texte": "divise",
+   "debut_ms": 3995,
+   "duree_ms": 408
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 4416,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 4565,
+   "duree_ms": 177
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4755,
+   "duree_ms": 190
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 4959,
+   "duree_ms": 625
+  }
+ ]
+}

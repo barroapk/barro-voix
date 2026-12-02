@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La poussière des poches l'abîme souvent.",
+ "texte_prononce": "La poussière des poches l'abîme souvent.",
+ "substitutions": [],
+ "duree_ms": 2953,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "poussière",
+   "debut_ms": 335,
+   "duree_ms": 408
+  },
+  {
+   "texte": "des",
+   "debut_ms": 757,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poches",
+   "debut_ms": 906,
+   "duree_ms": 272
+  },
+  {
+   "texte": "l'abîme",
+   "debut_ms": 1191,
+   "duree_ms": 326
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1531,
+   "duree_ms": 462
+  }
+ ]
+}

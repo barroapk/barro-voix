@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce que le connecteur de charge ?",
+ "texte_prononce": "Qu'est-ce que le connecteur de charge ?",
+ "substitutions": [],
+ "duree_ms": 2496,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "que",
+   "debut_ms": 312,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 438,
+   "duree_ms": 88
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 538,
+   "duree_ms": 475
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1025,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 1162,
+   "duree_ms": 462
+  }
+ ]
+}

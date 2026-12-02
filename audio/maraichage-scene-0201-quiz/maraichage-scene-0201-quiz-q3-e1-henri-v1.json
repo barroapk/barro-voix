@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel écartement, environ, entre deux pieds de tomate ?",
+ "texte_prononce": "Quel écartement, environ, entre deux pieds de tomate ?",
+ "substitutions": [],
+ "duree_ms": 3840,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "écartement",
+   "debut_ms": 312,
+   "duree_ms": 588
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 1075,
+   "duree_ms": 412
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 1712,
+   "duree_ms": 225
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1950,
+   "duree_ms": 138
+  },
+  {
+   "texte": "pieds",
+   "debut_ms": 2100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2262,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 2388,
+   "duree_ms": 575
+  }
+ ]
+}

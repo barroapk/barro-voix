@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Toutes les autres pièces y sont branchées.",
+ "texte_prononce": "Toutes les autres pièces y sont branchées.",
+ "substitutions": [],
+ "duree_ms": 3000,
+ "reperes": [
+  {
+   "texte": "Toutes",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "les",
+   "debut_ms": 390,
+   "duree_ms": 122
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 526,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 852,
+   "duree_ms": 326
+  },
+  {
+   "texte": "y",
+   "debut_ms": 1191,
+   "duree_ms": 82
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1286,
+   "duree_ms": 163
+  },
+  {
+   "texte": "branchées",
+   "debut_ms": 1463,
+   "duree_ms": 584
+  }
+ ]
+}

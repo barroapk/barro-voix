@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "D'autres se gênent, comme l'oignon et le haricot.",
+ "texte_prononce": "D'autres se gênent, comme l'oignon et le haricot.",
+ "substitutions": [],
+ "duree_ms": 3816,
+ "reperes": [
+  {
+   "texte": "D'autres",
+   "debut_ms": 104,
+   "duree_ms": 448
+  },
+  {
+   "texte": "se",
+   "debut_ms": 566,
+   "duree_ms": 149
+  },
+  {
+   "texte": "gênent",
+   "debut_ms": 729,
+   "duree_ms": 367
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1436,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 1680,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2088,
+   "duree_ms": 82
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2183,
+   "duree_ms": 136
+  },
+  {
+   "texte": "haricot",
+   "debut_ms": 2333,
+   "duree_ms": 543
+  }
+ ]
+}

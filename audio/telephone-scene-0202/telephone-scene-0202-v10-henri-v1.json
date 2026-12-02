@@ -1,0 +1,197 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'ancienne batterie ne va jamais à la poubelle ni au feu. Couvre ses contacts de ruban isolant, mets-la seule dans un sachet, et porte-la à un point de collecte des déchets électroniques. Ta mairie peut t'indiquer où.",
+ "texte_prononce": "L'ancienne batterie ne va jamais à la poubelle ni au feu. Couvre ses contacts de ruban isolant, mets-la seule dans un sachet, et porte-la à un point de collecte des déchets électroniques. Ta mairie peut t'indiquer où.",
+ "substitutions": [],
+ "duree_ms": 12768,
+ "reperes": [
+  {
+   "texte": "L'ancienne",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 562,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 888,
+   "duree_ms": 100
+  },
+  {
+   "texte": "va",
+   "debut_ms": 1000,
+   "duree_ms": 125
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 1138,
+   "duree_ms": 325
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1475,
+   "duree_ms": 50
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1538,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poubelle",
+   "debut_ms": 1650,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 2012,
+   "duree_ms": 138
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2162,
+   "duree_ms": 62
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 2238,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Couvre",
+   "debut_ms": 3438,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 3825,
+   "duree_ms": 112
+  },
+  {
+   "texte": "contacts",
+   "debut_ms": 3950,
+   "duree_ms": 475
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ruban",
+   "debut_ms": 4562,
+   "duree_ms": 262
+  },
+  {
+   "texte": "isolant",
+   "debut_ms": 4838,
+   "duree_ms": 425
+  },
+  {
+   "texte": "mets-la",
+   "debut_ms": 5588,
+   "duree_ms": 225
+  },
+  {
+   "texte": "seule",
+   "debut_ms": 5825,
+   "duree_ms": 225
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 6062,
+   "duree_ms": 112
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6188,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sachet",
+   "debut_ms": 6338,
+   "duree_ms": 425
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7050,
+   "duree_ms": 75
+  },
+  {
+   "texte": "porte-la",
+   "debut_ms": 7138,
+   "duree_ms": 438
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7588,
+   "duree_ms": 62
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7662,
+   "duree_ms": 75
+  },
+  {
+   "texte": "point",
+   "debut_ms": 7750,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "collecte",
+   "debut_ms": 8088,
+   "duree_ms": 450
+  },
+  {
+   "texte": "des",
+   "debut_ms": 8550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "déchets",
+   "debut_ms": 8675,
+   "duree_ms": 300
+  },
+  {
+   "texte": "électroniques",
+   "debut_ms": 8988,
+   "duree_ms": 738
+  },
+  {
+   "texte": "Ta",
+   "debut_ms": 10588,
+   "duree_ms": 162
+  },
+  {
+   "texte": "mairie",
+   "debut_ms": 10762,
+   "duree_ms": 275
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 11050,
+   "duree_ms": 138
+  },
+  {
+   "texte": "t'indiquer",
+   "debut_ms": 11200,
+   "duree_ms": 475
+  },
+  {
+   "texte": "où",
+   "debut_ms": 11688,
+   "duree_ms": 200
+  }
+ ]
+}

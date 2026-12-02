@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0303",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Son tas lui coûte cinquante francs. Elle le vend cent francs, comme les autres. Il lui reste cinquante francs : c'est sa marge, ce qu'elle garde sur chaque tas.",
+ "texte_prononce": "Son tas lui coûte cinquante francs. Elle le vend cent francs, comme les autres. Il lui reste cinquante francs : c'est sa marge, ce qu'elle garde sur chaque tas.",
+ "substitutions": [],
+ "duree_ms": 10272,
+ "reperes": [
+  {
+   "texte": "Son",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 350,
+   "duree_ms": 150
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 512,
+   "duree_ms": 150
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 675,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 900,
+   "duree_ms": 388
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1300,
+   "duree_ms": 288
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 2450,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2675,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 2800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 2962,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 3138,
+   "duree_ms": 350
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 3800,
+   "duree_ms": 188
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4000,
+   "duree_ms": 100
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 4112,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 5462,
+   "duree_ms": 175
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 5650,
+   "duree_ms": 138
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 5800,
+   "duree_ms": 288
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 6100,
+   "duree_ms": 400
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 6512,
+   "duree_ms": 288
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 7075,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 7238,
+   "duree_ms": 150
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 7400,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 8038,
+   "duree_ms": 138
+  },
+  {
+   "texte": "qu'elle",
+   "debut_ms": 8188,
+   "duree_ms": 188
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 8388,
+   "duree_ms": 288
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 8688,
+   "duree_ms": 188
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 8888,
+   "duree_ms": 250
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 9150,
+   "duree_ms": 250
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0203-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Commence un nouveau tas chaque mois, et ramasse le fumier chez les éleveurs voisins.",
+ "texte_prononce": "Commence un nouveau tas chaque mois, et ramasse le fumier chez les éleveurs voisins.",
+ "substitutions": [],
+ "duree_ms": 5232,
+ "reperes": [
+  {
+   "texte": "Commence",
+   "debut_ms": 104,
+   "duree_ms": 421
+  },
+  {
+   "texte": "un",
+   "debut_ms": 539,
+   "duree_ms": 68
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 621,
+   "duree_ms": 285
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 920,
+   "duree_ms": 177
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1110,
+   "duree_ms": 272
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 1395,
+   "duree_ms": 299
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2020,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ramasse",
+   "debut_ms": 2088,
+   "duree_ms": 421
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2523,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 2686,
+   "duree_ms": 380
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 3080,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3257,
+   "duree_ms": 109
+  },
+  {
+   "texte": "éleveurs",
+   "debut_ms": 3379,
+   "duree_ms": 394
+  },
+  {
+   "texte": "voisins",
+   "debut_ms": 3786,
+   "duree_ms": 489
+  }
+ ]
+}

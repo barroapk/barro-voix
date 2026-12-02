@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0202",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! En saison sèche, l'eau demande du temps et des efforts. Aujourd'hui, tu vas apprendre à bien arroser, sans gaspiller.",
+ "texte_prononce": "Bonjour ! En saison sèche, l'eau demande du temps et des efforts. Aujourd'hui, tu vas apprendre à bien arroser, sans gaspiller.",
+ "substitutions": [],
+ "duree_ms": 9336,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "En",
+   "debut_ms": 1600,
+   "duree_ms": 162
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 1775,
+   "duree_ms": 338
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 2125,
+   "duree_ms": 412
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2862,
+   "duree_ms": 162
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 3038,
+   "duree_ms": 300
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 3500,
+   "duree_ms": 200
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3712,
+   "duree_ms": 38
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3762,
+   "duree_ms": 112
+  },
+  {
+   "texte": "efforts",
+   "debut_ms": 3888,
+   "duree_ms": 600
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5350,
+   "duree_ms": 562
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 6150,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 6300,
+   "duree_ms": 112
+  },
+  {
+   "texte": "apprendre",
+   "debut_ms": 6425,
+   "duree_ms": 400
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6838,
+   "duree_ms": 50
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 6900,
+   "duree_ms": 200
+  },
+  {
+   "texte": "arroser",
+   "debut_ms": 7112,
+   "duree_ms": 475
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 7788,
+   "duree_ms": 125
+  },
+  {
+   "texte": "gaspiller",
+   "debut_ms": 7925,
+   "duree_ms": 538
+  }
+ ]
+}

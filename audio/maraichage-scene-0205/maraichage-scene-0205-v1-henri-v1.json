@@ -1,0 +1,172 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Un bon maraîcher ne compte pas seulement sur sa mémoire. Aujourd'hui, tu vas tenir ton cahier de jardin : un simple cahier où tu notes tout ce qui se passe au jardin.",
+ "texte_prononce": "Bonjour ! Un bon maraîcher ne compte pas seulement sur sa mémoire. Aujourd'hui, tu vas tenir ton cahier de jardin : un simple cahier où tu notes tout ce qui se passe au jardin.",
+ "substitutions": [],
+ "duree_ms": 11304,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1600,
+   "duree_ms": 162
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 1775,
+   "duree_ms": 162
+  },
+  {
+   "texte": "maraîcher",
+   "debut_ms": 1950,
+   "duree_ms": 400
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2362,
+   "duree_ms": 112
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 2488,
+   "duree_ms": 238
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2738,
+   "duree_ms": 150
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 2900,
+   "duree_ms": 350
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 3262,
+   "duree_ms": 175
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 3450,
+   "duree_ms": 125
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 3588,
+   "duree_ms": 612
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5062,
+   "duree_ms": 575
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5962,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 6100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tenir",
+   "debut_ms": 6225,
+   "duree_ms": 288
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 6525,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 6688,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 7088,
+   "duree_ms": 412
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7825,
+   "duree_ms": 112
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 7950,
+   "duree_ms": 300
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 8262,
+   "duree_ms": 312
+  },
+  {
+   "texte": "où",
+   "debut_ms": 8588,
+   "duree_ms": 62
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 8662,
+   "duree_ms": 138
+  },
+  {
+   "texte": "notes",
+   "debut_ms": 8812,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 9062,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 9238,
+   "duree_ms": 125
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 9375,
+   "duree_ms": 150
+  },
+  {
+   "texte": "se",
+   "debut_ms": 9538,
+   "duree_ms": 125
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 9675,
+   "duree_ms": 225
+  },
+  {
+   "texte": "au",
+   "debut_ms": 9912,
+   "duree_ms": 50
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 9975,
+   "duree_ms": 462
+  }
+ ]
+}

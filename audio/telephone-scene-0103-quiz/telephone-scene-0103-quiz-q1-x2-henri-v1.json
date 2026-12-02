@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le plastique ne raye pas les pièces.",
+ "texte_prononce": "Le plastique ne raye pas les pièces.",
+ "substitutions": [],
+ "duree_ms": 2976,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 335,
+   "duree_ms": 516
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 865,
+   "duree_ms": 136
+  },
+  {
+   "texte": "raye",
+   "debut_ms": 1015,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1151,
+   "duree_ms": 136
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1300,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 1422,
+   "duree_ms": 611
+  }
+ ]
+}

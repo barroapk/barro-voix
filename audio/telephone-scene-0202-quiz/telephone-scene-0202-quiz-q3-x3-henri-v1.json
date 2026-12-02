@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On utilise des outils en plastique, et jamais de levier en métal.",
+ "texte_prononce": "On utilise des outils en plastique, et jamais de levier en métal.",
+ "substitutions": [],
+ "duree_ms": 4824,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "utilise",
+   "debut_ms": 254,
+   "duree_ms": 503
+  },
+  {
+   "texte": "des",
+   "debut_ms": 770,
+   "duree_ms": 136
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 920,
+   "duree_ms": 353
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1286,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 1409,
+   "duree_ms": 598
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2305,
+   "duree_ms": 68
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 2387,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2713,
+   "duree_ms": 109
+  },
+  {
+   "texte": "levier",
+   "debut_ms": 2835,
+   "duree_ms": 326
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3175,
+   "duree_ms": 68
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 3257,
+   "duree_ms": 625
+  }
+ ]
+}

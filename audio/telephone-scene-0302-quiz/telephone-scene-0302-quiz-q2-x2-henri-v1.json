@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quinze mille plus cinq mille font vingt mille francs.",
+ "texte_prononce": "Quinze mille plus cinq mille font vingt mille francs.",
+ "substitutions": [],
+ "duree_ms": 3264,
+ "reperes": [
+  {
+   "texte": "Quinze",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 430,
+   "duree_ms": 177
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 621,
+   "duree_ms": 340
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 974,
+   "duree_ms": 190
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1178,
+   "duree_ms": 204
+  },
+  {
+   "texte": "font",
+   "debut_ms": 1395,
+   "duree_ms": 177
+  },
+  {
+   "texte": "vingt",
+   "debut_ms": 1585,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1762,
+   "duree_ms": 177
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1952,
+   "duree_ms": 353
+  }
+ ]
+}

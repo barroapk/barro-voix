@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0202-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Plus tard, et avec de la paille, une fois par jour suffit souvent. Le test du doigt te le dira.",
+ "texte_prononce": "Plus tard, et avec de la paille, une fois par jour suffit souvent. Le test du doigt te le dira.",
+ "substitutions": [],
+ "duree_ms": 7344,
+ "reperes": [
+  {
+   "texte": "Plus",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 349,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1055,
+   "duree_ms": 68
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1137,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1382,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1490,
+   "duree_ms": 109
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 1612,
+   "duree_ms": 353
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2333,
+   "duree_ms": 95
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 2441,
+   "duree_ms": 190
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2645,
+   "duree_ms": 204
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 2862,
+   "duree_ms": 245
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 3121,
+   "duree_ms": 312
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 3447,
+   "duree_ms": 421
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4810,
+   "duree_ms": 217
+  },
+  {
+   "texte": "test",
+   "debut_ms": 5041,
+   "duree_ms": 353
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5408,
+   "duree_ms": 122
+  },
+  {
+   "texte": "doigt",
+   "debut_ms": 5543,
+   "duree_ms": 177
+  },
+  {
+   "texte": "te",
+   "debut_ms": 5734,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5856,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dira",
+   "debut_ms": 5978,
+   "duree_ms": 421
+  }
+ ]
+}

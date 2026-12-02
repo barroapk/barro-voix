@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cinq centimètres, c'est beaucoup trop serré : les tomates s'étouffent et donnent peu.",
+ "texte_prononce": "Cinq centimètres, c'est beaucoup trop serré : les tomates s'étouffent et donnent peu.",
+ "substitutions": [],
+ "duree_ms": 5424,
+ "reperes": [
+  {
+   "texte": "Cinq",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 458,
+   "duree_ms": 666
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1382,
+   "duree_ms": 163
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1558,
+   "duree_ms": 326
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1898,
+   "duree_ms": 217
+  },
+  {
+   "texte": "serré",
+   "debut_ms": 2129,
+   "duree_ms": 408
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2862,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tomates",
+   "debut_ms": 2998,
+   "duree_ms": 394
+  },
+  {
+   "texte": "s'étouffent",
+   "debut_ms": 3406,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3868,
+   "duree_ms": 41
+  },
+  {
+   "texte": "donnent",
+   "debut_ms": 3922,
+   "duree_ms": 245
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4180,
+   "duree_ms": 299
+  }
+ ]
+}

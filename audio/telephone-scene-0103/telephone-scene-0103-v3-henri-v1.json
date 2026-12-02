@@ -1,0 +1,172 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour ouvrir, on prend une spatule en plastique, et une ventouse, qu'on colle sur l'écran pour le soulever un peu. Le plastique ne raye pas et ne perce rien, contrairement au métal.",
+ "texte_prononce": "Pour ouvrir, on prend une spatule en plastique, et une ventouse, qu'on colle sur l'écran pour le soulever un peu. Le plastique ne raye pas et ne perce rien, contrairement au métal.",
+ "substitutions": [],
+ "duree_ms": 10633,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 338,
+   "duree_ms": 412
+  },
+  {
+   "texte": "on",
+   "debut_ms": 988,
+   "duree_ms": 62
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 1062,
+   "duree_ms": 188
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1262,
+   "duree_ms": 100
+  },
+  {
+   "texte": "spatule",
+   "debut_ms": 1375,
+   "duree_ms": 375
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1762,
+   "duree_ms": 75
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 1850,
+   "duree_ms": 550
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2612,
+   "duree_ms": 25
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2650,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ventouse",
+   "debut_ms": 2775,
+   "duree_ms": 538
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 3625,
+   "duree_ms": 162
+  },
+  {
+   "texte": "colle",
+   "debut_ms": 3800,
+   "duree_ms": 225
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4038,
+   "duree_ms": 162
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 4212,
+   "duree_ms": 375
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4600,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4762,
+   "duree_ms": 88
+  },
+  {
+   "texte": "soulever",
+   "debut_ms": 4862,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5188,
+   "duree_ms": 75
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 5275,
+   "duree_ms": 275
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 6412,
+   "duree_ms": 188
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 6612,
+   "duree_ms": 450
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7075,
+   "duree_ms": 125
+  },
+  {
+   "texte": "raye",
+   "debut_ms": 7212,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 7350,
+   "duree_ms": 162
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7525,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7588,
+   "duree_ms": 125
+  },
+  {
+   "texte": "perce",
+   "debut_ms": 7725,
+   "duree_ms": 275
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 8012,
+   "duree_ms": 288
+  },
+  {
+   "texte": "contrairement",
+   "debut_ms": 8625,
+   "duree_ms": 525
+  },
+  {
+   "texte": "au",
+   "debut_ms": 9162,
+   "duree_ms": 38
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 9212,
+   "duree_ms": 550
+  }
+ ]
+}

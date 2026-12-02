@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une affiche aide un peu, mais un client content qui parle de toi vaut beaucoup plus, et c'est gratuit.",
+ "texte_prononce": "Une affiche aide un peu, mais un client content qui parle de toi vaut beaucoup plus, et c'est gratuit.",
+ "substitutions": [],
+ "duree_ms": 6216,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "affiche",
+   "debut_ms": 335,
+   "duree_ms": 340
+  },
+  {
+   "texte": "aide",
+   "debut_ms": 689,
+   "duree_ms": 136
+  },
+  {
+   "texte": "un",
+   "debut_ms": 838,
+   "duree_ms": 82
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 933,
+   "duree_ms": 299
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 1572,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1708,
+   "duree_ms": 109
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1830,
+   "duree_ms": 340
+  },
+  {
+   "texte": "content",
+   "debut_ms": 2183,
+   "duree_ms": 367
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2564,
+   "duree_ms": 177
+  },
+  {
+   "texte": "parle",
+   "debut_ms": 2754,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2998,
+   "duree_ms": 136
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 3148,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vaut",
+   "debut_ms": 3365,
+   "duree_ms": 149
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 3528,
+   "duree_ms": 299
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3841,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4493,
+   "duree_ms": 68
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4574,
+   "duree_ms": 136
+  },
+  {
+   "texte": "gratuit",
+   "debut_ms": 4724,
+   "duree_ms": 543
+  }
+ ]
+}

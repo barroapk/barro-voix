@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0302",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux aussi calibrer : ranger tes légumes par taille, les gros ensemble, les moyens ensemble. Un tas de tomates de même taille fait sérieux et se vend mieux.",
+ "texte_prononce": "Tu peux aussi calibrer : ranger tes légumes par taille, les gros ensemble, les moyens ensemble. Un tas de tomates de même taille fait sérieux et se vend mieux.",
+ "substitutions": [],
+ "duree_ms": 9768,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 450,
+   "duree_ms": 238
+  },
+  {
+   "texte": "calibrer",
+   "debut_ms": 700,
+   "duree_ms": 525
+  },
+  {
+   "texte": "ranger",
+   "debut_ms": 1538,
+   "duree_ms": 338
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1888,
+   "duree_ms": 112
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2012,
+   "duree_ms": 325
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2350,
+   "duree_ms": 188
+  },
+  {
+   "texte": "taille",
+   "debut_ms": 2550,
+   "duree_ms": 362
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3212,
+   "duree_ms": 100
+  },
+  {
+   "texte": "gros",
+   "debut_ms": 3325,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 3538,
+   "duree_ms": 588
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4375,
+   "duree_ms": 75
+  },
+  {
+   "texte": "moyens",
+   "debut_ms": 4462,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 4788,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 6212,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 6388,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tomates",
+   "debut_ms": 6675,
+   "duree_ms": 362
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7050,
+   "duree_ms": 112
+  },
+  {
+   "texte": "même",
+   "debut_ms": 7175,
+   "duree_ms": 200
+  },
+  {
+   "texte": "taille",
+   "debut_ms": 7388,
+   "duree_ms": 212
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 7612,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sérieux",
+   "debut_ms": 7812,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8200,
+   "duree_ms": 75
+  },
+  {
+   "texte": "se",
+   "debut_ms": 8288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 8438,
+   "duree_ms": 150
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 8600,
+   "duree_ms": 300
+  }
+ ]
+}

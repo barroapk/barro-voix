@@ -1,0 +1,117 @@
+{
+ "scene": "telephone-scene-0203",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Aujourd'hui, on change un écran. C'est une réparation très demandée : un téléphone tombe vite, au marché comme à la maison.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, on change un écran. C'est une réparation très demandée : un téléphone tombe vite, au marché comme à la maison.",
+ "substitutions": [],
+ "duree_ms": 9312,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 1600,
+   "duree_ms": 562
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2375,
+   "duree_ms": 88
+  },
+  {
+   "texte": "change",
+   "debut_ms": 2475,
+   "duree_ms": 300
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2788,
+   "duree_ms": 50
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 2850,
+   "duree_ms": 412
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 4125,
+   "duree_ms": 188
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4325,
+   "duree_ms": 200
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 4538,
+   "duree_ms": 550
+  },
+  {
+   "texte": "très",
+   "debut_ms": 5100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "demandée",
+   "debut_ms": 5300,
+   "duree_ms": 488
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6062,
+   "duree_ms": 62
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 6138,
+   "duree_ms": 450
+  },
+  {
+   "texte": "tombe",
+   "debut_ms": 6600,
+   "duree_ms": 225
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 6838,
+   "duree_ms": 275
+  },
+  {
+   "texte": "au",
+   "debut_ms": 7300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 7338,
+   "duree_ms": 338
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 7688,
+   "duree_ms": 200
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7900,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7938,
+   "duree_ms": 88
+  },
+  {
+   "texte": "maison",
+   "debut_ms": 8038,
+   "duree_ms": 388
+  }
+ ]
+}

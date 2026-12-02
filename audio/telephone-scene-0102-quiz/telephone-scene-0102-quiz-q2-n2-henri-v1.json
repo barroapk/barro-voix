@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La batterie garde l'énergie. Le connecteur est la prise par où l'énergie entre.",
+ "texte_prononce": "La batterie garde l'énergie. Le connecteur est la prise par où l'énergie entre.",
+ "substitutions": [],
+ "duree_ms": 6192,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 322,
+   "duree_ms": 353
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 689,
+   "duree_ms": 299
+  },
+  {
+   "texte": "l'énergie",
+   "debut_ms": 1001,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2541,
+   "duree_ms": 245
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 2799,
+   "duree_ms": 598
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3410,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3451,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prise",
+   "debut_ms": 3573,
+   "duree_ms": 312
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3899,
+   "duree_ms": 258
+  },
+  {
+   "texte": "où",
+   "debut_ms": 4171,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'énergie",
+   "debut_ms": 4239,
+   "duree_ms": 503
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 4755,
+   "duree_ms": 489
+  }
+ ]
+}

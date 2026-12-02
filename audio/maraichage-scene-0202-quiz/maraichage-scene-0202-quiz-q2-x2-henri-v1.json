@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est là que l'eau est utile.",
+ "texte_prononce": "C'est là que l'eau est utile.",
+ "substitutions": [],
+ "duree_ms": 2400,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "là",
+   "debut_ms": 349,
+   "duree_ms": 122
+  },
+  {
+   "texte": "que",
+   "debut_ms": 485,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 648,
+   "duree_ms": 149
+  },
+  {
+   "texte": "est",
+   "debut_ms": 811,
+   "duree_ms": 68
+  },
+  {
+   "texte": "utile",
+   "debut_ms": 892,
+   "duree_ms": 571
+  }
+ ]
+}

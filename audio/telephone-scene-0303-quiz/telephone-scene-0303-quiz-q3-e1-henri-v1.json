@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle est la meilleure publicité d'un réparateur de quartier ?",
+ "texte_prononce": "Quelle est la meilleure publicité d'un réparateur de quartier ?",
+ "substitutions": [],
+ "duree_ms": 3576,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "est",
+   "debut_ms": 300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 338,
+   "duree_ms": 88
+  },
+  {
+   "texte": "meilleure",
+   "debut_ms": 438,
+   "duree_ms": 300
+  },
+  {
+   "texte": "publicité",
+   "debut_ms": 750,
+   "duree_ms": 575
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 1338,
+   "duree_ms": 125
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 1475,
+   "duree_ms": 562
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 2162,
+   "duree_ms": 550
+  }
+ ]
+}

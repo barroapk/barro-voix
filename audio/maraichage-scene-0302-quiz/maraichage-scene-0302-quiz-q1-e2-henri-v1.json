@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après la récolte, où poser les paniers ?",
+ "texte_prononce": "Après la récolte, où poser les paniers ?",
+ "substitutions": [],
+ "duree_ms": 3072,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 438,
+   "duree_ms": 88
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 538,
+   "duree_ms": 475
+  },
+  {
+   "texte": "où",
+   "debut_ms": 1275,
+   "duree_ms": 62
+  },
+  {
+   "texte": "poser",
+   "debut_ms": 1350,
+   "duree_ms": 288
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1650,
+   "duree_ms": 88
+  },
+  {
+   "texte": "paniers",
+   "debut_ms": 1750,
+   "duree_ms": 450
+  }
+ ]
+}

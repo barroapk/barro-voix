@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un couteau en métal raye les pièces, et il peut percer la batterie : c'est dangereux.",
+ "texte_prononce": "Un couteau en métal raye les pièces, et il peut percer la batterie : c'est dangereux.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "couteau",
+   "debut_ms": 281,
+   "duree_ms": 367
+  },
+  {
+   "texte": "en",
+   "debut_ms": 661,
+   "duree_ms": 68
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 743,
+   "duree_ms": 367
+  },
+  {
+   "texte": "raye",
+   "debut_ms": 1123,
+   "duree_ms": 136
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1273,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 1409,
+   "duree_ms": 503
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2142,
+   "duree_ms": 54
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2210,
+   "duree_ms": 109
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2333,
+   "duree_ms": 149
+  },
+  {
+   "texte": "percer",
+   "debut_ms": 2496,
+   "duree_ms": 353
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2862,
+   "duree_ms": 95
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 2971,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3732,
+   "duree_ms": 149
+  },
+  {
+   "texte": "dangereux",
+   "debut_ms": 3895,
+   "duree_ms": 476
+  }
+ ]
+}

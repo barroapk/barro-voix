@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On éteint le téléphone, et on ne le charge pas.",
+ "texte_prononce": "On éteint le téléphone, et on ne le charge pas.",
+ "substitutions": [],
+ "duree_ms": 3648,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "éteint",
+   "debut_ms": 281,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 607,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 729,
+   "duree_ms": 611
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1667,
+   "duree_ms": 68
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1748,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1843,
+   "duree_ms": 82
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1939,
+   "duree_ms": 122
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 2074,
+   "duree_ms": 326
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2414,
+   "duree_ms": 285
+  }
+ ]
+}

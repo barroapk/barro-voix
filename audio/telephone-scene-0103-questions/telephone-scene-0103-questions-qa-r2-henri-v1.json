@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0103-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le bracelet ne coûte pas cher : achète-le dès que tu peux.",
+ "texte_prononce": "Le bracelet ne coûte pas cher : achète-le dès que tu peux.",
+ "substitutions": [],
+ "duree_ms": 4224,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "bracelet",
+   "debut_ms": 335,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 743,
+   "duree_ms": 122
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 879,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1110,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1273,
+   "duree_ms": 421
+  },
+  {
+   "texte": "achète-le",
+   "debut_ms": 1993,
+   "duree_ms": 489
+  },
+  {
+   "texte": "dès",
+   "debut_ms": 2496,
+   "duree_ms": 136
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2645,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2808,
+   "duree_ms": 149
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 2971,
+   "duree_ms": 299
+  }
+ ]
+}

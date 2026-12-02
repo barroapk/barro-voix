@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La lumière et un courant stable comptent aussi.",
+ "texte_prononce": "La lumière et un courant stable comptent aussi.",
+ "substitutions": [],
+ "duree_ms": 3432,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 335,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 784,
+   "duree_ms": 109
+  },
+  {
+   "texte": "un",
+   "debut_ms": 906,
+   "duree_ms": 82
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 1001,
+   "duree_ms": 312
+  },
+  {
+   "texte": "stable",
+   "debut_ms": 1327,
+   "duree_ms": 435
+  },
+  {
+   "texte": "comptent",
+   "debut_ms": 1776,
+   "duree_ms": 272
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 2061,
+   "duree_ms": 421
+  }
+ ]
+}

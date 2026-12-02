@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il compte le prix de la pièce et celui de ton travail.",
+ "texte_prononce": "Il compte le prix de la pièce et celui de ton travail.",
+ "substitutions": [],
+ "duree_ms": 3816,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 335,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 648,
+   "duree_ms": 122
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 784,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 988,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1083,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1205,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1558,
+   "duree_ms": 68
+  },
+  {
+   "texte": "celui",
+   "debut_ms": 1640,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1939,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2088,
+   "duree_ms": 136
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 2238,
+   "duree_ms": 639
+  }
+ ]
+}

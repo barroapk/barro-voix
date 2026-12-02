@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le prix ne sert à rien ici. Sans le mot de passe Google, le téléphone peut rester bloqué.",
+ "texte_prononce": "Le prix ne sert à rien ici. Sans le mot de passe Google, le téléphone peut rester bloqué.",
+ "substitutions": [],
+ "duree_ms": 7224,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 349,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 566,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 716,
+   "duree_ms": 245
+  },
+  {
+   "texte": "à",
+   "debut_ms": 974,
+   "duree_ms": 41
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1028,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ici",
+   "debut_ms": 1259,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Sans",
+   "debut_ms": 2636,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2921,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mot",
+   "debut_ms": 3030,
+   "duree_ms": 136
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3179,
+   "duree_ms": 136
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 3329,
+   "duree_ms": 245
+  },
+  {
+   "texte": "Google",
+   "debut_ms": 3587,
+   "duree_ms": 543
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4470,
+   "duree_ms": 95
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4579,
+   "duree_ms": 571
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 5163,
+   "duree_ms": 163
+  },
+  {
+   "texte": "rester",
+   "debut_ms": 5340,
+   "duree_ms": 340
+  },
+  {
+   "texte": "bloqué",
+   "debut_ms": 5693,
+   "duree_ms": 584
+  }
+ ]
+}

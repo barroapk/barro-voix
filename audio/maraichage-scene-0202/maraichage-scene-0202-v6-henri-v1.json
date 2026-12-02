@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0202",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Fais une petite cuvette autour de chaque pied de tomate ou de chou. L'eau reste au pied, et ne coule pas dans les allées.",
+ "texte_prononce": "Fais une petite cuvette autour de chaque pied de tomate ou de chou. L'eau reste au pied, et ne coule pas dans les allées.",
+ "substitutions": [],
+ "duree_ms": 7176,
+ "reperes": [
+  {
+   "texte": "Fais",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "une",
+   "debut_ms": 338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 488,
+   "duree_ms": 312
+  },
+  {
+   "texte": "cuvette",
+   "debut_ms": 812,
+   "duree_ms": 375
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 1200,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1462,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1600,
+   "duree_ms": 238
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 1850,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2025,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 2162,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2525,
+   "duree_ms": 50
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2588,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 2738,
+   "duree_ms": 288
+  },
+  {
+   "texte": "L'eau",
+   "debut_ms": 3888,
+   "duree_ms": 212
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 4112,
+   "duree_ms": 275
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4400,
+   "duree_ms": 62
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 4475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5112,
+   "duree_ms": 88
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5212,
+   "duree_ms": 112
+  },
+  {
+   "texte": "coule",
+   "debut_ms": 5338,
+   "duree_ms": 212
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5562,
+   "duree_ms": 138
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5712,
+   "duree_ms": 100
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5825,
+   "duree_ms": 100
+  },
+  {
+   "texte": "allées",
+   "debut_ms": 5938,
+   "duree_ms": 362
+  }
+ ]
+}

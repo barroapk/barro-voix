@@ -1,0 +1,132 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant de prendre un téléphone, conseille au client de sauvegarder ses photos, et de garder avec lui sa carte SIM et sa carte mémoire.",
+ "texte_prononce": "Avant de prendre un téléphone, conseille au client de sauvegarder ses photos, et de garder avec lui sa carte SIM et sa carte mémoire.",
+ "substitutions": [],
+ "duree_ms": 7608,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 388,
+   "duree_ms": 125
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 525,
+   "duree_ms": 275
+  },
+  {
+   "texte": "un",
+   "debut_ms": 812,
+   "duree_ms": 50
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 875,
+   "duree_ms": 600
+  },
+  {
+   "texte": "conseille",
+   "debut_ms": 1800,
+   "duree_ms": 388
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2200,
+   "duree_ms": 50
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2262,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2575,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sauvegarder",
+   "debut_ms": 2712,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 3200,
+   "duree_ms": 112
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 3325,
+   "duree_ms": 438
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4038,
+   "duree_ms": 50
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 4225,
+   "duree_ms": 312
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4550,
+   "duree_ms": 238
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 4800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 4962,
+   "duree_ms": 125
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 5100,
+   "duree_ms": 275
+  },
+  {
+   "texte": "SIM",
+   "debut_ms": 5388,
+   "duree_ms": 225
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5625,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 5700,
+   "duree_ms": 138
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 5850,
+   "duree_ms": 262
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 6125,
+   "duree_ms": 600
+  }
+ ]
+}

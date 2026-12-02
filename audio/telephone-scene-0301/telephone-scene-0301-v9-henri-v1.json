@@ -1,0 +1,162 @@
+{
+ "scene": "telephone-scene-0301",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque téléphone reçu porte une étiquette : le nom du client, son numéro, la panne et la date. Ainsi, tu ne mélanges jamais deux téléphones, et tu peux appeler le client.",
+ "texte_prononce": "Chaque téléphone reçu porte une étiquette : le nom du client, son numéro, la panne et la date. Ainsi, tu ne mélanges jamais deux téléphones, et tu peux appeler le client.",
+ "substitutions": [],
+ "duree_ms": 10920,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 100,
+   "duree_ms": 288
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 400,
+   "duree_ms": 450
+  },
+  {
+   "texte": "reçu",
+   "debut_ms": 862,
+   "duree_ms": 312
+  },
+  {
+   "texte": "porte",
+   "debut_ms": 1188,
+   "duree_ms": 262
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1462,
+   "duree_ms": 112
+  },
+  {
+   "texte": "étiquette",
+   "debut_ms": 1588,
+   "duree_ms": 525
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2300,
+   "duree_ms": 75
+  },
+  {
+   "texte": "nom",
+   "debut_ms": 2388,
+   "duree_ms": 125
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2525,
+   "duree_ms": 112
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2650,
+   "duree_ms": 400
+  },
+  {
+   "texte": "son",
+   "debut_ms": 3362,
+   "duree_ms": 112
+  },
+  {
+   "texte": "numéro",
+   "debut_ms": 3488,
+   "duree_ms": 450
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4238,
+   "duree_ms": 138
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 4388,
+   "duree_ms": 225
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4625,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4662,
+   "duree_ms": 100
+  },
+  {
+   "texte": "date",
+   "debut_ms": 4775,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Ainsi",
+   "debut_ms": 6100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 6900,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "mélanges",
+   "debut_ms": 7162,
+   "duree_ms": 338
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 7512,
+   "duree_ms": 288
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 7812,
+   "duree_ms": 138
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 7962,
+   "duree_ms": 575
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8825,
+   "duree_ms": 62
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 8900,
+   "duree_ms": 150
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 9062,
+   "duree_ms": 150
+  },
+  {
+   "texte": "appeler",
+   "debut_ms": 9225,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 9512,
+   "duree_ms": 88
+  },
+  {
+   "texte": "client",
+   "debut_ms": 9612,
+   "duree_ms": 425
+  }
+ ]
+}

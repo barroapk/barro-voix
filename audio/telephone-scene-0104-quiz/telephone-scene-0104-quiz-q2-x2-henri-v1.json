@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il montre aussi ce qui était déjà en panne.",
+ "texte_prononce": "Il montre aussi ce qui était déjà en panne.",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 308,
+   "duree_ms": 285
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 607,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 892,
+   "duree_ms": 136
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1042,
+   "duree_ms": 163
+  },
+  {
+   "texte": "était",
+   "debut_ms": 1218,
+   "duree_ms": 204
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 1436,
+   "duree_ms": 353
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1803,
+   "duree_ms": 95
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 1911,
+   "duree_ms": 489
+  }
+ ]
+}

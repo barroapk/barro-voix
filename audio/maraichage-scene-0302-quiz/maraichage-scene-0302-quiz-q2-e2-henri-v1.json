@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi séparer les légumes abîmés ?",
+ "texte_prononce": "Pourquoi séparer les légumes abîmés ?",
+ "substitutions": [],
+ "duree_ms": 2664,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "séparer",
+   "debut_ms": 488,
+   "duree_ms": 412
+  },
+  {
+   "texte": "les",
+   "debut_ms": 912,
+   "duree_ms": 75
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1000,
+   "duree_ms": 300
+  },
+  {
+   "texte": "abîmés",
+   "debut_ms": 1312,
+   "duree_ms": 488
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La maladie passe d'une feuille à l'autre.",
+ "texte_prononce": "La maladie passe d'une feuille à l'autre.",
+ "substitutions": [],
+ "duree_ms": 3024,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 308,
+   "duree_ms": 421
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 743,
+   "duree_ms": 272
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 1028,
+   "duree_ms": 217
+  },
+  {
+   "texte": "feuille",
+   "debut_ms": 1259,
+   "duree_ms": 258
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1531,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'autre",
+   "debut_ms": 1585,
+   "duree_ms": 476
+  }
+ ]
+}

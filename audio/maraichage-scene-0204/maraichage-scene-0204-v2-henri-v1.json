@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un ravageur, c'est un insecte ou un petit animal qui mange ou abîme tes légumes : chenilles, pucerons, criquets, et même les rats.",
+ "texte_prononce": "Un ravageur, c'est un insecte ou un petit animal qui mange ou abîme tes légumes : chenilles, pucerons, criquets, et même les rats.",
+ "substitutions": [],
+ "duree_ms": 8232,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ravageur",
+   "debut_ms": 275,
+   "duree_ms": 625
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1200,
+   "duree_ms": 100
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "insecte",
+   "debut_ms": 1462,
+   "duree_ms": 438
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1912,
+   "duree_ms": 75
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2000,
+   "duree_ms": 62
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 2075,
+   "duree_ms": 250
+  },
+  {
+   "texte": "animal",
+   "debut_ms": 2338,
+   "duree_ms": 450
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 2962,
+   "duree_ms": 238
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "abîme",
+   "debut_ms": 3288,
+   "duree_ms": 262
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 3562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 3700,
+   "duree_ms": 388
+  },
+  {
+   "texte": "chenilles",
+   "debut_ms": 4362,
+   "duree_ms": 500
+  },
+  {
+   "texte": "pucerons",
+   "debut_ms": 5075,
+   "duree_ms": 475
+  },
+  {
+   "texte": "criquets",
+   "debut_ms": 5875,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6650,
+   "duree_ms": 75
+  },
+  {
+   "texte": "même",
+   "debut_ms": 6738,
+   "duree_ms": 212
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "rats",
+   "debut_ms": 7088,
+   "duree_ms": 262
+  }
+ ]
+}

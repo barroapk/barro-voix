@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On copie tout sur le compte Google, une carte mémoire ou un ordinateur.",
+ "texte_prononce": "On copie tout sur le compte Google, une carte mémoire ou un ordinateur.",
+ "substitutions": [],
+ "duree_ms": 5304,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "copie",
+   "debut_ms": 281,
+   "duree_ms": 367
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 661,
+   "duree_ms": 204
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 879,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1055,
+   "duree_ms": 109
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 1178,
+   "duree_ms": 272
+  },
+  {
+   "texte": "Google",
+   "debut_ms": 1463,
+   "duree_ms": 516
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2333,
+   "duree_ms": 122
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 2468,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 2795,
+   "duree_ms": 448
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3257,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3338,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ordinateur",
+   "debut_ms": 3433,
+   "duree_ms": 924
+  }
+ ]
+}

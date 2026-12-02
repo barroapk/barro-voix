@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il montre aussi les pannes les plus fréquentes, pour acheter les bonnes pièces.",
+ "texte_prononce": "Il montre aussi les pannes les plus fréquentes, pour acheter les bonnes pièces.",
+ "substitutions": [],
+ "duree_ms": 4968,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 322,
+   "duree_ms": 285
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 621,
+   "duree_ms": 258
+  },
+  {
+   "texte": "les",
+   "debut_ms": 892,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pannes",
+   "debut_ms": 1028,
+   "duree_ms": 245
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1286,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1409,
+   "duree_ms": 177
+  },
+  {
+   "texte": "fréquentes",
+   "debut_ms": 1599,
+   "duree_ms": 584
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2496,
+   "duree_ms": 204
+  },
+  {
+   "texte": "acheter",
+   "debut_ms": 2713,
+   "duree_ms": 340
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3066,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bonnes",
+   "debut_ms": 3189,
+   "duree_ms": 204
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 3406,
+   "duree_ms": 611
+  }
+ ]
+}

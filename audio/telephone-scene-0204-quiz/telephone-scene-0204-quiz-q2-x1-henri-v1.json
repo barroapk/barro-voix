@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vidéos, photos et applications remplissent la mémoire.",
+ "texte_prononce": "Vidéos, photos et applications remplissent la mémoire.",
+ "substitutions": [],
+ "duree_ms": 4416,
+ "reperes": [
+  {
+   "texte": "Vidéos",
+   "debut_ms": 104,
+   "duree_ms": 666
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 1096,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1517,
+   "duree_ms": 82
+  },
+  {
+   "texte": "applications",
+   "debut_ms": 1612,
+   "duree_ms": 625
+  },
+  {
+   "texte": "remplissent",
+   "debut_ms": 2251,
+   "duree_ms": 448
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2713,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 2822,
+   "duree_ms": 639
+  }
+ ]
+}

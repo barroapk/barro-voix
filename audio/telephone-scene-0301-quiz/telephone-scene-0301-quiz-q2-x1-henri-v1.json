@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le courant varie souvent, surtout au retour d'une coupure.",
+ "texte_prononce": "Le courant varie souvent, surtout au retour d'une coupure.",
+ "substitutions": [],
+ "duree_ms": 4344,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 362,
+   "duree_ms": 326
+  },
+  {
+   "texte": "varie",
+   "debut_ms": 702,
+   "duree_ms": 272
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 988,
+   "duree_ms": 408
+  },
+  {
+   "texte": "surtout",
+   "debut_ms": 1735,
+   "duree_ms": 380
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2129,
+   "duree_ms": 54
+  },
+  {
+   "texte": "retour",
+   "debut_ms": 2197,
+   "duree_ms": 394
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 2604,
+   "duree_ms": 177
+  },
+  {
+   "texte": "coupure",
+   "debut_ms": 2795,
+   "duree_ms": 611
+  }
+ ]
+}

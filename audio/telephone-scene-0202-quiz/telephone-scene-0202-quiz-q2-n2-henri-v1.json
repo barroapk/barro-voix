@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On ne touche à rien d'autre avant d'avoir coupé le courant : la batterie se déconnecte en premier.",
+ "texte_prononce": "On ne touche à rien d'autre avant d'avoir coupé le courant : la batterie se déconnecte en premier.",
+ "substitutions": [],
+ "duree_ms": 5760,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 254,
+   "duree_ms": 136
+  },
+  {
+   "texte": "touche",
+   "debut_ms": 403,
+   "duree_ms": 272
+  },
+  {
+   "texte": "à",
+   "debut_ms": 689,
+   "duree_ms": 68
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 770,
+   "duree_ms": 190
+  },
+  {
+   "texte": "d'autre",
+   "debut_ms": 974,
+   "duree_ms": 312
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1300,
+   "duree_ms": 177
+  },
+  {
+   "texte": "d'avoir",
+   "debut_ms": 1490,
+   "duree_ms": 326
+  },
+  {
+   "texte": "coupé",
+   "debut_ms": 1830,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2142,
+   "duree_ms": 122
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 2278,
+   "duree_ms": 421
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3039,
+   "duree_ms": 82
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 3134,
+   "duree_ms": 353
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3501,
+   "duree_ms": 136
+  },
+  {
+   "texte": "déconnecte",
+   "debut_ms": 3651,
+   "duree_ms": 557
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4221,
+   "duree_ms": 68
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 4303,
+   "duree_ms": 503
+  }
+ ]
+}

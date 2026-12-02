@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La garantie, c'est quoi ?",
+ "texte_prononce": "La garantie, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2400,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 312,
+   "duree_ms": 500
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1062,
+   "duree_ms": 138
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1212,
+   "duree_ms": 325
+  }
+ ]
+}

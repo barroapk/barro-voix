@@ -1,0 +1,27 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Calibrer, c'est quoi ?",
+ "texte_prononce": "Calibrer, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2280,
+ "reperes": [
+  {
+   "texte": "Calibrer",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 938,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1075,
+   "duree_ms": 325
+  }
+ ]
+}

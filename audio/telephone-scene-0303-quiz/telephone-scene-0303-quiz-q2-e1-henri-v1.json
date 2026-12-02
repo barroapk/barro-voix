@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une pièce manque, le téléphone ne sera pas prêt à l'heure. Que faire ?",
+ "texte_prononce": "Une pièce manque, le téléphone ne sera pas prêt à l'heure. Que faire ?",
+ "substitutions": [],
+ "duree_ms": 5472,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 325,
+   "duree_ms": 275
+  },
+  {
+   "texte": "manque",
+   "debut_ms": 612,
+   "duree_ms": 362
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1275,
+   "duree_ms": 112
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1400,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1888,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sera",
+   "debut_ms": 2012,
+   "duree_ms": 225
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2250,
+   "duree_ms": 150
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 2412,
+   "duree_ms": 200
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2625,
+   "duree_ms": 62
+  },
+  {
+   "texte": "l'heure",
+   "debut_ms": 2700,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Que",
+   "debut_ms": 4000,
+   "duree_ms": 162
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 4175,
+   "duree_ms": 425
+  }
+ ]
+}

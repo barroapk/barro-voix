@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0204",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde ce réparateur. Un client arrive avec un téléphone très lent, plein de vidéos reçues dans les groupes de discussion.",
+ "texte_prononce": "Regarde ce réparateur. Un client arrive avec un téléphone très lent, plein de vidéos reçues dans les groupes de discussion.",
+ "substitutions": [],
+ "duree_ms": 7872,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 588,
+   "duree_ms": 125
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 725,
+   "duree_ms": 838
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2438,
+   "duree_ms": 162
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2612,
+   "duree_ms": 325
+  },
+  {
+   "texte": "arrive",
+   "debut_ms": 2950,
+   "duree_ms": 250
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3212,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3438,
+   "duree_ms": 62
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3512,
+   "duree_ms": 462
+  },
+  {
+   "texte": "très",
+   "debut_ms": 3988,
+   "duree_ms": 200
+  },
+  {
+   "texte": "lent",
+   "debut_ms": 4200,
+   "duree_ms": 200
+  },
+  {
+   "texte": "plein",
+   "debut_ms": 4700,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vidéos",
+   "debut_ms": 5050,
+   "duree_ms": 362
+  },
+  {
+   "texte": "reçues",
+   "debut_ms": 5425,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5750,
+   "duree_ms": 100
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5862,
+   "duree_ms": 88
+  },
+  {
+   "texte": "groupes",
+   "debut_ms": 5962,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "discussion",
+   "debut_ms": 6350,
+   "duree_ms": 638
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La garantie rassure le client : il sait que tu es sérieux.",
+ "texte_prononce": "La garantie rassure le client : il sait que tu es sérieux.",
+ "substitutions": [],
+ "duree_ms": 4248,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 335,
+   "duree_ms": 503
+  },
+  {
+   "texte": "rassure",
+   "debut_ms": 852,
+   "duree_ms": 340
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1205,
+   "duree_ms": 109
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1327,
+   "duree_ms": 421
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2047,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sait",
+   "debut_ms": 2183,
+   "duree_ms": 149
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2346,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2536,
+   "duree_ms": 177
+  },
+  {
+   "texte": "es",
+   "debut_ms": 2727,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sérieux",
+   "debut_ms": 2808,
+   "duree_ms": 489
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0302",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Garde-les dans un endroit frais et aéré. Pour la laitue et le chou, pose dessus un sac de jute mouillé. Ne les enferme jamais dans un sachet plastique au soleil.",
+ "texte_prononce": "Garde-les dans un endroit frais et aéré. Pour la laitue et le chou, pose dessus un sac de jute mouillé. Ne les enferme jamais dans un sachet plastique au soleil.",
+ "substitutions": [],
+ "duree_ms": 10416,
+ "reperes": [
+  {
+   "texte": "Garde-les",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 600,
+   "duree_ms": 125
+  },
+  {
+   "texte": "un",
+   "debut_ms": 738,
+   "duree_ms": 125
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 875,
+   "duree_ms": 338
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 1225,
+   "duree_ms": 225
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1462,
+   "duree_ms": 75
+  },
+  {
+   "texte": "aéré",
+   "debut_ms": 1550,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 2825,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3012,
+   "duree_ms": 75
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 3100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3425,
+   "duree_ms": 50
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3488,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 3638,
+   "duree_ms": 250
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 4188,
+   "duree_ms": 212
+  },
+  {
+   "texte": "dessus",
+   "debut_ms": 4412,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4762,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sac",
+   "debut_ms": 4850,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "jute",
+   "debut_ms": 5238,
+   "duree_ms": 225
+  },
+  {
+   "texte": "mouillé",
+   "debut_ms": 5475,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Ne",
+   "debut_ms": 6762,
+   "duree_ms": 175
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6950,
+   "duree_ms": 88
+  },
+  {
+   "texte": "enferme",
+   "debut_ms": 7050,
+   "duree_ms": 438
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 7500,
+   "duree_ms": 338
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 7850,
+   "duree_ms": 112
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7975,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sachet",
+   "debut_ms": 8138,
+   "duree_ms": 300
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 8450,
+   "duree_ms": 462
+  },
+  {
+   "texte": "au",
+   "debut_ms": 8925,
+   "duree_ms": 62
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 9000,
+   "duree_ms": 550
+  }
+ ]
+}

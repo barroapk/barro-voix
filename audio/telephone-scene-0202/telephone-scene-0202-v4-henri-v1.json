@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Prépare ton poste : une table qui ne brûle pas, en carrelage ou en métal, loin des tissus et des papiers. Garde près de toi une boîte en métal remplie de sable.",
+ "texte_prononce": "Prépare ton poste : une table qui ne brûle pas, en carrelage ou en métal, loin des tissus et des papiers. Garde près de toi une boîte en métal remplie de sable.",
+ "substitutions": [],
+ "duree_ms": 9984,
+ "reperes": [
+  {
+   "texte": "Prépare",
+   "debut_ms": 100,
+   "duree_ms": 425
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 538,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poste",
+   "debut_ms": 700,
+   "duree_ms": 362
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1362,
+   "duree_ms": 125
+  },
+  {
+   "texte": "table",
+   "debut_ms": 1500,
+   "duree_ms": 275
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1788,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1938,
+   "duree_ms": 112
+  },
+  {
+   "texte": "brûle",
+   "debut_ms": 2062,
+   "duree_ms": 238
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2312,
+   "duree_ms": 225
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2812,
+   "duree_ms": 50
+  },
+  {
+   "texte": "carrelage",
+   "debut_ms": 2875,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3300,
+   "duree_ms": 62
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3375,
+   "duree_ms": 62
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 3450,
+   "duree_ms": 488
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 4250,
+   "duree_ms": 162
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tissus",
+   "debut_ms": 4550,
+   "duree_ms": 350
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4912,
+   "duree_ms": 50
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4975,
+   "duree_ms": 100
+  },
+  {
+   "texte": "papiers",
+   "debut_ms": 5088,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Garde",
+   "debut_ms": 6438,
+   "duree_ms": 388
+  },
+  {
+   "texte": "près",
+   "debut_ms": 6838,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7025,
+   "duree_ms": 125
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 7162,
+   "duree_ms": 175
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 7500,
+   "duree_ms": 262
+  },
+  {
+   "texte": "en",
+   "debut_ms": 7775,
+   "duree_ms": 62
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 7850,
+   "duree_ms": 350
+  },
+  {
+   "texte": "remplie",
+   "debut_ms": 8212,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8512,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 8662,
+   "duree_ms": 450
+  }
+ ]
+}

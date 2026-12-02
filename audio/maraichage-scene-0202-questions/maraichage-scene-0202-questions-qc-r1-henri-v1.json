@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0202-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand il fait très chaud, les jeunes plants ont souvent besoin d'eau matin et soir.",
+ "texte_prononce": "Quand il fait très chaud, les jeunes plants ont souvent besoin d'eau matin et soir.",
+ "substitutions": [],
+ "duree_ms": 5064,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "il",
+   "debut_ms": 281,
+   "duree_ms": 190
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 485,
+   "duree_ms": 149
+  },
+  {
+   "texte": "très",
+   "debut_ms": 648,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 892,
+   "duree_ms": 340
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1585,
+   "duree_ms": 95
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 1694,
+   "duree_ms": 258
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 1966,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 2183,
+   "duree_ms": 82
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 2278,
+   "duree_ms": 353
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 2645,
+   "duree_ms": 353
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 3012,
+   "duree_ms": 109
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 3134,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3501,
+   "duree_ms": 68
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 3583,
+   "duree_ms": 530
+  }
+ ]
+}

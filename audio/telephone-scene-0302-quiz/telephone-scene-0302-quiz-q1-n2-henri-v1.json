@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un prix au hasard te fait perdre de l'argent, ou fait fuir le client. Calcule pièce plus travail.",
+ "texte_prononce": "Un prix au hasard te fait perdre de l'argent, ou fait fuir le client. Calcule pièce plus travail.",
+ "substitutions": [],
+ "duree_ms": 7104,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 295,
+   "duree_ms": 258
+  },
+  {
+   "texte": "au",
+   "debut_ms": 566,
+   "duree_ms": 68
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 648,
+   "duree_ms": 326
+  },
+  {
+   "texte": "te",
+   "debut_ms": 988,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1151,
+   "duree_ms": 149
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 1314,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1680,
+   "duree_ms": 82
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 1776,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2482,
+   "duree_ms": 54
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 2550,
+   "duree_ms": 190
+  },
+  {
+   "texte": "fuir",
+   "debut_ms": 2754,
+   "duree_ms": 285
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3053,
+   "duree_ms": 95
+  },
+  {
+   "texte": "client",
+   "debut_ms": 3161,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Calcule",
+   "debut_ms": 4565,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 5041,
+   "duree_ms": 312
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5367,
+   "duree_ms": 163
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 5543,
+   "duree_ms": 625
+  }
+ ]
+}

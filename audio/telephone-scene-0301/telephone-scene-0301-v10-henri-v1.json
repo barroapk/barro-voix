@@ -1,0 +1,187 @@
+{
+ "scene": "telephone-scene-0301",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Attention à la batterie au lithium, la batterie des téléphones : abîmée ou gonflée, elle peut chauffer et prendre feu. Range-la à part, dans une boîte en métal, loin du soleil, et ne la perce jamais.",
+ "texte_prononce": "Attention à la batterie au lithium, la batterie des téléphones : abîmée ou gonflée, elle peut chauffer et prendre feu. Range-la à part, dans une boîte en métal, loin du soleil, et ne la perce jamais.",
+ "substitutions": [],
+ "duree_ms": 12504,
+ "reperes": [
+  {
+   "texte": "Attention",
+   "debut_ms": 100,
+   "duree_ms": 500
+  },
+  {
+   "texte": "à",
+   "debut_ms": 612,
+   "duree_ms": 62
+  },
+  {
+   "texte": "la",
+   "debut_ms": 688,
+   "duree_ms": 88
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 788,
+   "duree_ms": 325
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1125,
+   "duree_ms": 38
+  },
+  {
+   "texte": "lithium",
+   "debut_ms": 1175,
+   "duree_ms": 512
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1975,
+   "duree_ms": 88
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 2075,
+   "duree_ms": 312
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 2525,
+   "duree_ms": 588
+  },
+  {
+   "texte": "abîmée",
+   "debut_ms": 3425,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3775,
+   "duree_ms": 75
+  },
+  {
+   "texte": "gonflée",
+   "debut_ms": 3862,
+   "duree_ms": 500
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 4650,
+   "duree_ms": 138
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 4800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "chauffer",
+   "debut_ms": 4962,
+   "duree_ms": 400
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5375,
+   "duree_ms": 62
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 5450,
+   "duree_ms": 375
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 5838,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Range-la",
+   "debut_ms": 7012,
+   "duree_ms": 488
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7512,
+   "duree_ms": 62
+  },
+  {
+   "texte": "part",
+   "debut_ms": 7588,
+   "duree_ms": 350
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 8150,
+   "duree_ms": 112
+  },
+  {
+   "texte": "une",
+   "debut_ms": 8275,
+   "duree_ms": 175
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 8462,
+   "duree_ms": 262
+  },
+  {
+   "texte": "en",
+   "debut_ms": 8738,
+   "duree_ms": 62
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 8812,
+   "duree_ms": 488
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 9638,
+   "duree_ms": 175
+  },
+  {
+   "texte": "du",
+   "debut_ms": 9825,
+   "duree_ms": 125
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 9962,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 10712,
+   "duree_ms": 25
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 10750,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 10850,
+   "duree_ms": 100
+  },
+  {
+   "texte": "perce",
+   "debut_ms": 10962,
+   "duree_ms": 238
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 11212,
+   "duree_ms": 412
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On les sème directement à leur place, dans un poquet.",
+ "texte_prononce": "On les sème directement à leur place, dans un poquet.",
+ "substitutions": [],
+ "duree_ms": 4008,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "les",
+   "debut_ms": 267,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sème",
+   "debut_ms": 417,
+   "duree_ms": 258
+  },
+  {
+   "texte": "directement",
+   "debut_ms": 689,
+   "duree_ms": 652
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1354,
+   "duree_ms": 41
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 1409,
+   "duree_ms": 177
+  },
+  {
+   "texte": "place",
+   "debut_ms": 1599,
+   "duree_ms": 489
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2265,
+   "duree_ms": 136
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2414,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poquet",
+   "debut_ms": 2564,
+   "duree_ms": 489
+  }
+ ]
+}

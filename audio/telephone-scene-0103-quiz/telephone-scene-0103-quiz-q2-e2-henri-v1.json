@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi porter un bracelet antistatique ?",
+ "texte_prononce": "Pourquoi porter un bracelet antistatique ?",
+ "substitutions": [],
+ "duree_ms": 3000,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "porter",
+   "debut_ms": 488,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 838,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bracelet",
+   "debut_ms": 912,
+   "duree_ms": 412
+  },
+  {
+   "texte": "antistatique",
+   "debut_ms": 1338,
+   "duree_ms": 800
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vérifie toujours le repère sur le sachet de ta variété.",
+ "texte_prononce": "Vérifie toujours le repère sur le sachet de ta variété.",
+ "substitutions": [],
+ "duree_ms": 4176,
+ "reperes": [
+  {
+   "texte": "Vérifie",
+   "debut_ms": 104,
+   "duree_ms": 557
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 675,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1042,
+   "duree_ms": 95
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 1151,
+   "duree_ms": 448
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1612,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1789,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sachet",
+   "debut_ms": 1911,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2265,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2401,
+   "duree_ms": 136
+  },
+  {
+   "texte": "variété",
+   "debut_ms": 2550,
+   "duree_ms": 666
+  }
+ ]
+}

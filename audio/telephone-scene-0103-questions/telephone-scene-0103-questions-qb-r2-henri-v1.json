@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0103-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Prends toujours le bout qui entre exactement dans la vis, et tourne sans forcer.",
+ "texte_prononce": "Prends toujours le bout qui entre exactement dans la vis, et tourne sans forcer.",
+ "substitutions": [],
+ "duree_ms": 5160,
+ "reperes": [
+  {
+   "texte": "Prends",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 376,
+   "duree_ms": 380
+  },
+  {
+   "texte": "le",
+   "debut_ms": 770,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bout",
+   "debut_ms": 906,
+   "duree_ms": 177
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1096,
+   "duree_ms": 190
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 1300,
+   "duree_ms": 231
+  },
+  {
+   "texte": "exactement",
+   "debut_ms": 1545,
+   "duree_ms": 598
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2156,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2278,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 2401,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3080,
+   "duree_ms": 68
+  },
+  {
+   "texte": "tourne",
+   "debut_ms": 3161,
+   "duree_ms": 285
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 3460,
+   "duree_ms": 163
+  },
+  {
+   "texte": "forcer",
+   "debut_ms": 3637,
+   "duree_ms": 584
+  }
+ ]
+}

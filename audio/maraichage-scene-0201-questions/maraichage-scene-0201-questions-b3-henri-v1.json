@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0201-questions",
+ "segment": "b3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Je t'explique tout de suite.",
+ "texte_prononce": "Je t'explique tout de suite.",
+ "substitutions": [],
+ "duree_ms": 2520,
+ "reperes": [
+  {
+   "texte": "Je",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "t'explique",
+   "debut_ms": 338,
+   "duree_ms": 512
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 862,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1025,
+   "duree_ms": 112
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 1150,
+   "duree_ms": 488
+  }
+ ]
+}

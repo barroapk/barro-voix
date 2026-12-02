@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On commence par le plus simple, puis on avance.",
+ "texte_prononce": "On commence par le plus simple, puis on avance.",
+ "substitutions": [],
+ "duree_ms": 3888,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 281,
+   "duree_ms": 421
+  },
+  {
+   "texte": "par",
+   "debut_ms": 716,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 906,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1028,
+   "duree_ms": 190
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 1232,
+   "duree_ms": 462
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 1952,
+   "duree_ms": 149
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2115,
+   "duree_ms": 122
+  },
+  {
+   "texte": "avance",
+   "debut_ms": 2251,
+   "duree_ms": 666
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Plus de passants, c'est plus de clients.",
+ "texte_prononce": "Plus de passants, c'est plus de clients.",
+ "substitutions": [],
+ "duree_ms": 3288,
+ "reperes": [
+  {
+   "texte": "Plus",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 417,
+   "duree_ms": 136
+  },
+  {
+   "texte": "passants",
+   "debut_ms": 566,
+   "duree_ms": 421
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1273,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1436,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1735,
+   "duree_ms": 122
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1871,
+   "duree_ms": 462
+  }
+ ]
+}

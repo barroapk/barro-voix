@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Donne-lui un nouveau délai, et tiens-le.",
+ "texte_prononce": "Donne-lui un nouveau délai, et tiens-le.",
+ "substitutions": [],
+ "duree_ms": 3288,
+ "reperes": [
+  {
+   "texte": "Donne-lui",
+   "debut_ms": 104,
+   "duree_ms": 503
+  },
+  {
+   "texte": "un",
+   "debut_ms": 621,
+   "duree_ms": 68
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 702,
+   "duree_ms": 285
+  },
+  {
+   "texte": "délai",
+   "debut_ms": 1001,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1721,
+   "duree_ms": 82
+  },
+  {
+   "texte": "tiens-le",
+   "debut_ms": 1816,
+   "duree_ms": 516
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ton prix doit couvrir ton coût de revient.",
+ "texte_prononce": "Ton prix doit couvrir ton coût de revient.",
+ "substitutions": [],
+ "duree_ms": 3000,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 322,
+   "duree_ms": 190
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 526,
+   "duree_ms": 163
+  },
+  {
+   "texte": "couvrir",
+   "debut_ms": 702,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1110,
+   "duree_ms": 177
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 1300,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1477,
+   "duree_ms": 95
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 1585,
+   "duree_ms": 462
+  }
+ ]
+}

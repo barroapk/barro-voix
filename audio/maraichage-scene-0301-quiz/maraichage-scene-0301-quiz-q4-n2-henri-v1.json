@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Voir le bulbe ne suffit pas : on attend que les feuilles jaunissent et se couchent.",
+ "texte_prononce": "Voir le bulbe ne suffit pas : on attend que les feuilles jaunissent et se couchent.",
+ "substitutions": [],
+ "duree_ms": 5040,
+ "reperes": [
+  {
+   "texte": "Voir",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "le",
+   "debut_ms": 403,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bulbe",
+   "debut_ms": 553,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 838,
+   "duree_ms": 136
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 988,
+   "duree_ms": 340
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1341,
+   "duree_ms": 272
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1925,
+   "duree_ms": 54
+  },
+  {
+   "texte": "attend",
+   "debut_ms": 1993,
+   "duree_ms": 340
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2346,
+   "duree_ms": 136
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2496,
+   "duree_ms": 109
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 2618,
+   "duree_ms": 245
+  },
+  {
+   "texte": "jaunissent",
+   "debut_ms": 2876,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3311,
+   "duree_ms": 68
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3392,
+   "duree_ms": 149
+  },
+  {
+   "texte": "couchent",
+   "debut_ms": 3555,
+   "duree_ms": 543
+  }
+ ]
+}

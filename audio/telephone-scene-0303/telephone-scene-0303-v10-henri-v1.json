@@ -1,0 +1,152 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si un client revient, il retrouve tout en une minute. Et à la fin du mois, il voit combien il a gagné, et quelles pannes reviennent le plus.",
+ "texte_prononce": "Si un client revient, il retrouve tout en une minute. Et à la fin du mois, il voit combien il a gagné, et quelles pannes reviennent le plus.",
+ "substitutions": [],
+ "duree_ms": 8904,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "un",
+   "debut_ms": 375,
+   "duree_ms": 75
+  },
+  {
+   "texte": "client",
+   "debut_ms": 462,
+   "duree_ms": 288
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 762,
+   "duree_ms": 450
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "retrouve",
+   "debut_ms": 1562,
+   "duree_ms": 400
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1975,
+   "duree_ms": 150
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2138,
+   "duree_ms": 150
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2300,
+   "duree_ms": 150
+  },
+  {
+   "texte": "minute",
+   "debut_ms": 2462,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 3812,
+   "duree_ms": 150
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3975,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4025,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 4138,
+   "duree_ms": 175
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4325,
+   "duree_ms": 112
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 4450,
+   "duree_ms": 275
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5025,
+   "duree_ms": 75
+  },
+  {
+   "texte": "voit",
+   "debut_ms": 5112,
+   "duree_ms": 138
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 5262,
+   "duree_ms": 362
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5638,
+   "duree_ms": 112
+  },
+  {
+   "texte": "a",
+   "debut_ms": 5762,
+   "duree_ms": 38
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 5812,
+   "duree_ms": 425
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6538,
+   "duree_ms": 75
+  },
+  {
+   "texte": "quelles",
+   "debut_ms": 6625,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pannes",
+   "debut_ms": 6838,
+   "duree_ms": 212
+  },
+  {
+   "texte": "reviennent",
+   "debut_ms": 7062,
+   "duree_ms": 338
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 7525,
+   "duree_ms": 512
+  }
+ ]
+}

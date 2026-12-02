@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mélanger des produits soi-même peut créer un poison encore plus dangereux.",
+ "texte_prononce": "Mélanger des produits soi-même peut créer un poison encore plus dangereux.",
+ "substitutions": [],
+ "duree_ms": 4608,
+ "reperes": [
+  {
+   "texte": "Mélanger",
+   "debut_ms": 104,
+   "duree_ms": 530
+  },
+  {
+   "texte": "des",
+   "debut_ms": 648,
+   "duree_ms": 122
+  },
+  {
+   "texte": "produits",
+   "debut_ms": 784,
+   "duree_ms": 353
+  },
+  {
+   "texte": "soi-même",
+   "debut_ms": 1151,
+   "duree_ms": 448
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1612,
+   "duree_ms": 163
+  },
+  {
+   "texte": "créer",
+   "debut_ms": 1789,
+   "duree_ms": 299
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2102,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poison",
+   "debut_ms": 2210,
+   "duree_ms": 380
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2604,
+   "duree_ms": 340
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2958,
+   "duree_ms": 190
+  },
+  {
+   "texte": "dangereux",
+   "debut_ms": 3161,
+   "duree_ms": 489
+  }
+ ]
+}

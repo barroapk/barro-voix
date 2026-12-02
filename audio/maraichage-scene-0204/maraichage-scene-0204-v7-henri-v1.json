@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle pile environ un kilo et demi de jeunes feuilles, les met dans cinq litres d'eau avec un peu de savon, et laisse reposer un jour entier. Puis elle filtre.",
+ "texte_prononce": "Elle pile environ un kilo et demi de jeunes feuilles, les met dans cinq litres d'eau avec un peu de savon, et laisse reposer un jour entier. Puis elle filtre.",
+ "substitutions": [],
+ "duree_ms": 9024,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pile",
+   "debut_ms": 312,
+   "duree_ms": 188
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 512,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 862,
+   "duree_ms": 88
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 962,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1288,
+   "duree_ms": 62
+  },
+  {
+   "texte": "demi",
+   "debut_ms": 1362,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1588,
+   "duree_ms": 125
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 1725,
+   "duree_ms": 212
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 1950,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2638,
+   "duree_ms": 112
+  },
+  {
+   "texte": "met",
+   "debut_ms": 2762,
+   "duree_ms": 112
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2888,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 3050,
+   "duree_ms": 200
+  },
+  {
+   "texte": "litres",
+   "debut_ms": 3262,
+   "duree_ms": 288
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 3562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3700,
+   "duree_ms": 250
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3962,
+   "duree_ms": 62
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4038,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4200,
+   "duree_ms": 112
+  },
+  {
+   "texte": "savon",
+   "debut_ms": 4325,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4988,
+   "duree_ms": 50
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 5050,
+   "duree_ms": 188
+  },
+  {
+   "texte": "reposer",
+   "debut_ms": 5250,
+   "duree_ms": 412
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5675,
+   "duree_ms": 75
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 5762,
+   "duree_ms": 200
+  },
+  {
+   "texte": "entier",
+   "debut_ms": 5975,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 7250,
+   "duree_ms": 212
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 7475,
+   "duree_ms": 162
+  },
+  {
+   "texte": "filtre",
+   "debut_ms": 7650,
+   "duree_ms": 512
+  }
+ ]
+}

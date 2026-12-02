@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le matin et le soir, il fait plus frais.",
+ "texte_prononce": "Le matin et le soir, il fait plus frais.",
+ "substitutions": [],
+ "duree_ms": 3432,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 335,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 702,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 757,
+   "duree_ms": 122
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 892,
+   "duree_ms": 408
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1572,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1694,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1843,
+   "duree_ms": 285
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 2142,
+   "duree_ms": 353
+  }
+ ]
+}

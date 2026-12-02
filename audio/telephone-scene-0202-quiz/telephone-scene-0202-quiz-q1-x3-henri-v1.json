@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dès ce signe, on ne charge plus et on n'utilise plus le téléphone.",
+ "texte_prononce": "Dès ce signe, on ne charge plus et on n'utilise plus le téléphone.",
+ "substitutions": [],
+ "duree_ms": 4752,
+ "reperes": [
+  {
+   "texte": "Dès",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 403,
+   "duree_ms": 149
+  },
+  {
+   "texte": "signe",
+   "debut_ms": 566,
+   "duree_ms": 394
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1178,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1246,
+   "duree_ms": 136
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 1395,
+   "duree_ms": 367
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1776,
+   "duree_ms": 285
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2074,
+   "duree_ms": 82
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2170,
+   "duree_ms": 82
+  },
+  {
+   "texte": "n'utilise",
+   "debut_ms": 2265,
+   "duree_ms": 503
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2781,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2971,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3093,
+   "duree_ms": 720
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le matin, les légumes sont pleins d'eau et bien frais.",
+ "texte_prononce": "Le matin, les légumes sont pleins d'eau et bien frais.",
+ "substitutions": [],
+ "duree_ms": 3936,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 308,
+   "duree_ms": 462
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1110,
+   "duree_ms": 136
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1259,
+   "duree_ms": 367
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1640,
+   "duree_ms": 204
+  },
+  {
+   "texte": "pleins",
+   "debut_ms": 1857,
+   "duree_ms": 231
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 2102,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2292,
+   "duree_ms": 68
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2373,
+   "duree_ms": 231
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 2618,
+   "duree_ms": 367
+  }
+ ]
+}

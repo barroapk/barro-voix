@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La nappe ressemble à un petit ruban.",
+ "texte_prononce": "La nappe ressemble à un petit ruban.",
+ "substitutions": [],
+ "duree_ms": 2880,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 322,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ressemble",
+   "debut_ms": 580,
+   "duree_ms": 476
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1069,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1151,
+   "duree_ms": 68
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1232,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ruban",
+   "debut_ms": 1517,
+   "duree_ms": 421
+  }
+ ]
+}

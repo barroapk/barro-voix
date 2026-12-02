@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0102",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les pièces sont reliées à la carte mère par des nappes : des câbles plats et souples, comme un petit ruban, fixés par un clip. Elles sont fines : on les débranche doucement.",
+ "texte_prononce": "Les pièces sont reliées à la carte mère par des nappes : des câbles plats et souples, comme un petit ruban, fixés par un clip. Elles sont fines : on les débranche doucement.",
+ "substitutions": [],
+ "duree_ms": 10320,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 325,
+   "duree_ms": 288
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 625,
+   "duree_ms": 138
+  },
+  {
+   "texte": "reliées",
+   "debut_ms": 775,
+   "duree_ms": 325
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1112,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1162,
+   "duree_ms": 112
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 1288,
+   "duree_ms": 288
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 1588,
+   "duree_ms": 238
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1838,
+   "duree_ms": 162
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2012,
+   "duree_ms": 100
+  },
+  {
+   "texte": "nappes",
+   "debut_ms": 2125,
+   "duree_ms": 312
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "câbles",
+   "debut_ms": 2812,
+   "duree_ms": 325
+  },
+  {
+   "texte": "plats",
+   "debut_ms": 3150,
+   "duree_ms": 200
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3362,
+   "duree_ms": 62
+  },
+  {
+   "texte": "souples",
+   "debut_ms": 3438,
+   "duree_ms": 438
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 4188,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4388,
+   "duree_ms": 62
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 4462,
+   "duree_ms": 250
+  },
+  {
+   "texte": "ruban",
+   "debut_ms": 4725,
+   "duree_ms": 350
+  },
+  {
+   "texte": "fixés",
+   "debut_ms": 5362,
+   "duree_ms": 350
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5725,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5925,
+   "duree_ms": 62
+  },
+  {
+   "texte": "clip",
+   "debut_ms": 6000,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Elles",
+   "debut_ms": 7338,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 7550,
+   "duree_ms": 150
+  },
+  {
+   "texte": "fines",
+   "debut_ms": 7712,
+   "duree_ms": 338
+  },
+  {
+   "texte": "on",
+   "debut_ms": 8325,
+   "duree_ms": 50
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8388,
+   "duree_ms": 88
+  },
+  {
+   "texte": "débranche",
+   "debut_ms": 8488,
+   "duree_ms": 412
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 8912,
+   "duree_ms": 512
+  }
+ ]
+}

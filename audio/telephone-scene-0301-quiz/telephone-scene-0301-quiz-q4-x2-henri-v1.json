@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans une boîte en métal, un départ de feu reste enfermé.",
+ "texte_prononce": "Dans une boîte en métal, un départ de feu reste enfermé.",
+ "substitutions": [],
+ "duree_ms": 4440,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "une",
+   "debut_ms": 335,
+   "duree_ms": 190
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 539,
+   "duree_ms": 299
+  },
+  {
+   "texte": "en",
+   "debut_ms": 852,
+   "duree_ms": 68
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 933,
+   "duree_ms": 516
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1803,
+   "duree_ms": 54
+  },
+  {
+   "texte": "départ",
+   "debut_ms": 1871,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2238,
+   "duree_ms": 163
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 2414,
+   "duree_ms": 177
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2604,
+   "duree_ms": 285
+  },
+  {
+   "texte": "enfermé",
+   "debut_ms": 2903,
+   "duree_ms": 584
+  }
+ ]
+}

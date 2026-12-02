@@ -1,0 +1,162 @@
+{
+ "scene": "telephone-scene-0203",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, fais le devis : le prix annoncé au client avant de commencer, avec le prix de la pièce et celui de ton travail. Le client dit oui, puis tu commandes.",
+ "texte_prononce": "Ensuite, fais le devis : le prix annoncé au client avant de commencer, avec le prix de la pièce et celui de ton travail. Le client dit oui, puis tu commandes.",
+ "substitutions": [],
+ "duree_ms": 10176,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 975,
+   "duree_ms": 112
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 1100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1738,
+   "duree_ms": 138
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1888,
+   "duree_ms": 200
+  },
+  {
+   "texte": "annoncé",
+   "debut_ms": 2100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2488,
+   "duree_ms": 75
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2575,
+   "duree_ms": 312
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 2900,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "commencer",
+   "debut_ms": 3225,
+   "duree_ms": 538
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4050,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4338,
+   "duree_ms": 112
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4462,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4650,
+   "duree_ms": 75
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4738,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 4850,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5175,
+   "duree_ms": 62
+  },
+  {
+   "texte": "celui",
+   "debut_ms": 5250,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5538,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 5662,
+   "duree_ms": 125
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 5800,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 7238,
+   "duree_ms": 225
+  },
+  {
+   "texte": "client",
+   "debut_ms": 7475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dit",
+   "debut_ms": 7800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "oui",
+   "debut_ms": 7962,
+   "duree_ms": 238
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 8438,
+   "duree_ms": 175
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 8625,
+   "duree_ms": 125
+  },
+  {
+   "texte": "commandes",
+   "debut_ms": 8762,
+   "duree_ms": 538
+  }
+ ]
+}

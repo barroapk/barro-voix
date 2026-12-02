@@ -1,0 +1,177 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, fais le devis, toujours avant la réparation. Écris la panne, le prix de la pièce, le prix du travail, le total et le délai. Le client lit, il accepte, puis tu commences.",
+ "texte_prononce": "Ensuite, fais le devis, toujours avant la réparation. Écris la panne, le prix de la pièce, le prix du travail, le total et le délai. Le client lit, il accepte, puis tu commences.",
+ "substitutions": [],
+ "duree_ms": 12792,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 500
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 825,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 975,
+   "duree_ms": 100
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 1088,
+   "duree_ms": 375
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 1738,
+   "duree_ms": 325
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 2075,
+   "duree_ms": 150
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2238,
+   "duree_ms": 75
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 2325,
+   "duree_ms": 625
+  },
+  {
+   "texte": "Écris",
+   "debut_ms": 3812,
+   "duree_ms": 338
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4162,
+   "duree_ms": 125
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 4300,
+   "duree_ms": 375
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4925,
+   "duree_ms": 138
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 5075,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5250,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5350,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 5462,
+   "duree_ms": 475
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6150,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 6262,
+   "duree_ms": 162
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 6562,
+   "duree_ms": 500
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7312,
+   "duree_ms": 100
+  },
+  {
+   "texte": "total",
+   "debut_ms": 7425,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7850,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7900,
+   "duree_ms": 100
+  },
+  {
+   "texte": "délai",
+   "debut_ms": 8012,
+   "duree_ms": 362
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 9238,
+   "duree_ms": 225
+  },
+  {
+   "texte": "client",
+   "debut_ms": 9475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "lit",
+   "debut_ms": 9800,
+   "duree_ms": 200
+  },
+  {
+   "texte": "il",
+   "debut_ms": 10262,
+   "duree_ms": 88
+  },
+  {
+   "texte": "accepte",
+   "debut_ms": 10362,
+   "duree_ms": 450
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 11025,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 11200,
+   "duree_ms": 125
+  },
+  {
+   "texte": "commences",
+   "debut_ms": 11338,
+   "duree_ms": 588
+  }
+ ]
+}

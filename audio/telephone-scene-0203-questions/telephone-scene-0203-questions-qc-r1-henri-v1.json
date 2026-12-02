@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0203-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Changer l'écran n'efface pas les données : elles sont gardées à l'intérieur du téléphone.",
+ "texte_prononce": "Changer l'écran n'efface pas les données : elles sont gardées à l'intérieur du téléphone.",
+ "substitutions": [],
+ "duree_ms": 5448,
+ "reperes": [
+  {
+   "texte": "Changer",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 580,
+   "duree_ms": 312
+  },
+  {
+   "texte": "n'efface",
+   "debut_ms": 906,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1300,
+   "duree_ms": 136
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1449,
+   "duree_ms": 122
+  },
+  {
+   "texte": "données",
+   "debut_ms": 1585,
+   "duree_ms": 380
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 2292,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2441,
+   "duree_ms": 163
+  },
+  {
+   "texte": "gardées",
+   "debut_ms": 2618,
+   "duree_ms": 394
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3026,
+   "duree_ms": 68
+  },
+  {
+   "texte": "l'intérieur",
+   "debut_ms": 3107,
+   "duree_ms": 516
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3637,
+   "duree_ms": 122
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3773,
+   "duree_ms": 734
+  }
+ ]
+}

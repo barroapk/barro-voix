@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi les gens font-ils réparer leur téléphone ?",
+ "texte_prononce": "Pourquoi les gens font-ils réparer leur téléphone ?",
+ "substitutions": [],
+ "duree_ms": 3192,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "les",
+   "debut_ms": 500,
+   "duree_ms": 112
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 625,
+   "duree_ms": 175
+  },
+  {
+   "texte": "font-ils",
+   "debut_ms": 812,
+   "duree_ms": 338
+  },
+  {
+   "texte": "réparer",
+   "debut_ms": 1162,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 1550,
+   "duree_ms": 138
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1700,
+   "duree_ms": 612
+  }
+ ]
+}

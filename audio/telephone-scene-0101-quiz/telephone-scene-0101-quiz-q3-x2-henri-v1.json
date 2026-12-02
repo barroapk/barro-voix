@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le client choisit, en connaissant la vérité.",
+ "texte_prononce": "Le client choisit, en connaissant la vérité.",
+ "substitutions": [],
+ "duree_ms": 3720,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "client",
+   "debut_ms": 362,
+   "duree_ms": 312
+  },
+  {
+   "texte": "choisit",
+   "debut_ms": 689,
+   "duree_ms": 516
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1463,
+   "duree_ms": 82
+  },
+  {
+   "texte": "connaissant",
+   "debut_ms": 1558,
+   "duree_ms": 448
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2020,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vérité",
+   "debut_ms": 2129,
+   "duree_ms": 625
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Faire un diagnostic, c'est quoi ?",
+ "texte_prononce": "Faire un diagnostic, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2688,
+ "reperes": [
+  {
+   "texte": "Faire",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "un",
+   "debut_ms": 375,
+   "duree_ms": 50
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 438,
+   "duree_ms": 688
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1500,
+   "duree_ms": 312
+  }
+ ]
+}

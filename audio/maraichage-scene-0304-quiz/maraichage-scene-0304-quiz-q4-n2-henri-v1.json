@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le client le découvre chez lui, et il ne revient plus. L'honnêteté fait revenir.",
+ "texte_prononce": "Le client le découvre chez lui, et il ne revient plus. L'honnêteté fait revenir.",
+ "substitutions": [],
+ "duree_ms": 6264,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "client",
+   "debut_ms": 349,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 661,
+   "duree_ms": 95
+  },
+  {
+   "texte": "découvre",
+   "debut_ms": 770,
+   "duree_ms": 503
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 1286,
+   "duree_ms": 163
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 1463,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2074,
+   "duree_ms": 68
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2156,
+   "duree_ms": 95
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2265,
+   "duree_ms": 95
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 2373,
+   "duree_ms": 340
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2727,
+   "duree_ms": 245
+  },
+  {
+   "texte": "L'honnêteté",
+   "debut_ms": 3913,
+   "duree_ms": 571
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4497,
+   "duree_ms": 163
+  },
+  {
+   "texte": "revenir",
+   "debut_ms": 4674,
+   "duree_ms": 639
+  }
+ ]
+}

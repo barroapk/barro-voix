@@ -1,0 +1,122 @@
+{
+ "scene": "telephone-scene-0201-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sur d'autres, il est soudé : il faut un fer à souder et de l'expérience. Au début, garde ces cas pour plus tard.",
+ "texte_prononce": "Sur d'autres, il est soudé : il faut un fer à souder et de l'expérience. Au début, garde ces cas pour plus tard.",
+ "substitutions": [],
+ "duree_ms": 8712,
+ "reperes": [
+  {
+   "texte": "Sur",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'autres",
+   "debut_ms": 430,
+   "duree_ms": 367
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1151,
+   "duree_ms": 82
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1246,
+   "duree_ms": 54
+  },
+  {
+   "texte": "soudé",
+   "debut_ms": 1314,
+   "duree_ms": 462
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2061,
+   "duree_ms": 122
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 2197,
+   "duree_ms": 177
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2387,
+   "duree_ms": 95
+  },
+  {
+   "texte": "fer",
+   "debut_ms": 2496,
+   "duree_ms": 258
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2767,
+   "duree_ms": 68
+  },
+  {
+   "texte": "souder",
+   "debut_ms": 2849,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3257,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3311,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'expérience",
+   "debut_ms": 3433,
+   "duree_ms": 910
+  },
+  {
+   "texte": "Au",
+   "debut_ms": 5285,
+   "duree_ms": 177
+  },
+  {
+   "texte": "début",
+   "debut_ms": 5476,
+   "duree_ms": 380
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 6196,
+   "duree_ms": 299
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 6508,
+   "duree_ms": 177
+  },
+  {
+   "texte": "cas",
+   "debut_ms": 6698,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6875,
+   "duree_ms": 204
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 7092,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 7283,
+   "duree_ms": 476
+  }
+ ]
+}

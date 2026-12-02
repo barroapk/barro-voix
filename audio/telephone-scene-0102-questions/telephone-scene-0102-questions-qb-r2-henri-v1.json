@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0102-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant d'ouvrir un modèle que tu ne connais pas, cherche une vidéo de démontage de ce modèle.",
+ "texte_prononce": "Avant d'ouvrir un modèle que tu ne connais pas, cherche une vidéo de démontage de ce modèle.",
+ "substitutions": [],
+ "duree_ms": 6048,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "d'ouvrir",
+   "debut_ms": 417,
+   "duree_ms": 394
+  },
+  {
+   "texte": "un",
+   "debut_ms": 824,
+   "duree_ms": 54
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 892,
+   "duree_ms": 380
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1286,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1436,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1585,
+   "duree_ms": 122
+  },
+  {
+   "texte": "connais",
+   "debut_ms": 1721,
+   "duree_ms": 285
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2020,
+   "duree_ms": 258
+  },
+  {
+   "texte": "cherche",
+   "debut_ms": 2618,
+   "duree_ms": 367
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2998,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vidéo",
+   "debut_ms": 3148,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3569,
+   "duree_ms": 136
+  },
+  {
+   "texte": "démontage",
+   "debut_ms": 3718,
+   "duree_ms": 503
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4235,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4384,
+   "duree_ms": 122
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 4520,
+   "duree_ms": 571
+  }
+ ]
+}

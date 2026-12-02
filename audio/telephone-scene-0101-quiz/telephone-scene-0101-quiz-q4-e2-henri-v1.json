@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les données du client, qu'en fais-tu ?",
+ "texte_prononce": "Les données du client, qu'en fais-tu ?",
+ "substitutions": [],
+ "duree_ms": 2904,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "données",
+   "debut_ms": 312,
+   "duree_ms": 250
+  },
+  {
+   "texte": "du",
+   "debut_ms": 575,
+   "duree_ms": 112
+  },
+  {
+   "texte": "client",
+   "debut_ms": 700,
+   "duree_ms": 425
+  },
+  {
+   "texte": "qu'en",
+   "debut_ms": 1438,
+   "duree_ms": 150
+  },
+  {
+   "texte": "fais-tu",
+   "debut_ms": 1600,
+   "duree_ms": 438
+  }
+ ]
+}

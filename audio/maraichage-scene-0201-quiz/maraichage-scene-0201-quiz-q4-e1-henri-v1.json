@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quels légumes sème-t-on directement dans la planche ?",
+ "texte_prononce": "Quels légumes sème-t-on directement dans la planche ?",
+ "substitutions": [],
+ "duree_ms": 3384,
+ "reperes": [
+  {
+   "texte": "Quels",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 325,
+   "duree_ms": 325
+  },
+  {
+   "texte": "sème-t-on",
+   "debut_ms": 662,
+   "duree_ms": 425
+  },
+  {
+   "texte": "directement",
+   "debut_ms": 1100,
+   "duree_ms": 600
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1712,
+   "duree_ms": 100
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1825,
+   "duree_ms": 100
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1938,
+   "duree_ms": 562
+  }
+ ]
+}

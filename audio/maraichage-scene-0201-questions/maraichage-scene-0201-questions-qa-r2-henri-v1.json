@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0201-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "S'il fait très chaud, pose quelques branches au-dessus pour leur faire un peu d'ombre les premiers jours.",
+ "texte_prononce": "S'il fait très chaud, pose quelques branches au-dessus pour leur faire un peu d'ombre les premiers jours.",
+ "substitutions": [],
+ "duree_ms": 5952,
+ "reperes": [
+  {
+   "texte": "S'il",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 417,
+   "duree_ms": 149
+  },
+  {
+   "texte": "très",
+   "debut_ms": 580,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 824,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 1436,
+   "duree_ms": 217
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 1667,
+   "duree_ms": 353
+  },
+  {
+   "texte": "branches",
+   "debut_ms": 2034,
+   "duree_ms": 299
+  },
+  {
+   "texte": "au-dessus",
+   "debut_ms": 2346,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2822,
+   "duree_ms": 177
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 3012,
+   "duree_ms": 149
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 3175,
+   "duree_ms": 245
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3433,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3515,
+   "duree_ms": 163
+  },
+  {
+   "texte": "d'ombre",
+   "debut_ms": 3691,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4017,
+   "duree_ms": 95
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 4126,
+   "duree_ms": 326
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 4466,
+   "duree_ms": 516
+  }
+ ]
+}

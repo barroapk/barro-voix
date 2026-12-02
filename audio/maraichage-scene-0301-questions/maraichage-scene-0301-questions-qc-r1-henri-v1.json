@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0301-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Plie la pointe du fruit. Si elle casse net, il est tendre. Si elle plie sans casser, il est déjà dur.",
+ "texte_prononce": "Plie la pointe du fruit. Si elle casse net, il est tendre. Si elle plie sans casser, il est déjà dur.",
+ "substitutions": [],
+ "duree_ms": 8784,
+ "reperes": [
+  {
+   "texte": "Plie",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "la",
+   "debut_ms": 322,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pointe",
+   "debut_ms": 471,
+   "duree_ms": 299
+  },
+  {
+   "texte": "du",
+   "debut_ms": 784,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fruit",
+   "debut_ms": 933,
+   "duree_ms": 408
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 2283,
+   "duree_ms": 272
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2568,
+   "duree_ms": 122
+  },
+  {
+   "texte": "casse",
+   "debut_ms": 2704,
+   "duree_ms": 272
+  },
+  {
+   "texte": "net",
+   "debut_ms": 2989,
+   "duree_ms": 312
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3668,
+   "duree_ms": 82
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3764,
+   "duree_ms": 41
+  },
+  {
+   "texte": "tendre",
+   "debut_ms": 3818,
+   "duree_ms": 516
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 5272,
+   "duree_ms": 245
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 5530,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plie",
+   "debut_ms": 5679,
+   "duree_ms": 217
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 5910,
+   "duree_ms": 177
+  },
+  {
+   "texte": "casser",
+   "debut_ms": 6101,
+   "duree_ms": 462
+  },
+  {
+   "texte": "il",
+   "debut_ms": 6861,
+   "duree_ms": 82
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6957,
+   "duree_ms": 41
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 7011,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dur",
+   "debut_ms": 7337,
+   "duree_ms": 503
+  }
+ ]
+}

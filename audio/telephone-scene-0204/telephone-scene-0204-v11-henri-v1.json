@@ -1,0 +1,177 @@
+{
+ "scene": "telephone-scene-0204",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant de réinitialiser, le client doit connaître le mot de passe de son compte Google : sans lui, le téléphone peut rester bloqué après. Charge aussi la batterie à au moins soixante-dix pour cent.",
+ "texte_prononce": "Avant de réinitialiser, le client doit connaître le mot de passe de son compte Google : sans lui, le téléphone peut rester bloqué après. Charge aussi la batterie à au moins soixante-dix pour cent.",
+ "substitutions": [],
+ "duree_ms": 11520,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 388,
+   "duree_ms": 112
+  },
+  {
+   "texte": "réinitialiser",
+   "debut_ms": 512,
+   "duree_ms": 825
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1812,
+   "duree_ms": 288
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 2112,
+   "duree_ms": 150
+  },
+  {
+   "texte": "connaître",
+   "debut_ms": 2275,
+   "duree_ms": 412
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2700,
+   "duree_ms": 75
+  },
+  {
+   "texte": "mot",
+   "debut_ms": 2788,
+   "duree_ms": 125
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2925,
+   "duree_ms": 125
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 3062,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "son",
+   "debut_ms": 3438,
+   "duree_ms": 150
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 3600,
+   "duree_ms": 212
+  },
+  {
+   "texte": "Google",
+   "debut_ms": 3825,
+   "duree_ms": 462
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 4562,
+   "duree_ms": 188
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 4762,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5312,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 5425,
+   "duree_ms": 512
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 5950,
+   "duree_ms": 138
+  },
+  {
+   "texte": "rester",
+   "debut_ms": 6100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "bloqué",
+   "debut_ms": 6425,
+   "duree_ms": 362
+  },
+  {
+   "texte": "après",
+   "debut_ms": 6800,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Charge",
+   "debut_ms": 8088,
+   "duree_ms": 388
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 8488,
+   "duree_ms": 250
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8750,
+   "duree_ms": 100
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 8862,
+   "duree_ms": 388
+  },
+  {
+   "texte": "à",
+   "debut_ms": 9262,
+   "duree_ms": 50
+  },
+  {
+   "texte": "au",
+   "debut_ms": 9325,
+   "duree_ms": 75
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 9412,
+   "duree_ms": 212
+  },
+  {
+   "texte": "soixante-dix",
+   "debut_ms": 9638,
+   "duree_ms": 538
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 10188,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 10400,
+   "duree_ms": 250
+  }
+ ]
+}

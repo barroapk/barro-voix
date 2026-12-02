@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0302",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, prépare un petit étal chez toi, et regarde ce qui attire le regard. Dans la prochaine leçon, nous calculerons tes dépenses et ton prix de vente.",
+ "texte_prononce": "Avant la prochaine leçon, prépare un petit étal chez toi, et regarde ce qui attire le regard. Dans la prochaine leçon, nous calculerons tes dépenses et ton prix de vente.",
+ "substitutions": [],
+ "duree_ms": 10224,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 375
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 1562,
+   "duree_ms": 350
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1925,
+   "duree_ms": 50
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1988,
+   "duree_ms": 250
+  },
+  {
+   "texte": "étal",
+   "debut_ms": 2250,
+   "duree_ms": 300
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 2562,
+   "duree_ms": 162
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 2738,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3338,
+   "duree_ms": 38
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 3388,
+   "duree_ms": 400
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3800,
+   "duree_ms": 125
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3938,
+   "duree_ms": 162
+  },
+  {
+   "texte": "attire",
+   "debut_ms": 4112,
+   "duree_ms": 262
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4388,
+   "duree_ms": 75
+  },
+  {
+   "texte": "regard",
+   "debut_ms": 4475,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 5850,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6038,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 6138,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6525,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "calculerons",
+   "debut_ms": 7225,
+   "duree_ms": 538
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 7775,
+   "duree_ms": 112
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 7900,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8362,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 8425,
+   "duree_ms": 150
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 8588,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8775,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 8900,
+   "duree_ms": 462
+  }
+ ]
+}

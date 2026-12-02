@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Travailler à perte te ruine. Un bon travail et des délais tenus attirent mieux les clients.",
+ "texte_prononce": "Travailler à perte te ruine. Un bon travail et des délais tenus attirent mieux les clients.",
+ "substitutions": [],
+ "duree_ms": 6288,
+ "reperes": [
+  {
+   "texte": "Travailler",
+   "debut_ms": 104,
+   "duree_ms": 503
+  },
+  {
+   "texte": "à",
+   "debut_ms": 621,
+   "duree_ms": 82
+  },
+  {
+   "texte": "perte",
+   "debut_ms": 716,
+   "duree_ms": 299
+  },
+  {
+   "texte": "te",
+   "debut_ms": 1028,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ruine",
+   "debut_ms": 1191,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2595,
+   "duree_ms": 177
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 2785,
+   "duree_ms": 177
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 2976,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3438,
+   "duree_ms": 54
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3505,
+   "duree_ms": 122
+  },
+  {
+   "texte": "délais",
+   "debut_ms": 3641,
+   "duree_ms": 272
+  },
+  {
+   "texte": "tenus",
+   "debut_ms": 3927,
+   "duree_ms": 299
+  },
+  {
+   "texte": "attirent",
+   "debut_ms": 4239,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 4565,
+   "duree_ms": 190
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4769,
+   "duree_ms": 95
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 4878,
+   "duree_ms": 476
+  }
+ ]
+}

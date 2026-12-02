@@ -1,0 +1,222 @@
+{
+ "scene": "telephone-scene-0203",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il y a trois pannes. La vitre est fêlée, mais l'image reste belle. Ou l'image est noire, pleine de taches ou de lignes. Ou le tactile est mort : c'est la partie qui sent le doigt, et plus rien ne réagit au toucher.",
+ "texte_prononce": "Il y a trois pannes. La vitre est fêlée, mais l'image reste belle. Ou l'image est noire, pleine de taches ou de lignes. Ou le tactile est mort : c'est la partie qui sent le doigt, et plus rien ne réagit au toucher.",
+ "substitutions": [],
+ "duree_ms": 13656,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "y",
+   "debut_ms": 300,
+   "duree_ms": 62
+  },
+  {
+   "texte": "a",
+   "debut_ms": 375,
+   "duree_ms": 62
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 450,
+   "duree_ms": 225
+  },
+  {
+   "texte": "pannes",
+   "debut_ms": 688,
+   "duree_ms": 438
+  },
+  {
+   "texte": "La",
+   "debut_ms": 1988,
+   "duree_ms": 200
+  },
+  {
+   "texte": "vitre",
+   "debut_ms": 2200,
+   "duree_ms": 300
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2512,
+   "duree_ms": 50
+  },
+  {
+   "texte": "fêlée",
+   "debut_ms": 2575,
+   "duree_ms": 362
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 3212,
+   "duree_ms": 112
+  },
+  {
+   "texte": "l'image",
+   "debut_ms": 3338,
+   "duree_ms": 338
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 3688,
+   "duree_ms": 288
+  },
+  {
+   "texte": "belle",
+   "debut_ms": 3988,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Ou",
+   "debut_ms": 5238,
+   "duree_ms": 125
+  },
+  {
+   "texte": "l'image",
+   "debut_ms": 5375,
+   "duree_ms": 338
+  },
+  {
+   "texte": "est",
+   "debut_ms": 5725,
+   "duree_ms": 50
+  },
+  {
+   "texte": "noire",
+   "debut_ms": 5788,
+   "duree_ms": 412
+  },
+  {
+   "texte": "pleine",
+   "debut_ms": 6425,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6688,
+   "duree_ms": 125
+  },
+  {
+   "texte": "taches",
+   "debut_ms": 6825,
+   "duree_ms": 250
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 7088,
+   "duree_ms": 50
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7150,
+   "duree_ms": 75
+  },
+  {
+   "texte": "lignes",
+   "debut_ms": 7238,
+   "duree_ms": 338
+  },
+  {
+   "texte": "Ou",
+   "debut_ms": 8438,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "tactile",
+   "debut_ms": 8688,
+   "duree_ms": 375
+  },
+  {
+   "texte": "est",
+   "debut_ms": 9075,
+   "duree_ms": 38
+  },
+  {
+   "texte": "mort",
+   "debut_ms": 9125,
+   "duree_ms": 325
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 9700,
+   "duree_ms": 125
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9838,
+   "duree_ms": 75
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 9925,
+   "duree_ms": 312
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 10250,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 10400,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 10550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "doigt",
+   "debut_ms": 10675,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 11275,
+   "duree_ms": 62
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 11350,
+   "duree_ms": 162
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 11525,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 11750,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réagit",
+   "debut_ms": 11862,
+   "duree_ms": 375
+  },
+  {
+   "texte": "au",
+   "debut_ms": 12250,
+   "duree_ms": 62
+  },
+  {
+   "texte": "toucher",
+   "debut_ms": 12325,
+   "duree_ms": 462
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le métal raye les petits contacts et peut faire un court-circuit. On prend un outil en bois ou en plastique.",
+ "texte_prononce": "Le métal raye les petits contacts et peut faire un court-circuit. On prend un outil en bois ou en plastique.",
+ "substitutions": [],
+ "duree_ms": 7152,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 322,
+   "duree_ms": 380
+  },
+  {
+   "texte": "raye",
+   "debut_ms": 716,
+   "duree_ms": 136
+  },
+  {
+   "texte": "les",
+   "debut_ms": 865,
+   "duree_ms": 109
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 988,
+   "duree_ms": 272
+  },
+  {
+   "texte": "contacts",
+   "debut_ms": 1273,
+   "duree_ms": 516
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1803,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1884,
+   "duree_ms": 177
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2074,
+   "duree_ms": 217
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2305,
+   "duree_ms": 54
+  },
+  {
+   "texte": "court-circuit",
+   "debut_ms": 2373,
+   "duree_ms": 747
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4062,
+   "duree_ms": 177
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 4253,
+   "duree_ms": 258
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4524,
+   "duree_ms": 54
+  },
+  {
+   "texte": "outil",
+   "debut_ms": 4592,
+   "duree_ms": 326
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4932,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 5041,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5285,
+   "duree_ms": 68
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5367,
+   "duree_ms": 95
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 5476,
+   "duree_ms": 734
+  }
+ ]
+}

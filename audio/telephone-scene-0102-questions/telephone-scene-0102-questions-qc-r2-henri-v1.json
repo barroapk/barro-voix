@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0102-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une pièce d'un autre modèle, même ressemblante, ne marche souvent pas.",
+ "texte_prononce": "Une pièce d'un autre modèle, même ressemblante, ne marche souvent pas.",
+ "substitutions": [],
+ "duree_ms": 5064,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 335,
+   "duree_ms": 299
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 648,
+   "duree_ms": 136
+  },
+  {
+   "texte": "autre",
+   "debut_ms": 797,
+   "duree_ms": 285
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 1096,
+   "duree_ms": 476
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1911,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ressemblante",
+   "debut_ms": 2115,
+   "duree_ms": 720
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3107,
+   "duree_ms": 82
+  },
+  {
+   "texte": "marche",
+   "debut_ms": 3202,
+   "duree_ms": 285
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 3501,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3827,
+   "duree_ms": 299
+  }
+ ]
+}

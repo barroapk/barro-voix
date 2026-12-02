@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En enlevant vite la feuille, tu protèges tout le plant.",
+ "texte_prononce": "En enlevant vite la feuille, tu protèges tout le plant.",
+ "substitutions": [],
+ "duree_ms": 3960,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "enlevant",
+   "debut_ms": 281,
+   "duree_ms": 340
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 634,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 865,
+   "duree_ms": 122
+  },
+  {
+   "texte": "feuille",
+   "debut_ms": 1001,
+   "duree_ms": 394
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1708,
+   "duree_ms": 149
+  },
+  {
+   "texte": "protèges",
+   "debut_ms": 1871,
+   "duree_ms": 489
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2373,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2536,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 2672,
+   "duree_ms": 340
+  }
+ ]
+}

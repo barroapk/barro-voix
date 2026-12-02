@@ -1,0 +1,177 @@
+{
+ "scene": "telephone-scene-0203",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde ce réparateur. Le téléphone est éteint. Il chauffe doucement le bord de l'écran pour ramollir la colle, sans trop, car la batterie est juste dessous. Puis il glisse une spatule en plastique.",
+ "texte_prononce": "Regarde ce réparateur. Le téléphone est éteint. Il chauffe doucement le bord de l'écran pour ramollir la colle, sans trop, car la batterie est juste dessous. Puis il glisse une spatule en plastique.",
+ "substitutions": [],
+ "duree_ms": 13704,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 588,
+   "duree_ms": 125
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 725,
+   "duree_ms": 838
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2438,
+   "duree_ms": 200
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2650,
+   "duree_ms": 450
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3112,
+   "duree_ms": 50
+  },
+  {
+   "texte": "éteint",
+   "debut_ms": 3175,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4475,
+   "duree_ms": 200
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 4688,
+   "duree_ms": 238
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 4938,
+   "duree_ms": 388
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5338,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 5462,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5688,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 5788,
+   "duree_ms": 388
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6188,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ramollir",
+   "debut_ms": 6412,
+   "duree_ms": 450
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "colle",
+   "debut_ms": 7000,
+   "duree_ms": 350
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 7638,
+   "duree_ms": 162
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 7812,
+   "duree_ms": 312
+  },
+  {
+   "texte": "car",
+   "debut_ms": 8462,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8662,
+   "duree_ms": 75
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 8750,
+   "duree_ms": 362
+  },
+  {
+   "texte": "est",
+   "debut_ms": 9125,
+   "duree_ms": 38
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 9175,
+   "duree_ms": 338
+  },
+  {
+   "texte": "dessous",
+   "debut_ms": 9525,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 10838,
+   "duree_ms": 200
+  },
+  {
+   "texte": "il",
+   "debut_ms": 11050,
+   "duree_ms": 150
+  },
+  {
+   "texte": "glisse",
+   "debut_ms": 11212,
+   "duree_ms": 288
+  },
+  {
+   "texte": "une",
+   "debut_ms": 11512,
+   "duree_ms": 112
+  },
+  {
+   "texte": "spatule",
+   "debut_ms": 11638,
+   "duree_ms": 425
+  },
+  {
+   "texte": "en",
+   "debut_ms": 12075,
+   "duree_ms": 62
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 12150,
+   "duree_ms": 675
+  }
+ ]
+}

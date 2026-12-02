@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La pourriture passe d'un légume à l'autre.",
+ "texte_prononce": "La pourriture passe d'un légume à l'autre.",
+ "substitutions": [],
+ "duree_ms": 3144,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pourriture",
+   "debut_ms": 335,
+   "duree_ms": 489
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 838,
+   "duree_ms": 285
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 1137,
+   "duree_ms": 136
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 1286,
+   "duree_ms": 340
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1640,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'autre",
+   "debut_ms": 1694,
+   "duree_ms": 489
+  }
+ ]
+}

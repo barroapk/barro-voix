@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce n'est pas un bijou : il évite de griller les puces avec l'électricité de ton corps.",
+ "texte_prononce": "Ce n'est pas un bijou : il évite de griller les puces avec l'électricité de ton corps.",
+ "substitutions": [],
+ "duree_ms": 5544,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 335,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 458,
+   "duree_ms": 149
+  },
+  {
+   "texte": "un",
+   "debut_ms": 621,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bijou",
+   "debut_ms": 770,
+   "duree_ms": 421
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1504,
+   "duree_ms": 109
+  },
+  {
+   "texte": "évite",
+   "debut_ms": 1626,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1884,
+   "duree_ms": 122
+  },
+  {
+   "texte": "griller",
+   "debut_ms": 2020,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2333,
+   "duree_ms": 122
+  },
+  {
+   "texte": "puces",
+   "debut_ms": 2468,
+   "duree_ms": 326
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2808,
+   "duree_ms": 258
+  },
+  {
+   "texte": "l'électricité",
+   "debut_ms": 3080,
+   "duree_ms": 693
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3786,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3909,
+   "duree_ms": 177
+  },
+  {
+   "texte": "corps",
+   "debut_ms": 4099,
+   "duree_ms": 489
+  }
+ ]
+}

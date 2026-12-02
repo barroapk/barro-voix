@@ -1,0 +1,182 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il rallume et branche : le téléphone charge. Mais si, après un bon câble et un bon nettoyage, rien ne charge, ou seulement avec le câble penché, le connecteur est abîmé : il faut le changer.",
+ "texte_prononce": "Il rallume et branche : le téléphone charge. Mais si, après un bon câble et un bon nettoyage, rien ne charge, ou seulement avec le câble penché, le connecteur est abîmé : il faut le changer.",
+ "substitutions": [],
+ "duree_ms": 12216,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "rallume",
+   "debut_ms": 312,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 625,
+   "duree_ms": 50
+  },
+  {
+   "texte": "branche",
+   "debut_ms": 688,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1412,
+   "duree_ms": 138
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1562,
+   "duree_ms": 438
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 2012,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Mais",
+   "debut_ms": 3350,
+   "duree_ms": 238
+  },
+  {
+   "texte": "si",
+   "debut_ms": 3600,
+   "duree_ms": 250
+  },
+  {
+   "texte": "après",
+   "debut_ms": 4012,
+   "duree_ms": 300
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4325,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 4412,
+   "duree_ms": 162
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 4588,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4925,
+   "duree_ms": 88
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5025,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 5112,
+   "duree_ms": 138
+  },
+  {
+   "texte": "nettoyage",
+   "debut_ms": 5262,
+   "duree_ms": 675
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 6212,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 6438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 6562,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 7138,
+   "duree_ms": 88
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 7238,
+   "duree_ms": 350
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 7600,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7850,
+   "duree_ms": 100
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 7962,
+   "duree_ms": 300
+  },
+  {
+   "texte": "penché",
+   "debut_ms": 8275,
+   "duree_ms": 438
+  },
+  {
+   "texte": "le",
+   "debut_ms": 9000,
+   "duree_ms": 112
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 9125,
+   "duree_ms": 488
+  },
+  {
+   "texte": "est",
+   "debut_ms": 9625,
+   "duree_ms": 38
+  },
+  {
+   "texte": "abîmé",
+   "debut_ms": 9675,
+   "duree_ms": 462
+  },
+  {
+   "texte": "il",
+   "debut_ms": 10412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 10550,
+   "duree_ms": 162
+  },
+  {
+   "texte": "le",
+   "debut_ms": 10725,
+   "duree_ms": 112
+  },
+  {
+   "texte": "changer",
+   "debut_ms": 10850,
+   "duree_ms": 488
+  }
+ ]
+}

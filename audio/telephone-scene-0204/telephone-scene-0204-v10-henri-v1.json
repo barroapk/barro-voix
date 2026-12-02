@@ -1,0 +1,182 @@
+{
+ "scene": "telephone-scene-0204",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si rien ne marche, il reste la réinitialisation : remettre le téléphone comme à sa sortie d'usine. Elle efface tout ce qu'il contient. Alors, le réparateur demande l'accord écrit du client, signé sur un papier.",
+ "texte_prononce": "Si rien ne marche, il reste la réinitialisation : remettre le téléphone comme à sa sortie d'usine. Elle efface tout ce qu'il contient. Alors, le réparateur demande l'accord écrit du client, signé sur un papier.",
+ "substitutions": [],
+ "duree_ms": 13824,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 350,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 575,
+   "duree_ms": 88
+  },
+  {
+   "texte": "marche",
+   "debut_ms": 675,
+   "duree_ms": 412
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 1462,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1738,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réinitialisation",
+   "debut_ms": 1850,
+   "duree_ms": 975
+  },
+  {
+   "texte": "remettre",
+   "debut_ms": 3100,
+   "duree_ms": 400
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3512,
+   "duree_ms": 88
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3612,
+   "duree_ms": 475
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 4100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4312,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 4388,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sortie",
+   "debut_ms": 4550,
+   "duree_ms": 325
+  },
+  {
+   "texte": "d'usine",
+   "debut_ms": 4888,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 6262,
+   "duree_ms": 188
+  },
+  {
+   "texte": "efface",
+   "debut_ms": 6462,
+   "duree_ms": 338
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 6812,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 6988,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 7112,
+   "duree_ms": 188
+  },
+  {
+   "texte": "contient",
+   "debut_ms": 7312,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Alors",
+   "debut_ms": 8662,
+   "duree_ms": 450
+  },
+  {
+   "texte": "le",
+   "debut_ms": 9425,
+   "duree_ms": 75
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 9512,
+   "duree_ms": 575
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 10100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "l'accord",
+   "debut_ms": 10412,
+   "duree_ms": 325
+  },
+  {
+   "texte": "écrit",
+   "debut_ms": 10750,
+   "duree_ms": 238
+  },
+  {
+   "texte": "du",
+   "debut_ms": 11000,
+   "duree_ms": 112
+  },
+  {
+   "texte": "client",
+   "debut_ms": 11125,
+   "duree_ms": 425
+  },
+  {
+   "texte": "signé",
+   "debut_ms": 11875,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 12200,
+   "duree_ms": 200
+  },
+  {
+   "texte": "un",
+   "debut_ms": 12412,
+   "duree_ms": 50
+  },
+  {
+   "texte": "papier",
+   "debut_ms": 12475,
+   "duree_ms": 488
+  }
+ ]
+}

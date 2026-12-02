@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il s'use, à force de brancher et de débrancher. S'il ne charge qu'avec le câble penché, il est abîmé.",
+ "texte_prononce": "Il s'use, à force de brancher et de débrancher. S'il ne charge qu'avec le câble penché, il est abîmé.",
+ "substitutions": [],
+ "duree_ms": 7968,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "s'use",
+   "debut_ms": 335,
+   "duree_ms": 394
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1055,
+   "duree_ms": 68
+  },
+  {
+   "texte": "force",
+   "debut_ms": 1137,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1436,
+   "duree_ms": 136
+  },
+  {
+   "texte": "brancher",
+   "debut_ms": 1585,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2047,
+   "duree_ms": 68
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2129,
+   "duree_ms": 136
+  },
+  {
+   "texte": "débrancher",
+   "debut_ms": 2278,
+   "duree_ms": 720
+  },
+  {
+   "texte": "S'il",
+   "debut_ms": 3940,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4226,
+   "duree_ms": 136
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 4375,
+   "duree_ms": 312
+  },
+  {
+   "texte": "qu'avec",
+   "debut_ms": 4701,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5041,
+   "duree_ms": 109
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 5163,
+   "duree_ms": 340
+  },
+  {
+   "texte": "penché",
+   "debut_ms": 5516,
+   "duree_ms": 489
+  },
+  {
+   "texte": "il",
+   "debut_ms": 6304,
+   "duree_ms": 82
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6399,
+   "duree_ms": 41
+  },
+  {
+   "texte": "abîmé",
+   "debut_ms": 6454,
+   "duree_ms": 571
+  }
+ ]
+}

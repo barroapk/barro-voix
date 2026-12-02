@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dès que tu vois une feuille malade, tachée ou pourrie, enlève-la, puis enterre-la ou brûle-la loin du jardin. Ne la mets pas dans ton tas de compost.",
+ "texte_prononce": "Dès que tu vois une feuille malade, tachée ou pourrie, enlève-la, puis enterre-la ou brûle-la loin du jardin. Ne la mets pas dans ton tas de compost.",
+ "substitutions": [],
+ "duree_ms": 9168,
+ "reperes": [
+  {
+   "texte": "Dès",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "que",
+   "debut_ms": 350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 500,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vois",
+   "debut_ms": 650,
+   "duree_ms": 162
+  },
+  {
+   "texte": "une",
+   "debut_ms": 825,
+   "duree_ms": 125
+  },
+  {
+   "texte": "feuille",
+   "debut_ms": 962,
+   "duree_ms": 200
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 1175,
+   "duree_ms": 438
+  },
+  {
+   "texte": "tachée",
+   "debut_ms": 1862,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2225,
+   "duree_ms": 88
+  },
+  {
+   "texte": "pourrie",
+   "debut_ms": 2325,
+   "duree_ms": 388
+  },
+  {
+   "texte": "enlève-la",
+   "debut_ms": 3025,
+   "duree_ms": 475
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 3775,
+   "duree_ms": 138
+  },
+  {
+   "texte": "enterre-la",
+   "debut_ms": 3925,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4400,
+   "duree_ms": 62
+  },
+  {
+   "texte": "brûle-la",
+   "debut_ms": 4475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 4800,
+   "duree_ms": 200
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5012,
+   "duree_ms": 100
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 5125,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Ne",
+   "debut_ms": 6475,
+   "duree_ms": 162
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6650,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mets",
+   "debut_ms": 6750,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 6888,
+   "duree_ms": 162
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 7062,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 7200,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 7375,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7538,
+   "duree_ms": 88
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 7638,
+   "duree_ms": 662
+  }
+ ]
+}

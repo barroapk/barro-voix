@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deuxième règle : tenir les délais. Si tu dis demain midi, le téléphone est prêt demain midi. Si une pièce manque, appelle le client avant l'heure promise et donne un nouveau délai.",
+ "texte_prononce": "Deuxième règle : tenir les délais. Si tu dis demain midi, le téléphone est prêt demain midi. Si une pièce manque, appelle le client avant l'heure promise et donne un nouveau délai.",
+ "substitutions": [],
+ "duree_ms": 11568,
+ "reperes": [
+  {
+   "texte": "Deuxième",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 575,
+   "duree_ms": 362
+  },
+  {
+   "texte": "tenir",
+   "debut_ms": 1225,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1588,
+   "duree_ms": 88
+  },
+  {
+   "texte": "délais",
+   "debut_ms": 1688,
+   "duree_ms": 362
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 2912,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3162,
+   "duree_ms": 125
+  },
+  {
+   "texte": "dis",
+   "debut_ms": 3300,
+   "duree_ms": 150
+  },
+  {
+   "texte": "demain",
+   "debut_ms": 3462,
+   "duree_ms": 288
+  },
+  {
+   "texte": "midi",
+   "debut_ms": 3762,
+   "duree_ms": 375
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4450,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4562,
+   "duree_ms": 488
+  },
+  {
+   "texte": "est",
+   "debut_ms": 5062,
+   "duree_ms": 62
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 5138,
+   "duree_ms": 200
+  },
+  {
+   "texte": "demain",
+   "debut_ms": 5350,
+   "duree_ms": 288
+  },
+  {
+   "texte": "midi",
+   "debut_ms": 5650,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 6950,
+   "duree_ms": 212
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7175,
+   "duree_ms": 138
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 7325,
+   "duree_ms": 250
+  },
+  {
+   "texte": "manque",
+   "debut_ms": 7588,
+   "duree_ms": 325
+  },
+  {
+   "texte": "appelle",
+   "debut_ms": 8225,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8475,
+   "duree_ms": 112
+  },
+  {
+   "texte": "client",
+   "debut_ms": 8600,
+   "duree_ms": 312
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 8925,
+   "duree_ms": 200
+  },
+  {
+   "texte": "l'heure",
+   "debut_ms": 9138,
+   "duree_ms": 150
+  },
+  {
+   "texte": "promise",
+   "debut_ms": 9300,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9725,
+   "duree_ms": 50
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 9788,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 10012,
+   "duree_ms": 50
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 10075,
+   "duree_ms": 238
+  },
+  {
+   "texte": "délai",
+   "debut_ms": 10325,
+   "duree_ms": 362
+  }
+ ]
+}

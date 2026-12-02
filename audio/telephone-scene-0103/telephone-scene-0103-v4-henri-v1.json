@@ -1,0 +1,187 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La pince fine attrape les petites pièces et les nappes. Et le bracelet antistatique, relié à la terre par un fil, enlève l'électricité de ton corps, qui pourrait griller une puce de la carte mère.",
+ "texte_prononce": "La pince fine attrape les petites pièces et les nappes. Et le bracelet antistatique, relié à la terre par un fil, enlève l'électricité de ton corps, qui pourrait griller une puce de la carte mère.",
+ "substitutions": [],
+ "duree_ms": 11496,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "pince",
+   "debut_ms": 300,
+   "duree_ms": 262
+  },
+  {
+   "texte": "fine",
+   "debut_ms": 575,
+   "duree_ms": 200
+  },
+  {
+   "texte": "attrape",
+   "debut_ms": 788,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1150,
+   "duree_ms": 112
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 1275,
+   "duree_ms": 325
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 1612,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1925,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1975,
+   "duree_ms": 62
+  },
+  {
+   "texte": "nappes",
+   "debut_ms": 2050,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 3325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3462,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bracelet",
+   "debut_ms": 3575,
+   "duree_ms": 412
+  },
+  {
+   "texte": "antistatique",
+   "debut_ms": 4000,
+   "duree_ms": 750
+  },
+  {
+   "texte": "relié",
+   "debut_ms": 5000,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5300,
+   "duree_ms": 50
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5362,
+   "duree_ms": 112
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 5488,
+   "duree_ms": 225
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5725,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5925,
+   "duree_ms": 75
+  },
+  {
+   "texte": "fil",
+   "debut_ms": 6012,
+   "duree_ms": 350
+  },
+  {
+   "texte": "enlève",
+   "debut_ms": 6700,
+   "duree_ms": 262
+  },
+  {
+   "texte": "l'électricité",
+   "debut_ms": 6975,
+   "duree_ms": 625
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7612,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 7738,
+   "duree_ms": 150
+  },
+  {
+   "texte": "corps",
+   "debut_ms": 7900,
+   "duree_ms": 350
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 8525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "pourrait",
+   "debut_ms": 8675,
+   "duree_ms": 238
+  },
+  {
+   "texte": "griller",
+   "debut_ms": 8925,
+   "duree_ms": 288
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9225,
+   "duree_ms": 138
+  },
+  {
+   "texte": "puce",
+   "debut_ms": 9375,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9638,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9738,
+   "duree_ms": 88
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 9838,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 10162,
+   "duree_ms": 450
+  }
+ ]
+}

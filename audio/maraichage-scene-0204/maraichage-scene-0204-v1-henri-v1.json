@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Insectes, chenilles, maladies : tes légumes ont des ennemis. Aujourd'hui, tu vas apprendre à les protéger, d'abord par des moyens naturels.",
+ "texte_prononce": "Bonjour ! Insectes, chenilles, maladies : tes légumes ont des ennemis. Aujourd'hui, tu vas apprendre à les protéger, d'abord par des moyens naturels.",
+ "substitutions": [],
+ "duree_ms": 10992,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Insectes",
+   "debut_ms": 1600,
+   "duree_ms": 575
+  },
+  {
+   "texte": "chenilles",
+   "debut_ms": 2450,
+   "duree_ms": 500
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 3200,
+   "duree_ms": 500
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 3975,
+   "duree_ms": 125
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4112,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 4475,
+   "duree_ms": 50
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4538,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ennemis",
+   "debut_ms": 4675,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5975,
+   "duree_ms": 562
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 6825,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 6975,
+   "duree_ms": 100
+  },
+  {
+   "texte": "apprendre",
+   "debut_ms": 7088,
+   "duree_ms": 388
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7488,
+   "duree_ms": 25
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7525,
+   "duree_ms": 100
+  },
+  {
+   "texte": "protéger",
+   "debut_ms": 7638,
+   "duree_ms": 562
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 8500,
+   "duree_ms": 375
+  },
+  {
+   "texte": "par",
+   "debut_ms": 8888,
+   "duree_ms": 162
+  },
+  {
+   "texte": "des",
+   "debut_ms": 9062,
+   "duree_ms": 100
+  },
+  {
+   "texte": "moyens",
+   "debut_ms": 9175,
+   "duree_ms": 275
+  },
+  {
+   "texte": "naturels",
+   "debut_ms": 9462,
+   "duree_ms": 650
+  }
+ ]
+}

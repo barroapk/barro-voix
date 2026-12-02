@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Note la date de chaque semis et de chaque repiquage.",
+ "texte_prononce": "Note la date de chaque semis et de chaque repiquage.",
+ "substitutions": [],
+ "duree_ms": 3816,
+ "reperes": [
+  {
+   "texte": "Note",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 430,
+   "duree_ms": 122
+  },
+  {
+   "texte": "date",
+   "debut_ms": 566,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 811,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 974,
+   "duree_ms": 272
+  },
+  {
+   "texte": "semis",
+   "debut_ms": 1259,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1599,
+   "duree_ms": 68
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1680,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1830,
+   "duree_ms": 258
+  },
+  {
+   "texte": "repiquage",
+   "debut_ms": 2102,
+   "duree_ms": 761
+  }
+ ]
+}

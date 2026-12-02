@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trop tard pour un long trajet : elle s'écrase en chemin et pourrit vite.",
+ "texte_prononce": "Trop tard pour un long trajet : elle s'écrase en chemin et pourrit vite.",
+ "substitutions": [],
+ "duree_ms": 4848,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 376,
+   "duree_ms": 272
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 661,
+   "duree_ms": 217
+  },
+  {
+   "texte": "un",
+   "debut_ms": 892,
+   "duree_ms": 27
+  },
+  {
+   "texte": "long",
+   "debut_ms": 933,
+   "duree_ms": 122
+  },
+  {
+   "texte": "trajet",
+   "debut_ms": 1069,
+   "duree_ms": 489
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1871,
+   "duree_ms": 136
+  },
+  {
+   "texte": "s'écrase",
+   "debut_ms": 2020,
+   "duree_ms": 462
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2496,
+   "duree_ms": 82
+  },
+  {
+   "texte": "chemin",
+   "debut_ms": 2591,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2998,
+   "duree_ms": 68
+  },
+  {
+   "texte": "pourrit",
+   "debut_ms": 3080,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 3406,
+   "duree_ms": 489
+  }
+ ]
+}

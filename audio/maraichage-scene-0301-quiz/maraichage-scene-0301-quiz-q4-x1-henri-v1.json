@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand l'oignon est mûr, ses feuilles jaunissent et se couchent.",
+ "texte_prononce": "Quand l'oignon est mûr, ses feuilles jaunissent et se couchent.",
+ "substitutions": [],
+ "duree_ms": 3936,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 308,
+   "duree_ms": 326
+  },
+  {
+   "texte": "est",
+   "debut_ms": 648,
+   "duree_ms": 68
+  },
+  {
+   "texte": "mûr",
+   "debut_ms": 729,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1382,
+   "duree_ms": 177
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 1572,
+   "duree_ms": 231
+  },
+  {
+   "texte": "jaunissent",
+   "debut_ms": 1816,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2251,
+   "duree_ms": 54
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2319,
+   "duree_ms": 136
+  },
+  {
+   "texte": "couchent",
+   "debut_ms": 2468,
+   "duree_ms": 516
+  }
+ ]
+}

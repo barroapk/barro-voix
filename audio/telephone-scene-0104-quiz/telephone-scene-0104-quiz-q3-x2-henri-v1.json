@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On le donne avant de commencer.",
+ "texte_prononce": "On le donne avant de commencer.",
+ "substitutions": [],
+ "duree_ms": 2592,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 254,
+   "duree_ms": 122
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 390,
+   "duree_ms": 231
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 634,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 865,
+   "duree_ms": 109
+  },
+  {
+   "texte": "commencer",
+   "debut_ms": 988,
+   "duree_ms": 666
+  }
+ ]
+}

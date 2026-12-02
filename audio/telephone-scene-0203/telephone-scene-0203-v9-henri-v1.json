@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0203",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il déconnecte d'abord la batterie, puis la nappe de l'écran cassé. Il branche le nouvel écran, sans le coller.",
+ "texte_prononce": "Il déconnecte d'abord la batterie, puis la nappe de l'écran cassé. Il branche le nouvel écran, sans le coller.",
+ "substitutions": [],
+ "duree_ms": 7464,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "déconnecte",
+   "debut_ms": 300,
+   "duree_ms": 550
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 862,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1200,
+   "duree_ms": 88
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1300,
+   "duree_ms": 450
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 2025,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2175,
+   "duree_ms": 75
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 2262,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2488,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 2588,
+   "duree_ms": 300
+  },
+  {
+   "texte": "cassé",
+   "debut_ms": 2900,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4238,
+   "duree_ms": 200
+  },
+  {
+   "texte": "branche",
+   "debut_ms": 4450,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4775,
+   "duree_ms": 100
+  },
+  {
+   "texte": "nouvel",
+   "debut_ms": 4888,
+   "duree_ms": 300
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 5200,
+   "duree_ms": 375
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 5888,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6038,
+   "duree_ms": 100
+  },
+  {
+   "texte": "coller",
+   "debut_ms": 6150,
+   "duree_ms": 438
+  }
+ ]
+}

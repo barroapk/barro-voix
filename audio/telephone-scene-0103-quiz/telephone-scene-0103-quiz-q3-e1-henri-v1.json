@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que ne fait-on jamais avec une batterie gonflée ?",
+ "texte_prononce": "Que ne fait-on jamais avec une batterie gonflée ?",
+ "substitutions": [],
+ "duree_ms": 3048,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 262,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fait-on",
+   "debut_ms": 375,
+   "duree_ms": 300
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 688,
+   "duree_ms": 300
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1000,
+   "duree_ms": 238
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1250,
+   "duree_ms": 112
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1375,
+   "duree_ms": 300
+  },
+  {
+   "texte": "gonflée",
+   "debut_ms": 1688,
+   "duree_ms": 500
+  }
+ ]
+}

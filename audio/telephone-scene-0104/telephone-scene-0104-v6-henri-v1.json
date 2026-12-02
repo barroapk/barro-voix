@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Issa. Une cliente arrive : son téléphone ne charge plus.",
+ "texte_prononce": "Regarde Issa. Une cliente arrive : son téléphone ne charge plus.",
+ "substitutions": [],
+ "duree_ms": 5232,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Issa",
+   "debut_ms": 550,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 1800,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cliente",
+   "debut_ms": 2025,
+   "duree_ms": 412
+  },
+  {
+   "texte": "arrive",
+   "debut_ms": 2450,
+   "duree_ms": 375
+  },
+  {
+   "texte": "son",
+   "debut_ms": 3062,
+   "duree_ms": 125
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3200,
+   "duree_ms": 488
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3700,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 3838,
+   "duree_ms": 288
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4138,
+   "duree_ms": 225
+  }
+ ]
+}

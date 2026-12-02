@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tout marche, on colle et on referme.",
+ "texte_prononce": "Si tout marche, on colle et on referme.",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 376,
+   "duree_ms": 163
+  },
+  {
+   "texte": "marche",
+   "debut_ms": 553,
+   "duree_ms": 394
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1164,
+   "duree_ms": 109
+  },
+  {
+   "texte": "colle",
+   "debut_ms": 1286,
+   "duree_ms": 285
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1585,
+   "duree_ms": 54
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1653,
+   "duree_ms": 68
+  },
+  {
+   "texte": "referme",
+   "debut_ms": 1735,
+   "duree_ms": 679
+  }
+ ]
+}

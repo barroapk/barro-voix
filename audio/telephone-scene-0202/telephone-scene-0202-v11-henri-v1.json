@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : éteindre, ouvrir en plastique, déconnecter la batterie d'abord. Jamais percer, jamais plier, et toujours recycler l'ancienne.",
+ "texte_prononce": "Retiens : éteindre, ouvrir en plastique, déconnecter la batterie d'abord. Jamais percer, jamais plier, et toujours recycler l'ancienne.",
+ "substitutions": [],
+ "duree_ms": 9480,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 538
+  },
+  {
+   "texte": "éteindre",
+   "debut_ms": 825,
+   "duree_ms": 512
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 1600,
+   "duree_ms": 275
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1888,
+   "duree_ms": 75
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 1975,
+   "duree_ms": 538
+  },
+  {
+   "texte": "déconnecter",
+   "debut_ms": 2688,
+   "duree_ms": 550
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3250,
+   "duree_ms": 88
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 3350,
+   "duree_ms": 288
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 3650,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Jamais",
+   "debut_ms": 5075,
+   "duree_ms": 350
+  },
+  {
+   "texte": "percer",
+   "debut_ms": 5438,
+   "duree_ms": 438
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 6175,
+   "duree_ms": 288
+  },
+  {
+   "texte": "plier",
+   "debut_ms": 6475,
+   "duree_ms": 400
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7100,
+   "duree_ms": 75
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 7188,
+   "duree_ms": 350
+  },
+  {
+   "texte": "recycler",
+   "debut_ms": 7550,
+   "duree_ms": 425
+  },
+  {
+   "texte": "l'ancienne",
+   "debut_ms": 7988,
+   "duree_ms": 612
+  }
+ ]
+}

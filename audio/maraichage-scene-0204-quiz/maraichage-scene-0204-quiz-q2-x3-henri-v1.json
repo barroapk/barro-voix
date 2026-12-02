@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Enterre-la ou brûle-la, loin du jardin.",
+ "texte_prononce": "Enterre-la ou brûle-la, loin du jardin.",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "Enterre-la",
+   "debut_ms": 104,
+   "duree_ms": 571
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 689,
+   "duree_ms": 68
+  },
+  {
+   "texte": "brûle-la",
+   "debut_ms": 770,
+   "duree_ms": 489
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 1585,
+   "duree_ms": 217
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1816,
+   "duree_ms": 109
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1939,
+   "duree_ms": 476
+  }
+ ]
+}

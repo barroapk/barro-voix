@@ -1,0 +1,157 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une batterie gonflée est plus dangereuse : la coque arrière se soulève, ou l'écran est poussé vers l'extérieur. Alors, on ne charge plus le téléphone et on ne l'utilise plus.",
+ "texte_prononce": "Une batterie gonflée est plus dangereuse : la coque arrière se soulève, ou l'écran est poussé vers l'extérieur. Alors, on ne charge plus le téléphone et on ne l'utilise plus.",
+ "substitutions": [],
+ "duree_ms": 10200,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 312,
+   "duree_ms": 325
+  },
+  {
+   "texte": "gonflée",
+   "debut_ms": 650,
+   "duree_ms": 375
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1038,
+   "duree_ms": 62
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1112,
+   "duree_ms": 188
+  },
+  {
+   "texte": "dangereuse",
+   "debut_ms": 1312,
+   "duree_ms": 588
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2200,
+   "duree_ms": 138
+  },
+  {
+   "texte": "coque",
+   "debut_ms": 2350,
+   "duree_ms": 225
+  },
+  {
+   "texte": "arrière",
+   "debut_ms": 2588,
+   "duree_ms": 300
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2900,
+   "duree_ms": 125
+  },
+  {
+   "texte": "soulève",
+   "debut_ms": 3038,
+   "duree_ms": 450
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3725,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 3775,
+   "duree_ms": 338
+  },
+  {
+   "texte": "est",
+   "debut_ms": 4125,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poussé",
+   "debut_ms": 4212,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 4538,
+   "duree_ms": 162
+  },
+  {
+   "texte": "l'extérieur",
+   "debut_ms": 4712,
+   "duree_ms": 788
+  },
+  {
+   "texte": "Alors",
+   "debut_ms": 6362,
+   "duree_ms": 462
+  },
+  {
+   "texte": "on",
+   "debut_ms": 7100,
+   "duree_ms": 38
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7150,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 7288,
+   "duree_ms": 312
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 7612,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7775,
+   "duree_ms": 112
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 7900,
+   "duree_ms": 500
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8412,
+   "duree_ms": 62
+  },
+  {
+   "texte": "on",
+   "debut_ms": 8488,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 8562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'utilise",
+   "debut_ms": 8675,
+   "duree_ms": 425
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 9112,
+   "duree_ms": 225
+  }
+ ]
+}

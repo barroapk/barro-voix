@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trop écartés, tu perds de la place sur ta planche.",
+ "texte_prononce": "Trop écartés, tu perds de la place sur ta planche.",
+ "substitutions": [],
+ "duree_ms": 4128,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "écartés",
+   "debut_ms": 403,
+   "duree_ms": 611
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1354,
+   "duree_ms": 149
+  },
+  {
+   "texte": "perds",
+   "debut_ms": 1517,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1735,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1830,
+   "duree_ms": 95
+  },
+  {
+   "texte": "place",
+   "debut_ms": 1939,
+   "duree_ms": 272
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2224,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2414,
+   "duree_ms": 149
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 2577,
+   "duree_ms": 598
+  }
+ ]
+}

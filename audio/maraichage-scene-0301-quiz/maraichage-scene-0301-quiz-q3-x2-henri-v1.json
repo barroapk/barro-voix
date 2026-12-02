@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ils tiennent plus longtemps jusqu'à la vente.",
+ "texte_prononce": "Ils tiennent plus longtemps jusqu'à la vente.",
+ "substitutions": [],
+ "duree_ms": 3072,
+ "reperes": [
+  {
+   "texte": "Ils",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tiennent",
+   "debut_ms": 322,
+   "duree_ms": 258
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 593,
+   "duree_ms": 163
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 770,
+   "duree_ms": 353
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 1137,
+   "duree_ms": 353
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1504,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 1626,
+   "duree_ms": 503
+  }
+ ]
+}

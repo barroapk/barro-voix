@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On ne répare qu'une fois la panne trouvée.",
+ "texte_prononce": "On ne répare qu'une fois la panne trouvée.",
+ "substitutions": [],
+ "duree_ms": 3048,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 281,
+   "duree_ms": 109
+  },
+  {
+   "texte": "répare",
+   "debut_ms": 403,
+   "duree_ms": 367
+  },
+  {
+   "texte": "qu'une",
+   "debut_ms": 784,
+   "duree_ms": 190
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 988,
+   "duree_ms": 190
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1191,
+   "duree_ms": 122
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 1327,
+   "duree_ms": 217
+  },
+  {
+   "texte": "trouvée",
+   "debut_ms": 1558,
+   "duree_ms": 530
+  }
+ ]
+}

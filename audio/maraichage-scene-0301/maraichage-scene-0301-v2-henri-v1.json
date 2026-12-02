@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un légume récolté trop tôt est petit et sans goût. Récolté trop tard, il devient dur, il éclate ou il pourrit. Le bon moment, c'est ton argent.",
+ "texte_prononce": "Un légume récolté trop tôt est petit et sans goût. Récolté trop tard, il devient dur, il éclate ou il pourrit. Le bon moment, c'est ton argent.",
+ "substitutions": [],
+ "duree_ms": 10248,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 275,
+   "duree_ms": 325
+  },
+  {
+   "texte": "récolté",
+   "debut_ms": 612,
+   "duree_ms": 500
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1125,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 1375,
+   "duree_ms": 162
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1550,
+   "duree_ms": 75
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1638,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1950,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2025,
+   "duree_ms": 162
+  },
+  {
+   "texte": "goût",
+   "debut_ms": 2200,
+   "duree_ms": 262
+  },
+  {
+   "texte": "Récolté",
+   "debut_ms": 3325,
+   "duree_ms": 550
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 3888,
+   "duree_ms": 188
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 4088,
+   "duree_ms": 325
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4688,
+   "duree_ms": 100
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 4800,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dur",
+   "debut_ms": 5125,
+   "duree_ms": 300
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5712,
+   "duree_ms": 62
+  },
+  {
+   "texte": "éclate",
+   "debut_ms": 5788,
+   "duree_ms": 362
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6162,
+   "duree_ms": 62
+  },
+  {
+   "texte": "il",
+   "debut_ms": 6238,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pourrit",
+   "debut_ms": 6362,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 7638,
+   "duree_ms": 225
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 7875,
+   "duree_ms": 175
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 8062,
+   "duree_ms": 362
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 8650,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 8762,
+   "duree_ms": 138
+  },
+  {
+   "texte": "argent",
+   "debut_ms": 8912,
+   "duree_ms": 475
+  }
+ ]
+}

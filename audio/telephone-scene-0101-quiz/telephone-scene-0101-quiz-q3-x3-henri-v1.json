@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Et le prix annoncé ne change pas à la fin.",
+ "texte_prononce": "Et le prix annoncé ne change pas à la fin.",
+ "substitutions": [],
+ "duree_ms": 3264,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 267,
+   "duree_ms": 136
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 417,
+   "duree_ms": 231
+  },
+  {
+   "texte": "annoncé",
+   "debut_ms": 661,
+   "duree_ms": 421
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1096,
+   "duree_ms": 149
+  },
+  {
+   "texte": "change",
+   "debut_ms": 1259,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1585,
+   "duree_ms": 149
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1748,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1871,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 1993,
+   "duree_ms": 312
+  }
+ ]
+}

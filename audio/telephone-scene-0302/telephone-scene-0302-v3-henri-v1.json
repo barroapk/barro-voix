@@ -1,0 +1,157 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Voici un exemple. Un écran coûte quinze mille francs CFA chez ton vendeur de pièces. Tu ajoutes cinq mille francs pour ton travail. Le client paie vingt mille francs.",
+ "texte_prononce": "Voici un exemple. Un écran coûte quinze mille francs CFA chez ton vendeur de pièces. Tu ajoutes cinq mille francs pour ton travail. Le client paie vingt mille francs.",
+ "substitutions": [],
+ "duree_ms": 11376,
+ "reperes": [
+  {
+   "texte": "Voici",
+   "debut_ms": 100,
+   "duree_ms": 500
+  },
+  {
+   "texte": "un",
+   "debut_ms": 612,
+   "duree_ms": 62
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 688,
+   "duree_ms": 612
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2162,
+   "duree_ms": 150
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 2325,
+   "duree_ms": 362
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 2700,
+   "duree_ms": 238
+  },
+  {
+   "texte": "quinze",
+   "debut_ms": 2950,
+   "duree_ms": 250
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 3212,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 3388,
+   "duree_ms": 200
+  },
+  {
+   "texte": "CFA",
+   "debut_ms": 3600,
+   "duree_ms": 475
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 4088,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 4412,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4725,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 4862,
+   "duree_ms": 550
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 6275,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ajoutes",
+   "debut_ms": 6475,
+   "duree_ms": 288
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 6775,
+   "duree_ms": 162
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 6950,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 7125,
+   "duree_ms": 262
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 7400,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 7575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 7688,
+   "duree_ms": 588
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 9138,
+   "duree_ms": 200
+  },
+  {
+   "texte": "client",
+   "debut_ms": 9350,
+   "duree_ms": 338
+  },
+  {
+   "texte": "paie",
+   "debut_ms": 9700,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vingt",
+   "debut_ms": 9862,
+   "duree_ms": 150
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 10025,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 10200,
+   "duree_ms": 312
+  }
+ ]
+}

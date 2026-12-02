@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le devis se fait à quel moment ?",
+ "texte_prononce": "Le devis se fait à quel moment ?",
+ "substitutions": [],
+ "duree_ms": 2376,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 275,
+   "duree_ms": 262
+  },
+  {
+   "texte": "se",
+   "debut_ms": 550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 688,
+   "duree_ms": 162
+  },
+  {
+   "texte": "à",
+   "debut_ms": 862,
+   "duree_ms": 75
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 950,
+   "duree_ms": 188
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 1150,
+   "duree_ms": 362
+  }
+ ]
+}

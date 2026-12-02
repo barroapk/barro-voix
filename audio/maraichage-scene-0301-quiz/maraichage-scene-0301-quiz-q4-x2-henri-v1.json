@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On récolte quand environ la moitié des feuilles sont couchées.",
+ "texte_prononce": "On récolte quand environ la moitié des feuilles sont couchées.",
+ "substitutions": [],
+ "duree_ms": 4056,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 267,
+   "duree_ms": 476
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 757,
+   "duree_ms": 149
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 920,
+   "duree_ms": 435
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1368,
+   "duree_ms": 109
+  },
+  {
+   "texte": "moitié",
+   "debut_ms": 1490,
+   "duree_ms": 367
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1871,
+   "duree_ms": 136
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 2020,
+   "duree_ms": 245
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2278,
+   "duree_ms": 163
+  },
+  {
+   "texte": "couchées",
+   "debut_ms": 2455,
+   "duree_ms": 639
+  }
+ ]
+}

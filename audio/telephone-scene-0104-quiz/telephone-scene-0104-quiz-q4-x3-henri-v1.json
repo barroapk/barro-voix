@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Et seulement après son oui, tu répares.",
+ "texte_prononce": "Et seulement après son oui, tu répares.",
+ "substitutions": [],
+ "duree_ms": 3432,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 281,
+   "duree_ms": 380
+  },
+  {
+   "texte": "après",
+   "debut_ms": 675,
+   "duree_ms": 272
+  },
+  {
+   "texte": "son",
+   "debut_ms": 960,
+   "duree_ms": 163
+  },
+  {
+   "texte": "oui",
+   "debut_ms": 1137,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1721,
+   "duree_ms": 149
+  },
+  {
+   "texte": "répares",
+   "debut_ms": 1884,
+   "duree_ms": 598
+  }
+ ]
+}

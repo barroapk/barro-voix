@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On divise par le nombre de kilos récoltés.",
+ "texte_prononce": "On divise par le nombre de kilos récoltés.",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "divise",
+   "debut_ms": 267,
+   "duree_ms": 435
+  },
+  {
+   "texte": "par",
+   "debut_ms": 716,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 892,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nombre",
+   "debut_ms": 1001,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1341,
+   "duree_ms": 109
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 1463,
+   "duree_ms": 299
+  },
+  {
+   "texte": "récoltés",
+   "debut_ms": 1776,
+   "duree_ms": 761
+  }
+ ]
+}

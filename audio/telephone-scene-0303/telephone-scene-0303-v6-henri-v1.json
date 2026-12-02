@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Car au quartier, le bouche-à-oreille est ta meilleure publicité. Un client content t'envoie ses amis, ses voisins et sa famille.",
+ "texte_prononce": "Car au quartier, le bouche-à-oreille est ta meilleure publicité. Un client content t'envoie ses amis, ses voisins et sa famille.",
+ "substitutions": [],
+ "duree_ms": 8136,
+ "reperes": [
+  {
+   "texte": "Car",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "au",
+   "debut_ms": 350,
+   "duree_ms": 62
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 425,
+   "duree_ms": 512
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1275,
+   "duree_ms": 88
+  },
+  {
+   "texte": "bouche-à-oreille",
+   "debut_ms": 1375,
+   "duree_ms": 575
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1962,
+   "duree_ms": 38
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2012,
+   "duree_ms": 125
+  },
+  {
+   "texte": "meilleure",
+   "debut_ms": 2150,
+   "duree_ms": 312
+  },
+  {
+   "texte": "publicité",
+   "debut_ms": 2475,
+   "duree_ms": 750
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 4100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4275,
+   "duree_ms": 325
+  },
+  {
+   "texte": "content",
+   "debut_ms": 4612,
+   "duree_ms": 238
+  },
+  {
+   "texte": "t'envoie",
+   "debut_ms": 4862,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 5175,
+   "duree_ms": 138
+  },
+  {
+   "texte": "amis",
+   "debut_ms": 5325,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 5988,
+   "duree_ms": 138
+  },
+  {
+   "texte": "voisins",
+   "debut_ms": 6138,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6512,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 6588,
+   "duree_ms": 125
+  },
+  {
+   "texte": "famille",
+   "debut_ms": 6725,
+   "duree_ms": 525
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque kilo te coûte donc deux cents francs.",
+ "texte_prononce": "Chaque kilo te coûte donc deux cents francs.",
+ "substitutions": [],
+ "duree_ms": 3072,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 417,
+   "duree_ms": 285
+  },
+  {
+   "texte": "te",
+   "debut_ms": 716,
+   "duree_ms": 149
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 879,
+   "duree_ms": 231
+  },
+  {
+   "texte": "donc",
+   "debut_ms": 1123,
+   "duree_ms": 272
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1409,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 1572,
+   "duree_ms": 163
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1748,
+   "duree_ms": 367
+  }
+ ]
+}

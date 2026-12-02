@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La profondeur, c'est autre chose. L'écartement, c'est la place laissée entre deux plants.",
+ "texte_prononce": "La profondeur, c'est autre chose. L'écartement, c'est la place laissée entre deux plants.",
+ "substitutions": [],
+ "duree_ms": 6984,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "profondeur",
+   "debut_ms": 322,
+   "duree_ms": 707
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1259,
+   "duree_ms": 149
+  },
+  {
+   "texte": "autre",
+   "debut_ms": 1422,
+   "duree_ms": 340
+  },
+  {
+   "texte": "chose",
+   "debut_ms": 1776,
+   "duree_ms": 543
+  },
+  {
+   "texte": "L'écartement",
+   "debut_ms": 3274,
+   "duree_ms": 829
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4375,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4484,
+   "duree_ms": 109
+  },
+  {
+   "texte": "place",
+   "debut_ms": 4606,
+   "duree_ms": 285
+  },
+  {
+   "texte": "laissée",
+   "debut_ms": 4905,
+   "duree_ms": 353
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 5272,
+   "duree_ms": 258
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5543,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 5707,
+   "duree_ms": 340
+  }
+ ]
+}

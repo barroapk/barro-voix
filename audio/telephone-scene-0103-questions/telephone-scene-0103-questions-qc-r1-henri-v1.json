@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0103-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Éloigne les gens, et étouffe le feu avec beaucoup de sable, ou noie-le avec beaucoup d'eau. Puis reste à distance.",
+ "texte_prononce": "Éloigne les gens, et étouffe le feu avec beaucoup de sable, ou noie-le avec beaucoup d'eau. Puis reste à distance.",
+ "substitutions": [],
+ "duree_ms": 8136,
+ "reperes": [
+  {
+   "texte": "Éloigne",
+   "debut_ms": 104,
+   "duree_ms": 435
+  },
+  {
+   "texte": "les",
+   "debut_ms": 553,
+   "duree_ms": 149
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 716,
+   "duree_ms": 285
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1368,
+   "duree_ms": 54
+  },
+  {
+   "texte": "étouffe",
+   "debut_ms": 1436,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1776,
+   "duree_ms": 136
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 1925,
+   "duree_ms": 204
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2142,
+   "duree_ms": 258
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 2414,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2740,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 2890,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3555,
+   "duree_ms": 54
+  },
+  {
+   "texte": "noie-le",
+   "debut_ms": 3623,
+   "duree_ms": 272
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3909,
+   "duree_ms": 258
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 4180,
+   "duree_ms": 326
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 4520,
+   "duree_ms": 326
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 5788,
+   "duree_ms": 245
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 6046,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6372,
+   "duree_ms": 54
+  },
+  {
+   "texte": "distance",
+   "debut_ms": 6440,
+   "duree_ms": 761
+  }
+ ]
+}

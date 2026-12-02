@@ -1,0 +1,172 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Par exemple : une pièce à trois mille francs, plus deux mille de main-d'œuvre, le devis fait cinq mille francs CFA. Ces prix sont des exemples : refais-les avec les prix de ton marché.",
+ "texte_prononce": "Par exemple : une pièce à trois mille francs, plus deux mille de main-d'œuvre, le devis fait cinq mille francs CFA. Ces prix sont des exemples : refais-les avec les prix de ton marché.",
+ "substitutions": [],
+ "duree_ms": 10776,
+ "reperes": [
+  {
+   "texte": "Par",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 325,
+   "duree_ms": 462
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1238,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1538,
+   "duree_ms": 62
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1612,
+   "duree_ms": 188
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1812,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1988,
+   "duree_ms": 312
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2562,
+   "duree_ms": 250
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2825,
+   "duree_ms": 112
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 2950,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3125,
+   "duree_ms": 100
+  },
+  {
+   "texte": "main-d'œuvre",
+   "debut_ms": 3238,
+   "duree_ms": 525
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4038,
+   "duree_ms": 75
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 4125,
+   "duree_ms": 275
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4412,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 4575,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 4762,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 4938,
+   "duree_ms": 200
+  },
+  {
+   "texte": "CFA",
+   "debut_ms": 5150,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Ces",
+   "debut_ms": 6575,
+   "duree_ms": 225
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 6812,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 7038,
+   "duree_ms": 138
+  },
+  {
+   "texte": "des",
+   "debut_ms": 7188,
+   "duree_ms": 100
+  },
+  {
+   "texte": "exemples",
+   "debut_ms": 7300,
+   "duree_ms": 588
+  },
+  {
+   "texte": "refais-les",
+   "debut_ms": 8162,
+   "duree_ms": 425
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 8600,
+   "duree_ms": 238
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8850,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 8962,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9150,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 9275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 9412,
+   "duree_ms": 488
+  }
+ ]
+}

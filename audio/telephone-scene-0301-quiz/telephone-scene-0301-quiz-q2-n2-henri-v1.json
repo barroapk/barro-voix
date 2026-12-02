@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si : les coupures et les variations de courant abîment les chargeurs et les téléphones des clients.",
+ "texte_prononce": "Si : les coupures et les variations de courant abîment les chargeurs et les téléphones des clients.",
+ "substitutions": [],
+ "duree_ms": 5856,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "les",
+   "debut_ms": 838,
+   "duree_ms": 82
+  },
+  {
+   "texte": "coupures",
+   "debut_ms": 933,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1409,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1463,
+   "duree_ms": 95
+  },
+  {
+   "texte": "variations",
+   "debut_ms": 1572,
+   "duree_ms": 516
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2102,
+   "duree_ms": 149
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 2265,
+   "duree_ms": 353
+  },
+  {
+   "texte": "abîment",
+   "debut_ms": 2632,
+   "duree_ms": 285
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2930,
+   "duree_ms": 109
+  },
+  {
+   "texte": "chargeurs",
+   "debut_ms": 3053,
+   "duree_ms": 557
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3623,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3678,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 3800,
+   "duree_ms": 503
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4316,
+   "duree_ms": 109
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 4439,
+   "duree_ms": 476
+  }
+ ]
+}

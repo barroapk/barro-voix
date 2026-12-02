@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0205-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux faire de petits dessins : une tomate, un sac de fumier, une pièce. Et écrire les nombres.",
+ "texte_prononce": "Tu peux faire de petits dessins : une tomate, un sac de fumier, une pièce. Et écrire les nombres.",
+ "substitutions": [],
+ "duree_ms": 7920,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 308,
+   "duree_ms": 163
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 485,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 716,
+   "duree_ms": 109
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 838,
+   "duree_ms": 272
+  },
+  {
+   "texte": "dessins",
+   "debut_ms": 1123,
+   "duree_ms": 462
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1911,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 2047,
+   "duree_ms": 489
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2754,
+   "duree_ms": 82
+  },
+  {
+   "texte": "sac",
+   "debut_ms": 2849,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3134,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 3297,
+   "duree_ms": 448
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4045,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 4208,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 5747,
+   "duree_ms": 163
+  },
+  {
+   "texte": "écrire",
+   "debut_ms": 5924,
+   "duree_ms": 394
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6332,
+   "duree_ms": 109
+  },
+  {
+   "texte": "nombres",
+   "debut_ms": 6454,
+   "duree_ms": 530
+  }
+ ]
+}

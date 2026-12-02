@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On vérifie aussi que la batterie est chargée à au moins soixante-dix pour cent.",
+ "texte_prononce": "On vérifie aussi que la batterie est chargée à au moins soixante-dix pour cent.",
+ "substitutions": [],
+ "duree_ms": 4632,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vérifie",
+   "debut_ms": 281,
+   "duree_ms": 448
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 743,
+   "duree_ms": 272
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1028,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1151,
+   "duree_ms": 95
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1259,
+   "duree_ms": 380
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1653,
+   "duree_ms": 68
+  },
+  {
+   "texte": "chargée",
+   "debut_ms": 1735,
+   "duree_ms": 448
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2197,
+   "duree_ms": 82
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2292,
+   "duree_ms": 82
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2387,
+   "duree_ms": 217
+  },
+  {
+   "texte": "soixante-dix",
+   "debut_ms": 2618,
+   "duree_ms": 530
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3161,
+   "duree_ms": 231
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 3406,
+   "duree_ms": 272
+  }
+ ]
+}

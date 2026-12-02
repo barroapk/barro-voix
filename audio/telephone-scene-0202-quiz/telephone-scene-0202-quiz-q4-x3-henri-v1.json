@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Puis on la porte à un point de collecte des déchets électroniques.",
+ "texte_prononce": "Puis on la porte à un point de collecte des déchets électroniques.",
+ "substitutions": [],
+ "duree_ms": 4224,
+ "reperes": [
+  {
+   "texte": "Puis",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "on",
+   "debut_ms": 308,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 444,
+   "duree_ms": 122
+  },
+  {
+   "texte": "porte",
+   "debut_ms": 580,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 892,
+   "duree_ms": 54
+  },
+  {
+   "texte": "un",
+   "debut_ms": 960,
+   "duree_ms": 82
+  },
+  {
+   "texte": "point",
+   "debut_ms": 1055,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1273,
+   "duree_ms": 136
+  },
+  {
+   "texte": "collecte",
+   "debut_ms": 1422,
+   "duree_ms": 462
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1898,
+   "duree_ms": 122
+  },
+  {
+   "texte": "déchets",
+   "debut_ms": 2034,
+   "duree_ms": 326
+  },
+  {
+   "texte": "électroniques",
+   "debut_ms": 2373,
+   "duree_ms": 883
+  }
+ ]
+}

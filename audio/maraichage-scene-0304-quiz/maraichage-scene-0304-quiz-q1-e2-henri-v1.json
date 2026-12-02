@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi prendre des commandes sur WhatsApp ?",
+ "texte_prononce": "Pourquoi prendre des commandes sur WhatsApp ?",
+ "substitutions": [],
+ "duree_ms": 2880,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 462,
+   "duree_ms": 338
+  },
+  {
+   "texte": "des",
+   "debut_ms": 812,
+   "duree_ms": 88
+  },
+  {
+   "texte": "commandes",
+   "debut_ms": 912,
+   "duree_ms": 375
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1300,
+   "duree_ms": 138
+  },
+  {
+   "texte": "WhatsApp",
+   "debut_ms": 1450,
+   "duree_ms": 562
+  }
+ ]
+}

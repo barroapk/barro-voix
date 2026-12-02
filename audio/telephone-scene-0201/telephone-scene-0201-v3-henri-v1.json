@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Première étape : le câble et le chargeur. Très souvent, ce sont eux qui sont fatigués, et le téléphone n'a rien. Essaie avec un câble et un chargeur que tu sais bons.",
+ "texte_prononce": "Première étape : le câble et le chargeur. Très souvent, ce sont eux qui sont fatigués, et le téléphone n'a rien. Essaie avec un câble et un chargeur que tu sais bons.",
+ "substitutions": [],
+ "duree_ms": 11064,
+ "reperes": [
+  {
+   "texte": "Première",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 500,
+   "duree_ms": 362
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1138,
+   "duree_ms": 138
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 1288,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1638,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 1812,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Très",
+   "debut_ms": 3312,
+   "duree_ms": 225
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 3550,
+   "duree_ms": 388
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4225,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 4362,
+   "duree_ms": 175
+  },
+  {
+   "texte": "eux",
+   "debut_ms": 4550,
+   "duree_ms": 88
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4650,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 4812,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fatigués",
+   "debut_ms": 4962,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5862,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5912,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 6025,
+   "duree_ms": 488
+  },
+  {
+   "texte": "n'a",
+   "debut_ms": 6525,
+   "duree_ms": 112
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 6650,
+   "duree_ms": 300
+  },
+  {
+   "texte": "Essaie",
+   "debut_ms": 7812,
+   "duree_ms": 338
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 8162,
+   "duree_ms": 250
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8425,
+   "duree_ms": 75
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 8512,
+   "duree_ms": 350
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8875,
+   "duree_ms": 75
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8962,
+   "duree_ms": 62
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 9038,
+   "duree_ms": 475
+  },
+  {
+   "texte": "que",
+   "debut_ms": 9525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 9675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 9812,
+   "duree_ms": 138
+  },
+  {
+   "texte": "bons",
+   "debut_ms": 9962,
+   "duree_ms": 238
+  }
+ ]
+}

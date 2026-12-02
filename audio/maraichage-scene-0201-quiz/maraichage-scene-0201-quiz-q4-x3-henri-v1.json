@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ainsi, pas besoin de les repiquer.",
+ "texte_prononce": "Ainsi, pas besoin de les repiquer.",
+ "substitutions": [],
+ "duree_ms": 3264,
+ "reperes": [
+  {
+   "texte": "Ainsi",
+   "debut_ms": 104,
+   "duree_ms": 530
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 974,
+   "duree_ms": 136
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 1123,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1504,
+   "duree_ms": 82
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1599,
+   "duree_ms": 95
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 1708,
+   "duree_ms": 611
+  }
+ ]
+}

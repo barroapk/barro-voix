@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le technicien agricole connaît le bon produit et la bonne dose.",
+ "texte_prononce": "Le technicien agricole connaît le bon produit et la bonne dose.",
+ "substitutions": [],
+ "duree_ms": 4368,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "technicien",
+   "debut_ms": 335,
+   "duree_ms": 584
+  },
+  {
+   "texte": "agricole",
+   "debut_ms": 933,
+   "duree_ms": 530
+  },
+  {
+   "texte": "connaît",
+   "debut_ms": 1477,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1762,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 1898,
+   "duree_ms": 190
+  },
+  {
+   "texte": "produit",
+   "debut_ms": 2102,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2509,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2550,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 2686,
+   "duree_ms": 217
+  },
+  {
+   "texte": "dose",
+   "debut_ms": 2917,
+   "duree_ms": 503
+  }
+ ]
+}

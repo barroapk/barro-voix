@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mais tout commence par un travail bien fait.",
+ "texte_prononce": "Mais tout commence par un travail bien fait.",
+ "substitutions": [],
+ "duree_ms": 3168,
+ "reperes": [
+  {
+   "texte": "Mais",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 362,
+   "duree_ms": 177
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 553,
+   "duree_ms": 408
+  },
+  {
+   "texte": "par",
+   "debut_ms": 974,
+   "duree_ms": 190
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1178,
+   "duree_ms": 41
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 1232,
+   "duree_ms": 408
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1653,
+   "duree_ms": 231
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1898,
+   "duree_ms": 312
+  }
+ ]
+}

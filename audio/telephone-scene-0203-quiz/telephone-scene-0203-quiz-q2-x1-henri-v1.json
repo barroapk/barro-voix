@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le devis se donne avant de commander la pièce.",
+ "texte_prononce": "Le devis se donne avant de commander la pièce.",
+ "substitutions": [],
+ "duree_ms": 3528,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 322,
+   "duree_ms": 312
+  },
+  {
+   "texte": "se",
+   "debut_ms": 648,
+   "duree_ms": 136
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 797,
+   "duree_ms": 217
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1028,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1273,
+   "duree_ms": 122
+  },
+  {
+   "texte": "commander",
+   "debut_ms": 1409,
+   "duree_ms": 435
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1857,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1979,
+   "duree_ms": 598
+  }
+ ]
+}

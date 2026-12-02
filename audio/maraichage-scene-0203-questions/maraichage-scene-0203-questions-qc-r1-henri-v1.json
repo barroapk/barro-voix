@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0203-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Partage ta planche en trois morceaux, et fais tourner tes légumes d'un morceau à l'autre chaque saison.",
+ "texte_prononce": "Partage ta planche en trois morceaux, et fais tourner tes légumes d'un morceau à l'autre chaque saison.",
+ "substitutions": [],
+ "duree_ms": 5928,
+ "reperes": [
+  {
+   "texte": "Partage",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 593,
+   "duree_ms": 149
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 757,
+   "duree_ms": 326
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1096,
+   "duree_ms": 82
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1191,
+   "duree_ms": 217
+  },
+  {
+   "texte": "morceaux",
+   "debut_ms": 1422,
+   "duree_ms": 489
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2210,
+   "duree_ms": 82
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 2305,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tourner",
+   "debut_ms": 2468,
+   "duree_ms": 312
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2795,
+   "duree_ms": 136
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2944,
+   "duree_ms": 326
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 3284,
+   "duree_ms": 149
+  },
+  {
+   "texte": "morceau",
+   "debut_ms": 3447,
+   "duree_ms": 408
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3868,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'autre",
+   "debut_ms": 3936,
+   "duree_ms": 312
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 4262,
+   "duree_ms": 245
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 4520,
+   "duree_ms": 435
+  }
+ ]
+}

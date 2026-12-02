@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le bracelet, relié à la terre, enlève cette électricité.",
+ "texte_prononce": "Le bracelet, relié à la terre, enlève cette électricité.",
+ "substitutions": [],
+ "duree_ms": 4920,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "bracelet",
+   "debut_ms": 335,
+   "duree_ms": 557
+  },
+  {
+   "texte": "relié",
+   "debut_ms": 1246,
+   "duree_ms": 340
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1599,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1667,
+   "duree_ms": 122
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1803,
+   "duree_ms": 408
+  },
+  {
+   "texte": "enlève",
+   "debut_ms": 2536,
+   "duree_ms": 285
+  },
+  {
+   "texte": "cette",
+   "debut_ms": 2835,
+   "duree_ms": 245
+  },
+  {
+   "texte": "électricité",
+   "debut_ms": 3093,
+   "duree_ms": 870
+  }
+ ]
+}

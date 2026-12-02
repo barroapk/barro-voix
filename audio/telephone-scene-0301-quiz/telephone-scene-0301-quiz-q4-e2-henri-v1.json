@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une batterie abîmée, comment la ranger ?",
+ "texte_prononce": "Une batterie abîmée, comment la ranger ?",
+ "substitutions": [],
+ "duree_ms": 3168,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 325,
+   "duree_ms": 338
+  },
+  {
+   "texte": "abîmée",
+   "debut_ms": 675,
+   "duree_ms": 388
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 1338,
+   "duree_ms": 238
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ranger",
+   "debut_ms": 1700,
+   "duree_ms": 600
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0302-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non. Vends-les moins cher, en petits tas à part. Beaucoup de familles cherchent des prix bas.",
+ "texte_prononce": "Non. Vends-les moins cher, en petits tas à part. Beaucoup de familles cherchent des prix bas.",
+ "substitutions": [],
+ "duree_ms": 7584,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Vends-les",
+   "debut_ms": 1413,
+   "duree_ms": 353
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1780,
+   "duree_ms": 190
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1984,
+   "duree_ms": 367
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2649,
+   "duree_ms": 54
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 2717,
+   "duree_ms": 272
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 3003,
+   "duree_ms": 149
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3166,
+   "duree_ms": 68
+  },
+  {
+   "texte": "part",
+   "debut_ms": 3247,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Beaucoup",
+   "debut_ms": 4674,
+   "duree_ms": 421
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5109,
+   "duree_ms": 122
+  },
+  {
+   "texte": "familles",
+   "debut_ms": 5245,
+   "duree_ms": 340
+  },
+  {
+   "texte": "cherchent",
+   "debut_ms": 5598,
+   "duree_ms": 353
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5965,
+   "duree_ms": 136
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 6114,
+   "duree_ms": 204
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 6332,
+   "duree_ms": 299
+  }
+ ]
+}

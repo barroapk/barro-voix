@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après, c'est trop tard : le client doit connaître le prix avant, pour dire oui ou non.",
+ "texte_prononce": "Après, c'est trop tard : le client doit connaître le prix avant, pour dire oui ou non.",
+ "substitutions": [],
+ "duree_ms": 5952,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 104,
+   "duree_ms": 503
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 960,
+   "duree_ms": 109
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1083,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 1300,
+   "duree_ms": 394
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2020,
+   "duree_ms": 136
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2170,
+   "duree_ms": 299
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 2482,
+   "duree_ms": 163
+  },
+  {
+   "texte": "connaître",
+   "debut_ms": 2659,
+   "duree_ms": 448
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3121,
+   "duree_ms": 95
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3229,
+   "duree_ms": 245
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3488,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4031,
+   "duree_ms": 190
+  },
+  {
+   "texte": "dire",
+   "debut_ms": 4235,
+   "duree_ms": 204
+  },
+  {
+   "texte": "oui",
+   "debut_ms": 4452,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4656,
+   "duree_ms": 68
+  },
+  {
+   "texte": "non",
+   "debut_ms": 4738,
+   "duree_ms": 272
+  }
+ ]
+}

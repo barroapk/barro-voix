@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0202",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Arrose tôt le matin, ou le soir quand le soleil baisse. En pleine journée, une grande partie de l'eau s'évapore avant d'atteindre les racines.",
+ "texte_prononce": "Arrose tôt le matin, ou le soir quand le soleil baisse. En pleine journée, une grande partie de l'eau s'évapore avant d'atteindre les racines.",
+ "substitutions": [],
+ "duree_ms": 8736,
+ "reperes": [
+  {
+   "texte": "Arrose",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 500,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 650,
+   "duree_ms": 88
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 750,
+   "duree_ms": 425
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1488,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1538,
+   "duree_ms": 112
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 1662,
+   "duree_ms": 275
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 1950,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2112,
+   "duree_ms": 112
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 2238,
+   "duree_ms": 312
+  },
+  {
+   "texte": "baisse",
+   "debut_ms": 2562,
+   "duree_ms": 488
+  },
+  {
+   "texte": "En",
+   "debut_ms": 3912,
+   "duree_ms": 162
+  },
+  {
+   "texte": "pleine",
+   "debut_ms": 4088,
+   "duree_ms": 225
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 4325,
+   "duree_ms": 412
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5075,
+   "duree_ms": 112
+  },
+  {
+   "texte": "grande",
+   "debut_ms": 5200,
+   "duree_ms": 238
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 5450,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5775,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5875,
+   "duree_ms": 100
+  },
+  {
+   "texte": "s'évapore",
+   "debut_ms": 5988,
+   "duree_ms": 562
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 6562,
+   "duree_ms": 188
+  },
+  {
+   "texte": "d'atteindre",
+   "debut_ms": 6762,
+   "duree_ms": 425
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7200,
+   "duree_ms": 75
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 7288,
+   "duree_ms": 588
+  }
+ ]
+}

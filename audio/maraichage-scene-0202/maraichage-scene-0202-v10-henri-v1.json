@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0202",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sous la paille, le sol reste frais et humide plus longtemps. Awa arrose moins souvent, et les mauvaises herbes poussent moins.",
+ "texte_prononce": "Sous la paille, le sol reste frais et humide plus longtemps. Awa arrose moins souvent, et les mauvaises herbes poussent moins.",
+ "substitutions": [],
+ "duree_ms": 7584,
+ "reperes": [
+  {
+   "texte": "Sous",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "la",
+   "debut_ms": 325,
+   "duree_ms": 112
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 450,
+   "duree_ms": 362
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 1262,
+   "duree_ms": 225
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 1500,
+   "duree_ms": 312
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 1825,
+   "duree_ms": 238
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2075,
+   "duree_ms": 75
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 2162,
+   "duree_ms": 275
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2450,
+   "duree_ms": 150
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 2612,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 3912,
+   "duree_ms": 325
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 4250,
+   "duree_ms": 275
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 4538,
+   "duree_ms": 200
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 4750,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5450,
+   "duree_ms": 25
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5488,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mauvaises",
+   "debut_ms": 5588,
+   "duree_ms": 375
+  },
+  {
+   "texte": "herbes",
+   "debut_ms": 5975,
+   "duree_ms": 175
+  },
+  {
+   "texte": "poussent",
+   "debut_ms": 6162,
+   "duree_ms": 212
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 6388,
+   "duree_ms": 312
+  }
+ ]
+}

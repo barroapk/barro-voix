@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa dessiner le plan de son jardin.",
+ "texte_prononce": "Regarde Awa dessiner le plan de son jardin.",
+ "substitutions": [],
+ "duree_ms": 3168,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 588,
+   "duree_ms": 188
+  },
+  {
+   "texte": "dessiner",
+   "debut_ms": 788,
+   "duree_ms": 400
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1200,
+   "duree_ms": 125
+  },
+  {
+   "texte": "plan",
+   "debut_ms": 1338,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1688,
+   "duree_ms": 125
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1825,
+   "duree_ms": 475
+  }
+ ]
+}

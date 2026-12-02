@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0303-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Donne une petite carte avec ton nom et ton numéro à chaque client : il la passera à ses amis.",
+ "texte_prononce": "Donne une petite carte avec ton nom et ton numéro à chaque client : il la passera à ses amis.",
+ "substitutions": [],
+ "duree_ms": 5905,
+ "reperes": [
+  {
+   "texte": "Donne",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "une",
+   "debut_ms": 458,
+   "duree_ms": 136
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 607,
+   "duree_ms": 340
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 960,
+   "duree_ms": 299
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1273,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1517,
+   "duree_ms": 177
+  },
+  {
+   "texte": "nom",
+   "debut_ms": 1708,
+   "duree_ms": 190
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1911,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1993,
+   "duree_ms": 136
+  },
+  {
+   "texte": "numéro",
+   "debut_ms": 2142,
+   "duree_ms": 380
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2536,
+   "duree_ms": 82
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2632,
+   "duree_ms": 231
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2876,
+   "duree_ms": 435
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3651,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3746,
+   "duree_ms": 95
+  },
+  {
+   "texte": "passera",
+   "debut_ms": 3854,
+   "duree_ms": 408
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4276,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4343,
+   "duree_ms": 149
+  },
+  {
+   "texte": "amis",
+   "debut_ms": 4507,
+   "duree_ms": 435
+  }
+ ]
+}

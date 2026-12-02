@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0301-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le matin reste le meilleur moment. Si tu dois récolter le soir, attends la fin de la chaleur.",
+ "texte_prononce": "Le matin reste le meilleur moment. Si tu dois récolter le soir, attends la fin de la chaleur.",
+ "substitutions": [],
+ "duree_ms": 7080,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 308,
+   "duree_ms": 367
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 689,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1001,
+   "duree_ms": 82
+  },
+  {
+   "texte": "meilleur",
+   "debut_ms": 1096,
+   "duree_ms": 353
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 1463,
+   "duree_ms": 394
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 2799,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3057,
+   "duree_ms": 136
+  },
+  {
+   "texte": "dois",
+   "debut_ms": 3207,
+   "duree_ms": 163
+  },
+  {
+   "texte": "récolter",
+   "debut_ms": 3383,
+   "duree_ms": 476
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3872,
+   "duree_ms": 136
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 4022,
+   "duree_ms": 408
+  },
+  {
+   "texte": "attends",
+   "debut_ms": 4715,
+   "duree_ms": 231
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4959,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 5095,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5312,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5421,
+   "duree_ms": 95
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 5530,
+   "duree_ms": 611
+  }
+ ]
+}

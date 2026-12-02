@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le reçu prouve qu'on a payé. Le devis annonce le prix avant le travail.",
+ "texte_prononce": "Le reçu prouve qu'on a payé. Le devis annonce le prix avant le travail.",
+ "substitutions": [],
+ "duree_ms": 5832,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "reçu",
+   "debut_ms": 322,
+   "duree_ms": 312
+  },
+  {
+   "texte": "prouve",
+   "debut_ms": 648,
+   "duree_ms": 299
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 960,
+   "duree_ms": 136
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1110,
+   "duree_ms": 109
+  },
+  {
+   "texte": "payé",
+   "debut_ms": 1232,
+   "duree_ms": 421
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2595,
+   "duree_ms": 204
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 2812,
+   "duree_ms": 299
+  },
+  {
+   "texte": "annonce",
+   "debut_ms": 3125,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3492,
+   "duree_ms": 136
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3641,
+   "duree_ms": 245
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3899,
+   "duree_ms": 217
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4130,
+   "duree_ms": 95
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 4239,
+   "duree_ms": 625
+  }
+ ]
+}

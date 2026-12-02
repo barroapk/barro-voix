@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0202-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'important, c'est de verser au pied, sans jet fort.",
+ "texte_prononce": "L'important, c'est de verser au pied, sans jet fort.",
+ "substitutions": [],
+ "duree_ms": 4224,
+ "reperes": [
+  {
+   "texte": "L'important",
+   "debut_ms": 104,
+   "duree_ms": 679
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1096,
+   "duree_ms": 109
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1218,
+   "duree_ms": 136
+  },
+  {
+   "texte": "verser",
+   "debut_ms": 1368,
+   "duree_ms": 380
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1762,
+   "duree_ms": 82
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 1857,
+   "duree_ms": 326
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2428,
+   "duree_ms": 149
+  },
+  {
+   "texte": "jet",
+   "debut_ms": 2591,
+   "duree_ms": 163
+  },
+  {
+   "texte": "fort",
+   "debut_ms": 2767,
+   "duree_ms": 503
+  }
+ ]
+}

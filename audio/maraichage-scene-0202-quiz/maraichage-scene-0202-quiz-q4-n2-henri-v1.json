@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trop d'eau, c'est de l'eau perdue, et les racines peuvent pourrir.",
+ "texte_prononce": "Trop d'eau, c'est de l'eau perdue, et les racines peuvent pourrir.",
+ "substitutions": [],
+ "duree_ms": 4368,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 362,
+   "duree_ms": 245
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 879,
+   "duree_ms": 109
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1001,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1110,
+   "duree_ms": 122
+  },
+  {
+   "texte": "perdue",
+   "debut_ms": 1246,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2047,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2102,
+   "duree_ms": 82
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 2197,
+   "duree_ms": 408
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 2618,
+   "duree_ms": 204
+  },
+  {
+   "texte": "pourrir",
+   "debut_ms": 2835,
+   "duree_ms": 584
+  }
+ ]
+}

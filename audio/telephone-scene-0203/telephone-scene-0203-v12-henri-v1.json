@@ -1,0 +1,147 @@
+{
+ "scene": "telephone-scene-0203",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, trouve le modèle exact de trois téléphones de ta famille, dans les paramètres. Dans la prochaine leçon, nous réglerons les pannes de logiciel.",
+ "texte_prononce": "Avant la prochaine leçon, trouve le modèle exact de trois téléphones de ta famille, dans les paramètres. Dans la prochaine leçon, nous réglerons les pannes de logiciel.",
+ "substitutions": [],
+ "duree_ms": 10128,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 888,
+   "duree_ms": 400
+  },
+  {
+   "texte": "trouve",
+   "debut_ms": 1625,
+   "duree_ms": 225
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1862,
+   "duree_ms": 100
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 1975,
+   "duree_ms": 288
+  },
+  {
+   "texte": "exact",
+   "debut_ms": 2275,
+   "duree_ms": 400
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 2812,
+   "duree_ms": 200
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 3025,
+   "duree_ms": 462
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3500,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3625,
+   "duree_ms": 125
+  },
+  {
+   "texte": "famille",
+   "debut_ms": 3762,
+   "duree_ms": 450
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4475,
+   "duree_ms": 88
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4575,
+   "duree_ms": 88
+  },
+  {
+   "texte": "paramètres",
+   "debut_ms": 4675,
+   "duree_ms": 700
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 6238,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6425,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 6525,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6912,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7512,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réglerons",
+   "debut_ms": 7625,
+   "duree_ms": 425
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8062,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pannes",
+   "debut_ms": 8188,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8438,
+   "duree_ms": 100
+  },
+  {
+   "texte": "logiciel",
+   "debut_ms": 8550,
+   "duree_ms": 700
+  }
+ ]
+}

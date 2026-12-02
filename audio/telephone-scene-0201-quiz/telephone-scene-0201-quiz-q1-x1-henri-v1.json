@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On commence toujours par le plus simple.",
+ "texte_prononce": "On commence toujours par le plus simple.",
+ "substitutions": [],
+ "duree_ms": 3072,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 281,
+   "duree_ms": 408
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 702,
+   "duree_ms": 408
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1123,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1286,
+   "duree_ms": 95
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1395,
+   "duree_ms": 190
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 1599,
+   "duree_ms": 516
+  }
+ ]
+}

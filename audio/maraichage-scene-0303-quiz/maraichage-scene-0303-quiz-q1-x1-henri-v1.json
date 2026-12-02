@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On additionne toutes les dépenses de la culture.",
+ "texte_prononce": "On additionne toutes les dépenses de la culture.",
+ "substitutions": [],
+ "duree_ms": 3528,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "additionne",
+   "debut_ms": 281,
+   "duree_ms": 571
+  },
+  {
+   "texte": "toutes",
+   "debut_ms": 865,
+   "duree_ms": 245
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1123,
+   "duree_ms": 82
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1218,
+   "duree_ms": 448
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1680,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1789,
+   "duree_ms": 82
+  },
+  {
+   "texte": "culture",
+   "debut_ms": 1884,
+   "duree_ms": 693
+  }
+ ]
+}

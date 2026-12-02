@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Laver, c'est nettoyer. Calibrer, c'est ranger par taille.",
+ "texte_prononce": "Laver, c'est nettoyer. Calibrer, c'est ranger par taille.",
+ "substitutions": [],
+ "duree_ms": 5544,
+ "reperes": [
+  {
+   "texte": "Laver",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 824,
+   "duree_ms": 136
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 974,
+   "duree_ms": 625
+  },
+  {
+   "texte": "Calibrer",
+   "debut_ms": 2541,
+   "duree_ms": 584
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3424,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ranger",
+   "debut_ms": 3573,
+   "duree_ms": 326
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3913,
+   "duree_ms": 204
+  },
+  {
+   "texte": "taille",
+   "debut_ms": 4130,
+   "duree_ms": 462
+  }
+ ]
+}

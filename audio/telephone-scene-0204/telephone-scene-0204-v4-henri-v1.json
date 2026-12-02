@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0204",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Premier geste : redémarre le téléphone. S'il est bloqué, fais un redémarrage forcé, souvent par un appui long sur le bouton marche-arrêt, parfois avec un bouton du volume. Cela dépend du modèle.",
+ "texte_prononce": "Premier geste : redémarre le téléphone. S'il est bloqué, fais un redémarrage forcé, souvent par un appui long sur le bouton marche-arrêt, parfois avec un bouton du volume. Cela dépend du modèle.",
+ "substitutions": [],
+ "duree_ms": 12912,
+ "reperes": [
+  {
+   "texte": "Premier",
+   "debut_ms": 100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 462,
+   "duree_ms": 375
+  },
+  {
+   "texte": "redémarre",
+   "debut_ms": 1088,
+   "duree_ms": 450
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1662,
+   "duree_ms": 662
+  },
+  {
+   "texte": "S'il",
+   "debut_ms": 3188,
+   "duree_ms": 288
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3488,
+   "duree_ms": 50
+  },
+  {
+   "texte": "bloqué",
+   "debut_ms": 3550,
+   "duree_ms": 475
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 4300,
+   "duree_ms": 162
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4475,
+   "duree_ms": 88
+  },
+  {
+   "texte": "redémarrage",
+   "debut_ms": 4575,
+   "duree_ms": 512
+  },
+  {
+   "texte": "forcé",
+   "debut_ms": 5100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 5862,
+   "duree_ms": 288
+  },
+  {
+   "texte": "par",
+   "debut_ms": 6162,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6362,
+   "duree_ms": 38
+  },
+  {
+   "texte": "appui",
+   "debut_ms": 6412,
+   "duree_ms": 275
+  },
+  {
+   "texte": "long",
+   "debut_ms": 6700,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 6850,
+   "duree_ms": 162
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7025,
+   "duree_ms": 88
+  },
+  {
+   "texte": "bouton",
+   "debut_ms": 7125,
+   "duree_ms": 262
+  },
+  {
+   "texte": "marche-arrêt",
+   "debut_ms": 7400,
+   "duree_ms": 550
+  },
+  {
+   "texte": "parfois",
+   "debut_ms": 8275,
+   "duree_ms": 400
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 8688,
+   "duree_ms": 225
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8925,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bouton",
+   "debut_ms": 9012,
+   "duree_ms": 288
+  },
+  {
+   "texte": "du",
+   "debut_ms": 9312,
+   "duree_ms": 112
+  },
+  {
+   "texte": "volume",
+   "debut_ms": 9438,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Cela",
+   "debut_ms": 10800,
+   "duree_ms": 275
+  },
+  {
+   "texte": "dépend",
+   "debut_ms": 11088,
+   "duree_ms": 300
+  },
+  {
+   "texte": "du",
+   "debut_ms": 11400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 11525,
+   "duree_ms": 525
+  }
+ ]
+}

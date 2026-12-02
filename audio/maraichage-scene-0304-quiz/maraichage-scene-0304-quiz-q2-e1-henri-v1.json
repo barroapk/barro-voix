@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel est l'avantage de vendre aux revendeuses ?",
+ "texte_prononce": "Quel est l'avantage de vendre aux revendeuses ?",
+ "substitutions": [],
+ "duree_ms": 2880,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "est",
+   "debut_ms": 300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "l'avantage",
+   "debut_ms": 338,
+   "duree_ms": 475
+  },
+  {
+   "texte": "de",
+   "debut_ms": 825,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 975,
+   "duree_ms": 262
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 1250,
+   "duree_ms": 38
+  },
+  {
+   "texte": "revendeuses",
+   "debut_ms": 1300,
+   "duree_ms": 688
+  }
+ ]
+}

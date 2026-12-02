@@ -1,0 +1,127 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Tes légumes mangent la terre de ta planche. Si tu ne la nourris pas, elle s'épuise, et chaque récolte devient plus petite.",
+ "texte_prononce": "Bonjour ! Tes légumes mangent la terre de ta planche. Si tu ne la nourris pas, elle s'épuise, et chaque récolte devient plus petite.",
+ "substitutions": [],
+ "duree_ms": 9480,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Tes",
+   "debut_ms": 1600,
+   "duree_ms": 162
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1775,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 2100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2375,
+   "duree_ms": 125
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2512,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2738,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2850,
+   "duree_ms": 125
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 2988,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 4425,
+   "duree_ms": 225
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4662,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4800,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4900,
+   "duree_ms": 62
+  },
+  {
+   "texte": "nourris",
+   "debut_ms": 4975,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5262,
+   "duree_ms": 238
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 5762,
+   "duree_ms": 150
+  },
+  {
+   "texte": "s'épuise",
+   "debut_ms": 5925,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6725,
+   "duree_ms": 75
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 6812,
+   "duree_ms": 238
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 7062,
+   "duree_ms": 425
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 7500,
+   "duree_ms": 325
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 7838,
+   "duree_ms": 138
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 7988,
+   "duree_ms": 612
+  }
+ ]
+}

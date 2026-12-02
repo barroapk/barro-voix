@@ -1,0 +1,132 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant de réparer, on fait toujours le diagnostic : chercher la vraie cause de la panne, pas à pas, en commençant par le plus simple.",
+ "texte_prononce": "Avant de réparer, on fait toujours le diagnostic : chercher la vraie cause de la panne, pas à pas, en commençant par le plus simple.",
+ "substitutions": [],
+ "duree_ms": 7824,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réparer",
+   "debut_ms": 488,
+   "duree_ms": 512
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1250,
+   "duree_ms": 50
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1312,
+   "duree_ms": 162
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 1488,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1825,
+   "duree_ms": 88
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 1925,
+   "duree_ms": 675
+  },
+  {
+   "texte": "chercher",
+   "debut_ms": 2850,
+   "duree_ms": 338
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3200,
+   "duree_ms": 100
+  },
+  {
+   "texte": "vraie",
+   "debut_ms": 3312,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cause",
+   "debut_ms": 3525,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3775,
+   "duree_ms": 100
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3888,
+   "duree_ms": 100
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 4000,
+   "duree_ms": 338
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4662,
+   "duree_ms": 125
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4800,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4938,
+   "duree_ms": 212
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5450,
+   "duree_ms": 75
+  },
+  {
+   "texte": "commençant",
+   "debut_ms": 5538,
+   "duree_ms": 488
+  },
+  {
+   "texte": "par",
+   "debut_ms": 6038,
+   "duree_ms": 162
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6212,
+   "duree_ms": 88
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6312,
+   "duree_ms": 188
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 6512,
+   "duree_ms": 450
+  }
+ ]
+}

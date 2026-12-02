@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Laisse environ trente centimètres entre deux poquets. Pour le haricot, une graine par poquet suffit, à un ou deux centimètres de profondeur.",
+ "texte_prononce": "Laisse environ trente centimètres entre deux poquets. Pour le haricot, une graine par poquet suffit, à un ou deux centimètres de profondeur.",
+ "substitutions": [],
+ "duree_ms": 8808,
+ "reperes": [
+  {
+   "texte": "Laisse",
+   "debut_ms": 100,
+   "duree_ms": 275
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 388,
+   "duree_ms": 362
+  },
+  {
+   "texte": "trente",
+   "debut_ms": 762,
+   "duree_ms": 288
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 1062,
+   "duree_ms": 550
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 1625,
+   "duree_ms": 238
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1875,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poquets",
+   "debut_ms": 2025,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 3338,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "haricot",
+   "debut_ms": 3662,
+   "duree_ms": 475
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4438,
+   "duree_ms": 125
+  },
+  {
+   "texte": "graine",
+   "debut_ms": 4575,
+   "duree_ms": 300
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4888,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poquet",
+   "debut_ms": 5062,
+   "duree_ms": 300
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 5375,
+   "duree_ms": 412
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6062,
+   "duree_ms": 112
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6188,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6262,
+   "duree_ms": 88
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 6362,
+   "duree_ms": 162
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 6538,
+   "duree_ms": 575
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "profondeur",
+   "debut_ms": 7225,
+   "duree_ms": 700
+  }
+ ]
+}

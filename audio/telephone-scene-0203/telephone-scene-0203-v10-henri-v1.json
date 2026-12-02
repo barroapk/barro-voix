@@ -1,0 +1,147 @@
+{
+ "scene": "telephone-scene-0203",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il rebranche la batterie et allume. Avant de refermer, il teste tout : l'image, la lumière, et le tactile dans tous les coins, en glissant un doigt partout.",
+ "texte_prononce": "Il rebranche la batterie et allume. Avant de refermer, il teste tout : l'image, la lumière, et le tactile dans tous les coins, en glissant un doigt partout.",
+ "substitutions": [],
+ "duree_ms": 10320,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "rebranche",
+   "debut_ms": 312,
+   "duree_ms": 488
+  },
+  {
+   "texte": "la",
+   "debut_ms": 812,
+   "duree_ms": 100
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 925,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1350,
+   "duree_ms": 75
+  },
+  {
+   "texte": "allume",
+   "debut_ms": 1438,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 2750,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3038,
+   "duree_ms": 100
+  },
+  {
+   "texte": "refermer",
+   "debut_ms": 3150,
+   "duree_ms": 562
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "teste",
+   "debut_ms": 4125,
+   "duree_ms": 312
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4450,
+   "duree_ms": 225
+  },
+  {
+   "texte": "l'image",
+   "debut_ms": 4962,
+   "duree_ms": 488
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5725,
+   "duree_ms": 138
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 5875,
+   "duree_ms": 500
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6675,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6712,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tactile",
+   "debut_ms": 6838,
+   "duree_ms": 425
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 7275,
+   "duree_ms": 150
+  },
+  {
+   "texte": "tous",
+   "debut_ms": 7438,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7600,
+   "duree_ms": 112
+  },
+  {
+   "texte": "coins",
+   "debut_ms": 7725,
+   "duree_ms": 300
+  },
+  {
+   "texte": "en",
+   "debut_ms": 8288,
+   "duree_ms": 75
+  },
+  {
+   "texte": "glissant",
+   "debut_ms": 8375,
+   "duree_ms": 400
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8788,
+   "duree_ms": 50
+  },
+  {
+   "texte": "doigt",
+   "debut_ms": 8850,
+   "duree_ms": 138
+  },
+  {
+   "texte": "partout",
+   "debut_ms": 9000,
+   "duree_ms": 450
+  }
+ ]
+}

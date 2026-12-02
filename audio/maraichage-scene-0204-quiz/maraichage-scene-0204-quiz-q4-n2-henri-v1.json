@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le jour du marché n'a rien à voir : c'est le temps à attendre après un traitement.",
+ "texte_prononce": "Le jour du marché n'a rien à voir : c'est le temps à attendre après un traitement.",
+ "substitutions": [],
+ "duree_ms": 5017,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 322,
+   "duree_ms": 217
+  },
+  {
+   "texte": "du",
+   "debut_ms": 553,
+   "duree_ms": 95
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 661,
+   "duree_ms": 326
+  },
+  {
+   "texte": "n'a",
+   "debut_ms": 1001,
+   "duree_ms": 109
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1123,
+   "duree_ms": 204
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1341,
+   "duree_ms": 122
+  },
+  {
+   "texte": "voir",
+   "debut_ms": 1477,
+   "duree_ms": 421
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2183,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2333,
+   "duree_ms": 136
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 2482,
+   "duree_ms": 204
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2699,
+   "duree_ms": 68
+  },
+  {
+   "texte": "attendre",
+   "debut_ms": 2781,
+   "duree_ms": 380
+  },
+  {
+   "texte": "après",
+   "debut_ms": 3175,
+   "duree_ms": 272
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3460,
+   "duree_ms": 54
+  },
+  {
+   "texte": "traitement",
+   "debut_ms": 3528,
+   "duree_ms": 530
+  }
+ ]
+}

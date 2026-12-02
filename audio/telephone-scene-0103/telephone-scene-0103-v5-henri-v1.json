@@ -1,0 +1,147 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ton plan de travail doit être propre, bien éclairé, et sans boisson à côté. Pose un tissu clair : une petite vis tombée s'y voit tout de suite.",
+ "texte_prononce": "Ton plan de travail doit être propre, bien éclairé, et sans boisson à côté. Pose un tissu clair : une petite vis tombée s'y voit tout de suite.",
+ "substitutions": [],
+ "duree_ms": 9336,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "plan",
+   "debut_ms": 300,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 512,
+   "duree_ms": 112
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 638,
+   "duree_ms": 362
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 1012,
+   "duree_ms": 150
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1175,
+   "duree_ms": 300
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1488,
+   "duree_ms": 400
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2088,
+   "duree_ms": 188
+  },
+  {
+   "texte": "éclairé",
+   "debut_ms": 2288,
+   "duree_ms": 525
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3062,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 3150,
+   "duree_ms": 162
+  },
+  {
+   "texte": "boisson",
+   "debut_ms": 3325,
+   "duree_ms": 325
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3662,
+   "duree_ms": 75
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 3750,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Pose",
+   "debut_ms": 5062,
+   "duree_ms": 262
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5338,
+   "duree_ms": 62
+  },
+  {
+   "texte": "tissu",
+   "debut_ms": 5412,
+   "duree_ms": 300
+  },
+  {
+   "texte": "clair",
+   "debut_ms": 5725,
+   "duree_ms": 388
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6425,
+   "duree_ms": 100
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 6538,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 6862,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tombée",
+   "debut_ms": 7075,
+   "duree_ms": 288
+  },
+  {
+   "texte": "s'y",
+   "debut_ms": 7375,
+   "duree_ms": 162
+  },
+  {
+   "texte": "voit",
+   "debut_ms": 7550,
+   "duree_ms": 188
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 7750,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7900,
+   "duree_ms": 88
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 8000,
+   "duree_ms": 450
+  }
+ ]
+}

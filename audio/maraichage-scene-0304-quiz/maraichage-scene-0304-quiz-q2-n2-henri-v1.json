@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les revendeuses sont une sorte de clients parmi d'autres. Garde aussi tes clients du marché.",
+ "texte_prononce": "Les revendeuses sont une sorte de clients parmi d'autres. Garde aussi tes clients du marché.",
+ "substitutions": [],
+ "duree_ms": 6648,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "revendeuses",
+   "debut_ms": 322,
+   "duree_ms": 557
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 892,
+   "duree_ms": 136
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1042,
+   "duree_ms": 204
+  },
+  {
+   "texte": "sorte",
+   "debut_ms": 1259,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1572,
+   "duree_ms": 136
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1721,
+   "duree_ms": 340
+  },
+  {
+   "texte": "parmi",
+   "debut_ms": 2074,
+   "duree_ms": 326
+  },
+  {
+   "texte": "d'autres",
+   "debut_ms": 2414,
+   "duree_ms": 516
+  },
+  {
+   "texte": "Garde",
+   "debut_ms": 3886,
+   "duree_ms": 367
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 4266,
+   "duree_ms": 272
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4552,
+   "duree_ms": 136
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 4701,
+   "duree_ms": 326
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5041,
+   "duree_ms": 109
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 5163,
+   "duree_ms": 543
+  }
+ ]
+}

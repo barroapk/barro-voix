@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le nom et le numéro permettent d'appeler le client.",
+ "texte_prononce": "Le nom et le numéro permettent d'appeler le client.",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "nom",
+   "debut_ms": 335,
+   "duree_ms": 204
+  },
+  {
+   "texte": "et",
+   "debut_ms": 553,
+   "duree_ms": 68
+  },
+  {
+   "texte": "le",
+   "debut_ms": 634,
+   "duree_ms": 82
+  },
+  {
+   "texte": "numéro",
+   "debut_ms": 729,
+   "duree_ms": 394
+  },
+  {
+   "texte": "permettent",
+   "debut_ms": 1137,
+   "duree_ms": 394
+  },
+  {
+   "texte": "d'appeler",
+   "debut_ms": 1545,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1925,
+   "duree_ms": 109
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2047,
+   "duree_ms": 476
+  }
+ ]
+}

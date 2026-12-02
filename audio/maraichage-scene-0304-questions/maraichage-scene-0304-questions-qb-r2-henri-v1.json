@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0304-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Note chaque crédit dans ton cahier, et garde le crédit pour les clients de confiance.",
+ "texte_prononce": "Note chaque crédit dans ton cahier, et garde le crédit pour les clients de confiance.",
+ "substitutions": [],
+ "duree_ms": 5616,
+ "reperes": [
+  {
+   "texte": "Note",
+   "debut_ms": 104,
+   "duree_ms": 326
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 444,
+   "duree_ms": 258
+  },
+  {
+   "texte": "crédit",
+   "debut_ms": 716,
+   "duree_ms": 326
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1055,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1205,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 1382,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2170,
+   "duree_ms": 95
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 2278,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2564,
+   "duree_ms": 122
+  },
+  {
+   "texte": "crédit",
+   "debut_ms": 2699,
+   "duree_ms": 421
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3134,
+   "duree_ms": 177
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3324,
+   "duree_ms": 82
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 3420,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3746,
+   "duree_ms": 109
+  },
+  {
+   "texte": "confiance",
+   "debut_ms": 3868,
+   "duree_ms": 802
+  }
+ ]
+}

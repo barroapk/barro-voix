@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0101-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Commence avec le kit de base, puis achète d'autres outils avec l'argent de tes premières réparations.",
+ "texte_prononce": "Commence avec le kit de base, puis achète d'autres outils avec l'argent de tes premières réparations.",
+ "substitutions": [],
+ "duree_ms": 6240,
+ "reperes": [
+  {
+   "texte": "Commence",
+   "debut_ms": 104,
+   "duree_ms": 448
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 566,
+   "duree_ms": 258
+  },
+  {
+   "texte": "le",
+   "debut_ms": 838,
+   "duree_ms": 109
+  },
+  {
+   "texte": "kit",
+   "debut_ms": 960,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1191,
+   "duree_ms": 149
+  },
+  {
+   "texte": "base",
+   "debut_ms": 1354,
+   "duree_ms": 394
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 2047,
+   "duree_ms": 163
+  },
+  {
+   "texte": "achète",
+   "debut_ms": 2224,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'autres",
+   "debut_ms": 2550,
+   "duree_ms": 326
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 2890,
+   "duree_ms": 340
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3243,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 3488,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3854,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 3990,
+   "duree_ms": 149
+  },
+  {
+   "texte": "premières",
+   "debut_ms": 4153,
+   "duree_ms": 380
+  },
+  {
+   "texte": "réparations",
+   "debut_ms": 4547,
+   "duree_ms": 747
+  }
+ ]
+}

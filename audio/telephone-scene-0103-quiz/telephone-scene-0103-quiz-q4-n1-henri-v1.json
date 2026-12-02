@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mélangées, tu ne sais plus où va chaque vis. Une vis trop longue peut abîmer la carte mère.",
+ "texte_prononce": "Mélangées, tu ne sais plus où va chaque vis. Une vis trop longue peut abîmer la carte mère.",
+ "substitutions": [],
+ "duree_ms": 7104,
+ "reperes": [
+  {
+   "texte": "Mélangées",
+   "debut_ms": 104,
+   "duree_ms": 693
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1151,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1314,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 1449,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1612,
+   "duree_ms": 204
+  },
+  {
+   "texte": "où",
+   "debut_ms": 1830,
+   "duree_ms": 68
+  },
+  {
+   "texte": "va",
+   "debut_ms": 1911,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2074,
+   "duree_ms": 245
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 2333,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 3777,
+   "duree_ms": 217
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 4008,
+   "duree_ms": 245
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 4266,
+   "duree_ms": 190
+  },
+  {
+   "texte": "longue",
+   "debut_ms": 4470,
+   "duree_ms": 231
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 4715,
+   "duree_ms": 136
+  },
+  {
+   "texte": "abîmer",
+   "debut_ms": 4864,
+   "duree_ms": 367
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5245,
+   "duree_ms": 109
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 5367,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 5693,
+   "duree_ms": 476
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une boîte à cases, ou un dessin du téléphone, garde le bon ordre.",
+ "texte_prononce": "Une boîte à cases, ou un dessin du téléphone, garde le bon ordre.",
+ "substitutions": [],
+ "duree_ms": 5160,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 349,
+   "duree_ms": 272
+  },
+  {
+   "texte": "à",
+   "debut_ms": 634,
+   "duree_ms": 68
+  },
+  {
+   "texte": "cases",
+   "debut_ms": 716,
+   "duree_ms": 448
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1463,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1572,
+   "duree_ms": 82
+  },
+  {
+   "texte": "dessin",
+   "debut_ms": 1667,
+   "duree_ms": 326
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2007,
+   "duree_ms": 122
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2142,
+   "duree_ms": 639
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 3121,
+   "duree_ms": 285
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3420,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 3542,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ordre",
+   "debut_ms": 3732,
+   "duree_ms": 462
+  }
+ ]
+}

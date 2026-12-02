@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi les clients viennent-ils chez le réparateur ?",
+ "texte_prononce": "Pourquoi les clients viennent-ils chez le réparateur ?",
+ "substitutions": [],
+ "duree_ms": 3264,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 462,
+   "duree_ms": 88
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 562,
+   "duree_ms": 325
+  },
+  {
+   "texte": "viennent-ils",
+   "debut_ms": 900,
+   "duree_ms": 400
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 1312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1462,
+   "duree_ms": 75
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 1550,
+   "duree_ms": 838
+  }
+ ]
+}

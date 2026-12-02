@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand l'oignon est-il prêt ?",
+ "texte_prononce": "Quand l'oignon est-il prêt ?",
+ "substitutions": [],
+ "duree_ms": 2016,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 288,
+   "duree_ms": 288
+  },
+  {
+   "texte": "est-il",
+   "debut_ms": 588,
+   "duree_ms": 250
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 850,
+   "duree_ms": 300
+  }
+ ]
+}

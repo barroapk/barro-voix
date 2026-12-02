@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pas tout à fait.",
+ "texte_prononce": "Pas tout à fait.",
+ "substitutions": [],
+ "duree_ms": 1872,
+ "reperes": [
+  {
+   "texte": "Pas",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 275,
+   "duree_ms": 138
+  },
+  {
+   "texte": "à",
+   "debut_ms": 425,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 575,
+   "duree_ms": 288
+  }
+ ]
+}

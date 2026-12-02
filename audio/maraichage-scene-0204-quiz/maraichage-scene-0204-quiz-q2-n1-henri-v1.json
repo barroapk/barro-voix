@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Laissée au pied, la maladie peut passer aux autres feuilles et aux autres plants.",
+ "texte_prononce": "Laissée au pied, la maladie peut passer aux autres feuilles et aux autres plants.",
+ "substitutions": [],
+ "duree_ms": 4968,
+ "reperes": [
+  {
+   "texte": "Laissée",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "au",
+   "debut_ms": 593,
+   "duree_ms": 95
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 702,
+   "duree_ms": 353
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1409,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 1517,
+   "duree_ms": 408
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1939,
+   "duree_ms": 149
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 2102,
+   "duree_ms": 353
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 2468,
+   "duree_ms": 82
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 2564,
+   "duree_ms": 340
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 2917,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3202,
+   "duree_ms": 54
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 3270,
+   "duree_ms": 68
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 3352,
+   "duree_ms": 312
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 3678,
+   "duree_ms": 340
+  }
+ ]
+}

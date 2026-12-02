@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0303-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Écoute-le calmement, sans te fâcher. Regarde le devis et la garantie ensemble.",
+ "texte_prononce": "Écoute-le calmement, sans te fâcher. Regarde le devis et la garantie ensemble.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Écoute-le",
+   "debut_ms": 104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "calmement",
+   "debut_ms": 634,
+   "duree_ms": 584
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1531,
+   "duree_ms": 136
+  },
+  {
+   "texte": "te",
+   "debut_ms": 1680,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fâcher",
+   "debut_ms": 1843,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Regarde",
+   "debut_ms": 3274,
+   "duree_ms": 530
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3818,
+   "duree_ms": 109
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 3940,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4307,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4361,
+   "duree_ms": 122
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 4497,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 5014,
+   "duree_ms": 611
+  }
+ ]
+}

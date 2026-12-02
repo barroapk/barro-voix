@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On glisse la spatule doucement pour décoller.",
+ "texte_prononce": "On glisse la spatule doucement pour décoller.",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "glisse",
+   "debut_ms": 295,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 621,
+   "duree_ms": 136
+  },
+  {
+   "texte": "spatule",
+   "debut_ms": 770,
+   "duree_ms": 408
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 1191,
+   "duree_ms": 448
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1653,
+   "duree_ms": 204
+  },
+  {
+   "texte": "décoller",
+   "debut_ms": 1871,
+   "duree_ms": 543
+  }
+ ]
+}

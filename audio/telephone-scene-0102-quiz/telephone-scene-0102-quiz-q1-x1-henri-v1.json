@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La carte mère est une plaque couverte de petites puces.",
+ "texte_prononce": "La carte mère est une plaque couverte de petites puces.",
+ "substitutions": [],
+ "duree_ms": 3912,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 335,
+   "duree_ms": 340
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 689,
+   "duree_ms": 231
+  },
+  {
+   "texte": "est",
+   "debut_ms": 933,
+   "duree_ms": 41
+  },
+  {
+   "texte": "une",
+   "debut_ms": 988,
+   "duree_ms": 217
+  },
+  {
+   "texte": "plaque",
+   "debut_ms": 1218,
+   "duree_ms": 245
+  },
+  {
+   "texte": "couverte",
+   "debut_ms": 1477,
+   "duree_ms": 462
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1952,
+   "duree_ms": 122
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 2088,
+   "duree_ms": 326
+  },
+  {
+   "texte": "puces",
+   "debut_ms": 2428,
+   "duree_ms": 530
+  }
+ ]
+}

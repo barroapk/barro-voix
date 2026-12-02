@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si un bon câble et un bon nettoyage ne changent rien, le connecteur est usé.",
+ "texte_prononce": "Si un bon câble et un bon nettoyage ne changent rien, le connecteur est usé.",
+ "substitutions": [],
+ "duree_ms": 5208,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "un",
+   "debut_ms": 390,
+   "duree_ms": 82
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 485,
+   "duree_ms": 177
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 675,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1042,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1151,
+   "duree_ms": 82
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 1246,
+   "duree_ms": 163
+  },
+  {
+   "texte": "nettoyage",
+   "debut_ms": 1422,
+   "duree_ms": 571
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2007,
+   "duree_ms": 149
+  },
+  {
+   "texte": "changent",
+   "debut_ms": 2170,
+   "duree_ms": 285
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 2468,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3066,
+   "duree_ms": 122
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 3202,
+   "duree_ms": 516
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3732,
+   "duree_ms": 54
+  },
+  {
+   "texte": "usé",
+   "debut_ms": 3800,
+   "duree_ms": 462
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "scene": "telephone-scene-0301",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, repère deux ou trois emplacements près de chez toi, et compte les passants. Dans la prochaine leçon, nous fixerons tes prix.",
+ "texte_prononce": "Avant la prochaine leçon, repère deux ou trois emplacements près de chez toi, et compte les passants. Dans la prochaine leçon, nous fixerons tes prix.",
+ "substitutions": [],
+ "duree_ms": 9048,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 888,
+   "duree_ms": 400
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 1575,
+   "duree_ms": 388
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 2225,
+   "duree_ms": 212
+  },
+  {
+   "texte": "emplacements",
+   "debut_ms": 2450,
+   "duree_ms": 512
+  },
+  {
+   "texte": "près",
+   "debut_ms": 2975,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3162,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 3300,
+   "duree_ms": 150
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 3462,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4050,
+   "duree_ms": 62
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 4125,
+   "duree_ms": 262
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4400,
+   "duree_ms": 75
+  },
+  {
+   "texte": "passants",
+   "debut_ms": 4488,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 5775,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5975,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 6075,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6475,
+   "duree_ms": 400
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7138,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fixerons",
+   "debut_ms": 7250,
+   "duree_ms": 450
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 7712,
+   "duree_ms": 125
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 7850,
+   "duree_ms": 325
+  }
+ ]
+}

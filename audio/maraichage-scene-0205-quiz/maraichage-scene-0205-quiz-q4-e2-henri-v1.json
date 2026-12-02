@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quel moment noter ce qu'on a fait ?",
+ "texte_prononce": "À quel moment noter ce qu'on a fait ?",
+ "substitutions": [],
+ "duree_ms": 2568,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 238,
+   "duree_ms": 200
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 450,
+   "duree_ms": 262
+  },
+  {
+   "texte": "noter",
+   "debut_ms": 725,
+   "duree_ms": 288
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1025,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 1150,
+   "duree_ms": 125
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1412,
+   "duree_ms": 275
+  }
+ ]
+}

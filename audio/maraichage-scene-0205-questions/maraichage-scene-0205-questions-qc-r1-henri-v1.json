@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0205-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Garde-le plusieurs saisons : en comparant, tu vois quel légume et quelle saison rapportent le plus.",
+ "texte_prononce": "Garde-le plusieurs saisons : en comparant, tu vois quel légume et quelle saison rapportent le plus.",
+ "substitutions": [],
+ "duree_ms": 6456,
+ "reperes": [
+  {
+   "texte": "Garde-le",
+   "debut_ms": 104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 634,
+   "duree_ms": 435
+  },
+  {
+   "texte": "saisons",
+   "debut_ms": 1083,
+   "duree_ms": 408
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1735,
+   "duree_ms": 68
+  },
+  {
+   "texte": "comparant",
+   "debut_ms": 1816,
+   "duree_ms": 584
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2754,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vois",
+   "debut_ms": 2903,
+   "duree_ms": 190
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 3107,
+   "duree_ms": 217
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 3338,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3718,
+   "duree_ms": 68
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 3800,
+   "duree_ms": 231
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 4045,
+   "duree_ms": 312
+  },
+  {
+   "texte": "rapportent",
+   "debut_ms": 4371,
+   "duree_ms": 448
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4833,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4955,
+   "duree_ms": 557
+  }
+ ]
+}

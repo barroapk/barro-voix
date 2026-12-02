@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "i1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Petit quiz, pour vérifier que tout est clair !",
+ "texte_prononce": "Petit quiz, pour vérifier que tout est clair !",
+ "substitutions": [],
+ "duree_ms": 3552,
+ "reperes": [
+  {
+   "texte": "Petit",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "quiz",
+   "debut_ms": 412,
+   "duree_ms": 425
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1088,
+   "duree_ms": 188
+  },
+  {
+   "texte": "vérifier",
+   "debut_ms": 1288,
+   "duree_ms": 462
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1762,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1938,
+   "duree_ms": 138
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2088,
+   "duree_ms": 125
+  },
+  {
+   "texte": "clair",
+   "debut_ms": 2225,
+   "duree_ms": 450
+  }
+ ]
+}

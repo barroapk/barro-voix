@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0201-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après avoir gratté, tapote doucement le téléphone, prise vers le bas, ou passe une brosse douce et sèche.",
+ "texte_prononce": "Après avoir gratté, tapote doucement le téléphone, prise vers le bas, ou passe une brosse douce et sèche.",
+ "substitutions": [],
+ "duree_ms": 7416,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "avoir",
+   "debut_ms": 458,
+   "duree_ms": 353
+  },
+  {
+   "texte": "gratté",
+   "debut_ms": 824,
+   "duree_ms": 516
+  },
+  {
+   "texte": "tapote",
+   "debut_ms": 1694,
+   "duree_ms": 367
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 2074,
+   "duree_ms": 408
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2496,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2618,
+   "duree_ms": 666
+  },
+  {
+   "texte": "prise",
+   "debut_ms": 3637,
+   "duree_ms": 299
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 3949,
+   "duree_ms": 190
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4153,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 4276,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4792,
+   "duree_ms": 82
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 4887,
+   "duree_ms": 231
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5132,
+   "duree_ms": 122
+  },
+  {
+   "texte": "brosse",
+   "debut_ms": 5267,
+   "duree_ms": 285
+  },
+  {
+   "texte": "douce",
+   "debut_ms": 5566,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5852,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 5933,
+   "duree_ms": 530
+  }
+ ]
+}

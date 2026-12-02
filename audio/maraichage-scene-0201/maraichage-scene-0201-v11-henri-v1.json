@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : repiquer le soir avec la motte, respecter l'écartement, et semer en place le gombo et le haricot.",
+ "texte_prononce": "Retiens : repiquer le soir avec la motte, respecter l'écartement, et semer en place le gombo et le haricot.",
+ "substitutions": [],
+ "duree_ms": 6888,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 900,
+   "duree_ms": 412
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 1462,
+   "duree_ms": 250
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1725,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1938,
+   "duree_ms": 88
+  },
+  {
+   "texte": "motte",
+   "debut_ms": 2038,
+   "duree_ms": 350
+  },
+  {
+   "texte": "respecter",
+   "debut_ms": 2675,
+   "duree_ms": 500
+  },
+  {
+   "texte": "l'écartement",
+   "debut_ms": 3188,
+   "duree_ms": 625
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4088,
+   "duree_ms": 75
+  },
+  {
+   "texte": "semer",
+   "debut_ms": 4175,
+   "duree_ms": 262
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4450,
+   "duree_ms": 100
+  },
+  {
+   "texte": "place",
+   "debut_ms": 4562,
+   "duree_ms": 262
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4838,
+   "duree_ms": 112
+  },
+  {
+   "texte": "gombo",
+   "debut_ms": 4962,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5350,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "haricot",
+   "debut_ms": 5525,
+   "duree_ms": 488
+  }
+ ]
+}

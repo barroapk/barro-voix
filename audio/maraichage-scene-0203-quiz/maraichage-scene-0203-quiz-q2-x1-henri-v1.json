@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque saison, le légume change de planche.",
+ "texte_prononce": "Chaque saison, le légume change de planche.",
+ "substitutions": [],
+ "duree_ms": 3672,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 471,
+   "duree_ms": 394
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1218,
+   "duree_ms": 109
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 1341,
+   "duree_ms": 326
+  },
+  {
+   "texte": "change",
+   "debut_ms": 1680,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1979,
+   "duree_ms": 136
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 2129,
+   "duree_ms": 598
+  }
+ ]
+}

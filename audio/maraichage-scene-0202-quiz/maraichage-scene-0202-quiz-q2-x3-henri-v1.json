@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une petite cuvette autour du pied garde l'eau au bon endroit.",
+ "texte_prononce": "Une petite cuvette autour du pied garde l'eau au bon endroit.",
+ "substitutions": [],
+ "duree_ms": 4056,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 349,
+   "duree_ms": 326
+  },
+  {
+   "texte": "cuvette",
+   "debut_ms": 689,
+   "duree_ms": 408
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 1110,
+   "duree_ms": 285
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1409,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 1545,
+   "duree_ms": 190
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 1748,
+   "duree_ms": 312
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2074,
+   "duree_ms": 163
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2251,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 2360,
+   "duree_ms": 177
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 2550,
+   "duree_ms": 543
+  }
+ ]
+}

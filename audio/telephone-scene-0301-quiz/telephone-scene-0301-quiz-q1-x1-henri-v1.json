@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Près d'un marché, d'une gare ou d'un carrefour, beaucoup de gens te voient chaque jour.",
+ "texte_prononce": "Près d'un marché, d'une gare ou d'un carrefour, beaucoup de gens te voient chaque jour.",
+ "substitutions": [],
+ "duree_ms": 5544,
+ "reperes": [
+  {
+   "texte": "Près",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 335,
+   "duree_ms": 136
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 485,
+   "duree_ms": 489
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 1314,
+   "duree_ms": 204
+  },
+  {
+   "texte": "gare",
+   "debut_ms": 1531,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1776,
+   "duree_ms": 54
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 1843,
+   "duree_ms": 149
+  },
+  {
+   "texte": "carrefour",
+   "debut_ms": 2007,
+   "duree_ms": 611
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 2917,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3229,
+   "duree_ms": 136
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 3379,
+   "duree_ms": 149
+  },
+  {
+   "texte": "te",
+   "debut_ms": 3542,
+   "duree_ms": 136
+  },
+  {
+   "texte": "voient",
+   "debut_ms": 3691,
+   "duree_ms": 163
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3868,
+   "duree_ms": 231
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 4112,
+   "duree_ms": 476
+  }
+ ]
+}

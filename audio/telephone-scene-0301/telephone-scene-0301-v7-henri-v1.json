@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0301",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde ce jeune réparateur. Il a installé sa table à l'entrée d'une boutique, juste à côté du marché du quartier.",
+ "texte_prononce": "Regarde ce jeune réparateur. Il a installé sa table à l'entrée d'une boutique, juste à côté du marché du quartier.",
+ "substitutions": [],
+ "duree_ms": 7680,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 588,
+   "duree_ms": 150
+  },
+  {
+   "texte": "jeune",
+   "debut_ms": 750,
+   "duree_ms": 212
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 975,
+   "duree_ms": 838
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 2688,
+   "duree_ms": 200
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2900,
+   "duree_ms": 38
+  },
+  {
+   "texte": "installé",
+   "debut_ms": 2950,
+   "duree_ms": 388
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 3350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "table",
+   "debut_ms": 3500,
+   "duree_ms": 250
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3762,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'entrée",
+   "debut_ms": 3812,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 4138,
+   "duree_ms": 175
+  },
+  {
+   "texte": "boutique",
+   "debut_ms": 4325,
+   "duree_ms": 462
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 5088,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5388,
+   "duree_ms": 50
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 5450,
+   "duree_ms": 300
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5762,
+   "duree_ms": 100
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 5875,
+   "duree_ms": 288
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6175,
+   "duree_ms": 100
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 6288,
+   "duree_ms": 525
+  }
+ ]
+}

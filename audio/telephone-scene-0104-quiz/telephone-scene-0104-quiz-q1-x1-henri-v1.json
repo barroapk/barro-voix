@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On écoute, on teste, on cherche la pièce en cause.",
+ "texte_prononce": "On écoute, on teste, on cherche la pièce en cause.",
+ "substitutions": [],
+ "duree_ms": 4152,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "écoute",
+   "debut_ms": 281,
+   "duree_ms": 476
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1015,
+   "duree_ms": 68
+  },
+  {
+   "texte": "teste",
+   "debut_ms": 1096,
+   "duree_ms": 380
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1680,
+   "duree_ms": 68
+  },
+  {
+   "texte": "cherche",
+   "debut_ms": 1762,
+   "duree_ms": 326
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2102,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 2251,
+   "duree_ms": 285
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2550,
+   "duree_ms": 82
+  },
+  {
+   "texte": "cause",
+   "debut_ms": 2645,
+   "duree_ms": 543
+  }
+ ]
+}

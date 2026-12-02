@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0303",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Semences : deux mille francs. Fumier : mille cinq cents. Eau et carburant : deux mille cinq cents. Transport : mille cinq cents. Petits outils : cinq cents. Total : huit mille francs CFA.",
+ "texte_prononce": "Semences : deux mille francs. Fumier : mille cinq cents. Eau et carburant : deux mille cinq cents. Transport : mille cinq cents. Petits outils : cinq cents. Total : huit mille francs CFA.",
+ "substitutions": [],
+ "duree_ms": 15216,
+ "reperes": [
+  {
+   "texte": "Semences",
+   "debut_ms": 100,
+   "duree_ms": 650
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 950,
+   "duree_ms": 138
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1275,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Fumier",
+   "debut_ms": 2450,
+   "duree_ms": 475
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 3188,
+   "duree_ms": 188
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 3388,
+   "duree_ms": 162
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 3562,
+   "duree_ms": 275
+  },
+  {
+   "texte": "Eau",
+   "debut_ms": 4700,
+   "duree_ms": 162
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4875,
+   "duree_ms": 75
+  },
+  {
+   "texte": "carburant",
+   "debut_ms": 4962,
+   "duree_ms": 588
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5825,
+   "duree_ms": 138
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 5975,
+   "duree_ms": 162
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 6150,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 6312,
+   "duree_ms": 550
+  },
+  {
+   "texte": "Transport",
+   "debut_ms": 7725,
+   "duree_ms": 638
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 8525,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 8750,
+   "duree_ms": 175
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 8938,
+   "duree_ms": 275
+  },
+  {
+   "texte": "Petits",
+   "debut_ms": 10088,
+   "duree_ms": 312
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 10412,
+   "duree_ms": 400
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 11012,
+   "duree_ms": 188
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 11212,
+   "duree_ms": 275
+  },
+  {
+   "texte": "Total",
+   "debut_ms": 12350,
+   "duree_ms": 550
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 13225,
+   "duree_ms": 138
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 13375,
+   "duree_ms": 175
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 13562,
+   "duree_ms": 200
+  },
+  {
+   "texte": "CFA",
+   "debut_ms": 13775,
+   "duree_ms": 575
+  }
+ ]
+}

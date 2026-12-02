@@ -1,0 +1,117 @@
+{
+ "scene": "telephone-scene-0204",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Désinstalle aussi les applications inconnues, surtout celles installées hors du magasin officiel : elles ralentissent le téléphone et peuvent voler des données.",
+ "texte_prononce": "Désinstalle aussi les applications inconnues, surtout celles installées hors du magasin officiel : elles ralentissent le téléphone et peuvent voler des données.",
+ "substitutions": [],
+ "duree_ms": 8328,
+ "reperes": [
+  {
+   "texte": "Désinstalle",
+   "debut_ms": 100,
+   "duree_ms": 612
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 725,
+   "duree_ms": 250
+  },
+  {
+   "texte": "les",
+   "debut_ms": 988,
+   "duree_ms": 88
+  },
+  {
+   "texte": "applications",
+   "debut_ms": 1088,
+   "duree_ms": 600
+  },
+  {
+   "texte": "inconnues",
+   "debut_ms": 1700,
+   "duree_ms": 512
+  },
+  {
+   "texte": "surtout",
+   "debut_ms": 2562,
+   "duree_ms": 338
+  },
+  {
+   "texte": "celles",
+   "debut_ms": 2912,
+   "duree_ms": 212
+  },
+  {
+   "texte": "installées",
+   "debut_ms": 3138,
+   "duree_ms": 438
+  },
+  {
+   "texte": "hors",
+   "debut_ms": 3588,
+   "duree_ms": 112
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3712,
+   "duree_ms": 88
+  },
+  {
+   "texte": "magasin",
+   "debut_ms": 3812,
+   "duree_ms": 425
+  },
+  {
+   "texte": "officiel",
+   "debut_ms": 4250,
+   "duree_ms": 562
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 5125,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ralentissent",
+   "debut_ms": 5238,
+   "duree_ms": 525
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5775,
+   "duree_ms": 125
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 5912,
+   "duree_ms": 500
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6425,
+   "duree_ms": 62
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 6500,
+   "duree_ms": 212
+  },
+  {
+   "texte": "voler",
+   "debut_ms": 6725,
+   "duree_ms": 225
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "données",
+   "debut_ms": 7088,
+   "duree_ms": 362
+  }
+ ]
+}

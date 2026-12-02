@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La rotation ne change pas l'arrosage. Elle protège la terre et les plants.",
+ "texte_prononce": "La rotation ne change pas l'arrosage. Elle protège la terre et les plants.",
+ "substitutions": [],
+ "duree_ms": 5760,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "rotation",
+   "debut_ms": 322,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 838,
+   "duree_ms": 149
+  },
+  {
+   "texte": "change",
+   "debut_ms": 1001,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1314,
+   "duree_ms": 136
+  },
+  {
+   "texte": "l'arrosage",
+   "debut_ms": 1463,
+   "duree_ms": 693
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 3098,
+   "duree_ms": 204
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 3315,
+   "duree_ms": 462
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3791,
+   "duree_ms": 136
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3940,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4266,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4321,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 4457,
+   "duree_ms": 353
+  }
+ ]
+}

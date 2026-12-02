@@ -1,0 +1,27 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce qu'une nappe ?",
+ "texte_prononce": "Qu'est-ce qu'une nappe ?",
+ "substitutions": [],
+ "duree_ms": 1872,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "qu'une",
+   "debut_ms": 325,
+   "duree_ms": 162
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 500,
+   "duree_ms": 400
+  }
+ ]
+}

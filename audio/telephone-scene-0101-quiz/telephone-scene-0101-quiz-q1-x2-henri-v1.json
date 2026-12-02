@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il va sur internet et fait tourner des applications, comme WhatsApp.",
+ "texte_prononce": "Il va sur internet et fait tourner des applications, comme WhatsApp.",
+ "substitutions": [],
+ "duree_ms": 4728,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "va",
+   "debut_ms": 322,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 485,
+   "duree_ms": 190
+  },
+  {
+   "texte": "internet",
+   "debut_ms": 689,
+   "duree_ms": 503
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1205,
+   "duree_ms": 68
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1286,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tourner",
+   "debut_ms": 1463,
+   "duree_ms": 312
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1789,
+   "duree_ms": 109
+  },
+  {
+   "texte": "applications",
+   "debut_ms": 1911,
+   "duree_ms": 788
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 2971,
+   "duree_ms": 177
+  },
+  {
+   "texte": "WhatsApp",
+   "debut_ms": 3161,
+   "duree_ms": 611
+  }
+ ]
+}

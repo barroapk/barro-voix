@@ -1,0 +1,122 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Changer une pièce sans chercher la cause, c'est dépenser l'argent du client pour rien. On teste d'abord le câble et le chargeur.",
+ "texte_prononce": "Changer une pièce sans chercher la cause, c'est dépenser l'argent du client pour rien. On teste d'abord le câble et le chargeur.",
+ "substitutions": [],
+ "duree_ms": 8664,
+ "reperes": [
+  {
+   "texte": "Changer",
+   "debut_ms": 104,
+   "duree_ms": 448
+  },
+  {
+   "texte": "une",
+   "debut_ms": 566,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 729,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1055,
+   "duree_ms": 163
+  },
+  {
+   "texte": "chercher",
+   "debut_ms": 1232,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1585,
+   "duree_ms": 122
+  },
+  {
+   "texte": "cause",
+   "debut_ms": 1721,
+   "duree_ms": 435
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2509,
+   "duree_ms": 95
+  },
+  {
+   "texte": "dépenser",
+   "debut_ms": 2618,
+   "duree_ms": 476
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 3107,
+   "duree_ms": 326
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3447,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 3583,
+   "duree_ms": 353
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3949,
+   "duree_ms": 204
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 4167,
+   "duree_ms": 340
+  },
+  {
+   "texte": "On",
+   "debut_ms": 5448,
+   "duree_ms": 149
+  },
+  {
+   "texte": "teste",
+   "debut_ms": 5611,
+   "duree_ms": 326
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 5951,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6318,
+   "duree_ms": 109
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 6440,
+   "duree_ms": 367
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6821,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6875,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 7011,
+   "duree_ms": 707
+  }
+ ]
+}

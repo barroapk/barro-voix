@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une petite vis roule et se perd vite. Range-les dans l'ordre, dans une boîte à cases.",
+ "texte_prononce": "Une petite vis roule et se perd vite. Range-les dans l'ordre, dans une boîte à cases.",
+ "substitutions": [],
+ "duree_ms": 6480,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 335,
+   "duree_ms": 353
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 702,
+   "duree_ms": 245
+  },
+  {
+   "texte": "roule",
+   "debut_ms": 960,
+   "duree_ms": 231
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1205,
+   "duree_ms": 68
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1286,
+   "duree_ms": 149
+  },
+  {
+   "texte": "perd",
+   "debut_ms": 1449,
+   "duree_ms": 231
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1694,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Range-les",
+   "debut_ms": 3098,
+   "duree_ms": 476
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3587,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'ordre",
+   "debut_ms": 3750,
+   "duree_ms": 353
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4293,
+   "duree_ms": 122
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4429,
+   "duree_ms": 190
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 4633,
+   "duree_ms": 258
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4905,
+   "duree_ms": 68
+  },
+  {
+   "texte": "cases",
+   "debut_ms": 4986,
+   "duree_ms": 530
+  }
+ ]
+}

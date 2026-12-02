@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les ventes ont leur propre partie. Les travaux, ce sont les dates et les légumes de chaque planche.",
+ "texte_prononce": "Les ventes ont leur propre partie. Les travaux, ce sont les dates et les légumes de chaque planche.",
+ "substitutions": [],
+ "duree_ms": 6864,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ventes",
+   "debut_ms": 349,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 621,
+   "duree_ms": 95
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 729,
+   "duree_ms": 177
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 920,
+   "duree_ms": 312
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 1246,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 2690,
+   "duree_ms": 190
+  },
+  {
+   "texte": "travaux",
+   "debut_ms": 2894,
+   "duree_ms": 421
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3655,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 3791,
+   "duree_ms": 149
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3954,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dates",
+   "debut_ms": 4090,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4361,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4416,
+   "duree_ms": 82
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4511,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4864,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 5027,
+   "duree_ms": 258
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 5299,
+   "duree_ms": 611
+  }
+ ]
+}

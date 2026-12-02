@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le client a le droit de savoir ce que tu poses dans son téléphone, et à quel prix.",
+ "texte_prononce": "Le client a le droit de savoir ce que tu poses dans son téléphone, et à quel prix.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "client",
+   "debut_ms": 335,
+   "duree_ms": 353
+  },
+  {
+   "texte": "a",
+   "debut_ms": 702,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 757,
+   "duree_ms": 109
+  },
+  {
+   "texte": "droit",
+   "debut_ms": 879,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1123,
+   "duree_ms": 122
+  },
+  {
+   "texte": "savoir",
+   "debut_ms": 1259,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1667,
+   "duree_ms": 136
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1816,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1966,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poses",
+   "debut_ms": 2129,
+   "duree_ms": 245
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2387,
+   "duree_ms": 149
+  },
+  {
+   "texte": "son",
+   "debut_ms": 2550,
+   "duree_ms": 149
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2713,
+   "duree_ms": 611
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3664,
+   "duree_ms": 54
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3732,
+   "duree_ms": 68
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 3814,
+   "duree_ms": 217
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4045,
+   "duree_ms": 340
+  }
+ ]
+}

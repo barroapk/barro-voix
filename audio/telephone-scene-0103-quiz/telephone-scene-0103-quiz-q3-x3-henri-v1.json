@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On la retire avec du plastique, puis on la garde dans le sable.",
+ "texte_prononce": "On la retire avec du plastique, puis on la garde dans le sable.",
+ "substitutions": [],
+ "duree_ms": 4416,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 254,
+   "duree_ms": 122
+  },
+  {
+   "texte": "retire",
+   "debut_ms": 390,
+   "duree_ms": 380
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 784,
+   "duree_ms": 204
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1001,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 1137,
+   "duree_ms": 598
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 2020,
+   "duree_ms": 190
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2224,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2292,
+   "duree_ms": 122
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 2428,
+   "duree_ms": 299
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2740,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2862,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 2985,
+   "duree_ms": 476
+  }
+ ]
+}

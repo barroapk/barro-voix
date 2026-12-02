@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La mémoire oublie vite. Avec les dates écrites, tu prévois tes récoltes.",
+ "texte_prononce": "La mémoire oublie vite. Avec les dates écrites, tu prévois tes récoltes.",
+ "substitutions": [],
+ "duree_ms": 6312,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 322,
+   "duree_ms": 380
+  },
+  {
+   "texte": "oublie",
+   "debut_ms": 716,
+   "duree_ms": 272
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1001,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Avec",
+   "debut_ms": 2418,
+   "duree_ms": 380
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2812,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dates",
+   "debut_ms": 2948,
+   "duree_ms": 231
+  },
+  {
+   "texte": "écrites",
+   "debut_ms": 3193,
+   "duree_ms": 584
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4076,
+   "duree_ms": 136
+  },
+  {
+   "texte": "prévois",
+   "debut_ms": 4226,
+   "duree_ms": 353
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4592,
+   "duree_ms": 122
+  },
+  {
+   "texte": "récoltes",
+   "debut_ms": 4728,
+   "duree_ms": 652
+  }
+ ]
+}

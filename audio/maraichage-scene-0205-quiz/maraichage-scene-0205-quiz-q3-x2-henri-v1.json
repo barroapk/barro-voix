@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quarante mille moins quinze mille font vingt-cinq mille.",
+ "texte_prononce": "Quarante mille moins quinze mille font vingt-cinq mille.",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "Quarante",
+   "debut_ms": 104,
+   "duree_ms": 394
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 512,
+   "duree_ms": 163
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 689,
+   "duree_ms": 217
+  },
+  {
+   "texte": "quinze",
+   "debut_ms": 920,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1246,
+   "duree_ms": 190
+  },
+  {
+   "texte": "font",
+   "debut_ms": 1449,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vingt-cinq",
+   "debut_ms": 1626,
+   "duree_ms": 380
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 2020,
+   "duree_ms": 380
+  }
+ ]
+}

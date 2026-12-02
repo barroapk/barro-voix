@@ -1,0 +1,157 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Aujourd'hui, on change une batterie. Dans un téléphone, c'est une batterie lithium, ou lithium-ion : une réserve d'énergie très puissante, qui peut chauffer et prendre feu si on l'abîme.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, on change une batterie. Dans un téléphone, c'est une batterie lithium, ou lithium-ion : une réserve d'énergie très puissante, qui peut chauffer et prendre feu si on l'abîme.",
+ "substitutions": [],
+ "duree_ms": 12864,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 1600,
+   "duree_ms": 575
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2362,
+   "duree_ms": 88
+  },
+  {
+   "texte": "change",
+   "debut_ms": 2462,
+   "duree_ms": 275
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2750,
+   "duree_ms": 112
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 2875,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4188,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4550,
+   "duree_ms": 612
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5475,
+   "duree_ms": 88
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5575,
+   "duree_ms": 200
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 5788,
+   "duree_ms": 312
+  },
+  {
+   "texte": "lithium",
+   "debut_ms": 6112,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6825,
+   "duree_ms": 38
+  },
+  {
+   "texte": "lithium-ion",
+   "debut_ms": 6875,
+   "duree_ms": 675
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7850,
+   "duree_ms": 112
+  },
+  {
+   "texte": "réserve",
+   "debut_ms": 7975,
+   "duree_ms": 375
+  },
+  {
+   "texte": "d'énergie",
+   "debut_ms": 8362,
+   "duree_ms": 462
+  },
+  {
+   "texte": "très",
+   "debut_ms": 8838,
+   "duree_ms": 200
+  },
+  {
+   "texte": "puissante",
+   "debut_ms": 9050,
+   "duree_ms": 538
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 9788,
+   "duree_ms": 162
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 9962,
+   "duree_ms": 150
+  },
+  {
+   "texte": "chauffer",
+   "debut_ms": 10125,
+   "duree_ms": 388
+  },
+  {
+   "texte": "et",
+   "debut_ms": 10525,
+   "duree_ms": 62
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 10600,
+   "duree_ms": 375
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 10988,
+   "duree_ms": 225
+  },
+  {
+   "texte": "si",
+   "debut_ms": 11225,
+   "duree_ms": 162
+  },
+  {
+   "texte": "on",
+   "debut_ms": 11400,
+   "duree_ms": 62
+  },
+  {
+   "texte": "l'abîme",
+   "debut_ms": 11475,
+   "duree_ms": 525
+  }
+ ]
+}

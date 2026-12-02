@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un écran, c'est quoi ?",
+ "texte_prononce": "Un écran, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2256,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 262,
+   "duree_ms": 388
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 925,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1062,
+   "duree_ms": 325
+  }
+ ]
+}

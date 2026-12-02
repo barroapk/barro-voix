@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On teste la caméra en prenant une photo, jamais en regardant les photos du client.",
+ "texte_prononce": "On teste la caméra en prenant une photo, jamais en regardant les photos du client.",
+ "substitutions": [],
+ "duree_ms": 5496,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "teste",
+   "debut_ms": 281,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 607,
+   "duree_ms": 109
+  },
+  {
+   "texte": "caméra",
+   "debut_ms": 729,
+   "duree_ms": 462
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1205,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prenant",
+   "debut_ms": 1327,
+   "duree_ms": 312
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1653,
+   "duree_ms": 122
+  },
+  {
+   "texte": "photo",
+   "debut_ms": 1789,
+   "duree_ms": 476
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 2591,
+   "duree_ms": 340
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2944,
+   "duree_ms": 95
+  },
+  {
+   "texte": "regardant",
+   "debut_ms": 3053,
+   "duree_ms": 448
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3515,
+   "duree_ms": 95
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 3623,
+   "duree_ms": 312
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3949,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4085,
+   "duree_ms": 462
+  }
+ ]
+}

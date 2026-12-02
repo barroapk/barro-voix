@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0303-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Conseille-lui de sauvegarder ses photos et d'enlever sa carte mémoire avant de te confier le téléphone.",
+ "texte_prononce": "Conseille-lui de sauvegarder ses photos et d'enlever sa carte mémoire avant de te confier le téléphone.",
+ "substitutions": [],
+ "duree_ms": 5952,
+ "reperes": [
+  {
+   "texte": "Conseille-lui",
+   "debut_ms": 104,
+   "duree_ms": 584
+  },
+  {
+   "texte": "de",
+   "debut_ms": 702,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sauvegarder",
+   "debut_ms": 852,
+   "duree_ms": 530
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1395,
+   "duree_ms": 149
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 1558,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1911,
+   "duree_ms": 68
+  },
+  {
+   "texte": "d'enlever",
+   "debut_ms": 1993,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 2360,
+   "duree_ms": 149
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 2523,
+   "duree_ms": 299
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 2835,
+   "duree_ms": 380
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3229,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3460,
+   "duree_ms": 122
+  },
+  {
+   "texte": "te",
+   "debut_ms": 3596,
+   "duree_ms": 136
+  },
+  {
+   "texte": "confier",
+   "debut_ms": 3746,
+   "duree_ms": 408
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4167,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4289,
+   "duree_ms": 707
+  }
+ ]
+}

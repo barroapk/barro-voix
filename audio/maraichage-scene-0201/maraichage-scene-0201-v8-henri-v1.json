@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le gombo et le haricot, eux, ne passent pas par la pépinière. On fait un semis direct : on sème les graines directement à leur place, dans la planche.",
+ "texte_prononce": "Le gombo et le haricot, eux, ne passent pas par la pépinière. On fait un semis direct : on sème les graines directement à leur place, dans la planche.",
+ "substitutions": [],
+ "duree_ms": 9600,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "gombo",
+   "debut_ms": 325,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 675,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 725,
+   "duree_ms": 125
+  },
+  {
+   "texte": "haricot",
+   "debut_ms": 862,
+   "duree_ms": 462
+  },
+  {
+   "texte": "eux",
+   "debut_ms": 1638,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "passent",
+   "debut_ms": 2225,
+   "duree_ms": 212
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2450,
+   "duree_ms": 138
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2600,
+   "duree_ms": 162
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2775,
+   "duree_ms": 75
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 2862,
+   "duree_ms": 725
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4450,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4600,
+   "duree_ms": 162
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4775,
+   "duree_ms": 112
+  },
+  {
+   "texte": "semis",
+   "debut_ms": 4900,
+   "duree_ms": 238
+  },
+  {
+   "texte": "direct",
+   "debut_ms": 5150,
+   "duree_ms": 462
+  },
+  {
+   "texte": "on",
+   "debut_ms": 5825,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sème",
+   "debut_ms": 5912,
+   "duree_ms": 225
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6150,
+   "duree_ms": 88
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 6250,
+   "duree_ms": 262
+  },
+  {
+   "texte": "directement",
+   "debut_ms": 6525,
+   "duree_ms": 575
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7112,
+   "duree_ms": 50
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 7175,
+   "duree_ms": 162
+  },
+  {
+   "texte": "place",
+   "debut_ms": 7350,
+   "duree_ms": 438
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 7938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 8162,
+   "duree_ms": 562
+  }
+ ]
+}

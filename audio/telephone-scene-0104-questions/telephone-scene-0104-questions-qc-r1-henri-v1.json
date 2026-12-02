@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0104-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Branche-le sur un chargeur qui marche, et attends quelques minutes : une batterie très vide met parfois du temps à réagir.",
+ "texte_prononce": "Branche-le sur un chargeur qui marche, et attends quelques minutes : une batterie très vide met parfois du temps à réagir.",
+ "substitutions": [],
+ "duree_ms": 7536,
+ "reperes": [
+  {
+   "texte": "Branche-le",
+   "debut_ms": 104,
+   "duree_ms": 598
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 716,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 933,
+   "duree_ms": 68
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 1015,
+   "duree_ms": 489
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1517,
+   "duree_ms": 149
+  },
+  {
+   "texte": "marche",
+   "debut_ms": 1680,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2455,
+   "duree_ms": 54
+  },
+  {
+   "texte": "attends",
+   "debut_ms": 2523,
+   "duree_ms": 272
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 2808,
+   "duree_ms": 353
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 3175,
+   "duree_ms": 408
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3868,
+   "duree_ms": 122
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 4004,
+   "duree_ms": 353
+  },
+  {
+   "texte": "très",
+   "debut_ms": 4371,
+   "duree_ms": 245
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 4629,
+   "duree_ms": 231
+  },
+  {
+   "texte": "met",
+   "debut_ms": 4873,
+   "duree_ms": 136
+  },
+  {
+   "texte": "parfois",
+   "debut_ms": 5023,
+   "duree_ms": 421
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5458,
+   "duree_ms": 149
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 5621,
+   "duree_ms": 204
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5838,
+   "duree_ms": 68
+  },
+  {
+   "texte": "réagir",
+   "debut_ms": 5920,
+   "duree_ms": 666
+  }
+ ]
+}

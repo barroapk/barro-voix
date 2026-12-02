@@ -1,0 +1,122 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deuxième étape : tester avant d'ouvrir. Allume le téléphone, touche l'écran partout, appelle, écoute le son, branche le chargeur, et prends une photo.",
+ "texte_prononce": "Deuxième étape : tester avant d'ouvrir. Allume le téléphone, touche l'écran partout, appelle, écoute le son, branche le chargeur, et prends une photo.",
+ "substitutions": [],
+ "duree_ms": 10584,
+ "reperes": [
+  {
+   "texte": "Deuxième",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 550,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tester",
+   "debut_ms": 1188,
+   "duree_ms": 375
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1575,
+   "duree_ms": 188
+  },
+  {
+   "texte": "d'ouvrir",
+   "debut_ms": 1775,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Allume",
+   "debut_ms": 3200,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3525,
+   "duree_ms": 112
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3650,
+   "duree_ms": 638
+  },
+  {
+   "texte": "touche",
+   "debut_ms": 4562,
+   "duree_ms": 225
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 4800,
+   "duree_ms": 338
+  },
+  {
+   "texte": "partout",
+   "debut_ms": 5150,
+   "duree_ms": 425
+  },
+  {
+   "texte": "appelle",
+   "debut_ms": 5875,
+   "duree_ms": 438
+  },
+  {
+   "texte": "écoute",
+   "debut_ms": 6625,
+   "duree_ms": 288
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6925,
+   "duree_ms": 125
+  },
+  {
+   "texte": "son",
+   "debut_ms": 7062,
+   "duree_ms": 238
+  },
+  {
+   "texte": "branche",
+   "debut_ms": 7575,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 8050,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8900,
+   "duree_ms": 50
+  },
+  {
+   "texte": "prends",
+   "debut_ms": 8962,
+   "duree_ms": 175
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9150,
+   "duree_ms": 112
+  },
+  {
+   "texte": "photo",
+   "debut_ms": 9275,
+   "duree_ms": 438
+  }
+ ]
+}

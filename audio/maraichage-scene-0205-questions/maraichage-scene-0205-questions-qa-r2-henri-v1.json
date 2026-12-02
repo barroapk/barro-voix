@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0205-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux aussi demander à un proche de t'aider à écrire, ou enregistrer un message vocal sur ton téléphone.",
+ "texte_prononce": "Tu peux aussi demander à un proche de t'aider à écrire, ou enregistrer un message vocal sur ton téléphone.",
+ "substitutions": [],
+ "duree_ms": 6816,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 308,
+   "duree_ms": 163
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 485,
+   "duree_ms": 285
+  },
+  {
+   "texte": "demander",
+   "debut_ms": 784,
+   "duree_ms": 476
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1273,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1382,
+   "duree_ms": 68
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 1463,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1776,
+   "duree_ms": 149
+  },
+  {
+   "texte": "t'aider",
+   "debut_ms": 1939,
+   "duree_ms": 326
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2278,
+   "duree_ms": 82
+  },
+  {
+   "texte": "écrire",
+   "debut_ms": 2373,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3161,
+   "duree_ms": 41
+  },
+  {
+   "texte": "enregistrer",
+   "debut_ms": 3216,
+   "duree_ms": 652
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3882,
+   "duree_ms": 68
+  },
+  {
+   "texte": "message",
+   "debut_ms": 3963,
+   "duree_ms": 394
+  },
+  {
+   "texte": "vocal",
+   "debut_ms": 4371,
+   "duree_ms": 408
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4792,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4982,
+   "duree_ms": 149
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 5145,
+   "duree_ms": 720
+  }
+ ]
+}

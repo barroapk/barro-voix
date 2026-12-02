@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avec plusieurs téléphones, on finit toujours par mélanger. L'étiquette évite les erreurs.",
+ "texte_prononce": "Avec plusieurs téléphones, on finit toujours par mélanger. L'étiquette évite les erreurs.",
+ "substitutions": [],
+ "duree_ms": 7008,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 104,
+   "duree_ms": 326
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 444,
+   "duree_ms": 435
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 892,
+   "duree_ms": 625
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1830,
+   "duree_ms": 54
+  },
+  {
+   "texte": "finit",
+   "debut_ms": 1898,
+   "duree_ms": 312
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 2224,
+   "duree_ms": 408
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2645,
+   "duree_ms": 190
+  },
+  {
+   "texte": "mélanger",
+   "debut_ms": 2849,
+   "duree_ms": 611
+  },
+  {
+   "texte": "L'étiquette",
+   "debut_ms": 4416,
+   "duree_ms": 584
+  },
+  {
+   "texte": "évite",
+   "debut_ms": 5014,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5340,
+   "duree_ms": 122
+  },
+  {
+   "texte": "erreurs",
+   "debut_ms": 5476,
+   "duree_ms": 598
+  }
+ ]
+}

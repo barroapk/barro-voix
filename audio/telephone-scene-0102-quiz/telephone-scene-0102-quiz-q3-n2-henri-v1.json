@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une vis tient les pièces. La nappe, elle, relie une pièce à la carte mère.",
+ "texte_prononce": "Une vis tient les pièces. La nappe, elle, relie une pièce à la carte mère.",
+ "substitutions": [],
+ "duree_ms": 6624,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 335,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tient",
+   "debut_ms": 607,
+   "duree_ms": 217
+  },
+  {
+   "texte": "les",
+   "debut_ms": 838,
+   "duree_ms": 82
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 933,
+   "duree_ms": 611
+  },
+  {
+   "texte": "La",
+   "debut_ms": 2486,
+   "duree_ms": 217
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 2717,
+   "duree_ms": 312
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 3288,
+   "duree_ms": 245
+  },
+  {
+   "texte": "relie",
+   "debut_ms": 3872,
+   "duree_ms": 272
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4158,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 4321,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4647,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4688,
+   "duree_ms": 109
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 4810,
+   "duree_ms": 353
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 5177,
+   "duree_ms": 489
+  }
+ ]
+}

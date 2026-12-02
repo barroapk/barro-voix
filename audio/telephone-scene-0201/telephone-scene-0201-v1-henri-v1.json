@@ -1,0 +1,127 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Bienvenue dans le deuxième module : les pannes courantes. Aujourd'hui, la panne la plus fréquente au comptoir : le téléphone qui ne charge plus.",
+ "texte_prononce": "Bonjour ! Bienvenue dans le deuxième module : les pannes courantes. Aujourd'hui, la panne la plus fréquente au comptoir : le téléphone qui ne charge plus.",
+ "substitutions": [],
+ "duree_ms": 10440,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Bienvenue",
+   "debut_ms": 1600,
+   "duree_ms": 588
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2200,
+   "duree_ms": 100
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2312,
+   "duree_ms": 100
+  },
+  {
+   "texte": "deuxième",
+   "debut_ms": 2425,
+   "duree_ms": 338
+  },
+  {
+   "texte": "module",
+   "debut_ms": 2775,
+   "duree_ms": 438
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3500,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pannes",
+   "debut_ms": 3638,
+   "duree_ms": 212
+  },
+  {
+   "texte": "courantes",
+   "debut_ms": 3862,
+   "duree_ms": 612
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5338,
+   "duree_ms": 588
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6250,
+   "duree_ms": 138
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 6400,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6700,
+   "duree_ms": 162
+  },
+  {
+   "texte": "fréquente",
+   "debut_ms": 6875,
+   "duree_ms": 438
+  },
+  {
+   "texte": "au",
+   "debut_ms": 7325,
+   "duree_ms": 50
+  },
+  {
+   "texte": "comptoir",
+   "debut_ms": 7388,
+   "duree_ms": 525
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8175,
+   "duree_ms": 88
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 8275,
+   "duree_ms": 500
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 8788,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 8925,
+   "duree_ms": 112
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 9050,
+   "duree_ms": 288
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 9350,
+   "duree_ms": 238
+  }
+ ]
+}

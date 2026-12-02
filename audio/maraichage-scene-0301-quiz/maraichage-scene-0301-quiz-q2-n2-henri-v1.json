@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Repiquer, c'est sortir le plant de la pépinière. La montaison arrive bien plus tard, à la fin.",
+ "texte_prononce": "Repiquer, c'est sortir le plant de la pépinière. La montaison arrive bien plus tard, à la fin.",
+ "substitutions": [],
+ "duree_ms": 7488,
+ "reperes": [
+  {
+   "texte": "Repiquer",
+   "debut_ms": 104,
+   "duree_ms": 693
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1137,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sortir",
+   "debut_ms": 1286,
+   "duree_ms": 421
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1721,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 1871,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2074,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2183,
+   "duree_ms": 82
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 2278,
+   "duree_ms": 802
+  },
+  {
+   "texte": "La",
+   "debut_ms": 4035,
+   "duree_ms": 190
+  },
+  {
+   "texte": "montaison",
+   "debut_ms": 4239,
+   "duree_ms": 476
+  },
+  {
+   "texte": "arrive",
+   "debut_ms": 4728,
+   "duree_ms": 299
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5041,
+   "duree_ms": 217
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5272,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 5462,
+   "duree_ms": 367
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6019,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6060,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 6196,
+   "duree_ms": 326
+  }
+ ]
+}

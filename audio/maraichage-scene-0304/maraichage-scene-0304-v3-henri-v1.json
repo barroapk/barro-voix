@@ -1,0 +1,137 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense aussi à tes voisins et à ton quartier. Ils aiment acheter des légumes frais, cueillis le matin même, juste à côté de chez eux.",
+ "texte_prononce": "Pense aussi à tes voisins et à ton quartier. Ils aiment acheter des légumes frais, cueillis le matin même, juste à côté de chez eux.",
+ "substitutions": [],
+ "duree_ms": 8400,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 100,
+   "duree_ms": 250
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 362,
+   "duree_ms": 262
+  },
+  {
+   "texte": "à",
+   "debut_ms": 638,
+   "duree_ms": 50
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 700,
+   "duree_ms": 125
+  },
+  {
+   "texte": "voisins",
+   "debut_ms": 838,
+   "duree_ms": 400
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1250,
+   "duree_ms": 75
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1338,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1412,
+   "duree_ms": 138
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 1562,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Ils",
+   "debut_ms": 2988,
+   "duree_ms": 200
+  },
+  {
+   "texte": "aiment",
+   "debut_ms": 3200,
+   "duree_ms": 188
+  },
+  {
+   "texte": "acheter",
+   "debut_ms": 3400,
+   "duree_ms": 400
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3812,
+   "duree_ms": 100
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 3925,
+   "duree_ms": 325
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 4262,
+   "duree_ms": 338
+  },
+  {
+   "texte": "cueillis",
+   "debut_ms": 4938,
+   "duree_ms": 250
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5200,
+   "duree_ms": 75
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 5288,
+   "duree_ms": 300
+  },
+  {
+   "texte": "même",
+   "debut_ms": 5600,
+   "duree_ms": 312
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 6225,
+   "duree_ms": 300
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6538,
+   "duree_ms": 50
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 6600,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6925,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 7075,
+   "duree_ms": 175
+  },
+  {
+   "texte": "eux",
+   "debut_ms": 7262,
+   "duree_ms": 262
+  }
+ ]
+}

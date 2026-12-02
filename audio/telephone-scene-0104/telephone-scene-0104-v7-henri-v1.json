@@ -1,0 +1,117 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Issa l'écoute, puis il essaie son propre câble. Avec sa lampe, il regarde dans le connecteur : il est plein de poussière.",
+ "texte_prononce": "Issa l'écoute, puis il essaie son propre câble. Avec sa lampe, il regarde dans le connecteur : il est plein de poussière.",
+ "substitutions": [],
+ "duree_ms": 8136,
+ "reperes": [
+  {
+   "texte": "Issa",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "l'écoute",
+   "debut_ms": 438,
+   "duree_ms": 438
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 1162,
+   "duree_ms": 162
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1338,
+   "duree_ms": 112
+  },
+  {
+   "texte": "essaie",
+   "debut_ms": 1462,
+   "duree_ms": 250
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1725,
+   "duree_ms": 162
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1900,
+   "duree_ms": 312
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 2225,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Avec",
+   "debut_ms": 3512,
+   "duree_ms": 300
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 3825,
+   "duree_ms": 138
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 3975,
+   "duree_ms": 312
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4588,
+   "duree_ms": 112
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 4712,
+   "duree_ms": 362
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5088,
+   "duree_ms": 100
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5200,
+   "duree_ms": 88
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 5300,
+   "duree_ms": 638
+  },
+  {
+   "texte": "il",
+   "debut_ms": 6212,
+   "duree_ms": 75
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6300,
+   "duree_ms": 50
+  },
+  {
+   "texte": "plein",
+   "debut_ms": 6362,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poussière",
+   "debut_ms": 6662,
+   "duree_ms": 612
+  }
+ ]
+}

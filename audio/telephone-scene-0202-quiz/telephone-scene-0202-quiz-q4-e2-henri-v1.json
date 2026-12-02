@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Où va la batterie usée ?",
+ "texte_prononce": "Où va la batterie usée ?",
+ "substitutions": [],
+ "duree_ms": 2040,
+ "reperes": [
+  {
+   "texte": "Où",
+   "debut_ms": 100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "va",
+   "debut_ms": 250,
+   "duree_ms": 100
+  },
+  {
+   "texte": "la",
+   "debut_ms": 362,
+   "duree_ms": 100
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "usée",
+   "debut_ms": 800,
+   "duree_ms": 362
+  }
+ ]
+}

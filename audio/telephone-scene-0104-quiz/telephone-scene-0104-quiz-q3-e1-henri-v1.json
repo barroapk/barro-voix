@@ -1,0 +1,27 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce qu'un devis ?",
+ "texte_prononce": "Qu'est-ce qu'un devis ?",
+ "substitutions": [],
+ "duree_ms": 1872,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 488,
+   "duree_ms": 400
+  }
+ ]
+}

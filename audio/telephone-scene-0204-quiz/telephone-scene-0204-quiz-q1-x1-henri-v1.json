@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les photos et les contacts du client valent plus que le téléphone.",
+ "texte_prononce": "Les photos et les contacts du client valent plus que le téléphone.",
+ "substitutions": [],
+ "duree_ms": 4464,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 362,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 729,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 784,
+   "duree_ms": 95
+  },
+  {
+   "texte": "contacts",
+   "debut_ms": 892,
+   "duree_ms": 503
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1409,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1545,
+   "duree_ms": 380
+  },
+  {
+   "texte": "valent",
+   "debut_ms": 1939,
+   "duree_ms": 204
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2156,
+   "duree_ms": 326
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2496,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2645,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2767,
+   "duree_ms": 747
+  }
+ ]
+}

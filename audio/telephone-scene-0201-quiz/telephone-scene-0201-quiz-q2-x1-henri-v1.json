@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On éteint toujours le téléphone avant de nettoyer.",
+ "texte_prononce": "On éteint toujours le téléphone avant de nettoyer.",
+ "substitutions": [],
+ "duree_ms": 3576,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "éteint",
+   "debut_ms": 281,
+   "duree_ms": 299
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 593,
+   "duree_ms": 380
+  },
+  {
+   "texte": "le",
+   "debut_ms": 988,
+   "duree_ms": 95
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1096,
+   "duree_ms": 503
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1612,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1843,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 1952,
+   "duree_ms": 652
+  }
+ ]
+}

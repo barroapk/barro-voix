@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0303-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les premières fois, demande à quelqu'un de confiance de vérifier avec toi.",
+ "texte_prononce": "Les premières fois, demande à quelqu'un de confiance de vérifier avec toi.",
+ "substitutions": [],
+ "duree_ms": 5064,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "premières",
+   "debut_ms": 322,
+   "duree_ms": 367
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 702,
+   "duree_ms": 340
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 1409,
+   "duree_ms": 326
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1748,
+   "duree_ms": 68
+  },
+  {
+   "texte": "quelqu'un",
+   "debut_ms": 1830,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2224,
+   "duree_ms": 109
+  },
+  {
+   "texte": "confiance",
+   "debut_ms": 2346,
+   "duree_ms": 476
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2835,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vérifier",
+   "debut_ms": 2998,
+   "duree_ms": 489
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3501,
+   "duree_ms": 231
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 3746,
+   "duree_ms": 380
+  }
+ ]
+}

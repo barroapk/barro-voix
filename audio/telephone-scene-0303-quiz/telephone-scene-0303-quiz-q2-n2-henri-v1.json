@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sans explication, il croit que tu ne sais pas réparer. Préviens-le et donne un nouveau délai.",
+ "texte_prononce": "Sans explication, il croit que tu ne sais pas réparer. Préviens-le et donne un nouveau délai.",
+ "substitutions": [],
+ "duree_ms": 6912,
+ "reperes": [
+  {
+   "texte": "Sans",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "explication",
+   "debut_ms": 362,
+   "duree_ms": 829
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1545,
+   "duree_ms": 95
+  },
+  {
+   "texte": "croit",
+   "debut_ms": 1653,
+   "duree_ms": 258
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1925,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2088,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2224,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 2360,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2536,
+   "duree_ms": 149
+  },
+  {
+   "texte": "réparer",
+   "debut_ms": 2699,
+   "duree_ms": 557
+  },
+  {
+   "texte": "Préviens-le",
+   "debut_ms": 4198,
+   "duree_ms": 625
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4837,
+   "duree_ms": 82
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 4932,
+   "duree_ms": 231
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5177,
+   "duree_ms": 68
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 5258,
+   "duree_ms": 299
+  },
+  {
+   "texte": "délai",
+   "debut_ms": 5571,
+   "duree_ms": 394
+  }
+ ]
+}

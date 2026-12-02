@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une fois le téléphone ouvert, que fais-tu en premier ?",
+ "texte_prononce": "Une fois le téléphone ouvert, que fais-tu en premier ?",
+ "substitutions": [],
+ "duree_ms": 3648,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 312,
+   "duree_ms": 188
+  },
+  {
+   "texte": "le",
+   "debut_ms": 512,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 625,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 1100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1750,
+   "duree_ms": 162
+  },
+  {
+   "texte": "fais-tu",
+   "debut_ms": 1925,
+   "duree_ms": 312
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2250,
+   "duree_ms": 62
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 2325,
+   "duree_ms": 462
+  }
+ ]
+}

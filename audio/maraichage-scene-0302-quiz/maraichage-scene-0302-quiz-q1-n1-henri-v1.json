@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au soleil, les légumes perdent leur eau et fanent en quelques heures.",
+ "texte_prononce": "Au soleil, les légumes perdent leur eau et fanent en quelques heures.",
+ "substitutions": [],
+ "duree_ms": 4656,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 281,
+   "duree_ms": 557
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1205,
+   "duree_ms": 109
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1327,
+   "duree_ms": 380
+  },
+  {
+   "texte": "perdent",
+   "debut_ms": 1721,
+   "duree_ms": 299
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 2034,
+   "duree_ms": 217
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 2265,
+   "duree_ms": 109
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2387,
+   "duree_ms": 68
+  },
+  {
+   "texte": "fanent",
+   "debut_ms": 2468,
+   "duree_ms": 272
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2754,
+   "duree_ms": 68
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 2835,
+   "duree_ms": 408
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 3257,
+   "duree_ms": 462
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "fin_moyen-1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est bien ! Regardons ensemble les petites erreurs.",
+ "texte_prononce": "C'est bien ! Regardons ensemble les petites erreurs.",
+ "substitutions": [],
+ "duree_ms": 4344,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 338,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Regardons",
+   "debut_ms": 1525,
+   "duree_ms": 525
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 2062,
+   "duree_ms": 425
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2500,
+   "duree_ms": 100
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 2612,
+   "duree_ms": 312
+  },
+  {
+   "texte": "erreurs",
+   "debut_ms": 2938,
+   "duree_ms": 538
+  }
+ ]
+}

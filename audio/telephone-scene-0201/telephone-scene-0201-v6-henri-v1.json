@@ -1,0 +1,127 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Alors la fiche du câble n'entre plus jusqu'au bout, et le courant passe mal. Le téléphone charge par moments, ou plus du tout.",
+ "texte_prononce": "Alors la fiche du câble n'entre plus jusqu'au bout, et le courant passe mal. Le téléphone charge par moments, ou plus du tout.",
+ "substitutions": [],
+ "duree_ms": 7992,
+ "reperes": [
+  {
+   "texte": "Alors",
+   "debut_ms": 100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 425,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fiche",
+   "debut_ms": 538,
+   "duree_ms": 225
+  },
+  {
+   "texte": "du",
+   "debut_ms": 775,
+   "duree_ms": 112
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 900,
+   "duree_ms": 300
+  },
+  {
+   "texte": "n'entre",
+   "debut_ms": 1212,
+   "duree_ms": 275
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1500,
+   "duree_ms": 162
+  },
+  {
+   "texte": "jusqu'au",
+   "debut_ms": 1675,
+   "duree_ms": 350
+  },
+  {
+   "texte": "bout",
+   "debut_ms": 2038,
+   "duree_ms": 212
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2575,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2625,
+   "duree_ms": 112
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 2750,
+   "duree_ms": 288
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 3050,
+   "duree_ms": 225
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 3288,
+   "duree_ms": 400
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4550,
+   "duree_ms": 200
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4762,
+   "duree_ms": 450
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 5225,
+   "duree_ms": 312
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5550,
+   "duree_ms": 188
+  },
+  {
+   "texte": "moments",
+   "debut_ms": 5750,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6388,
+   "duree_ms": 50
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6450,
+   "duree_ms": 250
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6712,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 6862,
+   "duree_ms": 262
+  }
+ ]
+}

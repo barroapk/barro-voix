@@ -1,0 +1,117 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ouvrir d'abord, c'est perdre du temps et prendre des risques. Très souvent, c'est le câble ou le chargeur qui est fatigué.",
+ "texte_prononce": "Ouvrir d'abord, c'est perdre du temps et prendre des risques. Très souvent, c'est le câble ou le chargeur qui est fatigué.",
+ "substitutions": [],
+ "duree_ms": 8520,
+ "reperes": [
+  {
+   "texte": "Ouvrir",
+   "debut_ms": 104,
+   "duree_ms": 394
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 512,
+   "duree_ms": 503
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1300,
+   "duree_ms": 163
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 1477,
+   "duree_ms": 367
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1857,
+   "duree_ms": 163
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 2034,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2265,
+   "duree_ms": 68
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 2346,
+   "duree_ms": 367
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2727,
+   "duree_ms": 122
+  },
+  {
+   "texte": "risques",
+   "debut_ms": 2862,
+   "duree_ms": 516
+  },
+  {
+   "texte": "Très",
+   "debut_ms": 4321,
+   "duree_ms": 258
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 4592,
+   "duree_ms": 408
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5340,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5462,
+   "duree_ms": 109
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 5584,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5938,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5992,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 6128,
+   "duree_ms": 489
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 6630,
+   "duree_ms": 204
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6848,
+   "duree_ms": 54
+  },
+  {
+   "texte": "fatigué",
+   "debut_ms": 6916,
+   "duree_ms": 652
+  }
+ ]
+}

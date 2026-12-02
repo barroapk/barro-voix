@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deux mètres, c'est trop : tu perds presque toute la place de ta planche.",
+ "texte_prononce": "Deux mètres, c'est trop : tu perds presque toute la place de ta planche.",
+ "substitutions": [],
+ "duree_ms": 5040,
+ "reperes": [
+  {
+   "texte": "Deux",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 376,
+   "duree_ms": 380
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1042,
+   "duree_ms": 149
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1205,
+   "duree_ms": 340
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1776,
+   "duree_ms": 149
+  },
+  {
+   "texte": "perds",
+   "debut_ms": 1939,
+   "duree_ms": 204
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 2156,
+   "duree_ms": 380
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 2550,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2781,
+   "duree_ms": 122
+  },
+  {
+   "texte": "place",
+   "debut_ms": 2917,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3189,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3338,
+   "duree_ms": 149
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 3501,
+   "duree_ms": 598
+  }
+ ]
+}

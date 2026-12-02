@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0204-questions",
+ "segment": "o2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Parfait, on continue là où on s'était arrêtés.",
+ "texte_prononce": "Parfait, on continue là où on s'était arrêtés.",
+ "substitutions": [],
+ "duree_ms": 3384,
+ "reperes": [
+  {
+   "texte": "Parfait",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "on",
+   "debut_ms": 838,
+   "duree_ms": 75
+  },
+  {
+   "texte": "continue",
+   "debut_ms": 925,
+   "duree_ms": 400
+  },
+  {
+   "texte": "là",
+   "debut_ms": 1338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "où",
+   "debut_ms": 1488,
+   "duree_ms": 62
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1562,
+   "duree_ms": 88
+  },
+  {
+   "texte": "s'était",
+   "debut_ms": 1662,
+   "duree_ms": 262
+  },
+  {
+   "texte": "arrêtés",
+   "debut_ms": 1938,
+   "duree_ms": 575
+  }
+ ]
+}

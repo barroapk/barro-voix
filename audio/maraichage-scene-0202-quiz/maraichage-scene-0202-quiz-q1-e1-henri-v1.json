@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quel moment arroser ?",
+ "texte_prononce": "À quel moment arroser ?",
+ "substitutions": [],
+ "duree_ms": 2065,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 238,
+   "duree_ms": 200
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 450,
+   "duree_ms": 262
+  },
+  {
+   "texte": "arroser",
+   "debut_ms": 725,
+   "duree_ms": 462
+  }
+ ]
+}

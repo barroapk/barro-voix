@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens les quatre étapes : écouter, tester avant d'ouvrir, noter, puis donner le devis. Pas de devis accepté, pas de réparation.",
+ "texte_prononce": "Retiens les quatre étapes : écouter, tester avant d'ouvrir, noter, puis donner le devis. Pas de devis accepté, pas de réparation.",
+ "substitutions": [],
+ "duree_ms": 9216,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 400
+  },
+  {
+   "texte": "les",
+   "debut_ms": 512,
+   "duree_ms": 88
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 612,
+   "duree_ms": 275
+  },
+  {
+   "texte": "étapes",
+   "debut_ms": 900,
+   "duree_ms": 350
+  },
+  {
+   "texte": "écouter",
+   "debut_ms": 1500,
+   "duree_ms": 500
+  },
+  {
+   "texte": "tester",
+   "debut_ms": 2300,
+   "duree_ms": 338
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 2650,
+   "duree_ms": 175
+  },
+  {
+   "texte": "d'ouvrir",
+   "debut_ms": 2838,
+   "duree_ms": 500
+  },
+  {
+   "texte": "noter",
+   "debut_ms": 3538,
+   "duree_ms": 425
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 4225,
+   "duree_ms": 162
+  },
+  {
+   "texte": "donner",
+   "debut_ms": 4400,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4650,
+   "duree_ms": 75
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 4738,
+   "duree_ms": 375
+  },
+  {
+   "texte": "Pas",
+   "debut_ms": 5988,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6162,
+   "duree_ms": 88
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 6262,
+   "duree_ms": 262
+  },
+  {
+   "texte": "accepté",
+   "debut_ms": 6538,
+   "duree_ms": 575
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 7438,
+   "duree_ms": 125
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7575,
+   "duree_ms": 88
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 7675,
+   "duree_ms": 675
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Enfonce un doigt dans la terre, près du plant.",
+ "texte_prononce": "Enfonce un doigt dans la terre, près du plant.",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "Enfonce",
+   "debut_ms": 104,
+   "duree_ms": 489
+  },
+  {
+   "texte": "un",
+   "debut_ms": 607,
+   "duree_ms": 68
+  },
+  {
+   "texte": "doigt",
+   "debut_ms": 689,
+   "duree_ms": 177
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 879,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1001,
+   "duree_ms": 122
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1137,
+   "duree_ms": 408
+  },
+  {
+   "texte": "près",
+   "debut_ms": 1803,
+   "duree_ms": 190
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2007,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 2156,
+   "duree_ms": 353
+  }
+ ]
+}

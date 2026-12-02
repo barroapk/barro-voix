@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0204-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Apporte une feuille abîmée, ou une photo prise avec ton téléphone : il comprendra plus vite.",
+ "texte_prononce": "Apporte une feuille abîmée, ou une photo prise avec ton téléphone : il comprendra plus vite.",
+ "substitutions": [],
+ "duree_ms": 6096,
+ "reperes": [
+  {
+   "texte": "Apporte",
+   "debut_ms": 104,
+   "duree_ms": 448
+  },
+  {
+   "texte": "une",
+   "debut_ms": 566,
+   "duree_ms": 122
+  },
+  {
+   "texte": "feuille",
+   "debut_ms": 702,
+   "duree_ms": 245
+  },
+  {
+   "texte": "abîmée",
+   "debut_ms": 960,
+   "duree_ms": 435
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1653,
+   "duree_ms": 27
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1694,
+   "duree_ms": 122
+  },
+  {
+   "texte": "photo",
+   "debut_ms": 1830,
+   "duree_ms": 326
+  },
+  {
+   "texte": "prise",
+   "debut_ms": 2170,
+   "duree_ms": 299
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2482,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2727,
+   "duree_ms": 136
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2876,
+   "duree_ms": 611
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3800,
+   "duree_ms": 95
+  },
+  {
+   "texte": "comprendra",
+   "debut_ms": 3909,
+   "duree_ms": 557
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4479,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 4697,
+   "duree_ms": 462
+  }
+ ]
+}

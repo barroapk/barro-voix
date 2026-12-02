@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ces variations peuvent abîmer un chargeur ou un téléphone.",
+ "texte_prononce": "Ces variations peuvent abîmer un chargeur ou un téléphone.",
+ "substitutions": [],
+ "duree_ms": 4032,
+ "reperes": [
+  {
+   "texte": "Ces",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "variations",
+   "debut_ms": 349,
+   "duree_ms": 557
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 920,
+   "duree_ms": 217
+  },
+  {
+   "texte": "abîmer",
+   "debut_ms": 1151,
+   "duree_ms": 421
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1585,
+   "duree_ms": 82
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 1680,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2197,
+   "duree_ms": 82
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2292,
+   "duree_ms": 68
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2373,
+   "duree_ms": 707
+  }
+ ]
+}

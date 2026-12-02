@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que note-t-on dans le cahier des réparations ?",
+ "texte_prononce": "Que note-t-on dans le cahier des réparations ?",
+ "substitutions": [],
+ "duree_ms": 2736,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "note-t-on",
+   "debut_ms": 275,
+   "duree_ms": 300
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 588,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 712,
+   "duree_ms": 88
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 812,
+   "duree_ms": 262
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1088,
+   "duree_ms": 88
+  },
+  {
+   "texte": "réparations",
+   "debut_ms": 1188,
+   "duree_ms": 675
+  }
+ ]
+}

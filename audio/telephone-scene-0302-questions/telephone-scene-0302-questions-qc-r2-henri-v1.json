@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0302-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ne répare jamais sans son accord : il pourrait refuser de payer, et il aurait raison.",
+ "texte_prononce": "Ne répare jamais sans son accord : il pourrait refuser de payer, et il aurait raison.",
+ "substitutions": [],
+ "duree_ms": 5664,
+ "reperes": [
+  {
+   "texte": "Ne",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "répare",
+   "debut_ms": 308,
+   "duree_ms": 353
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 675,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1001,
+   "duree_ms": 190
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1205,
+   "duree_ms": 163
+  },
+  {
+   "texte": "accord",
+   "debut_ms": 1382,
+   "duree_ms": 476
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2183,
+   "duree_ms": 95
+  },
+  {
+   "texte": "pourrait",
+   "debut_ms": 2292,
+   "duree_ms": 285
+  },
+  {
+   "texte": "refuser",
+   "debut_ms": 2591,
+   "duree_ms": 435
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3039,
+   "duree_ms": 136
+  },
+  {
+   "texte": "payer",
+   "debut_ms": 3189,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3854,
+   "duree_ms": 82
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3949,
+   "duree_ms": 122
+  },
+  {
+   "texte": "aurait",
+   "debut_ms": 4085,
+   "duree_ms": 177
+  },
+  {
+   "texte": "raison",
+   "debut_ms": 4276,
+   "duree_ms": 435
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0204-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Achète seulement dans une boutique d'intrants sérieuse, sur le conseil du technicien.",
+ "texte_prononce": "Achète seulement dans une boutique d'intrants sérieuse, sur le conseil du technicien.",
+ "substitutions": [],
+ "duree_ms": 5424,
+ "reperes": [
+  {
+   "texte": "Achète",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 526,
+   "duree_ms": 353
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 892,
+   "duree_ms": 122
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1028,
+   "duree_ms": 190
+  },
+  {
+   "texte": "boutique",
+   "debut_ms": 1232,
+   "duree_ms": 380
+  },
+  {
+   "texte": "d'intrants",
+   "debut_ms": 1626,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sérieuse",
+   "debut_ms": 1993,
+   "duree_ms": 611
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2944,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3107,
+   "duree_ms": 82
+  },
+  {
+   "texte": "conseil",
+   "debut_ms": 3202,
+   "duree_ms": 408
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3623,
+   "duree_ms": 109
+  },
+  {
+   "texte": "technicien",
+   "debut_ms": 3746,
+   "duree_ms": 707
+  }
+ ]
+}

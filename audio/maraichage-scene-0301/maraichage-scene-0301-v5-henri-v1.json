@@ -1,0 +1,177 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La laitue : récolte-la verte et tendre, avant la montaison. La montaison, c'est quand la laitue fait monter une tige au milieu pour faire ses graines : elle devient amère, et plus personne ne l'achète.",
+ "texte_prononce": "La laitue : récolte-la verte et tendre, avant la montaison. La montaison, c'est quand la laitue fait monter une tige au milieu pour faire ses graines : elle devient amère, et plus personne ne l'achète.",
+ "substitutions": [],
+ "duree_ms": 11712,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 300,
+   "duree_ms": 388
+  },
+  {
+   "texte": "récolte-la",
+   "debut_ms": 1000,
+   "duree_ms": 512
+  },
+  {
+   "texte": "verte",
+   "debut_ms": 1525,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1800,
+   "duree_ms": 62
+  },
+  {
+   "texte": "tendre",
+   "debut_ms": 1875,
+   "duree_ms": 338
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 2450,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2638,
+   "duree_ms": 88
+  },
+  {
+   "texte": "montaison",
+   "debut_ms": 2738,
+   "duree_ms": 538
+  },
+  {
+   "texte": "La",
+   "debut_ms": 4138,
+   "duree_ms": 175
+  },
+  {
+   "texte": "montaison",
+   "debut_ms": 4325,
+   "duree_ms": 525
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5162,
+   "duree_ms": 100
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 5275,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5425,
+   "duree_ms": 88
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 5525,
+   "duree_ms": 288
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 5825,
+   "duree_ms": 150
+  },
+  {
+   "texte": "monter",
+   "debut_ms": 5988,
+   "duree_ms": 312
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6312,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tige",
+   "debut_ms": 6450,
+   "duree_ms": 262
+  },
+  {
+   "texte": "au",
+   "debut_ms": 6725,
+   "duree_ms": 38
+  },
+  {
+   "texte": "milieu",
+   "debut_ms": 6775,
+   "duree_ms": 300
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 7088,
+   "duree_ms": 188
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 7288,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 7512,
+   "duree_ms": 112
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 7638,
+   "duree_ms": 375
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 8325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 8462,
+   "duree_ms": 325
+  },
+  {
+   "texte": "amère",
+   "debut_ms": 8800,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9475,
+   "duree_ms": 50
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 9538,
+   "duree_ms": 162
+  },
+  {
+   "texte": "personne",
+   "debut_ms": 9712,
+   "duree_ms": 400
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 10125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'achète",
+   "debut_ms": 10225,
+   "duree_ms": 600
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Note aussi les ravageurs et les traitements.",
+ "texte_prononce": "Note aussi les ravageurs et les traitements.",
+ "substitutions": [],
+ "duree_ms": 3120,
+ "reperes": [
+  {
+   "texte": "Note",
+   "debut_ms": 104,
+   "duree_ms": 326
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 444,
+   "duree_ms": 272
+  },
+  {
+   "texte": "les",
+   "debut_ms": 729,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ravageurs",
+   "debut_ms": 852,
+   "duree_ms": 598
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1463,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1504,
+   "duree_ms": 109
+  },
+  {
+   "texte": "traitements",
+   "debut_ms": 1626,
+   "duree_ms": 557
+  }
+ ]
+}

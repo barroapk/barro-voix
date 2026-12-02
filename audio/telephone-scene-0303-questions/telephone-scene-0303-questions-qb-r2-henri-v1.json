@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0303-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si la faute vient de toi, répare-la sans discuter. Un client bien traité après un problème devient souvent fidèle.",
+ "texte_prononce": "Si la faute vient de toi, répare-la sans discuter. Un client bien traité après un problème devient souvent fidèle.",
+ "substitutions": [],
+ "duree_ms": 8184,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 362,
+   "duree_ms": 109
+  },
+  {
+   "texte": "faute",
+   "debut_ms": 485,
+   "duree_ms": 245
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 743,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 920,
+   "duree_ms": 122
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 1055,
+   "duree_ms": 326
+  },
+  {
+   "texte": "répare-la",
+   "debut_ms": 1735,
+   "duree_ms": 462
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2210,
+   "duree_ms": 163
+  },
+  {
+   "texte": "discuter",
+   "debut_ms": 2387,
+   "duree_ms": 693
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 4035,
+   "duree_ms": 163
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4212,
+   "duree_ms": 326
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 4552,
+   "duree_ms": 190
+  },
+  {
+   "texte": "traité",
+   "debut_ms": 4755,
+   "duree_ms": 394
+  },
+  {
+   "texte": "après",
+   "debut_ms": 5163,
+   "duree_ms": 299
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5476,
+   "duree_ms": 82
+  },
+  {
+   "texte": "problème",
+   "debut_ms": 5571,
+   "duree_ms": 394
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 5978,
+   "duree_ms": 353
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 6345,
+   "duree_ms": 299
+  },
+  {
+   "texte": "fidèle",
+   "debut_ms": 6658,
+   "duree_ms": 584
+  }
+ ]
+}

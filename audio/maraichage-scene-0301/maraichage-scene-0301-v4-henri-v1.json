@@ -1,0 +1,157 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le chou : touche la pomme, la boule de feuilles serrées. Quand elle est ferme et dure sous ta main, il est prêt. Si tu attends trop, elle peut éclater.",
+ "texte_prononce": "Le chou : touche la pomme, la boule de feuilles serrées. Quand elle est ferme et dure sous ta main, il est prêt. Si tu attends trop, elle peut éclater.",
+ "substitutions": [],
+ "duree_ms": 10032,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 338,
+   "duree_ms": 262
+  },
+  {
+   "texte": "touche",
+   "debut_ms": 838,
+   "duree_ms": 225
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1075,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pomme",
+   "debut_ms": 1212,
+   "duree_ms": 375
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1900,
+   "duree_ms": 138
+  },
+  {
+   "texte": "boule",
+   "debut_ms": 2050,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2262,
+   "duree_ms": 125
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 2400,
+   "duree_ms": 200
+  },
+  {
+   "texte": "serrées",
+   "debut_ms": 2612,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Quand",
+   "debut_ms": 3862,
+   "duree_ms": 162
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 4038,
+   "duree_ms": 175
+  },
+  {
+   "texte": "est",
+   "debut_ms": 4225,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ferme",
+   "debut_ms": 4300,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4600,
+   "duree_ms": 50
+  },
+  {
+   "texte": "dure",
+   "debut_ms": 4662,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 4875,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 5038,
+   "duree_ms": 150
+  },
+  {
+   "texte": "main",
+   "debut_ms": 5200,
+   "duree_ms": 200
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5675,
+   "duree_ms": 75
+  },
+  {
+   "texte": "est",
+   "debut_ms": 5762,
+   "duree_ms": 50
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 5825,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 7012,
+   "duree_ms": 225
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 7250,
+   "duree_ms": 150
+  },
+  {
+   "texte": "attends",
+   "debut_ms": 7412,
+   "duree_ms": 238
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 7662,
+   "duree_ms": 325
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 8225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 8350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "éclater",
+   "debut_ms": 8500,
+   "duree_ms": 638
+  }
+ ]
+}

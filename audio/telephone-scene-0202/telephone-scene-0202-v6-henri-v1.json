@@ -1,0 +1,237 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Étape trois, la plus importante : déconnecte la batterie avant tout le reste. Elle est reliée à la carte mère, la grande plaque qui porte les puces, par une nappe, un ruban plat et souple plein de fils. Soulève son connecteur bien droit, avec la spatule.",
+ "texte_prononce": "Étape trois, la plus importante : déconnecte la batterie avant tout le reste. Elle est reliée à la carte mère, la grande plaque qui porte les puces, par une nappe, un ruban plat et souple plein de fils. Soulève son connecteur bien droit, avec la spatule.",
+ "substitutions": [],
+ "duree_ms": 16056,
+ "reperes": [
+  {
+   "texte": "Étape",
+   "debut_ms": 100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 462,
+   "duree_ms": 350
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1125,
+   "duree_ms": 150
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1288,
+   "duree_ms": 162
+  },
+  {
+   "texte": "importante",
+   "debut_ms": 1462,
+   "duree_ms": 688
+  },
+  {
+   "texte": "déconnecte",
+   "debut_ms": 2362,
+   "duree_ms": 525
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2900,
+   "duree_ms": 88
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 3000,
+   "duree_ms": 350
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3362,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 3575,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3738,
+   "duree_ms": 75
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 3825,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 5150,
+   "duree_ms": 175
+  },
+  {
+   "texte": "est",
+   "debut_ms": 5338,
+   "duree_ms": 38
+  },
+  {
+   "texte": "reliée",
+   "debut_ms": 5388,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5712,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5762,
+   "duree_ms": 100
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 5875,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 6200,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6850,
+   "duree_ms": 112
+  },
+  {
+   "texte": "grande",
+   "debut_ms": 6975,
+   "duree_ms": 238
+  },
+  {
+   "texte": "plaque",
+   "debut_ms": 7225,
+   "duree_ms": 288
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 7525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "porte",
+   "debut_ms": 7675,
+   "duree_ms": 262
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7950,
+   "duree_ms": 112
+  },
+  {
+   "texte": "puces",
+   "debut_ms": 8075,
+   "duree_ms": 388
+  },
+  {
+   "texte": "par",
+   "debut_ms": 8750,
+   "duree_ms": 162
+  },
+  {
+   "texte": "une",
+   "debut_ms": 8925,
+   "duree_ms": 100
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 9038,
+   "duree_ms": 288
+  },
+  {
+   "texte": "un",
+   "debut_ms": 9575,
+   "duree_ms": 75
+  },
+  {
+   "texte": "ruban",
+   "debut_ms": 9662,
+   "duree_ms": 325
+  },
+  {
+   "texte": "plat",
+   "debut_ms": 10000,
+   "duree_ms": 250
+  },
+  {
+   "texte": "et",
+   "debut_ms": 10262,
+   "duree_ms": 62
+  },
+  {
+   "texte": "souple",
+   "debut_ms": 10338,
+   "duree_ms": 362
+  },
+  {
+   "texte": "plein",
+   "debut_ms": 10712,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 10925,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fils",
+   "debut_ms": 11062,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Soulève",
+   "debut_ms": 12312,
+   "duree_ms": 425
+  },
+  {
+   "texte": "son",
+   "debut_ms": 12750,
+   "duree_ms": 138
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 12900,
+   "duree_ms": 500
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 13412,
+   "duree_ms": 188
+  },
+  {
+   "texte": "droit",
+   "debut_ms": 13612,
+   "duree_ms": 325
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 14200,
+   "duree_ms": 250
+  },
+  {
+   "texte": "la",
+   "debut_ms": 14462,
+   "duree_ms": 100
+  },
+  {
+   "texte": "spatule",
+   "debut_ms": 14575,
+   "duree_ms": 612
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "telephone-scene-0301",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Voici le dernier module : ouvrir ton atelier. Aujourd'hui, tu vas installer ton petit atelier de réparation, simple et bien pensé.",
+ "texte_prononce": "Bonjour ! Voici le dernier module : ouvrir ton atelier. Aujourd'hui, tu vas installer ton petit atelier de réparation, simple et bien pensé.",
+ "substitutions": [],
+ "duree_ms": 10416,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Voici",
+   "debut_ms": 1600,
+   "duree_ms": 450
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2062,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dernier",
+   "debut_ms": 2175,
+   "duree_ms": 288
+  },
+  {
+   "texte": "module",
+   "debut_ms": 2475,
+   "duree_ms": 362
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 3100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3450,
+   "duree_ms": 125
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 3588,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5038,
+   "duree_ms": 575
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5925,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 6075,
+   "duree_ms": 112
+  },
+  {
+   "texte": "installer",
+   "debut_ms": 6200,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 6588,
+   "duree_ms": 162
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 6762,
+   "duree_ms": 212
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 6988,
+   "duree_ms": 388
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7388,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 7500,
+   "duree_ms": 650
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 8462,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8812,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 8888,
+   "duree_ms": 188
+  },
+  {
+   "texte": "pensé",
+   "debut_ms": 9088,
+   "duree_ms": 462
+  }
+ ]
+}

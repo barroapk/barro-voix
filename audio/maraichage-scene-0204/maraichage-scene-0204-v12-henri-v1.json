@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, fais le tour de ton jardin chaque matin, et regarde le dessous des feuilles. Dans la prochaine leçon, nous apprendrons à tout noter dans un cahier.",
+ "texte_prononce": "Avant la prochaine leçon, fais le tour de ton jardin chaque matin, et regarde le dessous des feuilles. Dans la prochaine leçon, nous apprendrons à tout noter dans un cahier.",
+ "substitutions": [],
+ "duree_ms": 9864,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 362
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 862,
+   "duree_ms": 375
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 1500,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1638,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tour",
+   "debut_ms": 1762,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1975,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2088,
+   "duree_ms": 138
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 2238,
+   "duree_ms": 388
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2638,
+   "duree_ms": 225
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 2875,
+   "duree_ms": 425
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3600,
+   "duree_ms": 62
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 3675,
+   "duree_ms": 400
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4088,
+   "duree_ms": 112
+  },
+  {
+   "texte": "dessous",
+   "debut_ms": 4212,
+   "duree_ms": 275
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4500,
+   "duree_ms": 112
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 4625,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 5938,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 6225,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6612,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7188,
+   "duree_ms": 88
+  },
+  {
+   "texte": "apprendrons",
+   "debut_ms": 7288,
+   "duree_ms": 475
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7775,
+   "duree_ms": 75
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 7862,
+   "duree_ms": 138
+  },
+  {
+   "texte": "noter",
+   "debut_ms": 8012,
+   "duree_ms": 275
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 8300,
+   "duree_ms": 125
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8438,
+   "duree_ms": 125
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 8575,
+   "duree_ms": 412
+  }
+ ]
+}

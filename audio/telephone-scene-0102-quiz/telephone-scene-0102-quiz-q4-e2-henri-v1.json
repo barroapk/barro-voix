@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand tu parles au téléphone, quelle pièce prend ta voix ?",
+ "texte_prononce": "Quand tu parles au téléphone, quelle pièce prend ta voix ?",
+ "substitutions": [],
+ "duree_ms": 3600,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 275,
+   "duree_ms": 150
+  },
+  {
+   "texte": "parles",
+   "debut_ms": 438,
+   "duree_ms": 212
+  },
+  {
+   "texte": "au",
+   "debut_ms": 662,
+   "duree_ms": 50
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 725,
+   "duree_ms": 625
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 1650,
+   "duree_ms": 188
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1850,
+   "duree_ms": 275
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 2138,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2312,
+   "duree_ms": 125
+  },
+  {
+   "texte": "voix",
+   "debut_ms": 2450,
+   "duree_ms": 288
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après un traitement, le produit reste un moment sur les légumes.",
+ "texte_prononce": "Après un traitement, le produit reste un moment sur les légumes.",
+ "substitutions": [],
+ "duree_ms": 4440,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "un",
+   "debut_ms": 498,
+   "duree_ms": 68
+  },
+  {
+   "texte": "traitement",
+   "debut_ms": 580,
+   "duree_ms": 516
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1449,
+   "duree_ms": 109
+  },
+  {
+   "texte": "produit",
+   "debut_ms": 1572,
+   "duree_ms": 326
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 1911,
+   "duree_ms": 299
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2224,
+   "duree_ms": 68
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 2305,
+   "duree_ms": 326
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2645,
+   "duree_ms": 190
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2849,
+   "duree_ms": 68
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2930,
+   "duree_ms": 557
+  }
+ ]
+}

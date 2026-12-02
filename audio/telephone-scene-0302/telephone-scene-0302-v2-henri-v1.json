@@ -1,0 +1,187 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un prix de réparation a deux parties. D'abord, le prix de la pièce, ce que tu paies chez le vendeur de pièces. Ensuite, le prix de ton travail : ton temps, ton savoir et tes outils.",
+ "texte_prononce": "Un prix de réparation a deux parties. D'abord, le prix de la pièce, ce que tu paies chez le vendeur de pièces. Ensuite, le prix de ton travail : ton temps, ton savoir et tes outils.",
+ "substitutions": [],
+ "duree_ms": 12432,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 275,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 462,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 575,
+   "duree_ms": 638
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1225,
+   "duree_ms": 75
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "parties",
+   "debut_ms": 1462,
+   "duree_ms": 500
+  },
+  {
+   "texte": "D'abord",
+   "debut_ms": 2825,
+   "duree_ms": 538
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3675,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3788,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3950,
+   "duree_ms": 75
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4038,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 4150,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4888,
+   "duree_ms": 125
+  },
+  {
+   "texte": "que",
+   "debut_ms": 5025,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "paies",
+   "debut_ms": 5312,
+   "duree_ms": 150
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 5475,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5638,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 5738,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6050,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 6175,
+   "duree_ms": 538
+  },
+  {
+   "texte": "Ensuite",
+   "debut_ms": 7575,
+   "duree_ms": 500
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 8462,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8625,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 8750,
+   "duree_ms": 112
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 8875,
+   "duree_ms": 538
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 9675,
+   "duree_ms": 162
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 9850,
+   "duree_ms": 238
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 10400,
+   "duree_ms": 150
+  },
+  {
+   "texte": "savoir",
+   "debut_ms": 10562,
+   "duree_ms": 350
+  },
+  {
+   "texte": "et",
+   "debut_ms": 10925,
+   "duree_ms": 50
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 10988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 11125,
+   "duree_ms": 425
+  }
+ ]
+}

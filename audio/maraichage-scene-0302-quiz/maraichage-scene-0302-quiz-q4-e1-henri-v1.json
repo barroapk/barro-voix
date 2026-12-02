@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comment réduire les pertes après la récolte ?",
+ "texte_prononce": "Comment réduire les pertes après la récolte ?",
+ "substitutions": [],
+ "duree_ms": 3000,
+ "reperes": [
+  {
+   "texte": "Comment",
+   "debut_ms": 100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "réduire",
+   "debut_ms": 425,
+   "duree_ms": 400
+  },
+  {
+   "texte": "les",
+   "debut_ms": 838,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pertes",
+   "debut_ms": 950,
+   "duree_ms": 288
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1250,
+   "duree_ms": 225
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1488,
+   "duree_ms": 75
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 1575,
+   "duree_ms": 562
+  }
+ ]
+}

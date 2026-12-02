@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On y branche le câble du chargeur.",
+ "texte_prononce": "On y branche le câble du chargeur.",
+ "substitutions": [],
+ "duree_ms": 3072,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "y",
+   "debut_ms": 267,
+   "duree_ms": 136
+  },
+  {
+   "texte": "branche",
+   "debut_ms": 417,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 757,
+   "duree_ms": 136
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 906,
+   "duree_ms": 312
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1232,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 1368,
+   "duree_ms": 747
+  }
+ ]
+}

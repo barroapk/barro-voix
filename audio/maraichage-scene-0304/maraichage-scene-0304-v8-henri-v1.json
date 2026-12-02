@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La veille au soir, elle reçoit trois commandes : deux voisines et un petit restaurant. Le matin, elle récolte juste ce qu'il faut, et livre à l'heure promise.",
+ "texte_prononce": "La veille au soir, elle reçoit trois commandes : deux voisines et un petit restaurant. Le matin, elle récolte juste ce qu'il faut, et livre à l'heure promise.",
+ "substitutions": [],
+ "duree_ms": 9792,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "veille",
+   "debut_ms": 312,
+   "duree_ms": 188
+  },
+  {
+   "texte": "au",
+   "debut_ms": 512,
+   "duree_ms": 62
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 588,
+   "duree_ms": 400
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1275,
+   "duree_ms": 75
+  },
+  {
+   "texte": "reçoit",
+   "debut_ms": 1362,
+   "duree_ms": 338
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1712,
+   "duree_ms": 200
+  },
+  {
+   "texte": "commandes",
+   "debut_ms": 1925,
+   "duree_ms": 475
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2700,
+   "duree_ms": 138
+  },
+  {
+   "texte": "voisines",
+   "debut_ms": 2850,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3275,
+   "duree_ms": 62
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3350,
+   "duree_ms": 75
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 3438,
+   "duree_ms": 262
+  },
+  {
+   "texte": "restaurant",
+   "debut_ms": 3712,
+   "duree_ms": 550
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 5125,
+   "duree_ms": 188
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 5325,
+   "duree_ms": 412
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 6012,
+   "duree_ms": 100
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 6125,
+   "duree_ms": 412
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 6550,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 6912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 7050,
+   "duree_ms": 212
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 7275,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7850,
+   "duree_ms": 38
+  },
+  {
+   "texte": "livre",
+   "debut_ms": 7900,
+   "duree_ms": 262
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8175,
+   "duree_ms": 25
+  },
+  {
+   "texte": "l'heure",
+   "debut_ms": 8212,
+   "duree_ms": 125
+  },
+  {
+   "texte": "promise",
+   "debut_ms": 8350,
+   "duree_ms": 575
+  }
+ ]
+}

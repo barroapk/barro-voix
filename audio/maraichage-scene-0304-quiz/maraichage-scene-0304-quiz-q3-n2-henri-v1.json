@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les jeter, c'est perdre tout ton travail. Un petit prix vaut mieux que rien.",
+ "texte_prononce": "Les jeter, c'est perdre tout ton travail. Un petit prix vaut mieux que rien.",
+ "substitutions": [],
+ "duree_ms": 6120,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "jeter",
+   "debut_ms": 335,
+   "duree_ms": 448
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1096,
+   "duree_ms": 163
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 1273,
+   "duree_ms": 394
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1680,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1857,
+   "duree_ms": 136
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 2007,
+   "duree_ms": 639
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3587,
+   "duree_ms": 177
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 3777,
+   "duree_ms": 312
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4103,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vaut",
+   "debut_ms": 4321,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 4470,
+   "duree_ms": 190
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4674,
+   "duree_ms": 136
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 4823,
+   "duree_ms": 353
+  }
+ ]
+}

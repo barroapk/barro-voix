@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que ne faut-il jamais faire à une batterie lithium ?",
+ "texte_prononce": "Que ne faut-il jamais faire à une batterie lithium ?",
+ "substitutions": [],
+ "duree_ms": 3216,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 275,
+   "duree_ms": 100
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 388,
+   "duree_ms": 300
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 700,
+   "duree_ms": 300
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 1012,
+   "duree_ms": 262
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1288,
+   "duree_ms": 50
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1350,
+   "duree_ms": 125
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1488,
+   "duree_ms": 300
+  },
+  {
+   "texte": "lithium",
+   "debut_ms": 1800,
+   "duree_ms": 550
+  }
+ ]
+}

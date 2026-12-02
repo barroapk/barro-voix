@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0202",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Verse l'eau au pied des plants, là où sont les racines. Mouiller les feuilles ne sert à rien, et des feuilles souvent mouillées attrapent plus facilement des maladies.",
+ "texte_prononce": "Verse l'eau au pied des plants, là où sont les racines. Mouiller les feuilles ne sert à rien, et des feuilles souvent mouillées attrapent plus facilement des maladies.",
+ "substitutions": [],
+ "duree_ms": 8808,
+ "reperes": [
+  {
+   "texte": "Verse",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 488,
+   "duree_ms": 150
+  },
+  {
+   "texte": "au",
+   "debut_ms": 650,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 762,
+   "duree_ms": 175
+  },
+  {
+   "texte": "des",
+   "debut_ms": 950,
+   "duree_ms": 112
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 1075,
+   "duree_ms": 288
+  },
+  {
+   "texte": "là",
+   "debut_ms": 1662,
+   "duree_ms": 175
+  },
+  {
+   "texte": "où",
+   "debut_ms": 1850,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1938,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2100,
+   "duree_ms": 75
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 2188,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Mouiller",
+   "debut_ms": 3625,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3950,
+   "duree_ms": 112
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 4075,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4312,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 4450,
+   "duree_ms": 225
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4688,
+   "duree_ms": 50
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 4750,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5350,
+   "duree_ms": 50
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 5550,
+   "duree_ms": 225
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 5788,
+   "duree_ms": 288
+  },
+  {
+   "texte": "mouillées",
+   "debut_ms": 6088,
+   "duree_ms": 250
+  },
+  {
+   "texte": "attrapent",
+   "debut_ms": 6350,
+   "duree_ms": 338
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6700,
+   "duree_ms": 175
+  },
+  {
+   "texte": "facilement",
+   "debut_ms": 6888,
+   "duree_ms": 450
+  },
+  {
+   "texte": "des",
+   "debut_ms": 7350,
+   "duree_ms": 100
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 7462,
+   "duree_ms": 475
+  }
+ ]
+}

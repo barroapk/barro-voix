@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel emplacement choisir pour son atelier ?",
+ "texte_prononce": "Quel emplacement choisir pour son atelier ?",
+ "substitutions": [],
+ "duree_ms": 3000,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "emplacement",
+   "debut_ms": 312,
+   "duree_ms": 500
+  },
+  {
+   "texte": "choisir",
+   "debut_ms": 825,
+   "duree_ms": 450
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1450,
+   "duree_ms": 100
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 1562,
+   "duree_ms": 575
+  }
+ ]
+}

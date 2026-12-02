@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que faire d'une feuille malade ?",
+ "texte_prononce": "Que faire d'une feuille malade ?",
+ "substitutions": [],
+ "duree_ms": 2280,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 300,
+   "duree_ms": 188
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 500,
+   "duree_ms": 175
+  },
+  {
+   "texte": "feuille",
+   "debut_ms": 688,
+   "duree_ms": 200
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 900,
+   "duree_ms": 512
+  }
+ ]
+}

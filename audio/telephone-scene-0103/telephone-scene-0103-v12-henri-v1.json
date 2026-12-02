@@ -1,0 +1,257 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : du plastique pour ouvrir, des vis rangées dans l'ordre, et une batterie gonflée, on ne la perce pas, on ne la plie pas, on ne la chauffe pas. Avant la prochaine leçon, prépare ta table et une boîte pour les vis. Ensuite, tu apprendras à trouver la panne.",
+ "texte_prononce": "Retiens : du plastique pour ouvrir, des vis rangées dans l'ordre, et une batterie gonflée, on ne la perce pas, on ne la plie pas, on ne la chauffe pas. Avant la prochaine leçon, prépare ta table et une boîte pour les vis. Ensuite, tu apprendras à trouver la panne.",
+ "substitutions": [],
+ "duree_ms": 16320,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "du",
+   "debut_ms": 825,
+   "duree_ms": 125
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 962,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1438,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 1650,
+   "duree_ms": 425
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2375,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 2525,
+   "duree_ms": 225
+  },
+  {
+   "texte": "rangées",
+   "debut_ms": 2762,
+   "duree_ms": 300
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3075,
+   "duree_ms": 138
+  },
+  {
+   "texte": "l'ordre",
+   "debut_ms": 3225,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3800,
+   "duree_ms": 38
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3850,
+   "duree_ms": 125
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 3988,
+   "duree_ms": 300
+  },
+  {
+   "texte": "gonflée",
+   "debut_ms": 4300,
+   "duree_ms": 500
+  },
+  {
+   "texte": "on",
+   "debut_ms": 5075,
+   "duree_ms": 38
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5125,
+   "duree_ms": 75
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5212,
+   "duree_ms": 100
+  },
+  {
+   "texte": "perce",
+   "debut_ms": 5325,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5612,
+   "duree_ms": 212
+  },
+  {
+   "texte": "on",
+   "debut_ms": 6088,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 6150,
+   "duree_ms": 75
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6238,
+   "duree_ms": 100
+  },
+  {
+   "texte": "plie",
+   "debut_ms": 6350,
+   "duree_ms": 175
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 6538,
+   "duree_ms": 225
+  },
+  {
+   "texte": "on",
+   "debut_ms": 7000,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7062,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7162,
+   "duree_ms": 100
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 7275,
+   "duree_ms": 262
+  },
+  {
+   "texte": "pas.",
+   "debut_ms": 7550,
+   "duree_ms": 250
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 8662,
+   "duree_ms": 275
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8950,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 9062,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 9462,
+   "duree_ms": 375
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 10150,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 10538,
+   "duree_ms": 138
+  },
+  {
+   "texte": "table",
+   "debut_ms": 10688,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 11000,
+   "duree_ms": 50
+  },
+  {
+   "texte": "une",
+   "debut_ms": 11062,
+   "duree_ms": 125
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 11200,
+   "duree_ms": 325
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 11538,
+   "duree_ms": 175
+  },
+  {
+   "texte": "les",
+   "debut_ms": 11725,
+   "duree_ms": 75
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 11812,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Ensuite",
+   "debut_ms": 13175,
+   "duree_ms": 525
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 13888,
+   "duree_ms": 138
+  },
+  {
+   "texte": "apprendras",
+   "debut_ms": 14038,
+   "duree_ms": 475
+  },
+  {
+   "texte": "à",
+   "debut_ms": 14525,
+   "duree_ms": 50
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 14588,
+   "duree_ms": 275
+  },
+  {
+   "texte": "la",
+   "debut_ms": 14875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 15000,
+   "duree_ms": 438
+  }
+ ]
+}

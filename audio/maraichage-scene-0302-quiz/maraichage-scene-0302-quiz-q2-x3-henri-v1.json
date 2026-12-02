@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les abîmés encore bons se mangent à la maison.",
+ "texte_prononce": "Les abîmés encore bons se mangent à la maison.",
+ "substitutions": [],
+ "duree_ms": 3312,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "abîmés",
+   "debut_ms": 308,
+   "duree_ms": 408
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 729,
+   "duree_ms": 367
+  },
+  {
+   "texte": "bons",
+   "debut_ms": 1110,
+   "duree_ms": 190
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1314,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 1490,
+   "duree_ms": 272
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1776,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1830,
+   "duree_ms": 82
+  },
+  {
+   "texte": "maison",
+   "debut_ms": 1925,
+   "duree_ms": 421
+  }
+ ]
+}

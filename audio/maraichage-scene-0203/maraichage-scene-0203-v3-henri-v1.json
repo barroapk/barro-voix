@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le fumier nourrit aussi la terre, mais seulement bien décomposé : noir, sans odeur forte. Le fumier frais brûle les jeunes racines, et il peut salir les légumes qu'on mange crus.",
+ "texte_prononce": "Le fumier nourrit aussi la terre, mais seulement bien décomposé : noir, sans odeur forte. Le fumier frais brûle les jeunes racines, et il peut salir les légumes qu'on mange crus.",
+ "substitutions": [],
+ "duree_ms": 10992,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 325,
+   "duree_ms": 300
+  },
+  {
+   "texte": "nourrit",
+   "debut_ms": 638,
+   "duree_ms": 300
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 950,
+   "duree_ms": 238
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1200,
+   "duree_ms": 112
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1325,
+   "duree_ms": 375
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 1962,
+   "duree_ms": 125
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 2100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2438,
+   "duree_ms": 188
+  },
+  {
+   "texte": "décomposé",
+   "debut_ms": 2638,
+   "duree_ms": 675
+  },
+  {
+   "texte": "noir",
+   "debut_ms": 3562,
+   "duree_ms": 362
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 4150,
+   "duree_ms": 150
+  },
+  {
+   "texte": "odeur",
+   "debut_ms": 4312,
+   "duree_ms": 312
+  },
+  {
+   "texte": "forte",
+   "debut_ms": 4638,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 6012,
+   "duree_ms": 225
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 6250,
+   "duree_ms": 338
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 6600,
+   "duree_ms": 212
+  },
+  {
+   "texte": "brûle",
+   "debut_ms": 6825,
+   "duree_ms": 250
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7088,
+   "duree_ms": 112
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 7212,
+   "duree_ms": 212
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 7438,
+   "duree_ms": 475
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "il",
+   "debut_ms": 8288,
+   "duree_ms": 125
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 8425,
+   "duree_ms": 150
+  },
+  {
+   "texte": "salir",
+   "debut_ms": 8588,
+   "duree_ms": 338
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8938,
+   "duree_ms": 88
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 9038,
+   "duree_ms": 350
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 9400,
+   "duree_ms": 150
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 9562,
+   "duree_ms": 225
+  },
+  {
+   "texte": "crus",
+   "debut_ms": 9800,
+   "duree_ms": 312
+  }
+ ]
+}

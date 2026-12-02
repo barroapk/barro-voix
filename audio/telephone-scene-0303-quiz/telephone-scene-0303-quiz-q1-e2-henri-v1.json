@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le contenu du téléphone d'un client, qu'en fais-tu ?",
+ "texte_prononce": "Le contenu du téléphone d'un client, qu'en fais-tu ?",
+ "substitutions": [],
+ "duree_ms": 3648,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "contenu",
+   "debut_ms": 300,
+   "duree_ms": 375
+  },
+  {
+   "texte": "du",
+   "debut_ms": 688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 812,
+   "duree_ms": 475
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 1300,
+   "duree_ms": 138
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1450,
+   "duree_ms": 412
+  },
+  {
+   "texte": "qu'en",
+   "debut_ms": 2188,
+   "duree_ms": 150
+  },
+  {
+   "texte": "fais-tu",
+   "debut_ms": 2350,
+   "duree_ms": 438
+  }
+ ]
+}

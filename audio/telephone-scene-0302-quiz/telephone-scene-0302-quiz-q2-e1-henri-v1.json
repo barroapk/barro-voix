@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un écran coûte quinze mille francs, et ton travail cinq mille. Quel prix pour le client ?",
+ "texte_prononce": "Un écran coûte quinze mille francs, et ton travail cinq mille. Quel prix pour le client ?",
+ "substitutions": [],
+ "duree_ms": 5905,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 262,
+   "duree_ms": 362
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 638,
+   "duree_ms": 238
+  },
+  {
+   "texte": "quinze",
+   "debut_ms": 888,
+   "duree_ms": 238
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1138,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1312,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1912,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1975,
+   "duree_ms": 125
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 2112,
+   "duree_ms": 362
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 2488,
+   "duree_ms": 162
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 2662,
+   "duree_ms": 375
+  },
+  {
+   "texte": "Quel",
+   "debut_ms": 3900,
+   "duree_ms": 225
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4138,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4350,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4512,
+   "duree_ms": 88
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4612,
+   "duree_ms": 412
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On obtient ce que coûte vraiment un kilo.",
+ "texte_prononce": "On obtient ce que coûte vraiment un kilo.",
+ "substitutions": [],
+ "duree_ms": 3120,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "obtient",
+   "debut_ms": 267,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 743,
+   "duree_ms": 149
+  },
+  {
+   "texte": "que",
+   "debut_ms": 906,
+   "duree_ms": 136
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 1055,
+   "duree_ms": 217
+  },
+  {
+   "texte": "vraiment",
+   "debut_ms": 1286,
+   "duree_ms": 408
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1708,
+   "duree_ms": 54
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 1776,
+   "duree_ms": 408
+  }
+ ]
+}

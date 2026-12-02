@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans quel cas le connecteur est-il abîmé ?",
+ "texte_prononce": "Dans quel cas le connecteur est-il abîmé ?",
+ "substitutions": [],
+ "duree_ms": 2856,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 312,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cas",
+   "debut_ms": 525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 675,
+   "duree_ms": 100
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 788,
+   "duree_ms": 512
+  },
+  {
+   "texte": "est-il",
+   "debut_ms": 1312,
+   "duree_ms": 238
+  },
+  {
+   "texte": "abîmé",
+   "debut_ms": 1562,
+   "duree_ms": 412
+  }
+ ]
+}

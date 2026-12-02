@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La marge, c'est quoi ?",
+ "texte_prononce": "La marge, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2256,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 300,
+   "duree_ms": 362
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 900,
+   "duree_ms": 150
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1062,
+   "duree_ms": 325
+  }
+ ]
+}

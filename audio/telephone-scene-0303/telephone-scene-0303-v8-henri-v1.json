@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde ce réparateur. Il rend un téléphone à l'heure promise, et le client repart content.",
+ "texte_prononce": "Regarde ce réparateur. Il rend un téléphone à l'heure promise, et le client repart content.",
+ "substitutions": [],
+ "duree_ms": 6528,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 588,
+   "duree_ms": 125
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 725,
+   "duree_ms": 838
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 2438,
+   "duree_ms": 212
+  },
+  {
+   "texte": "rend",
+   "debut_ms": 2662,
+   "duree_ms": 138
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2812,
+   "duree_ms": 62
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2888,
+   "duree_ms": 488
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3388,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'heure",
+   "debut_ms": 3438,
+   "duree_ms": 138
+  },
+  {
+   "texte": "promise",
+   "debut_ms": 3588,
+   "duree_ms": 500
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4388,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4550,
+   "duree_ms": 288
+  },
+  {
+   "texte": "repart",
+   "debut_ms": 4850,
+   "duree_ms": 325
+  },
+  {
+   "texte": "content",
+   "debut_ms": 5188,
+   "duree_ms": 462
+  }
+ ]
+}

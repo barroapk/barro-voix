@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est grave : c'est sa vie privée. Un client qui l'apprend ne revient jamais.",
+ "texte_prononce": "C'est grave : c'est sa vie privée. Un client qui l'apprend ne revient jamais.",
+ "substitutions": [],
+ "duree_ms": 5976,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "grave",
+   "debut_ms": 349,
+   "duree_ms": 421
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1042,
+   "duree_ms": 177
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 1232,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vie",
+   "debut_ms": 1409,
+   "duree_ms": 122
+  },
+  {
+   "texte": "privée",
+   "debut_ms": 1545,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2989,
+   "duree_ms": 177
+  },
+  {
+   "texte": "client",
+   "debut_ms": 3179,
+   "duree_ms": 380
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3573,
+   "duree_ms": 163
+  },
+  {
+   "texte": "l'apprend",
+   "debut_ms": 3750,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4130,
+   "duree_ms": 95
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 4239,
+   "duree_ms": 312
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 4565,
+   "duree_ms": 462
+  }
+ ]
+}

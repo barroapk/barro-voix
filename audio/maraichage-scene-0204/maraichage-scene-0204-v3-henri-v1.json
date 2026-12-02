@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ta meilleure arme, ce sont tes yeux. Fais le tour du jardin chaque matin, et regarde le dessous des feuilles : beaucoup d'insectes s'y cachent.",
+ "texte_prononce": "Ta meilleure arme, ce sont tes yeux. Fais le tour du jardin chaque matin, et regarde le dessous des feuilles : beaucoup d'insectes s'y cachent.",
+ "substitutions": [],
+ "duree_ms": 8784,
+ "reperes": [
+  {
+   "texte": "Ta",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "meilleure",
+   "debut_ms": 288,
+   "duree_ms": 300
+  },
+  {
+   "texte": "arme",
+   "debut_ms": 600,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1200,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1488,
+   "duree_ms": 138
+  },
+  {
+   "texte": "yeux",
+   "debut_ms": 1638,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Fais",
+   "debut_ms": 2812,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3025,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tour",
+   "debut_ms": 3150,
+   "duree_ms": 225
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3388,
+   "duree_ms": 100
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 3500,
+   "duree_ms": 388
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3900,
+   "duree_ms": 225
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 4138,
+   "duree_ms": 425
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4875,
+   "duree_ms": 50
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 4938,
+   "duree_ms": 400
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5350,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dessous",
+   "debut_ms": 5462,
+   "duree_ms": 262
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5738,
+   "duree_ms": 125
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 5875,
+   "duree_ms": 362
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 6512,
+   "duree_ms": 288
+  },
+  {
+   "texte": "d'insectes",
+   "debut_ms": 6812,
+   "duree_ms": 438
+  },
+  {
+   "texte": "s'y",
+   "debut_ms": 7262,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cachent",
+   "debut_ms": 7425,
+   "duree_ms": 488
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0301-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Plus tard, un petit panneau solaire peut te rendre plus libre.",
+ "texte_prononce": "Plus tard, un petit panneau solaire peut te rendre plus libre.",
+ "substitutions": [],
+ "duree_ms": 4464,
+ "reperes": [
+  {
+   "texte": "Plus",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 362,
+   "duree_ms": 380
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1110,
+   "duree_ms": 68
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1191,
+   "duree_ms": 272
+  },
+  {
+   "texte": "panneau",
+   "debut_ms": 1477,
+   "duree_ms": 299
+  },
+  {
+   "texte": "solaire",
+   "debut_ms": 1789,
+   "duree_ms": 394
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2197,
+   "duree_ms": 163
+  },
+  {
+   "texte": "te",
+   "debut_ms": 2373,
+   "duree_ms": 136
+  },
+  {
+   "texte": "rendre",
+   "debut_ms": 2523,
+   "duree_ms": 299
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2835,
+   "duree_ms": 177
+  },
+  {
+   "texte": "libre",
+   "debut_ms": 3026,
+   "duree_ms": 476
+  }
+ ]
+}

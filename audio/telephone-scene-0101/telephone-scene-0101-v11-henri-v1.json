@@ -1,0 +1,157 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : un bon réparateur est honnête sur la pièce et sur le prix, et il respecte les données du client. C'est ainsi qu'il garde ses clients pendant des années.",
+ "texte_prononce": "Retiens : un bon réparateur est honnête sur la pièce et sur le prix, et il respecte les données du client. C'est ainsi qu'il garde ses clients pendant des années.",
+ "substitutions": [],
+ "duree_ms": 9624,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 538
+  },
+  {
+   "texte": "un",
+   "debut_ms": 900,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 1012,
+   "duree_ms": 150
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 1175,
+   "duree_ms": 662
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1850,
+   "duree_ms": 38
+  },
+  {
+   "texte": "honnête",
+   "debut_ms": 1900,
+   "duree_ms": 362
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2275,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2425,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 2538,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2838,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2912,
+   "duree_ms": 175
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3100,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3212,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3788,
+   "duree_ms": 62
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3862,
+   "duree_ms": 112
+  },
+  {
+   "texte": "respecte",
+   "debut_ms": 3988,
+   "duree_ms": 512
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4512,
+   "duree_ms": 112
+  },
+  {
+   "texte": "données",
+   "debut_ms": 4638,
+   "duree_ms": 225
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "client",
+   "debut_ms": 5000,
+   "duree_ms": 438
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 6300,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ainsi",
+   "debut_ms": 6525,
+   "duree_ms": 325
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 6862,
+   "duree_ms": 200
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 7075,
+   "duree_ms": 275
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 7362,
+   "duree_ms": 150
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 7525,
+   "duree_ms": 412
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 7950,
+   "duree_ms": 275
+  },
+  {
+   "texte": "des",
+   "debut_ms": 8238,
+   "duree_ms": 125
+  },
+  {
+   "texte": "années",
+   "debut_ms": 8375,
+   "duree_ms": 388
+  }
+ ]
+}

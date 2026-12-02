@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi vendre en gros aux revendeuses ?",
+ "texte_prononce": "Pourquoi vendre en gros aux revendeuses ?",
+ "substitutions": [],
+ "duree_ms": 2808,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 475,
+   "duree_ms": 250
+  },
+  {
+   "texte": "en",
+   "debut_ms": 738,
+   "duree_ms": 100
+  },
+  {
+   "texte": "gros",
+   "debut_ms": 850,
+   "duree_ms": 250
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 1112,
+   "duree_ms": 75
+  },
+  {
+   "texte": "revendeuses",
+   "debut_ms": 1200,
+   "duree_ms": 712
+  }
+ ]
+}

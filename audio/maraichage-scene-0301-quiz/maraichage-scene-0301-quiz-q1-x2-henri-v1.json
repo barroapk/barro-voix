@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle arrive au marché rouge et encore ferme.",
+ "texte_prononce": "Elle arrive au marché rouge et encore ferme.",
+ "substitutions": [],
+ "duree_ms": 3192,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "arrive",
+   "debut_ms": 322,
+   "duree_ms": 272
+  },
+  {
+   "texte": "au",
+   "debut_ms": 607,
+   "duree_ms": 41
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 661,
+   "duree_ms": 380
+  },
+  {
+   "texte": "rouge",
+   "debut_ms": 1055,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1341,
+   "duree_ms": 54
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1409,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ferme",
+   "debut_ms": 1735,
+   "duree_ms": 503
+  }
+ ]
+}

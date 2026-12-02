@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour la tomate, quelle distance laisser entre deux pieds ?",
+ "texte_prononce": "Pour la tomate, quelle distance laisser entre deux pieds ?",
+ "substitutions": [],
+ "duree_ms": 3672,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 288,
+   "duree_ms": 88
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 388,
+   "duree_ms": 475
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 1112,
+   "duree_ms": 200
+  },
+  {
+   "texte": "distance",
+   "debut_ms": 1325,
+   "duree_ms": 438
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 1775,
+   "duree_ms": 300
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 2088,
+   "duree_ms": 212
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "pieds",
+   "debut_ms": 2462,
+   "duree_ms": 338
+  }
+ ]
+}

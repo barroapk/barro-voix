@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Tes jeunes plants sont prêts dans la pépinière. Aujourd'hui, tu vas les repiquer au jardin, et semer d'autres légumes directement dans la planche.",
+ "texte_prononce": "Bonjour ! Tes jeunes plants sont prêts dans la pépinière. Aujourd'hui, tu vas les repiquer au jardin, et semer d'autres légumes directement dans la planche.",
+ "substitutions": [],
+ "duree_ms": 10248,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Tes",
+   "debut_ms": 1600,
+   "duree_ms": 188
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 1800,
+   "duree_ms": 238
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 2050,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2275,
+   "duree_ms": 200
+  },
+  {
+   "texte": "prêts",
+   "debut_ms": 2488,
+   "duree_ms": 188
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2812,
+   "duree_ms": 88
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 2912,
+   "duree_ms": 725
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 4512,
+   "duree_ms": 562
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5362,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 5512,
+   "duree_ms": 100
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5625,
+   "duree_ms": 88
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 5725,
+   "duree_ms": 425
+  },
+  {
+   "texte": "au",
+   "debut_ms": 6162,
+   "duree_ms": 62
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 6238,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6975,
+   "duree_ms": 88
+  },
+  {
+   "texte": "semer",
+   "debut_ms": 7075,
+   "duree_ms": 250
+  },
+  {
+   "texte": "d'autres",
+   "debut_ms": 7338,
+   "duree_ms": 312
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 7662,
+   "duree_ms": 312
+  },
+  {
+   "texte": "directement",
+   "debut_ms": 7988,
+   "duree_ms": 588
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 8588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8700,
+   "duree_ms": 100
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 8812,
+   "duree_ms": 562
+  }
+ ]
+}

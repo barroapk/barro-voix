@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0203-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En attendant, garde ton compost pour les légumes les plus gourmands, comme la tomate et le chou.",
+ "texte_prononce": "En attendant, garde ton compost pour les légumes les plus gourmands, comme la tomate et le chou.",
+ "substitutions": [],
+ "duree_ms": 6240,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "attendant",
+   "debut_ms": 267,
+   "duree_ms": 571
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 1191,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1490,
+   "duree_ms": 163
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 1667,
+   "duree_ms": 571
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2251,
+   "duree_ms": 190
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2455,
+   "duree_ms": 68
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2536,
+   "duree_ms": 353
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2903,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3026,
+   "duree_ms": 190
+  },
+  {
+   "texte": "gourmands",
+   "debut_ms": 3229,
+   "duree_ms": 462
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 4031,
+   "duree_ms": 190
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4235,
+   "duree_ms": 109
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 4357,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4778,
+   "duree_ms": 27
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4819,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 4968,
+   "duree_ms": 326
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La réinitialisation efface tout ce qu'il y a dans le téléphone.",
+ "texte_prononce": "La réinitialisation efface tout ce qu'il y a dans le téléphone.",
+ "substitutions": [],
+ "duree_ms": 4344,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "réinitialisation",
+   "debut_ms": 322,
+   "duree_ms": 978
+  },
+  {
+   "texte": "efface",
+   "debut_ms": 1314,
+   "duree_ms": 367
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1694,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1884,
+   "duree_ms": 136
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 2034,
+   "duree_ms": 217
+  },
+  {
+   "texte": "y",
+   "debut_ms": 2265,
+   "duree_ms": 95
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2373,
+   "duree_ms": 41
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2428,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2577,
+   "duree_ms": 95
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2686,
+   "duree_ms": 707
+  }
+ ]
+}

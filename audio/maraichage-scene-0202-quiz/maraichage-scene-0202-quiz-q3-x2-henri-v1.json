@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le sol reste frais et garde son humidité.",
+ "texte_prononce": "Le sol reste frais et garde son humidité.",
+ "substitutions": [],
+ "duree_ms": 3528,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 362,
+   "duree_ms": 231
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 607,
+   "duree_ms": 340
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 960,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1232,
+   "duree_ms": 82
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 1327,
+   "duree_ms": 326
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1667,
+   "duree_ms": 149
+  },
+  {
+   "texte": "humidité",
+   "debut_ms": 1830,
+   "duree_ms": 734
+  }
+ ]
+}

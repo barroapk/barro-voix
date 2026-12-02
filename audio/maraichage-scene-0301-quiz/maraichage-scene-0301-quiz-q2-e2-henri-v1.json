@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La montaison, c'est quoi ?",
+ "texte_prononce": "La montaison, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2400,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "montaison",
+   "debut_ms": 300,
+   "duree_ms": 500
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1075,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1212,
+   "duree_ms": 312
+  }
+ ]
+}

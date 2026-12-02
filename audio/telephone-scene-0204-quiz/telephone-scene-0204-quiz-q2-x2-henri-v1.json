@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un téléphone trop plein travaille lentement.",
+ "texte_prononce": "Un téléphone trop plein travaille lentement.",
+ "substitutions": [],
+ "duree_ms": 3192,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 295,
+   "duree_ms": 503
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 811,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plein",
+   "debut_ms": 1055,
+   "duree_ms": 231
+  },
+  {
+   "texte": "travaille",
+   "debut_ms": 1300,
+   "duree_ms": 408
+  },
+  {
+   "texte": "lentement",
+   "debut_ms": 1721,
+   "duree_ms": 516
+  }
+ ]
+}

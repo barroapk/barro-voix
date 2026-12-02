@@ -1,0 +1,142 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une batterie gonflée est dangereuse : elle peut chauffer, fumer, et même prendre feu. Issa éteint le téléphone, et il ne le met surtout pas en charge.",
+ "texte_prononce": "Une batterie gonflée est dangereuse : elle peut chauffer, fumer, et même prendre feu. Issa éteint le téléphone, et il ne le met surtout pas en charge.",
+ "substitutions": [],
+ "duree_ms": 9624,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 325,
+   "duree_ms": 325
+  },
+  {
+   "texte": "gonflée",
+   "debut_ms": 662,
+   "duree_ms": 375
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1050,
+   "duree_ms": 62
+  },
+  {
+   "texte": "dangereuse",
+   "debut_ms": 1125,
+   "duree_ms": 588
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1975,
+   "duree_ms": 112
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "chauffer",
+   "debut_ms": 2262,
+   "duree_ms": 450
+  },
+  {
+   "texte": "fumer",
+   "debut_ms": 3025,
+   "duree_ms": 400
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3700,
+   "duree_ms": 62
+  },
+  {
+   "texte": "même",
+   "debut_ms": 3775,
+   "duree_ms": 212
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 4000,
+   "duree_ms": 350
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 4362,
+   "duree_ms": 288
+  },
+  {
+   "texte": "Issa",
+   "debut_ms": 5525,
+   "duree_ms": 362
+  },
+  {
+   "texte": "éteint",
+   "debut_ms": 5900,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6150,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 6262,
+   "duree_ms": 588
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7188,
+   "duree_ms": 38
+  },
+  {
+   "texte": "il",
+   "debut_ms": 7238,
+   "duree_ms": 75
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7325,
+   "duree_ms": 75
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7412,
+   "duree_ms": 75
+  },
+  {
+   "texte": "met",
+   "debut_ms": 7500,
+   "duree_ms": 125
+  },
+  {
+   "texte": "surtout",
+   "debut_ms": 7638,
+   "duree_ms": 325
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 7975,
+   "duree_ms": 150
+  },
+  {
+   "texte": "en",
+   "debut_ms": 8138,
+   "duree_ms": 138
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 8288,
+   "duree_ms": 462
+  }
+ ]
+}

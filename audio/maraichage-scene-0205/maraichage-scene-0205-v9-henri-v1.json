@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle calcule : quarante mille moins quinze mille, il lui reste vingt-cinq mille francs CFA. C'est son gain sur ces planches.",
+ "texte_prononce": "Elle calcule : quarante mille moins quinze mille, il lui reste vingt-cinq mille francs CFA. C'est son gain sur ces planches.",
+ "substitutions": [],
+ "duree_ms": 7848,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "calcule",
+   "debut_ms": 325,
+   "duree_ms": 588
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 1200,
+   "duree_ms": 325
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1538,
+   "duree_ms": 150
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1700,
+   "duree_ms": 175
+  },
+  {
+   "texte": "quinze",
+   "debut_ms": 1888,
+   "duree_ms": 262
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 2162,
+   "duree_ms": 250
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2725,
+   "duree_ms": 62
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 2800,
+   "duree_ms": 138
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2950,
+   "duree_ms": 300
+  },
+  {
+   "texte": "vingt-cinq",
+   "debut_ms": 3262,
+   "duree_ms": 388
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 3662,
+   "duree_ms": 175
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 3850,
+   "duree_ms": 188
+  },
+  {
+   "texte": "CFA",
+   "debut_ms": 4050,
+   "duree_ms": 550
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 5462,
+   "duree_ms": 238
+  },
+  {
+   "texte": "son",
+   "debut_ms": 5712,
+   "duree_ms": 162
+  },
+  {
+   "texte": "gain",
+   "debut_ms": 5888,
+   "duree_ms": 175
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 6075,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 6275,
+   "duree_ms": 138
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 6425,
+   "duree_ms": 562
+  }
+ ]
+}

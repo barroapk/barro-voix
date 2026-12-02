@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un cure-dent en bois ou une brosse douce ne fait pas de court-circuit.",
+ "texte_prononce": "Un cure-dent en bois ou une brosse douce ne fait pas de court-circuit.",
+ "substitutions": [],
+ "duree_ms": 4368,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cure-dent",
+   "debut_ms": 281,
+   "duree_ms": 394
+  },
+  {
+   "texte": "en",
+   "debut_ms": 689,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 811,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1055,
+   "duree_ms": 68
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1137,
+   "duree_ms": 136
+  },
+  {
+   "texte": "brosse",
+   "debut_ms": 1286,
+   "duree_ms": 312
+  },
+  {
+   "texte": "douce",
+   "debut_ms": 1612,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2034,
+   "duree_ms": 177
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 2224,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2387,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2564,
+   "duree_ms": 109
+  },
+  {
+   "texte": "court-circuit",
+   "debut_ms": 2686,
+   "duree_ms": 734
+  }
+ ]
+}

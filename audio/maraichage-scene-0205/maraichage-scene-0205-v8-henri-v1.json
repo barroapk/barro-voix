@@ -1,0 +1,142 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sur ses planches de tomates, elle a dépensé, par exemple, quinze mille francs CFA : semences, fumier et transport. Elle a vendu pour quarante mille francs CFA.",
+ "texte_prononce": "Sur ses planches de tomates, elle a dépensé, par exemple, quinze mille francs CFA : semences, fumier et transport. Elle a vendu pour quarante mille francs CFA.",
+ "substitutions": [],
+ "duree_ms": 10752,
+ "reperes": [
+  {
+   "texte": "Sur",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 375,
+   "duree_ms": 138
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 525,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 812,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tomates",
+   "debut_ms": 962,
+   "duree_ms": 425
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1612,
+   "duree_ms": 112
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1738,
+   "duree_ms": 38
+  },
+  {
+   "texte": "dépensé",
+   "debut_ms": 1788,
+   "duree_ms": 562
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2612,
+   "duree_ms": 162
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 2788,
+   "duree_ms": 488
+  },
+  {
+   "texte": "quinze",
+   "debut_ms": 3575,
+   "duree_ms": 225
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 3812,
+   "duree_ms": 175
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 4000,
+   "duree_ms": 188
+  },
+  {
+   "texte": "CFA",
+   "debut_ms": 4200,
+   "duree_ms": 488
+  },
+  {
+   "texte": "semences",
+   "debut_ms": 4988,
+   "duree_ms": 512
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 5750,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6125,
+   "duree_ms": 50
+  },
+  {
+   "texte": "transport",
+   "debut_ms": 6188,
+   "duree_ms": 712
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 7762,
+   "duree_ms": 188
+  },
+  {
+   "texte": "a",
+   "debut_ms": 7962,
+   "duree_ms": 38
+  },
+  {
+   "texte": "vendu",
+   "debut_ms": 8012,
+   "duree_ms": 338
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 8362,
+   "duree_ms": 200
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 8575,
+   "duree_ms": 325
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 8912,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 9088,
+   "duree_ms": 188
+  },
+  {
+   "texte": "CFA",
+   "debut_ms": 9288,
+   "duree_ms": 588
+  }
+ ]
+}

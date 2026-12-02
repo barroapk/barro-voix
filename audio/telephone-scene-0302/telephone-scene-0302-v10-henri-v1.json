@@ -1,0 +1,147 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ta garantie reste simple et écrite : la pièce changée, la durée, et ce qu'elle ne couvre pas, comme un téléphone tombé dans l'eau ou cassé à nouveau.",
+ "texte_prononce": "Ta garantie reste simple et écrite : la pièce changée, la durée, et ce qu'elle ne couvre pas, comme un téléphone tombé dans l'eau ou cassé à nouveau.",
+ "substitutions": [],
+ "duree_ms": 8736,
+ "reperes": [
+  {
+   "texte": "Ta",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 288,
+   "duree_ms": 438
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 738,
+   "duree_ms": 300
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 1050,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1400,
+   "duree_ms": 62
+  },
+  {
+   "texte": "écrite",
+   "debut_ms": 1475,
+   "duree_ms": 425
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 2275,
+   "duree_ms": 238
+  },
+  {
+   "texte": "changée",
+   "debut_ms": 2525,
+   "duree_ms": 412
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "durée",
+   "debut_ms": 3412,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4088,
+   "duree_ms": 88
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4188,
+   "duree_ms": 125
+  },
+  {
+   "texte": "qu'elle",
+   "debut_ms": 4325,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4512,
+   "duree_ms": 112
+  },
+  {
+   "texte": "couvre",
+   "debut_ms": 4638,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4962,
+   "duree_ms": 238
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 5500,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5700,
+   "duree_ms": 62
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 5775,
+   "duree_ms": 475
+  },
+  {
+   "texte": "tombé",
+   "debut_ms": 6262,
+   "duree_ms": 288
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 6562,
+   "duree_ms": 138
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 6712,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6838,
+   "duree_ms": 75
+  },
+  {
+   "texte": "cassé",
+   "debut_ms": 6925,
+   "duree_ms": 388
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7325,
+   "duree_ms": 62
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 7400,
+   "duree_ms": 462
+  }
+ ]
+}

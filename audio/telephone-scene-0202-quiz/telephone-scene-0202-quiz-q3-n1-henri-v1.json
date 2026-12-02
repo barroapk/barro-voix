@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le carrelage ne brûle pas : c'est justement une bonne surface de travail.",
+ "texte_prononce": "Le carrelage ne brûle pas : c'est justement une bonne surface de travail.",
+ "substitutions": [],
+ "duree_ms": 5112,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "carrelage",
+   "debut_ms": 308,
+   "duree_ms": 489
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 811,
+   "duree_ms": 136
+  },
+  {
+   "texte": "brûle",
+   "debut_ms": 960,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1218,
+   "duree_ms": 272
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1816,
+   "duree_ms": 163
+  },
+  {
+   "texte": "justement",
+   "debut_ms": 1993,
+   "duree_ms": 516
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2523,
+   "duree_ms": 149
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 2686,
+   "duree_ms": 231
+  },
+  {
+   "texte": "surface",
+   "debut_ms": 2930,
+   "duree_ms": 462
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3406,
+   "duree_ms": 122
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 3542,
+   "duree_ms": 625
+  }
+ ]
+}

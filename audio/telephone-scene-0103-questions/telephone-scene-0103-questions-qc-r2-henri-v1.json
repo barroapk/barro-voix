@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0103-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ne respire pas la fumée. Quand tout est froid, garde la batterie dehors, dans le sable.",
+ "texte_prononce": "Ne respire pas la fumée. Quand tout est froid, garde la batterie dehors, dans le sable.",
+ "substitutions": [],
+ "duree_ms": 6840,
+ "reperes": [
+  {
+   "texte": "Ne",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "respire",
+   "debut_ms": 322,
+   "duree_ms": 421
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 757,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 906,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fumée",
+   "debut_ms": 1028,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Quand",
+   "debut_ms": 2432,
+   "duree_ms": 231
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2677,
+   "duree_ms": 163
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2853,
+   "duree_ms": 149
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 3016,
+   "duree_ms": 394
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 3750,
+   "duree_ms": 285
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4049,
+   "duree_ms": 109
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 4171,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dehors",
+   "debut_ms": 4524,
+   "duree_ms": 462
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5177,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5312,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 5435,
+   "duree_ms": 462
+  }
+ ]
+}

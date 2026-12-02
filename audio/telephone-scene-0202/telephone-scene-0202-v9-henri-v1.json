@@ -1,0 +1,117 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Étape cinq : pose une batterie neuve du même modèle, branche sa nappe, allume et vérifie la charge. Seulement ensuite, tu refermes.",
+ "texte_prononce": "Étape cinq : pose une batterie neuve du même modèle, branche sa nappe, allume et vérifie la charge. Seulement ensuite, tu refermes.",
+ "substitutions": [],
+ "duree_ms": 8857,
+ "reperes": [
+  {
+   "texte": "Étape",
+   "debut_ms": 100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 462,
+   "duree_ms": 362
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 1075,
+   "duree_ms": 212
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1300,
+   "duree_ms": 112
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1425,
+   "duree_ms": 325
+  },
+  {
+   "texte": "neuve",
+   "debut_ms": 1762,
+   "duree_ms": 188
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1962,
+   "duree_ms": 125
+  },
+  {
+   "texte": "même",
+   "debut_ms": 2100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 2300,
+   "duree_ms": 462
+  },
+  {
+   "texte": "branche",
+   "debut_ms": 3000,
+   "duree_ms": 288
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 3300,
+   "duree_ms": 138
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 3450,
+   "duree_ms": 275
+  },
+  {
+   "texte": "allume",
+   "debut_ms": 4025,
+   "duree_ms": 250
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4288,
+   "duree_ms": 50
+  },
+  {
+   "texte": "vérifie",
+   "debut_ms": 4350,
+   "duree_ms": 400
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4762,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 4900,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Seulement",
+   "debut_ms": 6238,
+   "duree_ms": 425
+  },
+  {
+   "texte": "ensuite",
+   "debut_ms": 6675,
+   "duree_ms": 438
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 7250,
+   "duree_ms": 138
+  },
+  {
+   "texte": "refermes",
+   "debut_ms": 7400,
+   "duree_ms": 575
+  }
+ ]
+}

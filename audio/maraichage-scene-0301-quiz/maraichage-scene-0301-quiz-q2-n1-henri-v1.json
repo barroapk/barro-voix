@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est l'inverse : en montaison, la laitue devient amère et dure.",
+ "texte_prononce": "C'est l'inverse : en montaison, la laitue devient amère et dure.",
+ "substitutions": [],
+ "duree_ms": 4824,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'inverse",
+   "debut_ms": 349,
+   "duree_ms": 584
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1151,
+   "duree_ms": 68
+  },
+  {
+   "texte": "montaison",
+   "debut_ms": 1232,
+   "duree_ms": 571
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2142,
+   "duree_ms": 95
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 2251,
+   "duree_ms": 312
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 2577,
+   "duree_ms": 367
+  },
+  {
+   "texte": "amère",
+   "debut_ms": 2958,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3284,
+   "duree_ms": 41
+  },
+  {
+   "texte": "dure",
+   "debut_ms": 3338,
+   "duree_ms": 543
+  }
+ ]
+}

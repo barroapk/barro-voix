@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une spatule ne coupe pas. Le plastique est choisi parce qu'il ne raye pas et ne perce pas.",
+ "texte_prononce": "Une spatule ne coupe pas. Le plastique est choisi parce qu'il ne raye pas et ne perce pas.",
+ "substitutions": [],
+ "duree_ms": 6216,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "spatule",
+   "debut_ms": 335,
+   "duree_ms": 435
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 784,
+   "duree_ms": 109
+  },
+  {
+   "texte": "coupe",
+   "debut_ms": 906,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pas.",
+   "debut_ms": 1137,
+   "duree_ms": 272
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2351,
+   "duree_ms": 204
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 2568,
+   "duree_ms": 503
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3084,
+   "duree_ms": 68
+  },
+  {
+   "texte": "choisi",
+   "debut_ms": 3166,
+   "duree_ms": 394
+  },
+  {
+   "texte": "parce",
+   "debut_ms": 3573,
+   "duree_ms": 258
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 3845,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4008,
+   "duree_ms": 95
+  },
+  {
+   "texte": "raye",
+   "debut_ms": 4117,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4266,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4457,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4524,
+   "duree_ms": 136
+  },
+  {
+   "texte": "perce",
+   "debut_ms": 4674,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4986,
+   "duree_ms": 285
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0302-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux proposer une pièce moins chère, en disant clairement qu'elle dure souvent moins longtemps.",
+ "texte_prononce": "Tu peux proposer une pièce moins chère, en disant clairement qu'elle dure souvent moins longtemps.",
+ "substitutions": [],
+ "duree_ms": 5568,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 308,
+   "duree_ms": 149
+  },
+  {
+   "texte": "proposer",
+   "debut_ms": 471,
+   "duree_ms": 489
+  },
+  {
+   "texte": "une",
+   "debut_ms": 974,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1137,
+   "duree_ms": 285
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1436,
+   "duree_ms": 204
+  },
+  {
+   "texte": "chère",
+   "debut_ms": 1653,
+   "duree_ms": 380
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2346,
+   "duree_ms": 41
+  },
+  {
+   "texte": "disant",
+   "debut_ms": 2401,
+   "duree_ms": 326
+  },
+  {
+   "texte": "clairement",
+   "debut_ms": 2740,
+   "duree_ms": 435
+  },
+  {
+   "texte": "qu'elle",
+   "debut_ms": 3189,
+   "duree_ms": 231
+  },
+  {
+   "texte": "dure",
+   "debut_ms": 3433,
+   "duree_ms": 190
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 3637,
+   "duree_ms": 312
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 3963,
+   "duree_ms": 190
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 4167,
+   "duree_ms": 462
+  }
+ ]
+}

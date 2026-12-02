@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel est le bon prix de vente ?",
+ "texte_prononce": "Quel est le bon prix de vente ?",
+ "substitutions": [],
+ "duree_ms": 2352,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "est",
+   "debut_ms": 325,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 362,
+   "duree_ms": 125
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 500,
+   "duree_ms": 175
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 688,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 875,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 1012,
+   "duree_ms": 475
+  }
+ ]
+}

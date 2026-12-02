@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On lit le modèle exact dans les paramètres, à la rubrique « À propos du téléphone ».",
+ "texte_prononce": "On lit le modèle exact dans les paramètres, à la rubrique « À propos du téléphone ».",
+ "substitutions": [],
+ "duree_ms": 5472,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "lit",
+   "debut_ms": 254,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 390,
+   "duree_ms": 95
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 498,
+   "duree_ms": 312
+  },
+  {
+   "texte": "exact",
+   "debut_ms": 824,
+   "duree_ms": 421
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1259,
+   "duree_ms": 109
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1382,
+   "duree_ms": 109
+  },
+  {
+   "texte": "paramètres",
+   "debut_ms": 1504,
+   "duree_ms": 652
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2373,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2428,
+   "duree_ms": 95
+  },
+  {
+   "texte": "rubrique",
+   "debut_ms": 2536,
+   "duree_ms": 516
+  },
+  {
+   "texte": "À",
+   "debut_ms": 3270,
+   "duree_ms": 54
+  },
+  {
+   "texte": "propos",
+   "debut_ms": 3338,
+   "duree_ms": 326
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3678,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3800,
+   "duree_ms": 720
+  }
+ ]
+}

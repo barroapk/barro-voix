@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au Burkina, en ville comme au village, beaucoup de gens ont un téléphone : pour appeler, pour le mobile money, pour WhatsApp. Quand il tombe en panne, ils veulent une solution vite.",
+ "texte_prononce": "Au Burkina, en ville comme au village, beaucoup de gens ont un téléphone : pour appeler, pour le mobile money, pour WhatsApp. Quand il tombe en panne, ils veulent une solution vite.",
+ "substitutions": [],
+ "duree_ms": 11256,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "Burkina",
+   "debut_ms": 250,
+   "duree_ms": 550
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1062,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ville",
+   "debut_ms": 1138,
+   "duree_ms": 200
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1562,
+   "duree_ms": 50
+  },
+  {
+   "texte": "village",
+   "debut_ms": 1625,
+   "duree_ms": 500
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 2362,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2675,
+   "duree_ms": 138
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 2825,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 3012,
+   "duree_ms": 62
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3088,
+   "duree_ms": 150
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3250,
+   "duree_ms": 588
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4088,
+   "duree_ms": 200
+  },
+  {
+   "texte": "appeler",
+   "debut_ms": 4300,
+   "duree_ms": 375
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4962,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5125,
+   "duree_ms": 62
+  },
+  {
+   "texte": "mobile",
+   "debut_ms": 5200,
+   "duree_ms": 288
+  },
+  {
+   "texte": "money",
+   "debut_ms": 5500,
+   "duree_ms": 325
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6088,
+   "duree_ms": 162
+  },
+  {
+   "texte": "WhatsApp",
+   "debut_ms": 6262,
+   "duree_ms": 575
+  },
+  {
+   "texte": "Quand",
+   "debut_ms": 7700,
+   "duree_ms": 162
+  },
+  {
+   "texte": "il",
+   "debut_ms": 7875,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tombe",
+   "debut_ms": 8088,
+   "duree_ms": 212
+  },
+  {
+   "texte": "en",
+   "debut_ms": 8312,
+   "duree_ms": 88
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 8412,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 9062,
+   "duree_ms": 100
+  },
+  {
+   "texte": "veulent",
+   "debut_ms": 9175,
+   "duree_ms": 188
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9375,
+   "duree_ms": 112
+  },
+  {
+   "texte": "solution",
+   "debut_ms": 9500,
+   "duree_ms": 425
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 9938,
+   "duree_ms": 438
+  }
+ ]
+}

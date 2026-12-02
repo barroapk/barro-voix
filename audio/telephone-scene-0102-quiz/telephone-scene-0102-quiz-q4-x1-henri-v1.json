@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le micro prend ta voix, il est souvent près du connecteur.",
+ "texte_prononce": "Le micro prend ta voix, il est souvent près du connecteur.",
+ "substitutions": [],
+ "duree_ms": 4320,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "micro",
+   "debut_ms": 308,
+   "duree_ms": 380
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 702,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 920,
+   "duree_ms": 163
+  },
+  {
+   "texte": "voix",
+   "debut_ms": 1096,
+   "duree_ms": 312
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1735,
+   "duree_ms": 68
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1816,
+   "duree_ms": 54
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1884,
+   "duree_ms": 340
+  },
+  {
+   "texte": "près",
+   "debut_ms": 2238,
+   "duree_ms": 190
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2441,
+   "duree_ms": 109
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 2564,
+   "duree_ms": 788
+  }
+ ]
+}

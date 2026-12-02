@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si : laissé au milieu des beaux, un fruit pourri les gâte vite.",
+ "texte_prononce": "Si : laissé au milieu des beaux, un fruit pourri les gâte vite.",
+ "substitutions": [],
+ "duree_ms": 4752,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "laissé",
+   "debut_ms": 770,
+   "duree_ms": 380
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1164,
+   "duree_ms": 68
+  },
+  {
+   "texte": "milieu",
+   "debut_ms": 1246,
+   "duree_ms": 285
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1545,
+   "duree_ms": 149
+  },
+  {
+   "texte": "beaux",
+   "debut_ms": 1708,
+   "duree_ms": 258
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2278,
+   "duree_ms": 82
+  },
+  {
+   "texte": "fruit",
+   "debut_ms": 2373,
+   "duree_ms": 272
+  },
+  {
+   "texte": "pourri",
+   "debut_ms": 2659,
+   "duree_ms": 285
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2958,
+   "duree_ms": 95
+  },
+  {
+   "texte": "gâte",
+   "debut_ms": 3066,
+   "duree_ms": 245
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 3324,
+   "duree_ms": 489
+  }
+ ]
+}

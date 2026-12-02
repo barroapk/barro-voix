@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une batterie gonflée : quels gestes sont interdits ?",
+ "texte_prononce": "Une batterie gonflée : quels gestes sont interdits ?",
+ "substitutions": [],
+ "duree_ms": 3528,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 325,
+   "duree_ms": 312
+  },
+  {
+   "texte": "gonflée",
+   "debut_ms": 650,
+   "duree_ms": 500
+  },
+  {
+   "texte": "quels",
+   "debut_ms": 1400,
+   "duree_ms": 200
+  },
+  {
+   "texte": "gestes",
+   "debut_ms": 1612,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1938,
+   "duree_ms": 125
+  },
+  {
+   "texte": "interdits",
+   "debut_ms": 2075,
+   "duree_ms": 588
+  }
+ ]
+}

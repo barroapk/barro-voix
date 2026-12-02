@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour le gombo, fais un poquet, c'est-à-dire un petit trou où l'on met quelques graines. Mets environ deux graines, à deux centimètres de profondeur.",
+ "texte_prononce": "Pour le gombo, fais un poquet, c'est-à-dire un petit trou où l'on met quelques graines. Mets environ deux graines, à deux centimètres de profondeur.",
+ "substitutions": [],
+ "duree_ms": 8928,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "le",
+   "debut_ms": 288,
+   "duree_ms": 88
+  },
+  {
+   "texte": "gombo",
+   "debut_ms": 388,
+   "duree_ms": 412
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 1012,
+   "duree_ms": 162
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1188,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poquet",
+   "debut_ms": 1288,
+   "duree_ms": 425
+  },
+  {
+   "texte": "c'est-à-dire",
+   "debut_ms": 2000,
+   "duree_ms": 462
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2475,
+   "duree_ms": 62
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 2550,
+   "duree_ms": 250
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 2812,
+   "duree_ms": 225
+  },
+  {
+   "texte": "où",
+   "debut_ms": 3050,
+   "duree_ms": 62
+  },
+  {
+   "texte": "l'on",
+   "debut_ms": 3125,
+   "duree_ms": 125
+  },
+  {
+   "texte": "met",
+   "debut_ms": 3262,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 3400,
+   "duree_ms": 325
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 3738,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Mets",
+   "debut_ms": 5025,
+   "duree_ms": 212
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 5250,
+   "duree_ms": 338
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5600,
+   "duree_ms": 150
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 5762,
+   "duree_ms": 375
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6362,
+   "duree_ms": 62
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 6438,
+   "duree_ms": 162
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 6612,
+   "duree_ms": 575
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7200,
+   "duree_ms": 88
+  },
+  {
+   "texte": "profondeur",
+   "debut_ms": 7300,
+   "duree_ms": 738
+  }
+ ]
+}

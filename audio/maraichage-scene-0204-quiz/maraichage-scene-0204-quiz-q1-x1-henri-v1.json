@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chenilles, pucerons, criquets, rats : ce sont des ravageurs.",
+ "texte_prononce": "Chenilles, pucerons, criquets, rats : ce sont des ravageurs.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Chenilles",
+   "debut_ms": 104,
+   "duree_ms": 625
+  },
+  {
+   "texte": "pucerons",
+   "debut_ms": 947,
+   "duree_ms": 530
+  },
+  {
+   "texte": "criquets",
+   "debut_ms": 1803,
+   "duree_ms": 503
+  },
+  {
+   "texte": "rats",
+   "debut_ms": 2659,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3175,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 3338,
+   "duree_ms": 163
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3515,
+   "duree_ms": 95
+  },
+  {
+   "texte": "ravageurs",
+   "debut_ms": 3623,
+   "duree_ms": 747
+  }
+ ]
+}

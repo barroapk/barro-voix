@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deuxième règle : la rotation des cultures. Faire une rotation, c'est ne pas remettre le même légume au même endroit, saison après saison.",
+ "texte_prononce": "Deuxième règle : la rotation des cultures. Faire une rotation, c'est ne pas remettre le même légume au même endroit, saison après saison.",
+ "substitutions": [],
+ "duree_ms": 8880,
+ "reperes": [
+  {
+   "texte": "Deuxième",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 588,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "rotation",
+   "debut_ms": 1350,
+   "duree_ms": 425
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1788,
+   "duree_ms": 100
+  },
+  {
+   "texte": "cultures",
+   "debut_ms": 1900,
+   "duree_ms": 625
+  },
+  {
+   "texte": "Faire",
+   "debut_ms": 3388,
+   "duree_ms": 262
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3662,
+   "duree_ms": 100
+  },
+  {
+   "texte": "rotation",
+   "debut_ms": 3775,
+   "duree_ms": 538
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4812,
+   "duree_ms": 125
+  },
+  {
+   "texte": "remettre",
+   "debut_ms": 4950,
+   "duree_ms": 400
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5362,
+   "duree_ms": 88
+  },
+  {
+   "texte": "même",
+   "debut_ms": 5462,
+   "duree_ms": 212
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 5688,
+   "duree_ms": 350
+  },
+  {
+   "texte": "au",
+   "debut_ms": 6050,
+   "duree_ms": 62
+  },
+  {
+   "texte": "même",
+   "debut_ms": 6125,
+   "duree_ms": 200
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 6338,
+   "duree_ms": 375
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 7025,
+   "duree_ms": 300
+  },
+  {
+   "texte": "après",
+   "debut_ms": 7338,
+   "duree_ms": 250
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 7600,
+   "duree_ms": 400
+  }
+ ]
+}

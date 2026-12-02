@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque modèle a son propre écran.",
+ "texte_prononce": "Chaque modèle a son propre écran.",
+ "substitutions": [],
+ "duree_ms": 2856,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 471,
+   "duree_ms": 353
+  },
+  {
+   "texte": "a",
+   "debut_ms": 838,
+   "duree_ms": 68
+  },
+  {
+   "texte": "son",
+   "debut_ms": 920,
+   "duree_ms": 190
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1123,
+   "duree_ms": 340
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 1477,
+   "duree_ms": 421
+  }
+ ]
+}

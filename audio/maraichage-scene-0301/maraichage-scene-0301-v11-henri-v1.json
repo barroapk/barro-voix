@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : récolter au bon moment, le matin à la fraîche, et poser les légumes comme des œufs.",
+ "texte_prononce": "Retiens : récolter au bon moment, le matin à la fraîche, et poser les légumes comme des œufs.",
+ "substitutions": [],
+ "duree_ms": 5905,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 538
+  },
+  {
+   "texte": "récolter",
+   "debut_ms": 875,
+   "duree_ms": 488
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1375,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 1462,
+   "duree_ms": 150
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 1625,
+   "duree_ms": 362
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2288,
+   "duree_ms": 62
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 2362,
+   "duree_ms": 338
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2712,
+   "duree_ms": 50
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2775,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 2888,
+   "duree_ms": 475
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3588,
+   "duree_ms": 62
+  },
+  {
+   "texte": "poser",
+   "debut_ms": 3662,
+   "duree_ms": 288
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3962,
+   "duree_ms": 75
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4050,
+   "duree_ms": 350
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 4412,
+   "duree_ms": 200
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4625,
+   "duree_ms": 125
+  },
+  {
+   "texte": "œufs",
+   "debut_ms": 4762,
+   "duree_ms": 275
+  }
+ ]
+}

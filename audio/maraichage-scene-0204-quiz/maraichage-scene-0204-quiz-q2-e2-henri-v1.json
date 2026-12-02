@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu trouves une feuille malade : que faire ?",
+ "texte_prononce": "Tu trouves une feuille malade : que faire ?",
+ "substitutions": [],
+ "duree_ms": 3096,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "trouves",
+   "debut_ms": 275,
+   "duree_ms": 250
+  },
+  {
+   "texte": "une",
+   "debut_ms": 538,
+   "duree_ms": 125
+  },
+  {
+   "texte": "feuille",
+   "debut_ms": 675,
+   "duree_ms": 212
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 900,
+   "duree_ms": 450
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1600,
+   "duree_ms": 150
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 1762,
+   "duree_ms": 450
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une vis trop longue au mauvais endroit abîme le téléphone.",
+ "texte_prononce": "Une vis trop longue au mauvais endroit abîme le téléphone.",
+ "substitutions": [],
+ "duree_ms": 4032,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 349,
+   "duree_ms": 245
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 607,
+   "duree_ms": 204
+  },
+  {
+   "texte": "longue",
+   "debut_ms": 824,
+   "duree_ms": 231
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1069,
+   "duree_ms": 54
+  },
+  {
+   "texte": "mauvais",
+   "debut_ms": 1137,
+   "duree_ms": 312
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 1463,
+   "duree_ms": 421
+  },
+  {
+   "texte": "abîme",
+   "debut_ms": 1898,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2224,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2346,
+   "duree_ms": 734
+  }
+ ]
+}

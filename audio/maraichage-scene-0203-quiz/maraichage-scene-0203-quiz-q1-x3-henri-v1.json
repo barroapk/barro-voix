@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On en met souvent deux à trois kilos par mètre carré.",
+ "texte_prononce": "On en met souvent deux à trois kilos par mètre carré.",
+ "substitutions": [],
+ "duree_ms": 3624,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "en",
+   "debut_ms": 267,
+   "duree_ms": 149
+  },
+  {
+   "texte": "met",
+   "debut_ms": 430,
+   "duree_ms": 136
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 580,
+   "duree_ms": 340
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 933,
+   "duree_ms": 163
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1110,
+   "duree_ms": 82
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1205,
+   "duree_ms": 204
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 1422,
+   "duree_ms": 299
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1735,
+   "duree_ms": 190
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 1939,
+   "duree_ms": 299
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 2251,
+   "duree_ms": 435
+  }
+ ]
+}

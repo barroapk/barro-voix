@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0303-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il ne coûte presque rien en argent. Mais compte le fumier acheté et son transport.",
+ "texte_prononce": "Il ne coûte presque rien en argent. Mais compte le fumier acheté et son transport.",
+ "substitutions": [],
+ "duree_ms": 6360,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 267,
+   "duree_ms": 109
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 390,
+   "duree_ms": 245
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 648,
+   "duree_ms": 394
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1055,
+   "duree_ms": 231
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1300,
+   "duree_ms": 95
+  },
+  {
+   "texte": "argent",
+   "debut_ms": 1409,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Mais",
+   "debut_ms": 2840,
+   "duree_ms": 217
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 3071,
+   "duree_ms": 285
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3370,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 3505,
+   "duree_ms": 312
+  },
+  {
+   "texte": "acheté",
+   "debut_ms": 3832,
+   "duree_ms": 516
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4361,
+   "duree_ms": 82
+  },
+  {
+   "texte": "son",
+   "debut_ms": 4457,
+   "duree_ms": 149
+  },
+  {
+   "texte": "transport",
+   "debut_ms": 4620,
+   "duree_ms": 802
+  }
+ ]
+}

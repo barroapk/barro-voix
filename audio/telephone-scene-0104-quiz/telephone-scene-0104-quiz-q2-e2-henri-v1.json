@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant d'ouvrir le téléphone, pourquoi le tester ?",
+ "texte_prononce": "Avant d'ouvrir le téléphone, pourquoi le tester ?",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 288
+  },
+  {
+   "texte": "d'ouvrir",
+   "debut_ms": 400,
+   "duree_ms": 362
+  },
+  {
+   "texte": "le",
+   "debut_ms": 775,
+   "duree_ms": 88
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 875,
+   "duree_ms": 588
+  },
+  {
+   "texte": "pourquoi",
+   "debut_ms": 1688,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2025,
+   "duree_ms": 75
+  },
+  {
+   "texte": "tester",
+   "debut_ms": 2112,
+   "duree_ms": 475
+  }
+ ]
+}

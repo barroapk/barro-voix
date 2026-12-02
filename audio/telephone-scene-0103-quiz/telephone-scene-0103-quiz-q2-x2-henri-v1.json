@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une petite décharge peut griller une puce de la carte mère.",
+ "texte_prononce": "Une petite décharge peut griller une puce de la carte mère.",
+ "substitutions": [],
+ "duree_ms": 4128,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 349,
+   "duree_ms": 326
+  },
+  {
+   "texte": "décharge",
+   "debut_ms": 689,
+   "duree_ms": 516
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1218,
+   "duree_ms": 163
+  },
+  {
+   "texte": "griller",
+   "debut_ms": 1395,
+   "duree_ms": 299
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1708,
+   "duree_ms": 149
+  },
+  {
+   "texte": "puce",
+   "debut_ms": 1871,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2156,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2265,
+   "duree_ms": 95
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 2373,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 2699,
+   "duree_ms": 476
+  }
+ ]
+}

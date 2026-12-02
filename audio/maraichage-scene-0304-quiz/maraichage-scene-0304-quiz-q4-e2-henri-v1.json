@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce qui fait revenir les clients ?",
+ "texte_prononce": "Qu'est-ce qui fait revenir les clients ?",
+ "substitutions": [],
+ "duree_ms": 2448,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 500,
+   "duree_ms": 138
+  },
+  {
+   "texte": "revenir",
+   "debut_ms": 650,
+   "duree_ms": 400
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1062,
+   "duree_ms": 88
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1162,
+   "duree_ms": 425
+  }
+ ]
+}

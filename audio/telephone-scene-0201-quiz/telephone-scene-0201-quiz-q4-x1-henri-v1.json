@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On change le connecteur en dernier, après les tests simples.",
+ "texte_prononce": "On change le connecteur en dernier, après les tests simples.",
+ "substitutions": [],
+ "duree_ms": 4248,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "change",
+   "debut_ms": 281,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 607,
+   "duree_ms": 109
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 729,
+   "duree_ms": 516
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1259,
+   "duree_ms": 68
+  },
+  {
+   "texte": "dernier",
+   "debut_ms": 1341,
+   "duree_ms": 489
+  },
+  {
+   "texte": "après",
+   "debut_ms": 2020,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2346,
+   "duree_ms": 109
+  },
+  {
+   "texte": "tests",
+   "debut_ms": 2468,
+   "duree_ms": 326
+  },
+  {
+   "texte": "simples",
+   "debut_ms": 2808,
+   "duree_ms": 503
+  }
+ ]
+}

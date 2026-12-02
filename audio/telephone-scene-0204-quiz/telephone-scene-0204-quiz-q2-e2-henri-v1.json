@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle est une cause courante de lenteur ?",
+ "texte_prononce": "Quelle est une cause courante de lenteur ?",
+ "substitutions": [],
+ "duree_ms": 2736,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "est",
+   "debut_ms": 300,
+   "duree_ms": 38
+  },
+  {
+   "texte": "une",
+   "debut_ms": 350,
+   "duree_ms": 188
+  },
+  {
+   "texte": "cause",
+   "debut_ms": 550,
+   "duree_ms": 262
+  },
+  {
+   "texte": "courante",
+   "debut_ms": 825,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1175,
+   "duree_ms": 100
+  },
+  {
+   "texte": "lenteur",
+   "debut_ms": 1288,
+   "duree_ms": 575
+  }
+ ]
+}

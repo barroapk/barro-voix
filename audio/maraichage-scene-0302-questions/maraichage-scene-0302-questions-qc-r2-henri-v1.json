@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0302-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un légume lavé doit sécher à l'ombre avant d'être rangé, sinon il pourrit plus vite.",
+ "texte_prononce": "Un légume lavé doit sécher à l'ombre avant d'être rangé, sinon il pourrit plus vite.",
+ "substitutions": [],
+ "duree_ms": 5616,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 295,
+   "duree_ms": 340
+  },
+  {
+   "texte": "lavé",
+   "debut_ms": 648,
+   "duree_ms": 285
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 947,
+   "duree_ms": 177
+  },
+  {
+   "texte": "sécher",
+   "debut_ms": 1137,
+   "duree_ms": 380
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1531,
+   "duree_ms": 68
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1612,
+   "duree_ms": 285
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1911,
+   "duree_ms": 190
+  },
+  {
+   "texte": "d'être",
+   "debut_ms": 2115,
+   "duree_ms": 299
+  },
+  {
+   "texte": "rangé",
+   "debut_ms": 2428,
+   "duree_ms": 462
+  },
+  {
+   "texte": "sinon",
+   "debut_ms": 3243,
+   "duree_ms": 299
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3555,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pourrit",
+   "debut_ms": 3705,
+   "duree_ms": 285
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4004,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 4221,
+   "duree_ms": 448
+  }
+ ]
+}

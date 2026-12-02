@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce n'est pas un livre de cuisine : on y note les travaux, les dépenses, les récoltes et les ventes.",
+ "texte_prononce": "Ce n'est pas un livre de cuisine : on y note les travaux, les dépenses, les récoltes et les ventes.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 335,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 458,
+   "duree_ms": 149
+  },
+  {
+   "texte": "un",
+   "debut_ms": 621,
+   "duree_ms": 136
+  },
+  {
+   "texte": "livre",
+   "debut_ms": 770,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1083,
+   "duree_ms": 122
+  },
+  {
+   "texte": "cuisine",
+   "debut_ms": 1218,
+   "duree_ms": 516
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2020,
+   "duree_ms": 54
+  },
+  {
+   "texte": "y",
+   "debut_ms": 2088,
+   "duree_ms": 109
+  },
+  {
+   "texte": "note",
+   "debut_ms": 2210,
+   "duree_ms": 231
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2455,
+   "duree_ms": 95
+  },
+  {
+   "texte": "travaux",
+   "debut_ms": 2564,
+   "duree_ms": 476
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3352,
+   "duree_ms": 68
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 3433,
+   "duree_ms": 625
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4316,
+   "duree_ms": 136
+  },
+  {
+   "texte": "récoltes",
+   "debut_ms": 4466,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4941,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4996,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ventes",
+   "debut_ms": 5132,
+   "duree_ms": 503
+  }
+ ]
+}

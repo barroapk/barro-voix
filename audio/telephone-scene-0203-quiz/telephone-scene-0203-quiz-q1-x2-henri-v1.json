@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'afficheur, dessous, fait l'image.",
+ "texte_prononce": "L'afficheur, dessous, fait l'image.",
+ "substitutions": [],
+ "duree_ms": 3696,
+ "reperes": [
+  {
+   "texte": "L'afficheur",
+   "debut_ms": 104,
+   "duree_ms": 842
+  },
+  {
+   "texte": "dessous",
+   "debut_ms": 1205,
+   "duree_ms": 489
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1939,
+   "duree_ms": 190
+  },
+  {
+   "texte": "l'image",
+   "debut_ms": 2142,
+   "duree_ms": 598
+  }
+ ]
+}

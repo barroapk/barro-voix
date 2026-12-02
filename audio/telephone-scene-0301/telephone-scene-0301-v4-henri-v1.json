@@ -1,0 +1,177 @@
+{
+ "scene": "telephone-scene-0301",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Troisième point : un courant stable. Les coupures et les variations de courant abîment les chargeurs et les téléphones. Branche tout sur une multiprise avec protection, et garde une lampe rechargeable pour les coupures.",
+ "texte_prononce": "Troisième point : un courant stable. Les coupures et les variations de courant abîment les chargeurs et les téléphones. Branche tout sur une multiprise avec protection, et garde une lampe rechargeable pour les coupures.",
+ "substitutions": [],
+ "duree_ms": 12648,
+ "reperes": [
+  {
+   "texte": "Troisième",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "point",
+   "debut_ms": 588,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1138,
+   "duree_ms": 88
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 1238,
+   "duree_ms": 288
+  },
+  {
+   "texte": "stable",
+   "debut_ms": 1538,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 2912,
+   "duree_ms": 188
+  },
+  {
+   "texte": "coupures",
+   "debut_ms": 3112,
+   "duree_ms": 388
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3512,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3562,
+   "duree_ms": 88
+  },
+  {
+   "texte": "variations",
+   "debut_ms": 3662,
+   "duree_ms": 462
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4138,
+   "duree_ms": 138
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 4288,
+   "duree_ms": 312
+  },
+  {
+   "texte": "abîment",
+   "debut_ms": 4612,
+   "duree_ms": 288
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4912,
+   "duree_ms": 100
+  },
+  {
+   "texte": "chargeurs",
+   "debut_ms": 5025,
+   "duree_ms": 512
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5550,
+   "duree_ms": 25
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5588,
+   "duree_ms": 88
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 5688,
+   "duree_ms": 650
+  },
+  {
+   "texte": "Branche",
+   "debut_ms": 7200,
+   "duree_ms": 375
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 7588,
+   "duree_ms": 162
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 7762,
+   "duree_ms": 188
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7962,
+   "duree_ms": 100
+  },
+  {
+   "texte": "multiprise",
+   "debut_ms": 8075,
+   "duree_ms": 575
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 8662,
+   "duree_ms": 200
+  },
+  {
+   "texte": "protection",
+   "debut_ms": 8875,
+   "duree_ms": 550
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9688,
+   "duree_ms": 50
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 9750,
+   "duree_ms": 250
+  },
+  {
+   "texte": "une",
+   "debut_ms": 10012,
+   "duree_ms": 88
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 10112,
+   "duree_ms": 200
+  },
+  {
+   "texte": "rechargeable",
+   "debut_ms": 10325,
+   "duree_ms": 638
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 10975,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 11138,
+   "duree_ms": 75
+  },
+  {
+   "texte": "coupures",
+   "debut_ms": 11225,
+   "duree_ms": 550
+  }
+ ]
+}

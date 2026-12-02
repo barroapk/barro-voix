@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0303-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ne vends pas à perte longtemps. Cherche à réduire tes dépenses, ou vends à d'autres clients, comme un restaurant.",
+ "texte_prononce": "Ne vends pas à perte longtemps. Cherche à réduire tes dépenses, ou vends à d'autres clients, comme un restaurant.",
+ "substitutions": [],
+ "duree_ms": 7680,
+ "reperes": [
+  {
+   "texte": "Ne",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 322,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 485,
+   "duree_ms": 163
+  },
+  {
+   "texte": "à",
+   "debut_ms": 661,
+   "duree_ms": 136
+  },
+  {
+   "texte": "perte",
+   "debut_ms": 811,
+   "duree_ms": 285
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 1110,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Cherche",
+   "debut_ms": 2527,
+   "duree_ms": 421
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2962,
+   "duree_ms": 54
+  },
+  {
+   "texte": "réduire",
+   "debut_ms": 3030,
+   "duree_ms": 394
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 3438,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 3560,
+   "duree_ms": 598
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4402,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 4497,
+   "duree_ms": 204
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4715,
+   "duree_ms": 54
+  },
+  {
+   "texte": "d'autres",
+   "debut_ms": 4783,
+   "duree_ms": 299
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 5095,
+   "duree_ms": 435
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 5829,
+   "duree_ms": 217
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6060,
+   "duree_ms": 54
+  },
+  {
+   "texte": "restaurant",
+   "debut_ms": 6128,
+   "duree_ms": 598
+  }
+ ]
+}

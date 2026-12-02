@@ -1,0 +1,142 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les pesticides chimiques, ce sont des produits achetés pour tuer les insectes ou les maladies. Ils sont dangereux : n'en utilise jamais sans l'avis du technicien agricole.",
+ "texte_prononce": "Les pesticides chimiques, ce sont des produits achetés pour tuer les insectes ou les maladies. Ils sont dangereux : n'en utilise jamais sans l'avis du technicien agricole.",
+ "substitutions": [],
+ "duree_ms": 9792,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pesticides",
+   "debut_ms": 312,
+   "duree_ms": 500
+  },
+  {
+   "texte": "chimiques",
+   "debut_ms": 825,
+   "duree_ms": 450
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1700,
+   "duree_ms": 138
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1850,
+   "duree_ms": 112
+  },
+  {
+   "texte": "produits",
+   "debut_ms": 1975,
+   "duree_ms": 275
+  },
+  {
+   "texte": "achetés",
+   "debut_ms": 2262,
+   "duree_ms": 388
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2662,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tuer",
+   "debut_ms": 2875,
+   "duree_ms": 162
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3050,
+   "duree_ms": 88
+  },
+  {
+   "texte": "insectes",
+   "debut_ms": 3150,
+   "duree_ms": 525
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3688,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3738,
+   "duree_ms": 75
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 3825,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Ils",
+   "debut_ms": 5175,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 5400,
+   "duree_ms": 150
+  },
+  {
+   "texte": "dangereux",
+   "debut_ms": 5562,
+   "duree_ms": 462
+  },
+  {
+   "texte": "n'en",
+   "debut_ms": 6262,
+   "duree_ms": 112
+  },
+  {
+   "texte": "utilise",
+   "debut_ms": 6388,
+   "duree_ms": 450
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 6850,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 7175,
+   "duree_ms": 162
+  },
+  {
+   "texte": "l'avis",
+   "debut_ms": 7350,
+   "duree_ms": 250
+  },
+  {
+   "texte": "du",
+   "debut_ms": 7612,
+   "duree_ms": 100
+  },
+  {
+   "texte": "technicien",
+   "debut_ms": 7725,
+   "duree_ms": 512
+  },
+  {
+   "texte": "agricole",
+   "debut_ms": 8250,
+   "duree_ms": 662
+  }
+ ]
+}

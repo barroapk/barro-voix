@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un appareil abîmé chez toi, c'est à toi de le payer.",
+ "texte_prononce": "Un appareil abîmé chez toi, c'est à toi de le payer.",
+ "substitutions": [],
+ "duree_ms": 3984,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "appareil",
+   "debut_ms": 267,
+   "duree_ms": 476
+  },
+  {
+   "texte": "abîmé",
+   "debut_ms": 757,
+   "duree_ms": 312
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 1083,
+   "duree_ms": 163
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 1259,
+   "duree_ms": 299
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1884,
+   "duree_ms": 122
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2020,
+   "duree_ms": 136
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 2170,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2373,
+   "duree_ms": 82
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2468,
+   "duree_ms": 109
+  },
+  {
+   "texte": "payer",
+   "debut_ms": 2591,
+   "duree_ms": 435
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "telephone-scene-0202-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ne les laisse pas longtemps vides ni pleines : environ quarante pour cent de charge, c'est un bon repère pour les garder.",
+ "texte_prononce": "Ne les laisse pas longtemps vides ni pleines : environ quarante pour cent de charge, c'est un bon repère pour les garder.",
+ "substitutions": [],
+ "duree_ms": 6864,
+ "reperes": [
+  {
+   "texte": "Ne",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "les",
+   "debut_ms": 308,
+   "duree_ms": 82
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 403,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 634,
+   "duree_ms": 122
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 770,
+   "duree_ms": 367
+  },
+  {
+   "texte": "vides",
+   "debut_ms": 1151,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 1382,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pleines",
+   "debut_ms": 1545,
+   "duree_ms": 380
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 2170,
+   "duree_ms": 353
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 2536,
+   "duree_ms": 353
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2903,
+   "duree_ms": 204
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 3121,
+   "duree_ms": 136
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3270,
+   "duree_ms": 136
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 3420,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4180,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4316,
+   "duree_ms": 163
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 4493,
+   "duree_ms": 149
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 4656,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 5132,
+   "duree_ms": 177
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5322,
+   "duree_ms": 68
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 5403,
+   "duree_ms": 516
+  }
+ ]
+}

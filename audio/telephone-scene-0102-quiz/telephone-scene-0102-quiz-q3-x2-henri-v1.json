@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle relie une pièce, comme l'écran, à la carte mère.",
+ "texte_prononce": "Elle relie une pièce, comme l'écran, à la carte mère.",
+ "substitutions": [],
+ "duree_ms": 4344,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "relie",
+   "debut_ms": 335,
+   "duree_ms": 272
+  },
+  {
+   "texte": "une",
+   "debut_ms": 621,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 784,
+   "duree_ms": 476
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1463,
+   "duree_ms": 204
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 1680,
+   "duree_ms": 489
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2360,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2414,
+   "duree_ms": 95
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 2523,
+   "duree_ms": 353
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 2890,
+   "duree_ms": 503
+  }
+ ]
+}

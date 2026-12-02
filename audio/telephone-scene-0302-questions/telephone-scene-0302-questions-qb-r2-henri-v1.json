@@ -1,0 +1,117 @@
+{
+ "scene": "telephone-scene-0302-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si le diagnostic est long et que le client refuse la réparation, un petit prix est juste. Annonce-le avant de commencer.",
+ "texte_prononce": "Si le diagnostic est long et que le client refuse la réparation, un petit prix est juste. Annonce-le avant de commencer.",
+ "substitutions": [],
+ "duree_ms": 8544,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 362,
+   "duree_ms": 122
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 498,
+   "duree_ms": 679
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1191,
+   "duree_ms": 68
+  },
+  {
+   "texte": "long",
+   "debut_ms": 1273,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1463,
+   "duree_ms": 95
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1572,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1721,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1857,
+   "duree_ms": 340
+  },
+  {
+   "texte": "refuse",
+   "debut_ms": 2210,
+   "duree_ms": 380
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2604,
+   "duree_ms": 95
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 2713,
+   "duree_ms": 734
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3814,
+   "duree_ms": 68
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 3895,
+   "duree_ms": 299
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4208,
+   "duree_ms": 217
+  },
+  {
+   "texte": "est",
+   "debut_ms": 4439,
+   "duree_ms": 41
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 4493,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Annonce-le",
+   "debut_ms": 6033,
+   "duree_ms": 543
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 6590,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6834,
+   "duree_ms": 109
+  },
+  {
+   "texte": "commencer",
+   "debut_ms": 6957,
+   "duree_ms": 652
+  }
+ ]
+}

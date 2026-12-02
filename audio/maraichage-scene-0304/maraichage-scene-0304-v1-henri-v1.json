@@ -1,0 +1,142 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Voici la dernière leçon du parcours. Tes légumes sont beaux, ton prix est juste. Aujourd'hui, tu apprends à trouver des clients et à bien vendre.",
+ "texte_prononce": "Bonjour ! Voici la dernière leçon du parcours. Tes légumes sont beaux, ton prix est juste. Aujourd'hui, tu apprends à trouver des clients et à bien vendre.",
+ "substitutions": [],
+ "duree_ms": 11496,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Voici",
+   "debut_ms": 1600,
+   "duree_ms": 438
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dernière",
+   "debut_ms": 2162,
+   "duree_ms": 350
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 2525,
+   "duree_ms": 288
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2825,
+   "duree_ms": 112
+  },
+  {
+   "texte": "parcours",
+   "debut_ms": 2950,
+   "duree_ms": 675
+  },
+  {
+   "texte": "Tes",
+   "debut_ms": 4500,
+   "duree_ms": 162
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4675,
+   "duree_ms": 325
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 5012,
+   "duree_ms": 188
+  },
+  {
+   "texte": "beaux",
+   "debut_ms": 5212,
+   "duree_ms": 238
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 5650,
+   "duree_ms": 162
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 5825,
+   "duree_ms": 225
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6062,
+   "duree_ms": 50
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 6125,
+   "duree_ms": 538
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 7525,
+   "duree_ms": 562
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 8400,
+   "duree_ms": 138
+  },
+  {
+   "texte": "apprends",
+   "debut_ms": 8550,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8850,
+   "duree_ms": 62
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 8925,
+   "duree_ms": 288
+  },
+  {
+   "texte": "des",
+   "debut_ms": 9225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 9350,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9725,
+   "duree_ms": 88
+  },
+  {
+   "texte": "à",
+   "debut_ms": 9825,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 9900,
+   "duree_ms": 212
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 10125,
+   "duree_ms": 488
+  }
+ ]
+}

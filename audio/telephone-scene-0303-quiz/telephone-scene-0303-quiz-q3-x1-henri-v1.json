@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un client content parle de toi à ses amis et à sa famille.",
+ "texte_prononce": "Un client content parle de toi à ses amis et à sa famille.",
+ "substitutions": [],
+ "duree_ms": 4224,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "client",
+   "debut_ms": 295,
+   "duree_ms": 326
+  },
+  {
+   "texte": "content",
+   "debut_ms": 634,
+   "duree_ms": 408
+  },
+  {
+   "texte": "parle",
+   "debut_ms": 1055,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1327,
+   "duree_ms": 149
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 1490,
+   "duree_ms": 258
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1762,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1843,
+   "duree_ms": 163
+  },
+  {
+   "texte": "amis",
+   "debut_ms": 2020,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2387,
+   "duree_ms": 68
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2468,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 2550,
+   "duree_ms": 136
+  },
+  {
+   "texte": "famille",
+   "debut_ms": 2699,
+   "duree_ms": 571
+  }
+ ]
+}

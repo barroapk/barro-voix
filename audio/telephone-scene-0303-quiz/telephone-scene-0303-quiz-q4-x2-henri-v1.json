@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À la fin du mois, il montre combien tu as gagné.",
+ "texte_prononce": "À la fin du mois, il montre combien tu as gagné.",
+ "substitutions": [],
+ "duree_ms": 3888,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 254,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 376,
+   "duree_ms": 190
+  },
+  {
+   "texte": "du",
+   "debut_ms": 580,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 716,
+   "duree_ms": 299
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1382,
+   "duree_ms": 82
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 1477,
+   "duree_ms": 312
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1803,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2197,
+   "duree_ms": 163
+  },
+  {
+   "texte": "as",
+   "debut_ms": 2373,
+   "duree_ms": 68
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 2455,
+   "duree_ms": 462
+  }
+ ]
+}

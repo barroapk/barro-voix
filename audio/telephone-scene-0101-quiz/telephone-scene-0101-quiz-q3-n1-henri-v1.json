@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dire « d'origine » pour une copie, c'est mentir. Le client finit par le savoir, et il ne revient plus.",
+ "texte_prononce": "Dire « d'origine » pour une copie, c'est mentir. Le client finit par le savoir, et il ne revient plus.",
+ "substitutions": [],
+ "duree_ms": 8136,
+ "reperes": [
+  {
+   "texte": "Dire",
+   "debut_ms": 104,
+   "duree_ms": 435
+  },
+  {
+   "texte": "d'origine",
+   "debut_ms": 716,
+   "duree_ms": 611
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1558,
+   "duree_ms": 163
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1735,
+   "duree_ms": 109
+  },
+  {
+   "texte": "copie",
+   "debut_ms": 1857,
+   "duree_ms": 408
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2523,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mentir",
+   "debut_ms": 2699,
+   "duree_ms": 639
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4293,
+   "duree_ms": 217
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4524,
+   "duree_ms": 312
+  },
+  {
+   "texte": "finit",
+   "debut_ms": 4851,
+   "duree_ms": 312
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5177,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5340,
+   "duree_ms": 95
+  },
+  {
+   "texte": "savoir",
+   "debut_ms": 5448,
+   "duree_ms": 530
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6318,
+   "duree_ms": 41
+  },
+  {
+   "texte": "il",
+   "debut_ms": 6372,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 6495,
+   "duree_ms": 95
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 6603,
+   "duree_ms": 326
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6943,
+   "duree_ms": 245
+  }
+ ]
+}

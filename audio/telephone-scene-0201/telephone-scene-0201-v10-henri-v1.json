@@ -1,0 +1,142 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il essaie d'abord un bon câble : rien. Puis il éteint le téléphone, gratte le connecteur avec un cure-dent, et sort une petite boule de peluches grises.",
+ "texte_prononce": "Il essaie d'abord un bon câble : rien. Puis il éteint le téléphone, gratte le connecteur avec un cure-dent, et sort une petite boule de peluches grises.",
+ "substitutions": [],
+ "duree_ms": 9144,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "essaie",
+   "debut_ms": 300,
+   "duree_ms": 200
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 512,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 862,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 938,
+   "duree_ms": 162
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 1112,
+   "duree_ms": 388
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1750,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 2938,
+   "duree_ms": 188
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3138,
+   "duree_ms": 138
+  },
+  {
+   "texte": "éteint",
+   "debut_ms": 3288,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3538,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3650,
+   "duree_ms": 612
+  },
+  {
+   "texte": "gratte",
+   "debut_ms": 4575,
+   "duree_ms": 250
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4838,
+   "duree_ms": 88
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 4938,
+   "duree_ms": 500
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 5450,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5675,
+   "duree_ms": 62
+  },
+  {
+   "texte": "cure-dent",
+   "debut_ms": 5750,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6462,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sort",
+   "debut_ms": 6550,
+   "duree_ms": 188
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6750,
+   "duree_ms": 125
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 6888,
+   "duree_ms": 300
+  },
+  {
+   "texte": "boule",
+   "debut_ms": 7200,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7412,
+   "duree_ms": 112
+  },
+  {
+   "texte": "peluches",
+   "debut_ms": 7538,
+   "duree_ms": 288
+  },
+  {
+   "texte": "grises",
+   "debut_ms": 7838,
+   "duree_ms": 438
+  }
+ ]
+}

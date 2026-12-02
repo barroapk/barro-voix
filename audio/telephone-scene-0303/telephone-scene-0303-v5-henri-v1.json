@@ -1,0 +1,122 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un client prévenu reste calme. Un client qui attend pour rien ne revient plus, et il le raconte à tout le quartier.",
+ "texte_prononce": "Un client prévenu reste calme. Un client qui attend pour rien ne revient plus, et il le raconte à tout le quartier.",
+ "substitutions": [],
+ "duree_ms": 7368,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "client",
+   "debut_ms": 275,
+   "duree_ms": 300
+  },
+  {
+   "texte": "prévenu",
+   "debut_ms": 588,
+   "duree_ms": 388
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 988,
+   "duree_ms": 300
+  },
+  {
+   "texte": "calme",
+   "debut_ms": 1300,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2650,
+   "duree_ms": 162
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2825,
+   "duree_ms": 325
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3162,
+   "duree_ms": 162
+  },
+  {
+   "texte": "attend",
+   "debut_ms": 3338,
+   "duree_ms": 262
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3612,
+   "duree_ms": 200
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 3825,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4012,
+   "duree_ms": 75
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 4100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4438,
+   "duree_ms": 250
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5012,
+   "duree_ms": 50
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5075,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5200,
+   "duree_ms": 88
+  },
+  {
+   "texte": "raconte",
+   "debut_ms": 5300,
+   "duree_ms": 375
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5688,
+   "duree_ms": 62
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5762,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5912,
+   "duree_ms": 62
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 5988,
+   "duree_ms": 512
+  }
+ ]
+}

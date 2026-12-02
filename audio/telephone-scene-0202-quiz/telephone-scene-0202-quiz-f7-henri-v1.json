@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "f7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonne réponse, tu avances bien !",
+ "texte_prononce": "Bonne réponse, tu avances bien !",
+ "substitutions": [],
+ "duree_ms": 2784,
+ "reperes": [
+  {
+   "texte": "Bonne",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "réponse",
+   "debut_ms": 412,
+   "duree_ms": 550
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1138,
+   "duree_ms": 150
+  },
+  {
+   "texte": "avances",
+   "debut_ms": 1300,
+   "duree_ms": 288
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1600,
+   "duree_ms": 312
+  }
+ ]
+}

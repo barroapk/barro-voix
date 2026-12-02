@@ -1,0 +1,157 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La tomate : si ton marché est loin, cueille-la quand elle commence à rougir. Elle finira de mûrir en chemin. Si tu vends tout près, laisse-la rougir sur le plant.",
+ "texte_prononce": "La tomate : si ton marché est loin, cueille-la quand elle commence à rougir. Elle finira de mûrir en chemin. Si tu vends tout près, laisse-la rougir sur le plant.",
+ "substitutions": [],
+ "duree_ms": 10968,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 312,
+   "duree_ms": 450
+  },
+  {
+   "texte": "si",
+   "debut_ms": 1000,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1175,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 1312,
+   "duree_ms": 362
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1688,
+   "duree_ms": 62
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 1762,
+   "duree_ms": 275
+  },
+  {
+   "texte": "cueille-la",
+   "debut_ms": 2350,
+   "duree_ms": 325
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 2688,
+   "duree_ms": 162
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2862,
+   "duree_ms": 212
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 3088,
+   "duree_ms": 338
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3438,
+   "duree_ms": 62
+  },
+  {
+   "texte": "rougir",
+   "debut_ms": 3512,
+   "duree_ms": 538
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 4912,
+   "duree_ms": 200
+  },
+  {
+   "texte": "finira",
+   "debut_ms": 5125,
+   "duree_ms": 400
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5538,
+   "duree_ms": 125
+  },
+  {
+   "texte": "mûrir",
+   "debut_ms": 5675,
+   "duree_ms": 338
+  },
+  {
+   "texte": "en",
+   "debut_ms": 6025,
+   "duree_ms": 75
+  },
+  {
+   "texte": "chemin.",
+   "debut_ms": 6112,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 7400,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 7650,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 7800,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 7950,
+   "duree_ms": 162
+  },
+  {
+   "texte": "près",
+   "debut_ms": 8125,
+   "duree_ms": 312
+  },
+  {
+   "texte": "laisse-la",
+   "debut_ms": 8738,
+   "duree_ms": 338
+  },
+  {
+   "texte": "rougir",
+   "debut_ms": 9088,
+   "duree_ms": 400
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 9500,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 9662,
+   "duree_ms": 100
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 9775,
+   "duree_ms": 312
+  }
+ ]
+}

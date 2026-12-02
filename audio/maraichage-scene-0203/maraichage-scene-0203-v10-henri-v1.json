@@ -1,0 +1,142 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Par exemple, la laitue entre les choux, ou la carotte entre les lignes d'oignon. Mais ne mets pas l'oignon à côté du haricot : ils s'entendent mal.",
+ "texte_prononce": "Par exemple, la laitue entre les choux, ou la carotte entre les lignes d'oignon. Mais ne mets pas l'oignon à côté du haricot : ils s'entendent mal.",
+ "substitutions": [],
+ "duree_ms": 8736,
+ "reperes": [
+  {
+   "texte": "Par",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 325,
+   "duree_ms": 462
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 1225,
+   "duree_ms": 288
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 1525,
+   "duree_ms": 212
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1750,
+   "duree_ms": 112
+  },
+  {
+   "texte": "choux",
+   "debut_ms": 1875,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2425,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2462,
+   "duree_ms": 100
+  },
+  {
+   "texte": "carotte",
+   "debut_ms": 2575,
+   "duree_ms": 350
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 2938,
+   "duree_ms": 212
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3162,
+   "duree_ms": 75
+  },
+  {
+   "texte": "lignes",
+   "debut_ms": 3250,
+   "duree_ms": 188
+  },
+  {
+   "texte": "d'oignon",
+   "debut_ms": 3450,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Mais",
+   "debut_ms": 4750,
+   "duree_ms": 188
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4950,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mets",
+   "debut_ms": 5050,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5188,
+   "duree_ms": 125
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 5325,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5650,
+   "duree_ms": 100
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 5762,
+   "duree_ms": 300
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6075,
+   "duree_ms": 138
+  },
+  {
+   "texte": "haricot",
+   "debut_ms": 6225,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 6975,
+   "duree_ms": 112
+  },
+  {
+   "texte": "s'entendent",
+   "debut_ms": 7100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 7462,
+   "duree_ms": 412
+  }
+ ]
+}

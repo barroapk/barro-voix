@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand tu démontes, que fais-tu des vis ?",
+ "texte_prononce": "Quand tu démontes, que fais-tu des vis ?",
+ "substitutions": [],
+ "duree_ms": 3096,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "démontes",
+   "debut_ms": 412,
+   "duree_ms": 475
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1162,
+   "duree_ms": 150
+  },
+  {
+   "texte": "fais-tu",
+   "debut_ms": 1325,
+   "duree_ms": 275
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1612,
+   "duree_ms": 100
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 1725,
+   "duree_ms": 488
+  }
+ ]
+}

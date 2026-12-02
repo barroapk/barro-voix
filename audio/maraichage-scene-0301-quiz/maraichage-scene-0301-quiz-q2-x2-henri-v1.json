@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle devient amère, et plus personne ne l'achète.",
+ "texte_prononce": "Elle devient amère, et plus personne ne l'achète.",
+ "substitutions": [],
+ "duree_ms": 3960,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 322,
+   "duree_ms": 353
+  },
+  {
+   "texte": "amère",
+   "debut_ms": 689,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1477,
+   "duree_ms": 68
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1558,
+   "duree_ms": 190
+  },
+  {
+   "texte": "personne",
+   "debut_ms": 1762,
+   "duree_ms": 448
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2224,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'achète",
+   "debut_ms": 2333,
+   "duree_ms": 666
+  }
+ ]
+}

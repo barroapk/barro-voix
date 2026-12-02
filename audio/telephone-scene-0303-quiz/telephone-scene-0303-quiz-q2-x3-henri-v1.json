@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tenir parole, c'est la base de la confiance.",
+ "texte_prononce": "Tenir parole, c'est la base de la confiance.",
+ "substitutions": [],
+ "duree_ms": 3744,
+ "reperes": [
+  {
+   "texte": "Tenir",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "parole",
+   "debut_ms": 498,
+   "duree_ms": 489
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1246,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1409,
+   "duree_ms": 109
+  },
+  {
+   "texte": "base",
+   "debut_ms": 1531,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1776,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1898,
+   "duree_ms": 82
+  },
+  {
+   "texte": "confiance",
+   "debut_ms": 1993,
+   "duree_ms": 802
+  }
+ ]
+}

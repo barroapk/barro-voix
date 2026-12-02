@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel geste est interdit avec une batterie lithium ?",
+ "texte_prononce": "Quel geste est interdit avec une batterie lithium ?",
+ "substitutions": [],
+ "duree_ms": 3264,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 338,
+   "duree_ms": 275
+  },
+  {
+   "texte": "est",
+   "debut_ms": 625,
+   "duree_ms": 38
+  },
+  {
+   "texte": "interdit",
+   "debut_ms": 675,
+   "duree_ms": 475
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1162,
+   "duree_ms": 225
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1525,
+   "duree_ms": 300
+  },
+  {
+   "texte": "lithium",
+   "debut_ms": 1838,
+   "duree_ms": 550
+  }
+ ]
+}

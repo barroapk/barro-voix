@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0202-questions",
+ "segment": "o1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Très bien. Reprenons le cours.",
+ "texte_prononce": "Très bien. Reprenons le cours.",
+ "substitutions": [],
+ "duree_ms": 3576,
+ "reperes": [
+  {
+   "texte": "Très",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 338,
+   "duree_ms": 338
+  },
+  {
+   "texte": "Reprenons",
+   "debut_ms": 1538,
+   "duree_ms": 550
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "cours",
+   "debut_ms": 2225,
+   "duree_ms": 475
+  }
+ ]
+}

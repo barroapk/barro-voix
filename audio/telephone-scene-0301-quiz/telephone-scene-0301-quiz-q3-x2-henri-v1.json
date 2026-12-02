@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La panne et la date rappellent ce qu'il faut faire, et depuis quand.",
+ "texte_prononce": "La panne et la date rappellent ce qu'il faut faire, et depuis quand.",
+ "substitutions": [],
+ "duree_ms": 4320,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 362,
+   "duree_ms": 245
+  },
+  {
+   "texte": "et",
+   "debut_ms": 621,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 661,
+   "duree_ms": 122
+  },
+  {
+   "texte": "date",
+   "debut_ms": 797,
+   "duree_ms": 231
+  },
+  {
+   "texte": "rappellent",
+   "debut_ms": 1042,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1436,
+   "duree_ms": 122
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 1572,
+   "duree_ms": 190
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1776,
+   "duree_ms": 163
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 1952,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2672,
+   "duree_ms": 27
+  },
+  {
+   "texte": "depuis",
+   "debut_ms": 2713,
+   "duree_ms": 326
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 3053,
+   "duree_ms": 312
+  }
+ ]
+}

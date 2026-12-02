@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un ravageur, c'est quoi ?",
+ "texte_prononce": "Un ravageur, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2448,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ravageur",
+   "debut_ms": 262,
+   "duree_ms": 612
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1112,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1250,
+   "duree_ms": 325
+  }
+ ]
+}

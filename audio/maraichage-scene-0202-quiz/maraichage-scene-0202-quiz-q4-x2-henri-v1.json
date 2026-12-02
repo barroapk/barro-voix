@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si elle est sèche sous la surface, il est temps d'arroser.",
+ "texte_prononce": "Si elle est sèche sous la surface, il est temps d'arroser.",
+ "substitutions": [],
+ "duree_ms": 3960,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 376,
+   "duree_ms": 95
+  },
+  {
+   "texte": "est",
+   "debut_ms": 485,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 566,
+   "duree_ms": 258
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 838,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 974,
+   "duree_ms": 109
+  },
+  {
+   "texte": "surface",
+   "debut_ms": 1096,
+   "duree_ms": 652
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2074,
+   "duree_ms": 82
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2170,
+   "duree_ms": 41
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 2224,
+   "duree_ms": 149
+  },
+  {
+   "texte": "d'arroser",
+   "debut_ms": 2387,
+   "duree_ms": 611
+  }
+ ]
+}

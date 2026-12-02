@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "WhatsApp aide à garder le contact et à montrer ton travail.",
+ "texte_prononce": "WhatsApp aide à garder le contact et à montrer ton travail.",
+ "substitutions": [],
+ "duree_ms": 4128,
+ "reperes": [
+  {
+   "texte": "WhatsApp",
+   "debut_ms": 104,
+   "duree_ms": 530
+  },
+  {
+   "texte": "aide",
+   "debut_ms": 648,
+   "duree_ms": 122
+  },
+  {
+   "texte": "à",
+   "debut_ms": 784,
+   "duree_ms": 54
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 852,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1191,
+   "duree_ms": 109
+  },
+  {
+   "texte": "contact",
+   "debut_ms": 1314,
+   "duree_ms": 530
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1857,
+   "duree_ms": 68
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1939,
+   "duree_ms": 54
+  },
+  {
+   "texte": "montrer",
+   "debut_ms": 2007,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2387,
+   "duree_ms": 136
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 2536,
+   "duree_ms": 652
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand fait-on une réinitialisation ?",
+ "texte_prononce": "Quand fait-on une réinitialisation ?",
+ "substitutions": [],
+ "duree_ms": 2640,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fait-on",
+   "debut_ms": 300,
+   "duree_ms": 312
+  },
+  {
+   "texte": "une",
+   "debut_ms": 625,
+   "duree_ms": 125
+  },
+  {
+   "texte": "réinitialisation",
+   "debut_ms": 762,
+   "duree_ms": 988
+  }
+ ]
+}

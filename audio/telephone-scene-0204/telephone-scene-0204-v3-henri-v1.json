@@ -1,0 +1,157 @@
+{
+ "scene": "telephone-scene-0204",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Règle d'or : avant de toucher à quoi que ce soit, sauvegarde. Photos, contacts, discussions : copie-les sur le compte Google du client, sur une carte mémoire ou sur un ordinateur.",
+ "texte_prononce": "Règle d'or : avant de toucher à quoi que ce soit, sauvegarde. Photos, contacts, discussions : copie-les sur le compte Google du client, sur une carte mémoire ou sur un ordinateur.",
+ "substitutions": [],
+ "duree_ms": 12096,
+ "reperes": [
+  {
+   "texte": "Règle",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "d'or",
+   "debut_ms": 475,
+   "duree_ms": 300
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1050,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "toucher",
+   "debut_ms": 1412,
+   "duree_ms": 325
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1750,
+   "duree_ms": 75
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1838,
+   "duree_ms": 212
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2062,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2212,
+   "duree_ms": 138
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 2362,
+   "duree_ms": 300
+  },
+  {
+   "texte": "sauvegarde",
+   "debut_ms": 2975,
+   "duree_ms": 650
+  },
+  {
+   "texte": "Photos",
+   "debut_ms": 4488,
+   "duree_ms": 538
+  },
+  {
+   "texte": "contacts",
+   "debut_ms": 5350,
+   "duree_ms": 550
+  },
+  {
+   "texte": "discussions",
+   "debut_ms": 6075,
+   "duree_ms": 625
+  },
+  {
+   "texte": "copie-les",
+   "debut_ms": 6975,
+   "duree_ms": 412
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 7400,
+   "duree_ms": 162
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7575,
+   "duree_ms": 88
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 7675,
+   "duree_ms": 238
+  },
+  {
+   "texte": "Google",
+   "debut_ms": 7925,
+   "duree_ms": 338
+  },
+  {
+   "texte": "du",
+   "debut_ms": 8275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "client",
+   "debut_ms": 8412,
+   "duree_ms": 412
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 9125,
+   "duree_ms": 150
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9288,
+   "duree_ms": 100
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 9400,
+   "duree_ms": 275
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 9688,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 10050,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 10138,
+   "duree_ms": 200
+  },
+  {
+   "texte": "un",
+   "debut_ms": 10350,
+   "duree_ms": 25
+  },
+  {
+   "texte": "ordinateur",
+   "debut_ms": 10388,
+   "duree_ms": 825
+  }
+ ]
+}

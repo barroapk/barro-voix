@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un atelier caché reste vide. Les clients viennent là où ils passent déjà.",
+ "texte_prononce": "Un atelier caché reste vide. Les clients viennent là où ils passent déjà.",
+ "substitutions": [],
+ "duree_ms": 5760,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 267,
+   "duree_ms": 435
+  },
+  {
+   "texte": "caché",
+   "debut_ms": 716,
+   "duree_ms": 367
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 1096,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 1422,
+   "duree_ms": 421
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 2785,
+   "duree_ms": 217
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 3016,
+   "duree_ms": 367
+  },
+  {
+   "texte": "viennent",
+   "debut_ms": 3397,
+   "duree_ms": 231
+  },
+  {
+   "texte": "là",
+   "debut_ms": 3641,
+   "duree_ms": 177
+  },
+  {
+   "texte": "où",
+   "debut_ms": 3832,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 3927,
+   "duree_ms": 136
+  },
+  {
+   "texte": "passent",
+   "debut_ms": 4076,
+   "duree_ms": 245
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 4334,
+   "duree_ms": 476
+  }
+ ]
+}

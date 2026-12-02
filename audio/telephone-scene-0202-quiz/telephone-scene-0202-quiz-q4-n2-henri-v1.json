@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au feu, une batterie peut exploser et faire une fumée toxique. Jamais au feu.",
+ "texte_prononce": "Au feu, une batterie peut exploser et faire une fumée toxique. Jamais au feu.",
+ "substitutions": [],
+ "duree_ms": 6456,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 281,
+   "duree_ms": 299
+  },
+  {
+   "texte": "une",
+   "debut_ms": 933,
+   "duree_ms": 122
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1069,
+   "duree_ms": 367
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1449,
+   "duree_ms": 136
+  },
+  {
+   "texte": "exploser",
+   "debut_ms": 1599,
+   "duree_ms": 666
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2278,
+   "duree_ms": 82
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2373,
+   "duree_ms": 217
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2604,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fumée",
+   "debut_ms": 2754,
+   "duree_ms": 299
+  },
+  {
+   "texte": "toxique",
+   "debut_ms": 3066,
+   "duree_ms": 679
+  },
+  {
+   "texte": "Jamais",
+   "debut_ms": 4688,
+   "duree_ms": 380
+  },
+  {
+   "texte": "au",
+   "debut_ms": 5082,
+   "duree_ms": 82
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 5177,
+   "duree_ms": 340
+  }
+ ]
+}

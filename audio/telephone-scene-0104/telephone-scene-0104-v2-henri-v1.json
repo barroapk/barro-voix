@@ -1,0 +1,132 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Première étape : écouter le client. Fais-le raconter ce qui s'est passé : une chute, de l'eau, un mauvais chargeur, ou une panne venue toute seule.",
+ "texte_prononce": "Première étape : écouter le client. Fais-le raconter ce qui s'est passé : une chute, de l'eau, un mauvais chargeur, ou une panne venue toute seule.",
+ "substitutions": [],
+ "duree_ms": 9432,
+ "reperes": [
+  {
+   "texte": "Première",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 500,
+   "duree_ms": 375
+  },
+  {
+   "texte": "écouter",
+   "debut_ms": 1162,
+   "duree_ms": 375
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1662,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Fais-le",
+   "debut_ms": 2950,
+   "duree_ms": 325
+  },
+  {
+   "texte": "raconter",
+   "debut_ms": 3288,
+   "duree_ms": 425
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3725,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3850,
+   "duree_ms": 138
+  },
+  {
+   "texte": "s'est",
+   "debut_ms": 4000,
+   "duree_ms": 125
+  },
+  {
+   "texte": "passé",
+   "debut_ms": 4138,
+   "duree_ms": 425
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4838,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chute",
+   "debut_ms": 4962,
+   "duree_ms": 375
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5588,
+   "duree_ms": 138
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5738,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6162,
+   "duree_ms": 75
+  },
+  {
+   "texte": "mauvais",
+   "debut_ms": 6250,
+   "duree_ms": 250
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 6512,
+   "duree_ms": 575
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 7300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 7488,
+   "duree_ms": 212
+  },
+  {
+   "texte": "venue",
+   "debut_ms": 7712,
+   "duree_ms": 238
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 7962,
+   "duree_ms": 200
+  },
+  {
+   "texte": "seule",
+   "debut_ms": 8175,
+   "duree_ms": 375
+  }
+ ]
+}

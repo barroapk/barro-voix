@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le marché est le premier lieu de vente. Viens tôt, et installe-toi toujours au même endroit : tes clients savent où te trouver.",
+ "texte_prononce": "Le marché est le premier lieu de vente. Viens tôt, et installe-toi toujours au même endroit : tes clients savent où te trouver.",
+ "substitutions": [],
+ "duree_ms": 7728,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 275,
+   "duree_ms": 338
+  },
+  {
+   "texte": "est",
+   "debut_ms": 625,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 812,
+   "duree_ms": 300
+  },
+  {
+   "texte": "lieu",
+   "debut_ms": 1125,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 1412,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Viens",
+   "debut_ms": 2725,
+   "duree_ms": 275
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 3012,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3575,
+   "duree_ms": 50
+  },
+  {
+   "texte": "installe-toi",
+   "debut_ms": 3638,
+   "duree_ms": 500
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 4150,
+   "duree_ms": 338
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4500,
+   "duree_ms": 62
+  },
+  {
+   "texte": "même",
+   "debut_ms": 4575,
+   "duree_ms": 200
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 4788,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 5475,
+   "duree_ms": 125
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 5612,
+   "duree_ms": 350
+  },
+  {
+   "texte": "savent",
+   "debut_ms": 5975,
+   "duree_ms": 238
+  },
+  {
+   "texte": "où",
+   "debut_ms": 6225,
+   "duree_ms": 50
+  },
+  {
+   "texte": "te",
+   "debut_ms": 6288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 6412,
+   "duree_ms": 450
+  }
+ ]
+}

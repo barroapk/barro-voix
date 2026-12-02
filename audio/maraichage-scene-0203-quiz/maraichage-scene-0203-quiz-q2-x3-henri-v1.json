@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ses maladies ne trouvent plus à manger, et disparaissent peu à peu.",
+ "texte_prononce": "Ses maladies ne trouvent plus à manger, et disparaissent peu à peu.",
+ "substitutions": [],
+ "duree_ms": 4440,
+ "reperes": [
+  {
+   "texte": "Ses",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 349,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 757,
+   "duree_ms": 136
+  },
+  {
+   "texte": "trouvent",
+   "debut_ms": 906,
+   "duree_ms": 258
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1178,
+   "duree_ms": 177
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1368,
+   "duree_ms": 136
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 1517,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2224,
+   "duree_ms": 54
+  },
+  {
+   "texte": "disparaissent",
+   "debut_ms": 2292,
+   "duree_ms": 611
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 2917,
+   "duree_ms": 177
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3107,
+   "duree_ms": 82
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3202,
+   "duree_ms": 285
+  }
+ ]
+}

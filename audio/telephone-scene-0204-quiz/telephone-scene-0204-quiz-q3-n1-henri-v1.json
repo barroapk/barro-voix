@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On essaie d'abord de redémarrer, de libérer la mémoire et de faire les mises à jour.",
+ "texte_prononce": "On essaie d'abord de redémarrer, de libérer la mémoire et de faire les mises à jour.",
+ "substitutions": [],
+ "duree_ms": 5568,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "essaie",
+   "debut_ms": 267,
+   "duree_ms": 299
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 580,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 947,
+   "duree_ms": 122
+  },
+  {
+   "texte": "redémarrer",
+   "debut_ms": 1083,
+   "duree_ms": 679
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2102,
+   "duree_ms": 109
+  },
+  {
+   "texte": "libérer",
+   "debut_ms": 2224,
+   "duree_ms": 408
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2645,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 2754,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3202,
+   "duree_ms": 54
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3270,
+   "duree_ms": 149
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 3433,
+   "duree_ms": 231
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3678,
+   "duree_ms": 82
+  },
+  {
+   "texte": "mises",
+   "debut_ms": 3773,
+   "duree_ms": 217
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4004,
+   "duree_ms": 54
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 4072,
+   "duree_ms": 543
+  }
+ ]
+}

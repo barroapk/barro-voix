@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Première partie : les travaux. Note la date de chaque semis, de chaque repiquage, et le légume de chaque planche.",
+ "texte_prononce": "Première partie : les travaux. Note la date de chaque semis, de chaque repiquage, et le légume de chaque planche.",
+ "substitutions": [],
+ "duree_ms": 7968,
+ "reperes": [
+  {
+   "texte": "Première",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 500,
+   "duree_ms": 425
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1200,
+   "duree_ms": 100
+  },
+  {
+   "texte": "travaux",
+   "debut_ms": 1312,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Note",
+   "debut_ms": 2638,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "date",
+   "debut_ms": 3088,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3462,
+   "duree_ms": 238
+  },
+  {
+   "texte": "semis",
+   "debut_ms": 3712,
+   "duree_ms": 350
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 4450,
+   "duree_ms": 238
+  },
+  {
+   "texte": "repiquage",
+   "debut_ms": 4700,
+   "duree_ms": 662
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5688,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5725,
+   "duree_ms": 88
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 5825,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6162,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 6300,
+   "duree_ms": 238
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 6550,
+   "duree_ms": 550
+  }
+ ]
+}

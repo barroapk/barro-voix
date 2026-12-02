@@ -1,0 +1,147 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Puis il lui promet une garantie, c'est-à-dire la promesse écrite de réparer gratuitement si la même panne revient vite. Par exemple, une garantie d'un mois sur l'écran.",
+ "texte_prononce": "Puis il lui promet une garantie, c'est-à-dire la promesse écrite de réparer gratuitement si la même panne revient vite. Par exemple, une garantie d'un mois sur l'écran.",
+ "substitutions": [],
+ "duree_ms": 10104,
+ "reperes": [
+  {
+   "texte": "Puis",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "il",
+   "debut_ms": 300,
+   "duree_ms": 138
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 450,
+   "duree_ms": 138
+  },
+  {
+   "texte": "promet",
+   "debut_ms": 600,
+   "duree_ms": 325
+  },
+  {
+   "texte": "une",
+   "debut_ms": 938,
+   "duree_ms": 112
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 1062,
+   "duree_ms": 550
+  },
+  {
+   "texte": "c'est-à-dire",
+   "debut_ms": 1925,
+   "duree_ms": 475
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "promesse",
+   "debut_ms": 2525,
+   "duree_ms": 375
+  },
+  {
+   "texte": "écrite",
+   "debut_ms": 2912,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3225,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réparer",
+   "debut_ms": 3338,
+   "duree_ms": 388
+  },
+  {
+   "texte": "gratuitement",
+   "debut_ms": 3738,
+   "duree_ms": 612
+  },
+  {
+   "texte": "si",
+   "debut_ms": 4362,
+   "duree_ms": 162
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4538,
+   "duree_ms": 100
+  },
+  {
+   "texte": "même",
+   "debut_ms": 4650,
+   "duree_ms": 225
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 4888,
+   "duree_ms": 212
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 5112,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 5438,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Par",
+   "debut_ms": 6712,
+   "duree_ms": 200
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 6925,
+   "duree_ms": 450
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7725,
+   "duree_ms": 88
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 7825,
+   "duree_ms": 425
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 8262,
+   "duree_ms": 150
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 8425,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 8625,
+   "duree_ms": 175
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 8812,
+   "duree_ms": 412
+  }
+ ]
+}

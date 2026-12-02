@@ -1,0 +1,117 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Issa. Il a ouvert un petit atelier au bord du marché, avec une table, une lampe et sa boîte d'outils.",
+ "texte_prononce": "Regarde Issa. Il a ouvert un petit atelier au bord du marché, avec une table, une lampe et sa boîte d'outils.",
+ "substitutions": [],
+ "duree_ms": 7488,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Issa",
+   "debut_ms": 550,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 1800,
+   "duree_ms": 200
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2012,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ouvert",
+   "debut_ms": 2075,
+   "duree_ms": 300
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2388,
+   "duree_ms": 62
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 2462,
+   "duree_ms": 250
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 2725,
+   "duree_ms": 450
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3188,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 3275,
+   "duree_ms": 200
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3488,
+   "duree_ms": 88
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 3588,
+   "duree_ms": 438
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4312,
+   "duree_ms": 288
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4612,
+   "duree_ms": 125
+  },
+  {
+   "texte": "table",
+   "debut_ms": 4750,
+   "duree_ms": 350
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5388,
+   "duree_ms": 100
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 5500,
+   "duree_ms": 225
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5738,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 5812,
+   "duree_ms": 138
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 5962,
+   "duree_ms": 225
+  },
+  {
+   "texte": "d'outils",
+   "debut_ms": 6200,
+   "duree_ms": 425
+  }
+ ]
+}

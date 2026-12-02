@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On y note les travaux et les problèmes.",
+ "texte_prononce": "On y note les travaux et les problèmes.",
+ "substitutions": [],
+ "duree_ms": 2976,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "y",
+   "debut_ms": 267,
+   "duree_ms": 122
+  },
+  {
+   "texte": "note",
+   "debut_ms": 403,
+   "duree_ms": 245
+  },
+  {
+   "texte": "les",
+   "debut_ms": 661,
+   "duree_ms": 95
+  },
+  {
+   "texte": "travaux",
+   "debut_ms": 770,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1218,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1273,
+   "duree_ms": 95
+  },
+  {
+   "texte": "problèmes",
+   "debut_ms": 1382,
+   "duree_ms": 652
+  }
+ ]
+}

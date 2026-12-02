@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une double dose est dangereuse pour toi, pour les acheteurs, et pour tes plants.",
+ "texte_prononce": "Une double dose est dangereuse pour toi, pour les acheteurs, et pour tes plants.",
+ "substitutions": [],
+ "duree_ms": 5376,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "double",
+   "debut_ms": 349,
+   "duree_ms": 326
+  },
+  {
+   "texte": "dose",
+   "debut_ms": 689,
+   "duree_ms": 258
+  },
+  {
+   "texte": "est",
+   "debut_ms": 960,
+   "duree_ms": 54
+  },
+  {
+   "texte": "dangereuse",
+   "debut_ms": 1028,
+   "duree_ms": 503
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1545,
+   "duree_ms": 204
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 1762,
+   "duree_ms": 285
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2360,
+   "duree_ms": 149
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2523,
+   "duree_ms": 82
+  },
+  {
+   "texte": "acheteurs",
+   "debut_ms": 2618,
+   "duree_ms": 693
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3623,
+   "duree_ms": 68
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3705,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 3922,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 4072,
+   "duree_ms": 353
+  }
+ ]
+}

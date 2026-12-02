@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ainsi, on sait si le jardin rapporte vraiment.",
+ "texte_prononce": "Ainsi, on sait si le jardin rapporte vraiment.",
+ "substitutions": [],
+ "duree_ms": 3816,
+ "reperes": [
+  {
+   "texte": "Ainsi",
+   "debut_ms": 104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "on",
+   "debut_ms": 933,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sait",
+   "debut_ms": 1015,
+   "duree_ms": 190
+  },
+  {
+   "texte": "si",
+   "debut_ms": 1218,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1395,
+   "duree_ms": 109
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1517,
+   "duree_ms": 380
+  },
+  {
+   "texte": "rapporte",
+   "debut_ms": 1911,
+   "duree_ms": 421
+  },
+  {
+   "texte": "vraiment",
+   "debut_ms": 2346,
+   "duree_ms": 516
+  }
+ ]
+}

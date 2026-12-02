@@ -1,0 +1,142 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une batterie usée se reconnaît vite : le téléphone se vide en quelques heures, il s'éteint alors qu'il affiche encore de la charge, ou il chauffe beaucoup.",
+ "texte_prononce": "Une batterie usée se reconnaît vite : le téléphone se vide en quelques heures, il s'éteint alors qu'il affiche encore de la charge, ou il chauffe beaucoup.",
+ "substitutions": [],
+ "duree_ms": 8184,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 325,
+   "duree_ms": 338
+  },
+  {
+   "texte": "usée",
+   "debut_ms": 675,
+   "duree_ms": 250
+  },
+  {
+   "texte": "se",
+   "debut_ms": 938,
+   "duree_ms": 138
+  },
+  {
+   "texte": "reconnaît",
+   "debut_ms": 1088,
+   "duree_ms": 400
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1500,
+   "duree_ms": 300
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2162,
+   "duree_ms": 438
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2612,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 2762,
+   "duree_ms": 200
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2975,
+   "duree_ms": 62
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 3050,
+   "duree_ms": 362
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 3425,
+   "duree_ms": 325
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4025,
+   "duree_ms": 112
+  },
+  {
+   "texte": "s'éteint",
+   "debut_ms": 4150,
+   "duree_ms": 312
+  },
+  {
+   "texte": "alors",
+   "debut_ms": 4475,
+   "duree_ms": 225
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 4712,
+   "duree_ms": 200
+  },
+  {
+   "texte": "affiche",
+   "debut_ms": 4925,
+   "duree_ms": 300
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 5238,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5550,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5650,
+   "duree_ms": 100
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 5762,
+   "duree_ms": 400
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6400,
+   "duree_ms": 62
+  },
+  {
+   "texte": "il",
+   "debut_ms": 6475,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 6600,
+   "duree_ms": 238
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 6850,
+   "duree_ms": 462
+  }
+ ]
+}

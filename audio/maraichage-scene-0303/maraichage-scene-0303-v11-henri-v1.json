@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0303",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La règle : ton prix doit être au-dessus de ton coût de revient, et proche du prix du marché. Trop cher, personne n'achète. Trop bas, tu travailles pour rien.",
+ "texte_prononce": "La règle : ton prix doit être au-dessus de ton coût de revient, et proche du prix du marché. Trop cher, personne n'achète. Trop bas, tu travailles pour rien.",
+ "substitutions": [],
+ "duree_ms": 10992,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 312,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 950,
+   "duree_ms": 150
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1112,
+   "duree_ms": 162
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 1288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1438,
+   "duree_ms": 250
+  },
+  {
+   "texte": "au-dessus",
+   "debut_ms": 1700,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2038,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2162,
+   "duree_ms": 162
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 2338,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2500,
+   "duree_ms": 100
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 2612,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3362,
+   "duree_ms": 75
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 3450,
+   "duree_ms": 288
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3750,
+   "duree_ms": 112
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3875,
+   "duree_ms": 162
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 4162,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Trop",
+   "debut_ms": 5525,
+   "duree_ms": 225
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 5762,
+   "duree_ms": 400
+  },
+  {
+   "texte": "personne",
+   "debut_ms": 6450,
+   "duree_ms": 388
+  },
+  {
+   "texte": "n'achète",
+   "debut_ms": 6850,
+   "duree_ms": 612
+  },
+  {
+   "texte": "Trop",
+   "debut_ms": 8338,
+   "duree_ms": 262
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 8612,
+   "duree_ms": 212
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 9138,
+   "duree_ms": 112
+  },
+  {
+   "texte": "travailles",
+   "debut_ms": 9262,
+   "duree_ms": 362
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 9638,
+   "duree_ms": 188
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 9838,
+   "duree_ms": 288
+  }
+ ]
+}

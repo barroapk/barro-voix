@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour tester l'écran, pas besoin d'ouvrir ses photos. La vie privée du client se respecte.",
+ "texte_prononce": "Pour tester l'écran, pas besoin d'ouvrir ses photos. La vie privée du client se respecte.",
+ "substitutions": [],
+ "duree_ms": 7056,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "tester",
+   "debut_ms": 349,
+   "duree_ms": 353
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 716,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1531,
+   "duree_ms": 136
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 1680,
+   "duree_ms": 353
+  },
+  {
+   "texte": "d'ouvrir",
+   "debut_ms": 2047,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 2428,
+   "duree_ms": 136
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 2577,
+   "duree_ms": 489
+  },
+  {
+   "texte": "La",
+   "debut_ms": 4008,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vie",
+   "debut_ms": 4226,
+   "duree_ms": 149
+  },
+  {
+   "texte": "privée",
+   "debut_ms": 4389,
+   "duree_ms": 340
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4742,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4878,
+   "duree_ms": 353
+  },
+  {
+   "texte": "se",
+   "debut_ms": 5245,
+   "duree_ms": 136
+  },
+  {
+   "texte": "respecte",
+   "debut_ms": 5394,
+   "duree_ms": 707
+  }
+ ]
+}

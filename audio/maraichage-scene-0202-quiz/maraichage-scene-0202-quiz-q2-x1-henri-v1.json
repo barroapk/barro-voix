@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les racines sont au pied du plant, dans la terre.",
+ "texte_prononce": "Les racines sont au pied du plant, dans la terre.",
+ "substitutions": [],
+ "duree_ms": 3672,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 308,
+   "duree_ms": 380
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 702,
+   "duree_ms": 149
+  },
+  {
+   "texte": "au",
+   "debut_ms": 865,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 1042,
+   "duree_ms": 190
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1246,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 1395,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1925,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2061,
+   "duree_ms": 122
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2197,
+   "duree_ms": 516
+  }
+ ]
+}

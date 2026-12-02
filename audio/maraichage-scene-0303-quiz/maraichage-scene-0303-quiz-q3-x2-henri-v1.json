@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il t'a coûté cinquante francs.",
+ "texte_prononce": "Il t'a coûté cinquante francs.",
+ "substitutions": [],
+ "duree_ms": 2568,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "t'a",
+   "debut_ms": 322,
+   "duree_ms": 136
+  },
+  {
+   "texte": "coûté",
+   "debut_ms": 471,
+   "duree_ms": 340
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 824,
+   "duree_ms": 435
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1273,
+   "duree_ms": 340
+  }
+ ]
+}

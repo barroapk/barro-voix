@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sers avec le sourire et donne le bon poids.",
+ "texte_prononce": "Sers avec le sourire et donne le bon poids.",
+ "substitutions": [],
+ "duree_ms": 3168,
+ "reperes": [
+  {
+   "texte": "Sers",
+   "debut_ms": 104,
+   "duree_ms": 326
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 444,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 702,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sourire",
+   "debut_ms": 852,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1273,
+   "duree_ms": 54
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1341,
+   "duree_ms": 217
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1572,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 1680,
+   "duree_ms": 177
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 1871,
+   "duree_ms": 353
+  }
+ ]
+}

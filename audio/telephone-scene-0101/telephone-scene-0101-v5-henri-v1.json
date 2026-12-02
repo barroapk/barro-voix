@@ -1,0 +1,182 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour commencer, il faut peu de matériel : des tournevis de précision, une spatule en plastique, une ventouse, une pince fine, une bonne lampe et une table propre. Nous les verrons en détail plus tard.",
+ "texte_prononce": "Pour commencer, il faut peu de matériel : des tournevis de précision, une spatule en plastique, une ventouse, une pince fine, une bonne lampe et une table propre. Nous les verrons en détail plus tard.",
+ "substitutions": [],
+ "duree_ms": 12408,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "commencer",
+   "debut_ms": 338,
+   "duree_ms": 550
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1175,
+   "duree_ms": 112
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1300,
+   "duree_ms": 150
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1462,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1625,
+   "duree_ms": 88
+  },
+  {
+   "texte": "matériel",
+   "debut_ms": 1725,
+   "duree_ms": 575
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2600,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tournevis",
+   "debut_ms": 2738,
+   "duree_ms": 450
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3200,
+   "duree_ms": 125
+  },
+  {
+   "texte": "précision",
+   "debut_ms": 3338,
+   "duree_ms": 575
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4238,
+   "duree_ms": 125
+  },
+  {
+   "texte": "spatule",
+   "debut_ms": 4375,
+   "duree_ms": 425
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4812,
+   "duree_ms": 75
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 4900,
+   "duree_ms": 525
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ventouse",
+   "debut_ms": 5812,
+   "duree_ms": 512
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pince",
+   "debut_ms": 6700,
+   "duree_ms": 238
+  },
+  {
+   "texte": "fine",
+   "debut_ms": 6950,
+   "duree_ms": 288
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7488,
+   "duree_ms": 138
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 7638,
+   "duree_ms": 200
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 7850,
+   "duree_ms": 212
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8075,
+   "duree_ms": 50
+  },
+  {
+   "texte": "une",
+   "debut_ms": 8138,
+   "duree_ms": 138
+  },
+  {
+   "texte": "table",
+   "debut_ms": 8288,
+   "duree_ms": 262
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 8562,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Nous",
+   "debut_ms": 9912,
+   "duree_ms": 175
+  },
+  {
+   "texte": "les",
+   "debut_ms": 10100,
+   "duree_ms": 88
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 10200,
+   "duree_ms": 275
+  },
+  {
+   "texte": "en",
+   "debut_ms": 10488,
+   "duree_ms": 75
+  },
+  {
+   "texte": "détail",
+   "debut_ms": 10575,
+   "duree_ms": 338
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 10925,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 11100,
+   "duree_ms": 438
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La coque protège le dos du téléphone. L'écran, c'est la vitre et l'afficheur.",
+ "texte_prononce": "La coque protège le dos du téléphone. L'écran, c'est la vitre et l'afficheur.",
+ "substitutions": [],
+ "duree_ms": 6480,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "coque",
+   "debut_ms": 335,
+   "duree_ms": 272
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 621,
+   "duree_ms": 476
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1110,
+   "duree_ms": 149
+  },
+  {
+   "texte": "dos",
+   "debut_ms": 1273,
+   "duree_ms": 149
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1436,
+   "duree_ms": 122
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1572,
+   "duree_ms": 720
+  },
+  {
+   "texte": "L'écran",
+   "debut_ms": 3234,
+   "duree_ms": 571
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4144,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4253,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vitre",
+   "debut_ms": 4361,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4728,
+   "duree_ms": 27
+  },
+  {
+   "texte": "l'afficheur",
+   "debut_ms": 4769,
+   "duree_ms": 774
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Jamais ! Percer une batterie au lithium peut la faire brûler d'un coup.",
+ "texte_prononce": "Jamais ! Percer une batterie au lithium peut la faire brûler d'un coup.",
+ "substitutions": [],
+ "duree_ms": 5376,
+ "reperes": [
+  {
+   "texte": "Jamais",
+   "debut_ms": 104,
+   "duree_ms": 571
+  },
+  {
+   "texte": "Percer",
+   "debut_ms": 1630,
+   "duree_ms": 394
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2038,
+   "duree_ms": 136
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 2188,
+   "duree_ms": 367
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2568,
+   "duree_ms": 54
+  },
+  {
+   "texte": "lithium",
+   "debut_ms": 2636,
+   "duree_ms": 448
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 3098,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3247,
+   "duree_ms": 109
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 3370,
+   "duree_ms": 231
+  },
+  {
+   "texte": "brûler",
+   "debut_ms": 3614,
+   "duree_ms": 299
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 3927,
+   "duree_ms": 149
+  },
+  {
+   "texte": "coup",
+   "debut_ms": 4090,
+   "duree_ms": 340
+  }
+ ]
+}

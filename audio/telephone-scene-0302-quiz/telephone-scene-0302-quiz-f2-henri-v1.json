@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "f2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Très bien ! Tu as bien retenu.",
+ "texte_prononce": "Très bien ! Tu as bien retenu.",
+ "substitutions": [],
+ "duree_ms": 3408,
+ "reperes": [
+  {
+   "texte": "Très",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 338,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 1525,
+   "duree_ms": 188
+  },
+  {
+   "texte": "as",
+   "debut_ms": 1725,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1800,
+   "duree_ms": 212
+  },
+  {
+   "texte": "retenu",
+   "debut_ms": 2025,
+   "duree_ms": 500
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il te reste cinquante francs : c'est ta marge.",
+ "texte_prononce": "Il te reste cinquante francs : c'est ta marge.",
+ "substitutions": [],
+ "duree_ms": 3600,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "te",
+   "debut_ms": 335,
+   "duree_ms": 136
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 485,
+   "duree_ms": 326
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 824,
+   "duree_ms": 448
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1286,
+   "duree_ms": 299
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1871,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2034,
+   "duree_ms": 136
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 2183,
+   "duree_ms": 476
+  }
+ ]
+}

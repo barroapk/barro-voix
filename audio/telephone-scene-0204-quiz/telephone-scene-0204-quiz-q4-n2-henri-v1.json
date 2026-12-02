@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le vendeur ne peut pas débloquer le téléphone. Il faut le mot de passe du compte Google.",
+ "texte_prononce": "Le vendeur ne peut pas débloquer le téléphone. Il faut le mot de passe du compte Google.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 295,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 702,
+   "duree_ms": 136
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 852,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1015,
+   "duree_ms": 149
+  },
+  {
+   "texte": "débloquer",
+   "debut_ms": 1178,
+   "duree_ms": 503
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1694,
+   "duree_ms": 95
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1803,
+   "duree_ms": 707
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3451,
+   "duree_ms": 217
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 3682,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3859,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mot",
+   "debut_ms": 3967,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4130,
+   "duree_ms": 136
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 4280,
+   "duree_ms": 258
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4552,
+   "duree_ms": 149
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 4715,
+   "duree_ms": 272
+  },
+  {
+   "texte": "Google",
+   "debut_ms": 5000,
+   "duree_ms": 625
+  }
+ ]
+}

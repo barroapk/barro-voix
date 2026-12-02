@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0104-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "S'il ne réagit toujours pas, note-le sur la fiche devant le client. Nous verrons cette panne dans le prochain module.",
+ "texte_prononce": "S'il ne réagit toujours pas, note-le sur la fiche devant le client. Nous verrons cette panne dans le prochain module.",
+ "substitutions": [],
+ "duree_ms": 7800,
+ "reperes": [
+  {
+   "texte": "S'il",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 403,
+   "duree_ms": 109
+  },
+  {
+   "texte": "réagit",
+   "debut_ms": 526,
+   "duree_ms": 367
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 906,
+   "duree_ms": 367
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1286,
+   "duree_ms": 231
+  },
+  {
+   "texte": "note-le",
+   "debut_ms": 1857,
+   "duree_ms": 394
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2265,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2428,
+   "duree_ms": 95
+  },
+  {
+   "texte": "fiche",
+   "debut_ms": 2536,
+   "duree_ms": 272
+  },
+  {
+   "texte": "devant",
+   "debut_ms": 2822,
+   "duree_ms": 258
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3093,
+   "duree_ms": 95
+  },
+  {
+   "texte": "client",
+   "debut_ms": 3202,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Nous",
+   "debut_ms": 4606,
+   "duree_ms": 204
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 4823,
+   "duree_ms": 272
+  },
+  {
+   "texte": "cette",
+   "debut_ms": 5109,
+   "duree_ms": 245
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 5367,
+   "duree_ms": 258
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5639,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5774,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prochain",
+   "debut_ms": 5897,
+   "duree_ms": 353
+  },
+  {
+   "texte": "module",
+   "debut_ms": 6264,
+   "duree_ms": 584
+  }
+ ]
+}

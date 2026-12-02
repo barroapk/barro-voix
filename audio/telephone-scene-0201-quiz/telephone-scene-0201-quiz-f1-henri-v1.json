@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "f1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bravo, c'est exactement ça !",
+ "texte_prononce": "Bravo, c'est exactement ça !",
+ "substitutions": [],
+ "duree_ms": 2688,
+ "reperes": [
+  {
+   "texte": "Bravo",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 825,
+   "duree_ms": 138
+  },
+  {
+   "texte": "exactement",
+   "debut_ms": 975,
+   "duree_ms": 538
+  },
+  {
+   "texte": "ça",
+   "debut_ms": 1525,
+   "duree_ms": 300
+  }
+ ]
+}

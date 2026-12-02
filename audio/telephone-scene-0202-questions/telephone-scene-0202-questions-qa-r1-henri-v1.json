@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0202-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mets quelques gouttes d'alcool isopropylique sous la batterie, attends un peu, puis soulève doucement avec une carte en plastique.",
+ "texte_prononce": "Mets quelques gouttes d'alcool isopropylique sous la batterie, attends un peu, puis soulève doucement avec une carte en plastique.",
+ "substitutions": [],
+ "duree_ms": 7680,
+ "reperes": [
+  {
+   "texte": "Mets",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 335,
+   "duree_ms": 380
+  },
+  {
+   "texte": "gouttes",
+   "debut_ms": 729,
+   "duree_ms": 204
+  },
+  {
+   "texte": "d'alcool",
+   "debut_ms": 947,
+   "duree_ms": 421
+  },
+  {
+   "texte": "isopropylique",
+   "debut_ms": 1382,
+   "duree_ms": 747
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 2142,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2292,
+   "duree_ms": 95
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 2401,
+   "duree_ms": 489
+  },
+  {
+   "texte": "attends",
+   "debut_ms": 3202,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3528,
+   "duree_ms": 82
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3623,
+   "duree_ms": 272
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 4221,
+   "duree_ms": 190
+  },
+  {
+   "texte": "soulève",
+   "debut_ms": 4425,
+   "duree_ms": 312
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 4751,
+   "duree_ms": 435
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 5199,
+   "duree_ms": 245
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5458,
+   "duree_ms": 122
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 5593,
+   "duree_ms": 312
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5920,
+   "duree_ms": 68
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 6001,
+   "duree_ms": 720
+  }
+ ]
+}

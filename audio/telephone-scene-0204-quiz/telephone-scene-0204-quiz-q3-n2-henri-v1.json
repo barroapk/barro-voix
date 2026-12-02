@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle efface tout : le client doit être d'accord, par écrit, avant.",
+ "texte_prononce": "Elle efface tout : le client doit être d'accord, par écrit, avant.",
+ "substitutions": [],
+ "duree_ms": 5136,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "efface",
+   "debut_ms": 308,
+   "duree_ms": 326
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 648,
+   "duree_ms": 258
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1205,
+   "duree_ms": 149
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1368,
+   "duree_ms": 312
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 1694,
+   "duree_ms": 163
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1871,
+   "duree_ms": 299
+  },
+  {
+   "texte": "d'accord",
+   "debut_ms": 2183,
+   "duree_ms": 530
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2985,
+   "duree_ms": 190
+  },
+  {
+   "texte": "écrit",
+   "debut_ms": 3189,
+   "duree_ms": 380
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3800,
+   "duree_ms": 367
+  }
+ ]
+}

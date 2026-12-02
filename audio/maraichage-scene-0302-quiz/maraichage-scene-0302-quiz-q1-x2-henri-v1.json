@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À l'ombre et à l'air, il garde sa fraîcheur.",
+ "texte_prononce": "À l'ombre et à l'air, il garde sa fraîcheur.",
+ "substitutions": [],
+ "duree_ms": 3696,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 267,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 621,
+   "duree_ms": 68
+  },
+  {
+   "texte": "à",
+   "debut_ms": 702,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 757,
+   "duree_ms": 312
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1436,
+   "duree_ms": 109
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 1558,
+   "duree_ms": 285
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 1857,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fraîcheur",
+   "debut_ms": 2020,
+   "duree_ms": 734
+  }
+ ]
+}

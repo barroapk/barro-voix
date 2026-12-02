@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quinze mille francs, c'est seulement la pièce : tu aurais travaillé pour rien.",
+ "texte_prononce": "Quinze mille francs, c'est seulement la pièce : tu aurais travaillé pour rien.",
+ "substitutions": [],
+ "duree_ms": 4896,
+ "reperes": [
+  {
+   "texte": "Quinze",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 417,
+   "duree_ms": 177
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 607,
+   "duree_ms": 312
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1273,
+   "duree_ms": 163
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 1449,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1776,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1911,
+   "duree_ms": 489
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2604,
+   "duree_ms": 163
+  },
+  {
+   "texte": "aurais",
+   "debut_ms": 2781,
+   "duree_ms": 177
+  },
+  {
+   "texte": "travaillé",
+   "debut_ms": 2971,
+   "duree_ms": 435
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3420,
+   "duree_ms": 204
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 3637,
+   "duree_ms": 312
+  }
+ ]
+}

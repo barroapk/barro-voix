@@ -1,0 +1,162 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une vieille batterie ne va jamais à la poubelle, ni au feu. Garde-la dans le sable, à l'abri du soleil, puis confie-la à un point de collecte des déchets électroniques.",
+ "texte_prononce": "Une vieille batterie ne va jamais à la poubelle, ni au feu. Garde-la dans le sable, à l'abri du soleil, puis confie-la à un point de collecte des déchets électroniques.",
+ "substitutions": [],
+ "duree_ms": 10032,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "vieille",
+   "debut_ms": 325,
+   "duree_ms": 225
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 562,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 888,
+   "duree_ms": 88
+  },
+  {
+   "texte": "va",
+   "debut_ms": 988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 1125,
+   "duree_ms": 325
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1462,
+   "duree_ms": 50
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1525,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poubelle",
+   "debut_ms": 1638,
+   "duree_ms": 438
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 2362,
+   "duree_ms": 150
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2525,
+   "duree_ms": 62
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 2600,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Garde-la",
+   "debut_ms": 3800,
+   "duree_ms": 462
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4275,
+   "duree_ms": 100
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4388,
+   "duree_ms": 100
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 4500,
+   "duree_ms": 375
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5150,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'abri",
+   "debut_ms": 5200,
+   "duree_ms": 275
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5488,
+   "duree_ms": 112
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 5612,
+   "duree_ms": 438
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 6350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "confie-la",
+   "debut_ms": 6500,
+   "duree_ms": 475
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6988,
+   "duree_ms": 62
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7062,
+   "duree_ms": 75
+  },
+  {
+   "texte": "point",
+   "debut_ms": 7150,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7350,
+   "duree_ms": 112
+  },
+  {
+   "texte": "collecte",
+   "debut_ms": 7475,
+   "duree_ms": 450
+  },
+  {
+   "texte": "des",
+   "debut_ms": 7938,
+   "duree_ms": 112
+  },
+  {
+   "texte": "déchets",
+   "debut_ms": 8062,
+   "duree_ms": 312
+  },
+  {
+   "texte": "électroniques",
+   "debut_ms": 8388,
+   "duree_ms": 762
+  }
+ ]
+}

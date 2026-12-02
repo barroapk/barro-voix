@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0302",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle pose une natte propre, et range ses tomates en petits tas bien ronds, les plus rouges devant, avec le chou et la laitue bien verts à côté.",
+ "texte_prononce": "Elle pose une natte propre, et range ses tomates en petits tas bien ronds, les plus rouges devant, avec le chou et la laitue bien verts à côté.",
+ "substitutions": [],
+ "duree_ms": 7512,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 312,
+   "duree_ms": 225
+  },
+  {
+   "texte": "une",
+   "debut_ms": 550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "natte",
+   "debut_ms": 662,
+   "duree_ms": 200
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 875,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1525,
+   "duree_ms": 50
+  },
+  {
+   "texte": "range",
+   "debut_ms": 1588,
+   "duree_ms": 238
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tomates",
+   "debut_ms": 1975,
+   "duree_ms": 338
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2325,
+   "duree_ms": 62
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 2400,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 2650,
+   "duree_ms": 125
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2788,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ronds",
+   "debut_ms": 3012,
+   "duree_ms": 200
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3525,
+   "duree_ms": 112
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3650,
+   "duree_ms": 162
+  },
+  {
+   "texte": "rouges",
+   "debut_ms": 3825,
+   "duree_ms": 225
+  },
+  {
+   "texte": "devant",
+   "debut_ms": 4062,
+   "duree_ms": 375
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4675,
+   "duree_ms": 262
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4950,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 5088,
+   "duree_ms": 200
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5338,
+   "duree_ms": 75
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 5425,
+   "duree_ms": 275
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5712,
+   "duree_ms": 225
+  },
+  {
+   "texte": "verts",
+   "debut_ms": 5950,
+   "duree_ms": 175
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6138,
+   "duree_ms": 50
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 6200,
+   "duree_ms": 438
+  }
+ ]
+}

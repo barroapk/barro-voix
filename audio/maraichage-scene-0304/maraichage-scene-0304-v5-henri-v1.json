@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les revendeuses achètent en gros, pour revendre au détail. Tu gagnes un peu moins par kilo, mais tu vends tout d'un coup, et tu gagnes du temps.",
+ "texte_prononce": "Les revendeuses achètent en gros, pour revendre au détail. Tu gagnes un peu moins par kilo, mais tu vends tout d'un coup, et tu gagnes du temps.",
+ "substitutions": [],
+ "duree_ms": 8496,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "revendeuses",
+   "debut_ms": 300,
+   "duree_ms": 488
+  },
+  {
+   "texte": "achètent",
+   "debut_ms": 800,
+   "duree_ms": 300
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1112,
+   "duree_ms": 88
+  },
+  {
+   "texte": "gros",
+   "debut_ms": 1212,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1750,
+   "duree_ms": 162
+  },
+  {
+   "texte": "revendre",
+   "debut_ms": 1925,
+   "duree_ms": 362
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2300,
+   "duree_ms": 38
+  },
+  {
+   "texte": "détail",
+   "debut_ms": 2350,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 3775,
+   "duree_ms": 162
+  },
+  {
+   "texte": "gagnes",
+   "debut_ms": 3950,
+   "duree_ms": 250
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4288,
+   "duree_ms": 125
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 4425,
+   "duree_ms": 188
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4625,
+   "duree_ms": 188
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 4825,
+   "duree_ms": 362
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 5450,
+   "duree_ms": 88
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5550,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 5712,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5888,
+   "duree_ms": 150
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 6050,
+   "duree_ms": 150
+  },
+  {
+   "texte": "coup",
+   "debut_ms": 6212,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6762,
+   "duree_ms": 50
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 6825,
+   "duree_ms": 125
+  },
+  {
+   "texte": "gagnes",
+   "debut_ms": 6962,
+   "duree_ms": 212
+  },
+  {
+   "texte": "du",
+   "debut_ms": 7188,
+   "duree_ms": 150
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 7350,
+   "duree_ms": 275
+  }
+ ]
+}

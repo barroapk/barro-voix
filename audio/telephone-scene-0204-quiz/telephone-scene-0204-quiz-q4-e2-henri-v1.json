@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant de réinitialiser, que faut-il vérifier ?",
+ "texte_prononce": "Avant de réinitialiser, que faut-il vérifier ?",
+ "substitutions": [],
+ "duree_ms": 3600,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "réinitialiser",
+   "debut_ms": 525,
+   "duree_ms": 850
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1675,
+   "duree_ms": 138
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 1825,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vérifier",
+   "debut_ms": 2150,
+   "duree_ms": 575
+  }
+ ]
+}

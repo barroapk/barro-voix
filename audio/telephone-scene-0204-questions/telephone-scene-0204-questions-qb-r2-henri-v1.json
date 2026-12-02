@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0204-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le client signe, et tu gardes le papier dans ton cahier d'atelier.",
+ "texte_prononce": "Le client signe, et tu gardes le papier dans ton cahier d'atelier.",
+ "substitutions": [],
+ "duree_ms": 4632,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "client",
+   "debut_ms": 349,
+   "duree_ms": 326
+  },
+  {
+   "texte": "signe",
+   "debut_ms": 689,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1368,
+   "duree_ms": 41
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1422,
+   "duree_ms": 149
+  },
+  {
+   "texte": "gardes",
+   "debut_ms": 1585,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1871,
+   "duree_ms": 122
+  },
+  {
+   "texte": "papier",
+   "debut_ms": 2007,
+   "duree_ms": 353
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2373,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2523,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2699,
+   "duree_ms": 285
+  },
+  {
+   "texte": "d'atelier",
+   "debut_ms": 2998,
+   "duree_ms": 679
+  }
+ ]
+}

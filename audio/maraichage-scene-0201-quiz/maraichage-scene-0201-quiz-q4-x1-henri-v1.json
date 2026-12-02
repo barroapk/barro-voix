@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les graines de gombo et de haricot sont grosses et solides.",
+ "texte_prononce": "Les graines de gombo et de haricot sont grosses et solides.",
+ "substitutions": [],
+ "duree_ms": 4008,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 322,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 607,
+   "duree_ms": 122
+  },
+  {
+   "texte": "gombo",
+   "debut_ms": 743,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1164,
+   "duree_ms": 54
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1232,
+   "duree_ms": 136
+  },
+  {
+   "texte": "haricot",
+   "debut_ms": 1382,
+   "duree_ms": 435
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1830,
+   "duree_ms": 163
+  },
+  {
+   "texte": "grosses",
+   "debut_ms": 2007,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2373,
+   "duree_ms": 68
+  },
+  {
+   "texte": "solides",
+   "debut_ms": 2455,
+   "duree_ms": 598
+  }
+ ]
+}

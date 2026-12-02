@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ça, c'est la levée. Le délai avant récolte concerne les produits de traitement.",
+ "texte_prononce": "Ça, c'est la levée. Le délai avant récolte concerne les produits de traitement.",
+ "substitutions": [],
+ "duree_ms": 6096,
+ "reperes": [
+  {
+   "texte": "Ça",
+   "debut_ms": 104,
+   "duree_ms": 326
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 702,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 865,
+   "duree_ms": 95
+  },
+  {
+   "texte": "levée",
+   "debut_ms": 974,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2364,
+   "duree_ms": 217
+  },
+  {
+   "texte": "délai",
+   "debut_ms": 2595,
+   "duree_ms": 258
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 2867,
+   "duree_ms": 231
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 3111,
+   "duree_ms": 462
+  },
+  {
+   "texte": "concerne",
+   "debut_ms": 3587,
+   "duree_ms": 435
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4035,
+   "duree_ms": 109
+  },
+  {
+   "texte": "produits",
+   "debut_ms": 4158,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4497,
+   "duree_ms": 122
+  },
+  {
+   "texte": "traitement",
+   "debut_ms": 4633,
+   "duree_ms": 516
+  }
+ ]
+}

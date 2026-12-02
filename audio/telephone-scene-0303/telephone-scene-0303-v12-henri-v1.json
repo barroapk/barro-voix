@@ -1,0 +1,187 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bravo, félicitations ! Tu as terminé tout le parcours sur la réparation des téléphones. Tu connais les bases du métier, et tu sais ouvrir ton atelier. L'examen final est maintenant disponible : passe-le pour valider ton parcours.",
+ "texte_prononce": "Bravo, félicitations ! Tu as terminé tout le parcours sur la réparation des téléphones. Tu connais les bases du métier, et tu sais ouvrir ton atelier. L'examen final est maintenant disponible : passe-le pour valider ton parcours.",
+ "substitutions": [],
+ "duree_ms": 15432,
+ "reperes": [
+  {
+   "texte": "Bravo",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "félicitations",
+   "debut_ms": 850,
+   "duree_ms": 812
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 2525,
+   "duree_ms": 188
+  },
+  {
+   "texte": "as",
+   "debut_ms": 2725,
+   "duree_ms": 75
+  },
+  {
+   "texte": "terminé",
+   "debut_ms": 2812,
+   "duree_ms": 462
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 3288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3450,
+   "duree_ms": 112
+  },
+  {
+   "texte": "parcours",
+   "debut_ms": 3575,
+   "duree_ms": 425
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4012,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4162,
+   "duree_ms": 75
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 4250,
+   "duree_ms": 550
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4812,
+   "duree_ms": 125
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 4950,
+   "duree_ms": 662
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 6475,
+   "duree_ms": 150
+  },
+  {
+   "texte": "connais",
+   "debut_ms": 6638,
+   "duree_ms": 250
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6900,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bases",
+   "debut_ms": 7025,
+   "duree_ms": 212
+  },
+  {
+   "texte": "du",
+   "debut_ms": 7250,
+   "duree_ms": 112
+  },
+  {
+   "texte": "métier",
+   "debut_ms": 7375,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8125,
+   "duree_ms": 75
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 8212,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 8375,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 8550,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 8875,
+   "duree_ms": 125
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 9012,
+   "duree_ms": 612
+  },
+  {
+   "texte": "L'examen",
+   "debut_ms": 10500,
+   "duree_ms": 500
+  },
+  {
+   "texte": "final",
+   "debut_ms": 11012,
+   "duree_ms": 350
+  },
+  {
+   "texte": "est",
+   "debut_ms": 11375,
+   "duree_ms": 38
+  },
+  {
+   "texte": "maintenant",
+   "debut_ms": 11425,
+   "duree_ms": 362
+  },
+  {
+   "texte": "disponible",
+   "debut_ms": 11800,
+   "duree_ms": 688
+  },
+  {
+   "texte": "passe-le",
+   "debut_ms": 12750,
+   "duree_ms": 388
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 13150,
+   "duree_ms": 212
+  },
+  {
+   "texte": "valider",
+   "debut_ms": 13375,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 13712,
+   "duree_ms": 138
+  },
+  {
+   "texte": "parcours",
+   "debut_ms": 13862,
+   "duree_ms": 688
+  }
+ ]
+}

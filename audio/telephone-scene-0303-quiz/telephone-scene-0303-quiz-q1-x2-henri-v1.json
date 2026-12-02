@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu répares l'appareil, pas sa vie privée.",
+ "texte_prononce": "Tu répares l'appareil, pas sa vie privée.",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "répares",
+   "debut_ms": 295,
+   "duree_ms": 340
+  },
+  {
+   "texte": "l'appareil",
+   "debut_ms": 648,
+   "duree_ms": 611
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1585,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 1748,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vie",
+   "debut_ms": 1911,
+   "duree_ms": 122
+  },
+  {
+   "texte": "privée",
+   "debut_ms": 2047,
+   "duree_ms": 489
+  }
+ ]
+}

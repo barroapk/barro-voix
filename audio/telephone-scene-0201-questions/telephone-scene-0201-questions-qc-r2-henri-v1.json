@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0201-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un client bien servi pour un petit prix revient, et il envoie ses amis.",
+ "texte_prononce": "Un client bien servi pour un petit prix revient, et il envoie ses amis.",
+ "substitutions": [],
+ "duree_ms": 4800,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "client",
+   "debut_ms": 295,
+   "duree_ms": 340
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 648,
+   "duree_ms": 217
+  },
+  {
+   "texte": "servi",
+   "debut_ms": 879,
+   "duree_ms": 367
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1259,
+   "duree_ms": 190
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1463,
+   "duree_ms": 54
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1531,
+   "duree_ms": 272
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1816,
+   "duree_ms": 204
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 2034,
+   "duree_ms": 489
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2808,
+   "duree_ms": 68
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2890,
+   "duree_ms": 122
+  },
+  {
+   "texte": "envoie",
+   "debut_ms": 3026,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 3284,
+   "duree_ms": 122
+  },
+  {
+   "texte": "amis",
+   "debut_ms": 3420,
+   "duree_ms": 408
+  }
+ ]
+}

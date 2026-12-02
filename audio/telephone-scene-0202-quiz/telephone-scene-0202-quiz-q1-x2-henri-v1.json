@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle pousse la coque arrière, ou l'écran vers l'extérieur.",
+ "texte_prononce": "Elle pousse la coque arrière, ou l'écran vers l'extérieur.",
+ "substitutions": [],
+ "duree_ms": 4176,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pousse",
+   "debut_ms": 335,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 593,
+   "duree_ms": 122
+  },
+  {
+   "texte": "coque",
+   "debut_ms": 729,
+   "duree_ms": 258
+  },
+  {
+   "texte": "arrière",
+   "debut_ms": 1001,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1789,
+   "duree_ms": 27
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 1830,
+   "duree_ms": 367
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 2210,
+   "duree_ms": 163
+  },
+  {
+   "texte": "l'extérieur",
+   "debut_ms": 2387,
+   "duree_ms": 842
+  }
+ ]
+}

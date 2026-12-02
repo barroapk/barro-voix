@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel est le rôle de la carte mère ?",
+ "texte_prononce": "Quel est le rôle de la carte mère ?",
+ "substitutions": [],
+ "duree_ms": 2544,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "est",
+   "debut_ms": 325,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 362,
+   "duree_ms": 125
+  },
+  {
+   "texte": "rôle",
+   "debut_ms": 500,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 738,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 838,
+   "duree_ms": 88
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 938,
+   "duree_ms": 300
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 1250,
+   "duree_ms": 425
+  }
+ ]
+}

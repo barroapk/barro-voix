@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce que le paillage ?",
+ "texte_prononce": "Qu'est-ce que le paillage ?",
+ "substitutions": [],
+ "duree_ms": 1944,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "que",
+   "debut_ms": 300,
+   "duree_ms": 100
+  },
+  {
+   "texte": "le",
+   "debut_ms": 412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "paillage",
+   "debut_ms": 525,
+   "duree_ms": 538
+  }
+ ]
+}

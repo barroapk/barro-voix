@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le nombre de graines ne change pas la place. L'écartement, c'est la distance entre deux plants.",
+ "texte_prononce": "Le nombre de graines ne change pas la place. L'écartement, c'est la distance entre deux plants.",
+ "substitutions": [],
+ "duree_ms": 6840,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "nombre",
+   "debut_ms": 281,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 607,
+   "duree_ms": 122
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 743,
+   "duree_ms": 299
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1055,
+   "duree_ms": 163
+  },
+  {
+   "texte": "change",
+   "debut_ms": 1232,
+   "duree_ms": 285
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1531,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1680,
+   "duree_ms": 109
+  },
+  {
+   "texte": "place",
+   "debut_ms": 1803,
+   "duree_ms": 571
+  },
+  {
+   "texte": "L'écartement",
+   "debut_ms": 3315,
+   "duree_ms": 815
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4402,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4511,
+   "duree_ms": 95
+  },
+  {
+   "texte": "distance",
+   "debut_ms": 4620,
+   "duree_ms": 503
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 5136,
+   "duree_ms": 245
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5394,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 5557,
+   "duree_ms": 340
+  }
+ ]
+}

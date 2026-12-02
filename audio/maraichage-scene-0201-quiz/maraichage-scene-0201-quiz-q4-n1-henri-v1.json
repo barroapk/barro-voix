@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La tomate et le chou passent d'abord par la pépinière, puis on les repique.",
+ "texte_prononce": "La tomate et le chou passent d'abord par la pépinière, puis on les repique.",
+ "substitutions": [],
+ "duree_ms": 5064,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 335,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 757,
+   "duree_ms": 54
+  },
+  {
+   "texte": "le",
+   "debut_ms": 824,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 988,
+   "duree_ms": 190
+  },
+  {
+   "texte": "passent",
+   "debut_ms": 1191,
+   "duree_ms": 231
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 1436,
+   "duree_ms": 380
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1830,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1979,
+   "duree_ms": 82
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 2074,
+   "duree_ms": 679
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 3026,
+   "duree_ms": 204
+  },
+  {
+   "texte": "on",
+   "debut_ms": 3243,
+   "duree_ms": 109
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3365,
+   "duree_ms": 82
+  },
+  {
+   "texte": "repique",
+   "debut_ms": 3460,
+   "duree_ms": 639
+  }
+ ]
+}

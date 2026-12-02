@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les feuilles ne boivent pas l'eau d'arrosage, et trop mouillées, elles tombent plus souvent malades.",
+ "texte_prononce": "Les feuilles ne boivent pas l'eau d'arrosage, et trop mouillées, elles tombent plus souvent malades.",
+ "substitutions": [],
+ "duree_ms": 5592,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 349,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 580,
+   "duree_ms": 109
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 702,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 960,
+   "duree_ms": 136
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1110,
+   "duree_ms": 122
+  },
+  {
+   "texte": "d'arrosage",
+   "debut_ms": 1246,
+   "duree_ms": 693
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2183,
+   "duree_ms": 54
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 2251,
+   "duree_ms": 231
+  },
+  {
+   "texte": "mouillées",
+   "debut_ms": 2496,
+   "duree_ms": 408
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 3202,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tombent",
+   "debut_ms": 3352,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3596,
+   "duree_ms": 204
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 3814,
+   "duree_ms": 299
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 4126,
+   "duree_ms": 530
+  }
+ ]
+}

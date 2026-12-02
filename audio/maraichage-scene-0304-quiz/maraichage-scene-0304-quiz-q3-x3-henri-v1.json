@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mieux vaut gagner un peu que tout perdre.",
+ "texte_prononce": "Mieux vaut gagner un peu que tout perdre.",
+ "substitutions": [],
+ "duree_ms": 3024,
+ "reperes": [
+  {
+   "texte": "Mieux",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "vaut",
+   "debut_ms": 390,
+   "duree_ms": 136
+  },
+  {
+   "texte": "gagner",
+   "debut_ms": 539,
+   "duree_ms": 367
+  },
+  {
+   "texte": "un",
+   "debut_ms": 920,
+   "duree_ms": 82
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1015,
+   "duree_ms": 163
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1191,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1382,
+   "duree_ms": 163
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 1558,
+   "duree_ms": 530
+  }
+ ]
+}

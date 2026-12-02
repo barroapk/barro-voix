@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Loin du soleil, elle chauffe moins.",
+ "texte_prononce": "Loin du soleil, elle chauffe moins.",
+ "substitutions": [],
+ "duree_ms": 3120,
+ "reperes": [
+  {
+   "texte": "Loin",
+   "debut_ms": 104,
+   "duree_ms": 326
+  },
+  {
+   "texte": "du",
+   "debut_ms": 444,
+   "duree_ms": 136
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 593,
+   "duree_ms": 503
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1368,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 1531,
+   "duree_ms": 285
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1830,
+   "duree_ms": 340
+  }
+ ]
+}

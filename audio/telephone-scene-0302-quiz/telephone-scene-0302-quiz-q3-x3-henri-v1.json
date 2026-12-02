@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Seulement après, tu répares.",
+ "texte_prononce": "Seulement après, tu répares.",
+ "substitutions": [],
+ "duree_ms": 3048,
+ "reperes": [
+  {
+   "texte": "Seulement",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "après",
+   "debut_ms": 580,
+   "duree_ms": 448
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1354,
+   "duree_ms": 149
+  },
+  {
+   "texte": "répares",
+   "debut_ms": 1517,
+   "duree_ms": 584
+  }
+ ]
+}

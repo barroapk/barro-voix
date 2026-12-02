@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quels légumes ne pas mettre côte à côte ?",
+ "texte_prononce": "Quels légumes ne pas mettre côte à côte ?",
+ "substitutions": [],
+ "duree_ms": 2880,
+ "reperes": [
+  {
+   "texte": "Quels",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 325,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 662,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 800,
+   "duree_ms": 138
+  },
+  {
+   "texte": "mettre",
+   "debut_ms": 950,
+   "duree_ms": 275
+  },
+  {
+   "texte": "côte",
+   "debut_ms": 1238,
+   "duree_ms": 225
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1475,
+   "duree_ms": 50
+  },
+  {
+   "texte": "côte",
+   "debut_ms": 1538,
+   "duree_ms": 475
+  }
+ ]
+}

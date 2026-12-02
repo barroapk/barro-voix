@@ -1,0 +1,127 @@
+{
+ "scene": "maraichage-scene-0204-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est un produit naturel, mais prends des précautions : des gants, et jamais dans les yeux. Lave toujours les légumes avant de les manger.",
+ "texte_prononce": "C'est un produit naturel, mais prends des précautions : des gants, et jamais dans les yeux. Lave toujours les légumes avant de les manger.",
+ "substitutions": [],
+ "duree_ms": 9072,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 322,
+   "duree_ms": 163
+  },
+  {
+   "texte": "produit",
+   "debut_ms": 498,
+   "duree_ms": 312
+  },
+  {
+   "texte": "naturel",
+   "debut_ms": 824,
+   "duree_ms": 625
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 1803,
+   "duree_ms": 136
+  },
+  {
+   "texte": "prends",
+   "debut_ms": 1952,
+   "duree_ms": 204
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2170,
+   "duree_ms": 122
+  },
+  {
+   "texte": "précautions",
+   "debut_ms": 2305,
+   "duree_ms": 639
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3229,
+   "duree_ms": 149
+  },
+  {
+   "texte": "gants",
+   "debut_ms": 3392,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3922,
+   "duree_ms": 82
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 4017,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4371,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4507,
+   "duree_ms": 122
+  },
+  {
+   "texte": "yeux",
+   "debut_ms": 4642,
+   "duree_ms": 326
+  },
+  {
+   "texte": "Lave",
+   "debut_ms": 5910,
+   "duree_ms": 312
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 6236,
+   "duree_ms": 394
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6644,
+   "duree_ms": 82
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 6739,
+   "duree_ms": 394
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 7147,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7418,
+   "duree_ms": 95
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7527,
+   "duree_ms": 82
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 7622,
+   "duree_ms": 516
+  }
+ ]
+}

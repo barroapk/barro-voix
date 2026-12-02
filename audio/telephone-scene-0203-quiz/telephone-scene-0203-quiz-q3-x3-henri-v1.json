@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On le donne au vendeur de pièces avant d'acheter.",
+ "texte_prononce": "On le donne au vendeur de pièces avant d'acheter.",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 267,
+   "duree_ms": 149
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 430,
+   "duree_ms": 231
+  },
+  {
+   "texte": "au",
+   "debut_ms": 675,
+   "duree_ms": 68
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 757,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1137,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 1300,
+   "duree_ms": 312
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1626,
+   "duree_ms": 190
+  },
+  {
+   "texte": "d'acheter",
+   "debut_ms": 1830,
+   "duree_ms": 557
+  }
+ ]
+}

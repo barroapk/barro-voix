@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'eau entre dans le téléphone et abîme les contacts. On nettoie à sec.",
+ "texte_prononce": "L'eau entre dans le téléphone et abîme les contacts. On nettoie à sec.",
+ "substitutions": [],
+ "duree_ms": 5688,
+ "reperes": [
+  {
+   "texte": "L'eau",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 349,
+   "duree_ms": 285
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 648,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 770,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 892,
+   "duree_ms": 530
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1436,
+   "duree_ms": 68
+  },
+  {
+   "texte": "abîme",
+   "debut_ms": 1517,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1830,
+   "duree_ms": 95
+  },
+  {
+   "texte": "contacts",
+   "debut_ms": 1939,
+   "duree_ms": 707
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3587,
+   "duree_ms": 149
+  },
+  {
+   "texte": "nettoie",
+   "debut_ms": 3750,
+   "duree_ms": 380
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4144,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 4226,
+   "duree_ms": 516
+  }
+ ]
+}

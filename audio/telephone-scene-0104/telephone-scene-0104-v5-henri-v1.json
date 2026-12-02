@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce test montre aussi ce qui marchait déjà mal. Si la caméra était déjà en panne, tu le notes devant le client : personne ne pourra dire après que c'est ta faute.",
+ "texte_prononce": "Ce test montre aussi ce qui marchait déjà mal. Si la caméra était déjà en panne, tu le notes devant le client : personne ne pourra dire après que c'est ta faute.",
+ "substitutions": [],
+ "duree_ms": 9912,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "test",
+   "debut_ms": 325,
+   "duree_ms": 338
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 675,
+   "duree_ms": 275
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 962,
+   "duree_ms": 250
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1350,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marchait",
+   "debut_ms": 1488,
+   "duree_ms": 312
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 1812,
+   "duree_ms": 275
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 2100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 3350,
+   "duree_ms": 212
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "caméra",
+   "debut_ms": 3688,
+   "duree_ms": 412
+  },
+  {
+   "texte": "était",
+   "debut_ms": 4112,
+   "duree_ms": 188
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 4312,
+   "duree_ms": 288
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4612,
+   "duree_ms": 88
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 4712,
+   "duree_ms": 350
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5338,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5475,
+   "duree_ms": 88
+  },
+  {
+   "texte": "notes",
+   "debut_ms": 5575,
+   "duree_ms": 212
+  },
+  {
+   "texte": "devant",
+   "debut_ms": 5800,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6025,
+   "duree_ms": 112
+  },
+  {
+   "texte": "client",
+   "debut_ms": 6150,
+   "duree_ms": 400
+  },
+  {
+   "texte": "personne",
+   "debut_ms": 6838,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7225,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pourra",
+   "debut_ms": 7362,
+   "duree_ms": 262
+  },
+  {
+   "texte": "dire",
+   "debut_ms": 7638,
+   "duree_ms": 238
+  },
+  {
+   "texte": "après",
+   "debut_ms": 7888,
+   "duree_ms": 250
+  },
+  {
+   "texte": "que",
+   "debut_ms": 8150,
+   "duree_ms": 150
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 8312,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 8438,
+   "duree_ms": 125
+  },
+  {
+   "texte": "faute",
+   "debut_ms": 8575,
+   "duree_ms": 475
+  }
+ ]
+}

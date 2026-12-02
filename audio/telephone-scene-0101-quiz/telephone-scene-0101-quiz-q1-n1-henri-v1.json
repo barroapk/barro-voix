@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le chargeur donne l'énergie. Le smartphone, c'est le téléphone lui-même, à écran tactile.",
+ "texte_prononce": "Le chargeur donne l'énergie. Le smartphone, c'est le téléphone lui-même, à écran tactile.",
+ "substitutions": [],
+ "duree_ms": 7464,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 362,
+   "duree_ms": 476
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 852,
+   "duree_ms": 217
+  },
+  {
+   "texte": "l'énergie",
+   "debut_ms": 1083,
+   "duree_ms": 652
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2677,
+   "duree_ms": 245
+  },
+  {
+   "texte": "smartphone",
+   "debut_ms": 2935,
+   "duree_ms": 693
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3954,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4090,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4212,
+   "duree_ms": 503
+  },
+  {
+   "texte": "lui-même",
+   "debut_ms": 4728,
+   "duree_ms": 476
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5476,
+   "duree_ms": 54
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 5543,
+   "duree_ms": 285
+  },
+  {
+   "texte": "tactile",
+   "debut_ms": 5842,
+   "duree_ms": 679
+  }
+ ]
+}

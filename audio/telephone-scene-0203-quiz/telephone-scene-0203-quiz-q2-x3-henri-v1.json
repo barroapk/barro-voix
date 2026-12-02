@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le client accepte, puis tu commandes : pas de surprise.",
+ "texte_prononce": "Le client accepte, puis tu commandes : pas de surprise.",
+ "substitutions": [],
+ "duree_ms": 4536,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "client",
+   "debut_ms": 362,
+   "duree_ms": 326
+  },
+  {
+   "texte": "accepte",
+   "debut_ms": 702,
+   "duree_ms": 543
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 1504,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1694,
+   "duree_ms": 136
+  },
+  {
+   "texte": "commandes",
+   "debut_ms": 1843,
+   "duree_ms": 489
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2672,
+   "duree_ms": 136
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2822,
+   "duree_ms": 122
+  },
+  {
+   "texte": "surprise",
+   "debut_ms": 2958,
+   "duree_ms": 639
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il te dira aussi comment te protéger.",
+ "texte_prononce": "Il te dira aussi comment te protéger.",
+ "substitutions": [],
+ "duree_ms": 3096,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "te",
+   "debut_ms": 308,
+   "duree_ms": 136
+  },
+  {
+   "texte": "dira",
+   "debut_ms": 458,
+   "duree_ms": 285
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 757,
+   "duree_ms": 299
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 1069,
+   "duree_ms": 285
+  },
+  {
+   "texte": "te",
+   "debut_ms": 1368,
+   "duree_ms": 136
+  },
+  {
+   "texte": "protéger",
+   "debut_ms": 1517,
+   "duree_ms": 639
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0202-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après la récolte, les tiges de mil et de sorgho font une très bonne paille. Les herbes sèches et les feuilles mortes conviennent aussi.",
+ "texte_prononce": "Après la récolte, les tiges de mil et de sorgho font une très bonne paille. Les herbes sèches et les feuilles mortes conviennent aussi.",
+ "substitutions": [],
+ "duree_ms": 8616,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 458,
+   "duree_ms": 95
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 566,
+   "duree_ms": 571
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1436,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tiges",
+   "debut_ms": 1612,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1884,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mil",
+   "debut_ms": 2034,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2265,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2319,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sorgho",
+   "debut_ms": 2482,
+   "duree_ms": 394
+  },
+  {
+   "texte": "font",
+   "debut_ms": 2890,
+   "duree_ms": 177
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3080,
+   "duree_ms": 204
+  },
+  {
+   "texte": "très",
+   "debut_ms": 3297,
+   "duree_ms": 217
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 3528,
+   "duree_ms": 231
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 3773,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 5190,
+   "duree_ms": 231
+  },
+  {
+   "texte": "herbes",
+   "debut_ms": 5435,
+   "duree_ms": 299
+  },
+  {
+   "texte": "sèches",
+   "debut_ms": 5747,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6087,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6141,
+   "duree_ms": 122
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 6277,
+   "duree_ms": 245
+  },
+  {
+   "texte": "mortes",
+   "debut_ms": 6535,
+   "duree_ms": 285
+  },
+  {
+   "texte": "conviennent",
+   "debut_ms": 6834,
+   "duree_ms": 394
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 7242,
+   "duree_ms": 421
+  }
+ ]
+}

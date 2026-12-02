@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0203-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Séparer la vitre de l'afficheur demande des machines et beaucoup d'expérience : l'afficheur casse facilement.",
+ "texte_prononce": "Séparer la vitre de l'afficheur demande des machines et beaucoup d'expérience : l'afficheur casse facilement.",
+ "substitutions": [],
+ "duree_ms": 6672,
+ "reperes": [
+  {
+   "texte": "Séparer",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "la",
+   "debut_ms": 661,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vitre",
+   "debut_ms": 797,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1123,
+   "duree_ms": 82
+  },
+  {
+   "texte": "l'afficheur",
+   "debut_ms": 1218,
+   "duree_ms": 530
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 1762,
+   "duree_ms": 340
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2115,
+   "duree_ms": 109
+  },
+  {
+   "texte": "machines",
+   "debut_ms": 2238,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2659,
+   "duree_ms": 68
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 2740,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'expérience",
+   "debut_ms": 3066,
+   "duree_ms": 815
+  },
+  {
+   "texte": "l'afficheur",
+   "debut_ms": 4208,
+   "duree_ms": 571
+  },
+  {
+   "texte": "casse",
+   "debut_ms": 4792,
+   "duree_ms": 245
+  },
+  {
+   "texte": "facilement",
+   "debut_ms": 5050,
+   "duree_ms": 652
+  }
+ ]
+}

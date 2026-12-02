@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans les travaux, qu'est-ce qu'on écrit ?",
+ "texte_prononce": "Dans les travaux, qu'est-ce qu'on écrit ?",
+ "substitutions": [],
+ "duree_ms": 2736,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "les",
+   "debut_ms": 300,
+   "duree_ms": 88
+  },
+  {
+   "texte": "travaux",
+   "debut_ms": 400,
+   "duree_ms": 438
+  },
+  {
+   "texte": "qu'est-ce",
+   "debut_ms": 1062,
+   "duree_ms": 212
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 1288,
+   "duree_ms": 125
+  },
+  {
+   "texte": "écrit",
+   "debut_ms": 1425,
+   "duree_ms": 438
+  }
+ ]
+}

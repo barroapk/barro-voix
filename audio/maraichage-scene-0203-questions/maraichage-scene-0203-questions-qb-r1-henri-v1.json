@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0203-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Certains maraîchers l'utilisent, mais demande la bonne dose au technicien agricole : trop d'engrais brûle les plants et coûte cher.",
+ "texte_prononce": "Certains maraîchers l'utilisent, mais demande la bonne dose au technicien agricole : trop d'engrais brûle les plants et coûte cher.",
+ "substitutions": [],
+ "duree_ms": 7896,
+ "reperes": [
+  {
+   "texte": "Certains",
+   "debut_ms": 104,
+   "duree_ms": 489
+  },
+  {
+   "texte": "maraîchers",
+   "debut_ms": 607,
+   "duree_ms": 448
+  },
+  {
+   "texte": "l'utilisent",
+   "debut_ms": 1069,
+   "duree_ms": 666
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 2102,
+   "duree_ms": 95
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 2210,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2564,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 2699,
+   "duree_ms": 217
+  },
+  {
+   "texte": "dose",
+   "debut_ms": 2930,
+   "duree_ms": 245
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3189,
+   "duree_ms": 54
+  },
+  {
+   "texte": "technicien",
+   "debut_ms": 3257,
+   "duree_ms": 584
+  },
+  {
+   "texte": "agricole",
+   "debut_ms": 3854,
+   "duree_ms": 639
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 4805,
+   "duree_ms": 217
+  },
+  {
+   "texte": "d'engrais",
+   "debut_ms": 5036,
+   "duree_ms": 367
+  },
+  {
+   "texte": "brûle",
+   "debut_ms": 5417,
+   "duree_ms": 285
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5716,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 5865,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6137,
+   "duree_ms": 68
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 6218,
+   "duree_ms": 231
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 6463,
+   "duree_ms": 476
+  }
+ ]
+}

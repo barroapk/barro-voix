@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'argent compte, mais sans le nom, la panne et la garantie, tu ne retrouves rien quand le client revient.",
+ "texte_prononce": "L'argent compte, mais sans le nom, la panne et la garantie, tu ne retrouves rien quand le client revient.",
+ "substitutions": [],
+ "duree_ms": 6793,
+ "reperes": [
+  {
+   "texte": "L'argent",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 593,
+   "duree_ms": 380
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 1232,
+   "duree_ms": 149
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1395,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1585,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nom",
+   "debut_ms": 1694,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2319,
+   "duree_ms": 149
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 2482,
+   "duree_ms": 245
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2740,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2781,
+   "duree_ms": 109
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 2903,
+   "duree_ms": 584
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3841,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3990,
+   "duree_ms": 95
+  },
+  {
+   "texte": "retrouves",
+   "debut_ms": 4099,
+   "duree_ms": 394
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 4507,
+   "duree_ms": 231
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 4751,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4914,
+   "duree_ms": 109
+  },
+  {
+   "texte": "client",
+   "debut_ms": 5036,
+   "duree_ms": 326
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 5376,
+   "duree_ms": 476
+  }
+ ]
+}

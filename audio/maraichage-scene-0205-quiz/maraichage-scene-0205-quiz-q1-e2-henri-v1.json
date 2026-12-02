@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quoi sert le cahier de jardin ?",
+ "texte_prononce": "À quoi sert le cahier de jardin ?",
+ "substitutions": [],
+ "duree_ms": 2448,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 250,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 475,
+   "duree_ms": 188
+  },
+  {
+   "texte": "le",
+   "debut_ms": 675,
+   "duree_ms": 75
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 762,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1038,
+   "duree_ms": 112
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1162,
+   "duree_ms": 412
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu vends un tas cent francs.",
+ "texte_prononce": "Tu vends un tas cent francs.",
+ "substitutions": [],
+ "duree_ms": 2280,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 322,
+   "duree_ms": 177
+  },
+  {
+   "texte": "un",
+   "debut_ms": 512,
+   "duree_ms": 82
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 607,
+   "duree_ms": 177
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 797,
+   "duree_ms": 163
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 974,
+   "duree_ms": 367
+  }
+ ]
+}

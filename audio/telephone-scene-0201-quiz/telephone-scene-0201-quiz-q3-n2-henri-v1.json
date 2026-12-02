@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le prix vient après. D'abord, on cherche la vraie cause de la panne.",
+ "texte_prononce": "Le prix vient après. D'abord, on cherche la vraie cause de la panne.",
+ "substitutions": [],
+ "duree_ms": 5736,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 335,
+   "duree_ms": 217
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 566,
+   "duree_ms": 204
+  },
+  {
+   "texte": "après",
+   "debut_ms": 784,
+   "duree_ms": 448
+  },
+  {
+   "texte": "D'abord",
+   "debut_ms": 2174,
+   "duree_ms": 557
+  },
+  {
+   "texte": "on",
+   "debut_ms": 3016,
+   "duree_ms": 68
+  },
+  {
+   "texte": "cherche",
+   "debut_ms": 3098,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3451,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vraie",
+   "debut_ms": 3587,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cause",
+   "debut_ms": 3818,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4076,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4185,
+   "duree_ms": 109
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 4307,
+   "duree_ms": 476
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Voici le dernier module : récolter et vendre. Aujourd'hui, tu apprends à récolter tes légumes au bon moment.",
+ "texte_prononce": "Bonjour ! Voici le dernier module : récolter et vendre. Aujourd'hui, tu apprends à récolter tes légumes au bon moment.",
+ "substitutions": [],
+ "duree_ms": 8928,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Voici",
+   "debut_ms": 1600,
+   "duree_ms": 450
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2062,
+   "duree_ms": 112
+  },
+  {
+   "texte": "dernier",
+   "debut_ms": 2188,
+   "duree_ms": 288
+  },
+  {
+   "texte": "module",
+   "debut_ms": 2488,
+   "duree_ms": 362
+  },
+  {
+   "texte": "récolter",
+   "debut_ms": 3075,
+   "duree_ms": 488
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3575,
+   "duree_ms": 62
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 3650,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5025,
+   "duree_ms": 562
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5912,
+   "duree_ms": 138
+  },
+  {
+   "texte": "apprends",
+   "debut_ms": 6062,
+   "duree_ms": 300
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6375,
+   "duree_ms": 50
+  },
+  {
+   "texte": "récolter",
+   "debut_ms": 6438,
+   "duree_ms": 488
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6938,
+   "duree_ms": 125
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 7075,
+   "duree_ms": 350
+  },
+  {
+   "texte": "au",
+   "debut_ms": 7438,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 7512,
+   "duree_ms": 150
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 7675,
+   "duree_ms": 375
+  }
+ ]
+}

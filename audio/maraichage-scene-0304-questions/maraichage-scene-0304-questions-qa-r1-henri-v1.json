@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0304-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Va voir le gérant avec quelques-uns de tes plus beaux légumes, et propose un essai d'une semaine.",
+ "texte_prononce": "Va voir le gérant avec quelques-uns de tes plus beaux légumes, et propose un essai d'une semaine.",
+ "substitutions": [],
+ "duree_ms": 5880,
+ "reperes": [
+  {
+   "texte": "Va",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "voir",
+   "debut_ms": 349,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 539,
+   "duree_ms": 122
+  },
+  {
+   "texte": "gérant",
+   "debut_ms": 675,
+   "duree_ms": 340
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1028,
+   "duree_ms": 245
+  },
+  {
+   "texte": "quelques-uns",
+   "debut_ms": 1286,
+   "duree_ms": 503
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1803,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1952,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2115,
+   "duree_ms": 245
+  },
+  {
+   "texte": "beaux",
+   "debut_ms": 2373,
+   "duree_ms": 136
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2523,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3284,
+   "duree_ms": 54
+  },
+  {
+   "texte": "propose",
+   "debut_ms": 3352,
+   "duree_ms": 421
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3786,
+   "duree_ms": 54
+  },
+  {
+   "texte": "essai",
+   "debut_ms": 3854,
+   "duree_ms": 299
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 4167,
+   "duree_ms": 204
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 4384,
+   "duree_ms": 543
+  }
+ ]
+}

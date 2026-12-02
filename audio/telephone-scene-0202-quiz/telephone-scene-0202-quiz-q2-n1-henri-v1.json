@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Décoller une batterie encore branchée, c'est risquer un court-circuit. On la déconnecte d'abord.",
+ "texte_prononce": "Décoller une batterie encore branchée, c'est risquer un court-circuit. On la déconnecte d'abord.",
+ "substitutions": [],
+ "duree_ms": 7080,
+ "reperes": [
+  {
+   "texte": "Décoller",
+   "debut_ms": 104,
+   "duree_ms": 557
+  },
+  {
+   "texte": "une",
+   "debut_ms": 675,
+   "duree_ms": 136
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 824,
+   "duree_ms": 326
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1164,
+   "duree_ms": 312
+  },
+  {
+   "texte": "branchée",
+   "debut_ms": 1490,
+   "duree_ms": 503
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2333,
+   "duree_ms": 109
+  },
+  {
+   "texte": "risquer",
+   "debut_ms": 2455,
+   "duree_ms": 394
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2862,
+   "duree_ms": 82
+  },
+  {
+   "texte": "court-circuit",
+   "debut_ms": 2958,
+   "duree_ms": 761
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4660,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4796,
+   "duree_ms": 109
+  },
+  {
+   "texte": "déconnecte",
+   "debut_ms": 4918,
+   "duree_ms": 557
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 5489,
+   "duree_ms": 639
+  }
+ ]
+}

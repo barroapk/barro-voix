@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce n'est pas un outil : un ravageur, c'est une bête qui mange tes légumes.",
+ "texte_prononce": "Ce n'est pas un outil : un ravageur, c'est une bête qui mange tes légumes.",
+ "substitutions": [],
+ "duree_ms": 5160,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 349,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 471,
+   "duree_ms": 149
+  },
+  {
+   "texte": "un",
+   "debut_ms": 634,
+   "duree_ms": 95
+  },
+  {
+   "texte": "outil",
+   "debut_ms": 743,
+   "duree_ms": 408
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1436,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ravageur",
+   "debut_ms": 1517,
+   "duree_ms": 693
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2482,
+   "duree_ms": 95
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2591,
+   "duree_ms": 217
+  },
+  {
+   "texte": "bête",
+   "debut_ms": 2822,
+   "duree_ms": 245
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3080,
+   "duree_ms": 149
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 3243,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 3515,
+   "duree_ms": 136
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 3664,
+   "duree_ms": 557
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le diagnostic, c'est chercher la cause, pas à pas.",
+ "texte_prononce": "Le diagnostic, c'est chercher la cause, pas à pas.",
+ "substitutions": [],
+ "duree_ms": 4320,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 335,
+   "duree_ms": 761
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1327,
+   "duree_ms": 163
+  },
+  {
+   "texte": "chercher",
+   "debut_ms": 1504,
+   "duree_ms": 353
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1871,
+   "duree_ms": 122
+  },
+  {
+   "texte": "cause",
+   "debut_ms": 2007,
+   "duree_ms": 421
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2781,
+   "duree_ms": 136
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2930,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3093,
+   "duree_ms": 285
+  }
+ ]
+}

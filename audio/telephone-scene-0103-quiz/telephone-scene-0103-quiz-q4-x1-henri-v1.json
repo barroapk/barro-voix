@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les vis n'ont pas toutes la même longueur.",
+ "texte_prononce": "Les vis n'ont pas toutes la même longueur.",
+ "substitutions": [],
+ "duree_ms": 3144,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 349,
+   "duree_ms": 258
+  },
+  {
+   "texte": "n'ont",
+   "debut_ms": 621,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 797,
+   "duree_ms": 163
+  },
+  {
+   "texte": "toutes",
+   "debut_ms": 974,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1205,
+   "duree_ms": 109
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1327,
+   "duree_ms": 217
+  },
+  {
+   "texte": "longueur",
+   "debut_ms": 1558,
+   "duree_ms": 639
+  }
+ ]
+}

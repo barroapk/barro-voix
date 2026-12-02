@@ -1,0 +1,182 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle coupe le chou au couteau, détache les tomates d'un petit geste, et pose chaque légume doucement dans le panier, sans le jeter. Un légume cogné s'abîme quelques jours plus tard, chez le client.",
+ "texte_prononce": "Elle coupe le chou au couteau, détache les tomates d'un petit geste, et pose chaque légume doucement dans le panier, sans le jeter. Un légume cogné s'abîme quelques jours plus tard, chez le client.",
+ "substitutions": [],
+ "duree_ms": 11592,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "coupe",
+   "debut_ms": 312,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 538,
+   "duree_ms": 150
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 700,
+   "duree_ms": 188
+  },
+  {
+   "texte": "au",
+   "debut_ms": 900,
+   "duree_ms": 75
+  },
+  {
+   "texte": "couteau",
+   "debut_ms": 988,
+   "duree_ms": 425
+  },
+  {
+   "texte": "détache",
+   "debut_ms": 1738,
+   "duree_ms": 375
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2125,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tomates",
+   "debut_ms": 2250,
+   "duree_ms": 338
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 2600,
+   "duree_ms": 125
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 2738,
+   "duree_ms": 288
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 3038,
+   "duree_ms": 350
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3688,
+   "duree_ms": 50
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 3750,
+   "duree_ms": 238
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 4000,
+   "duree_ms": 250
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 4262,
+   "duree_ms": 312
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 4588,
+   "duree_ms": 400
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5000,
+   "duree_ms": 100
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5112,
+   "duree_ms": 88
+  },
+  {
+   "texte": "panier",
+   "debut_ms": 5212,
+   "duree_ms": 400
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 5938,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6088,
+   "duree_ms": 112
+  },
+  {
+   "texte": "jeter",
+   "debut_ms": 6212,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 7512,
+   "duree_ms": 162
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 7688,
+   "duree_ms": 325
+  },
+  {
+   "texte": "cogné",
+   "debut_ms": 8025,
+   "duree_ms": 325
+  },
+  {
+   "texte": "s'abîme",
+   "debut_ms": 8362,
+   "duree_ms": 362
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 8738,
+   "duree_ms": 350
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 9100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 9288,
+   "duree_ms": 175
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 9475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 10050,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 10200,
+   "duree_ms": 100
+  },
+  {
+   "texte": "client",
+   "debut_ms": 10312,
+   "duree_ms": 412
+  }
+ ]
+}

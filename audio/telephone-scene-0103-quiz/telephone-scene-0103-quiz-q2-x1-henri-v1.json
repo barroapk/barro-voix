@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ton corps garde un peu d'électricité, sans que tu le sentes.",
+ "texte_prononce": "Ton corps garde un peu d'électricité, sans que tu le sentes.",
+ "substitutions": [],
+ "duree_ms": 4416,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "corps",
+   "debut_ms": 322,
+   "duree_ms": 231
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 566,
+   "duree_ms": 272
+  },
+  {
+   "texte": "un",
+   "debut_ms": 852,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 933,
+   "duree_ms": 149
+  },
+  {
+   "texte": "d'électricité",
+   "debut_ms": 1096,
+   "duree_ms": 829
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2265,
+   "duree_ms": 177
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2455,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2618,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2781,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sentes",
+   "debut_ms": 2917,
+   "duree_ms": 543
+  }
+ ]
+}

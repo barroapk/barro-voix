@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est une bonne association : la carotte et l'oignon s'entendent bien.",
+ "texte_prononce": "C'est une bonne association : la carotte et l'oignon s'entendent bien.",
+ "substitutions": [],
+ "duree_ms": 4512,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "une",
+   "debut_ms": 322,
+   "duree_ms": 231
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 566,
+   "duree_ms": 217
+  },
+  {
+   "texte": "association",
+   "debut_ms": 797,
+   "duree_ms": 747
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1830,
+   "duree_ms": 109
+  },
+  {
+   "texte": "carotte",
+   "debut_ms": 1952,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2373,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 2428,
+   "duree_ms": 353
+  },
+  {
+   "texte": "s'entendent",
+   "debut_ms": 2795,
+   "duree_ms": 421
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 3229,
+   "duree_ms": 340
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ces prix sont des exemples : refais le calcul avec tes propres chiffres, et les prix de ton marché. Si le gain est faible, ton cahier te montre où tu perds.",
+ "texte_prononce": "Ces prix sont des exemples : refais le calcul avec tes propres chiffres, et les prix de ton marché. Si le gain est faible, ton cahier te montre où tu perds.",
+ "substitutions": [],
+ "duree_ms": 9504,
+ "reperes": [
+  {
+   "texte": "Ces",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 338,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 562,
+   "duree_ms": 138
+  },
+  {
+   "texte": "des",
+   "debut_ms": 712,
+   "duree_ms": 100
+  },
+  {
+   "texte": "exemples",
+   "debut_ms": 825,
+   "duree_ms": 588
+  },
+  {
+   "texte": "refais",
+   "debut_ms": 1675,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 2088,
+   "duree_ms": 438
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2538,
+   "duree_ms": 212
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2762,
+   "duree_ms": 112
+  },
+  {
+   "texte": "propres",
+   "debut_ms": 2888,
+   "duree_ms": 338
+  },
+  {
+   "texte": "chiffres",
+   "debut_ms": 3238,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3888,
+   "duree_ms": 25
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3925,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4038,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4350,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 4488,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 5838,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6088,
+   "duree_ms": 125
+  },
+  {
+   "texte": "gain",
+   "debut_ms": 6225,
+   "duree_ms": 175
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6412,
+   "duree_ms": 62
+  },
+  {
+   "texte": "faible",
+   "debut_ms": 6488,
+   "duree_ms": 388
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 7112,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 7262,
+   "duree_ms": 275
+  },
+  {
+   "texte": "te",
+   "debut_ms": 7550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 7688,
+   "duree_ms": 275
+  },
+  {
+   "texte": "où",
+   "debut_ms": 7975,
+   "duree_ms": 38
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 8025,
+   "duree_ms": 150
+  },
+  {
+   "texte": "perds",
+   "debut_ms": 8188,
+   "duree_ms": 450
+  }
+ ]
+}

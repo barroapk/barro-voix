@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0201-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Évite de souffler avec la bouche : ton souffle est humide, et l'humidité abîme les contacts.",
+ "texte_prononce": "Évite de souffler avec la bouche : ton souffle est humide, et l'humidité abîme les contacts.",
+ "substitutions": [],
+ "duree_ms": 6192,
+ "reperes": [
+  {
+   "texte": "Évite",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 458,
+   "duree_ms": 136
+  },
+  {
+   "texte": "souffler",
+   "debut_ms": 607,
+   "duree_ms": 380
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1001,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1273,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bouche",
+   "debut_ms": 1409,
+   "duree_ms": 421
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2115,
+   "duree_ms": 177
+  },
+  {
+   "texte": "souffle",
+   "debut_ms": 2305,
+   "duree_ms": 367
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2686,
+   "duree_ms": 54
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 2754,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3488,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 3542,
+   "duree_ms": 571
+  },
+  {
+   "texte": "abîme",
+   "debut_ms": 4126,
+   "duree_ms": 285
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4425,
+   "duree_ms": 95
+  },
+  {
+   "texte": "contacts",
+   "debut_ms": 4534,
+   "duree_ms": 707
+  }
+ ]
+}

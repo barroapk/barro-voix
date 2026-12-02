@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel test simple montre que la terre a soif ?",
+ "texte_prononce": "Quel test simple montre que la terre a soif ?",
+ "substitutions": [],
+ "duree_ms": 3216,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "test",
+   "debut_ms": 338,
+   "duree_ms": 300
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 650,
+   "duree_ms": 312
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 975,
+   "duree_ms": 288
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1275,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1400,
+   "duree_ms": 100
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1512,
+   "duree_ms": 225
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1750,
+   "duree_ms": 50
+  },
+  {
+   "texte": "soif",
+   "debut_ms": 1812,
+   "duree_ms": 525
+  }
+ ]
+}

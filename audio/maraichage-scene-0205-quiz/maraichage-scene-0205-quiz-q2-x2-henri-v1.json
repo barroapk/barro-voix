@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Note le légume de chaque planche, pour ta rotation.",
+ "texte_prononce": "Note le légume de chaque planche, pour ta rotation.",
+ "substitutions": [],
+ "duree_ms": 4008,
+ "reperes": [
+  {
+   "texte": "Note",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 471,
+   "duree_ms": 95
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 580,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 933,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1096,
+   "duree_ms": 258
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1368,
+   "duree_ms": 503
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2115,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2305,
+   "duree_ms": 109
+  },
+  {
+   "texte": "rotation",
+   "debut_ms": 2428,
+   "duree_ms": 611
+  }
+ ]
+}

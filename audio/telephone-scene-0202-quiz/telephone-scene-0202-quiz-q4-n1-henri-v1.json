@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À la poubelle, elle peut être écrasée et prendre feu. Elle va dans un point de collecte.",
+ "texte_prononce": "À la poubelle, elle peut être écrasée et prendre feu. Elle va dans un point de collecte.",
+ "substitutions": [],
+ "duree_ms": 6648,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 254,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poubelle",
+   "debut_ms": 362,
+   "duree_ms": 448
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1178,
+   "duree_ms": 95
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1286,
+   "duree_ms": 136
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1436,
+   "duree_ms": 272
+  },
+  {
+   "texte": "écrasée",
+   "debut_ms": 1721,
+   "duree_ms": 503
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2238,
+   "duree_ms": 82
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 2333,
+   "duree_ms": 394
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 2740,
+   "duree_ms": 326
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 4022,
+   "duree_ms": 204
+  },
+  {
+   "texte": "va",
+   "debut_ms": 4239,
+   "duree_ms": 136
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4389,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4524,
+   "duree_ms": 163
+  },
+  {
+   "texte": "point",
+   "debut_ms": 4701,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4932,
+   "duree_ms": 109
+  },
+  {
+   "texte": "collecte",
+   "debut_ms": 5054,
+   "duree_ms": 652
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si le marché est tout près, tu peux la laisser rougir sur le plant.",
+ "texte_prononce": "Si le marché est tout près, tu peux la laisser rougir sur le plant.",
+ "substitutions": [],
+ "duree_ms": 4560,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "le",
+   "debut_ms": 376,
+   "duree_ms": 82
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 471,
+   "duree_ms": 367
+  },
+  {
+   "texte": "est",
+   "debut_ms": 852,
+   "duree_ms": 68
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 933,
+   "duree_ms": 177
+  },
+  {
+   "texte": "près",
+   "debut_ms": 1123,
+   "duree_ms": 353
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1816,
+   "duree_ms": 149
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 1979,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2129,
+   "duree_ms": 82
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 2224,
+   "duree_ms": 299
+  },
+  {
+   "texte": "rougir",
+   "debut_ms": 2536,
+   "duree_ms": 448
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2998,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3161,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 3284,
+   "duree_ms": 340
+  }
+ ]
+}

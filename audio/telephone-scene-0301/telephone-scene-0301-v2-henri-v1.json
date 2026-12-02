@@ -1,0 +1,172 @@
+{
+ "scene": "telephone-scene-0301",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "D'abord, l'emplacement. Choisis un endroit où les gens passent beaucoup : près d'un marché, d'une gare routière ou d'un carrefour animé. Plus il y a de passants, plus il y a de clients.",
+ "texte_prononce": "D'abord, l'emplacement. Choisis un endroit où les gens passent beaucoup : près d'un marché, d'une gare routière ou d'un carrefour animé. Plus il y a de passants, plus il y a de clients.",
+ "substitutions": [],
+ "duree_ms": 11832,
+ "reperes": [
+  {
+   "texte": "D'abord",
+   "debut_ms": 100,
+   "duree_ms": 562
+  },
+  {
+   "texte": "l'emplacement",
+   "debut_ms": 912,
+   "duree_ms": 700
+  },
+  {
+   "texte": "Choisis",
+   "debut_ms": 2488,
+   "duree_ms": 475
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2975,
+   "duree_ms": 75
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 3062,
+   "duree_ms": 375
+  },
+  {
+   "texte": "où",
+   "debut_ms": 3450,
+   "duree_ms": 62
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3525,
+   "duree_ms": 125
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 3662,
+   "duree_ms": 175
+  },
+  {
+   "texte": "passent",
+   "debut_ms": 3850,
+   "duree_ms": 225
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 4088,
+   "duree_ms": 412
+  },
+  {
+   "texte": "près",
+   "debut_ms": 4800,
+   "duree_ms": 175
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 4988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 5125,
+   "duree_ms": 450
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 5888,
+   "duree_ms": 175
+  },
+  {
+   "texte": "gare",
+   "debut_ms": 6075,
+   "duree_ms": 188
+  },
+  {
+   "texte": "routière",
+   "debut_ms": 6275,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6700,
+   "duree_ms": 50
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 6762,
+   "duree_ms": 138
+  },
+  {
+   "texte": "carrefour",
+   "debut_ms": 6912,
+   "duree_ms": 438
+  },
+  {
+   "texte": "animé",
+   "debut_ms": 7362,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Plus",
+   "debut_ms": 8638,
+   "duree_ms": 212
+  },
+  {
+   "texte": "il",
+   "debut_ms": 8862,
+   "duree_ms": 162
+  },
+  {
+   "texte": "y",
+   "debut_ms": 9038,
+   "duree_ms": 88
+  },
+  {
+   "texte": "a",
+   "debut_ms": 9138,
+   "duree_ms": 38
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9188,
+   "duree_ms": 112
+  },
+  {
+   "texte": "passants",
+   "debut_ms": 9312,
+   "duree_ms": 412
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 9962,
+   "duree_ms": 175
+  },
+  {
+   "texte": "il",
+   "debut_ms": 10150,
+   "duree_ms": 88
+  },
+  {
+   "texte": "y",
+   "debut_ms": 10250,
+   "duree_ms": 88
+  },
+  {
+   "texte": "a",
+   "debut_ms": 10350,
+   "duree_ms": 38
+  },
+  {
+   "texte": "de",
+   "debut_ms": 10400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 10525,
+   "duree_ms": 425
+  }
+ ]
+}

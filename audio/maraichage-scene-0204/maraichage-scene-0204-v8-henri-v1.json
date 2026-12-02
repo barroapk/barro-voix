@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle pulvérise tôt le matin ou vers dix-sept heures, avec des gants, et d'abord sur quelques plants pour vérifier. Le neem aide, mais il ne règle pas tous les problèmes.",
+ "texte_prononce": "Elle pulvérise tôt le matin ou vers dix-sept heures, avec des gants, et d'abord sur quelques plants pour vérifier. Le neem aide, mais il ne règle pas tous les problèmes.",
+ "substitutions": [],
+ "duree_ms": 9864,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pulvérise",
+   "debut_ms": 312,
+   "duree_ms": 512
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 975,
+   "duree_ms": 88
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 1075,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1438,
+   "duree_ms": 75
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 1525,
+   "duree_ms": 175
+  },
+  {
+   "texte": "dix-sept",
+   "debut_ms": 1712,
+   "duree_ms": 350
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 2075,
+   "duree_ms": 250
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2588,
+   "duree_ms": 212
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2812,
+   "duree_ms": 125
+  },
+  {
+   "texte": "gants",
+   "debut_ms": 2950,
+   "duree_ms": 225
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3475,
+   "duree_ms": 38
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 3525,
+   "duree_ms": 362
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 3900,
+   "duree_ms": 162
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 4075,
+   "duree_ms": 312
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 4400,
+   "duree_ms": 238
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4650,
+   "duree_ms": 200
+  },
+  {
+   "texte": "vérifier",
+   "debut_ms": 4862,
+   "duree_ms": 588
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 6312,
+   "duree_ms": 200
+  },
+  {
+   "texte": "neem",
+   "debut_ms": 6525,
+   "duree_ms": 200
+  },
+  {
+   "texte": "aide",
+   "debut_ms": 6738,
+   "duree_ms": 238
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 7300,
+   "duree_ms": 112
+  },
+  {
+   "texte": "il",
+   "debut_ms": 7425,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7538,
+   "duree_ms": 112
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 7662,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 7950,
+   "duree_ms": 175
+  },
+  {
+   "texte": "tous",
+   "debut_ms": 8138,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8300,
+   "duree_ms": 88
+  },
+  {
+   "texte": "problèmes",
+   "debut_ms": 8400,
+   "duree_ms": 600
+  }
+ ]
+}

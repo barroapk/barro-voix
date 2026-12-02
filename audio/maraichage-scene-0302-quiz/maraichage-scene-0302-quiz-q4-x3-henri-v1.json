@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Transporte tôt le matin ou le soir, aux heures fraîches.",
+ "texte_prononce": "Transporte tôt le matin ou le soir, aux heures fraîches.",
+ "substitutions": [],
+ "duree_ms": 4032,
+ "reperes": [
+  {
+   "texte": "Transporte",
+   "debut_ms": 104,
+   "duree_ms": 625
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 743,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 892,
+   "duree_ms": 95
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 1001,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1395,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1449,
+   "duree_ms": 122
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 1585,
+   "duree_ms": 394
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 2210,
+   "duree_ms": 54
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 2278,
+   "duree_ms": 190
+  },
+  {
+   "texte": "fraîches",
+   "debut_ms": 2482,
+   "duree_ms": 598
+  }
+ ]
+}

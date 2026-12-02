@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Changer des pièces au hasard coûte cher. Le diagnostic, c'est trouver la vraie panne d'abord.",
+ "texte_prononce": "Changer des pièces au hasard coûte cher. Le diagnostic, c'est trouver la vraie panne d'abord.",
+ "substitutions": [],
+ "duree_ms": 7080,
+ "reperes": [
+  {
+   "texte": "Changer",
+   "debut_ms": 104,
+   "duree_ms": 448
+  },
+  {
+   "texte": "des",
+   "debut_ms": 566,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 716,
+   "duree_ms": 312
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1042,
+   "duree_ms": 68
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 1123,
+   "duree_ms": 299
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 1436,
+   "duree_ms": 231
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1680,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3111,
+   "duree_ms": 217
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 3342,
+   "duree_ms": 761
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4375,
+   "duree_ms": 122
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 4511,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4837,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vraie",
+   "debut_ms": 4973,
+   "duree_ms": 245
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 5231,
+   "duree_ms": 245
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 5489,
+   "duree_ms": 639
+  }
+ ]
+}

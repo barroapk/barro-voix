@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Des feuilles vertes et droites montrent que l'oignon grossit encore.",
+ "texte_prononce": "Des feuilles vertes et droites montrent que l'oignon grossit encore.",
+ "substitutions": [],
+ "duree_ms": 4152,
+ "reperes": [
+  {
+   "texte": "Des",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 362,
+   "duree_ms": 245
+  },
+  {
+   "texte": "vertes",
+   "debut_ms": 621,
+   "duree_ms": 285
+  },
+  {
+   "texte": "et",
+   "debut_ms": 920,
+   "duree_ms": 54
+  },
+  {
+   "texte": "droites",
+   "debut_ms": 988,
+   "duree_ms": 312
+  },
+  {
+   "texte": "montrent",
+   "debut_ms": 1314,
+   "duree_ms": 353
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1680,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 1816,
+   "duree_ms": 340
+  },
+  {
+   "texte": "grossit",
+   "debut_ms": 2170,
+   "duree_ms": 394
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2577,
+   "duree_ms": 625
+  }
+ ]
+}

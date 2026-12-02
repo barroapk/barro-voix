@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite seulement, on peut travailler sans danger de court-circuit.",
+ "texte_prononce": "Ensuite seulement, on peut travailler sans danger de court-circuit.",
+ "substitutions": [],
+ "duree_ms": 4416,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 580,
+   "duree_ms": 476
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1354,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1436,
+   "duree_ms": 136
+  },
+  {
+   "texte": "travailler",
+   "debut_ms": 1585,
+   "duree_ms": 448
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2047,
+   "duree_ms": 190
+  },
+  {
+   "texte": "danger",
+   "debut_ms": 2251,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2591,
+   "duree_ms": 122
+  },
+  {
+   "texte": "court-circuit",
+   "debut_ms": 2727,
+   "duree_ms": 734
+  }
+ ]
+}

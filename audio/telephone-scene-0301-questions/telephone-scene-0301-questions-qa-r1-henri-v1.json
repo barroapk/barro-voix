@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0301-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Commence avec une table sous un parasol, devant une boutique amie ou près du marché. Demande l'accord du propriétaire.",
+ "texte_prononce": "Commence avec une table sous un parasol, devant une boutique amie ou près du marché. Demande l'accord du propriétaire.",
+ "substitutions": [],
+ "duree_ms": 8472,
+ "reperes": [
+  {
+   "texte": "Commence",
+   "debut_ms": 104,
+   "duree_ms": 448
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 566,
+   "duree_ms": 258
+  },
+  {
+   "texte": "une",
+   "debut_ms": 838,
+   "duree_ms": 136
+  },
+  {
+   "texte": "table",
+   "debut_ms": 988,
+   "duree_ms": 326
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 1327,
+   "duree_ms": 149
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1490,
+   "duree_ms": 136
+  },
+  {
+   "texte": "parasol",
+   "debut_ms": 1640,
+   "duree_ms": 679
+  },
+  {
+   "texte": "devant",
+   "debut_ms": 2632,
+   "duree_ms": 258
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2903,
+   "duree_ms": 136
+  },
+  {
+   "texte": "boutique",
+   "debut_ms": 3053,
+   "duree_ms": 394
+  },
+  {
+   "texte": "amie",
+   "debut_ms": 3460,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3732,
+   "duree_ms": 82
+  },
+  {
+   "texte": "près",
+   "debut_ms": 3827,
+   "duree_ms": 190
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4031,
+   "duree_ms": 109
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 4153,
+   "duree_ms": 516
+  },
+  {
+   "texte": "Demande",
+   "debut_ms": 5611,
+   "duree_ms": 448
+  },
+  {
+   "texte": "l'accord",
+   "debut_ms": 6073,
+   "duree_ms": 353
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6440,
+   "duree_ms": 109
+  },
+  {
+   "texte": "propriétaire",
+   "debut_ms": 6562,
+   "duree_ms": 951
+  }
+ ]
+}

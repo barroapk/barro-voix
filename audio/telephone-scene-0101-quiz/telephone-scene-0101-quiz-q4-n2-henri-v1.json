@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Copier les données d'un client, c'est le voler. C'est interdit et c'est la fin de ta réputation.",
+ "texte_prononce": "Copier les données d'un client, c'est le voler. C'est interdit et c'est la fin de ta réputation.",
+ "substitutions": [],
+ "duree_ms": 6816,
+ "reperes": [
+  {
+   "texte": "Copier",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "les",
+   "debut_ms": 526,
+   "duree_ms": 109
+  },
+  {
+   "texte": "données",
+   "debut_ms": 648,
+   "duree_ms": 258
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 920,
+   "duree_ms": 149
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1083,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1843,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1979,
+   "duree_ms": 95
+  },
+  {
+   "texte": "voler",
+   "debut_ms": 2088,
+   "duree_ms": 421
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 3451,
+   "duree_ms": 231
+  },
+  {
+   "texte": "interdit",
+   "debut_ms": 3696,
+   "duree_ms": 557
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4266,
+   "duree_ms": 82
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4361,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4511,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 4647,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4864,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 5000,
+   "duree_ms": 136
+  },
+  {
+   "texte": "réputation",
+   "debut_ms": 5149,
+   "duree_ms": 734
+  }
+ ]
+}

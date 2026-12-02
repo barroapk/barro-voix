@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "De quoi est fait le prix d'une réparation ?",
+ "texte_prononce": "De quoi est fait le prix d'une réparation ?",
+ "substitutions": [],
+ "duree_ms": 2808,
+ "reperes": [
+  {
+   "texte": "De",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 338,
+   "duree_ms": 225
+  },
+  {
+   "texte": "est",
+   "debut_ms": 575,
+   "duree_ms": 50
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 638,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 788,
+   "duree_ms": 112
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 912,
+   "duree_ms": 162
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 1088,
+   "duree_ms": 162
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 1262,
+   "duree_ms": 662
+  }
+ ]
+}

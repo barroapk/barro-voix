@@ -1,0 +1,162 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, note le prix de trois pièces chez deux vendeurs, et prépare un petit carnet. Dans la prochaine leçon, nous verrons comment gagner la confiance des clients.",
+ "texte_prononce": "Avant la prochaine leçon, note le prix de trois pièces chez deux vendeurs, et prépare un petit carnet. Dans la prochaine leçon, nous verrons comment gagner la confiance des clients.",
+ "substitutions": [],
+ "duree_ms": 10104,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 388
+  },
+  {
+   "texte": "note",
+   "debut_ms": 1550,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1800,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1912,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2088,
+   "duree_ms": 100
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 2200,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 2412,
+   "duree_ms": 262
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 2688,
+   "duree_ms": 162
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2862,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vendeurs",
+   "debut_ms": 3012,
+   "duree_ms": 475
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3750,
+   "duree_ms": 50
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 3812,
+   "duree_ms": 362
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4188,
+   "duree_ms": 62
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 4262,
+   "duree_ms": 238
+  },
+  {
+   "texte": "carnet",
+   "debut_ms": 4512,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 5825,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6025,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 6125,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6512,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7150,
+   "duree_ms": 88
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 7250,
+   "duree_ms": 238
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 7500,
+   "duree_ms": 300
+  },
+  {
+   "texte": "gagner",
+   "debut_ms": 7812,
+   "duree_ms": 300
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "confiance",
+   "debut_ms": 8225,
+   "duree_ms": 438
+  },
+  {
+   "texte": "des",
+   "debut_ms": 8675,
+   "duree_ms": 112
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 8800,
+   "duree_ms": 425
+  }
+ ]
+}

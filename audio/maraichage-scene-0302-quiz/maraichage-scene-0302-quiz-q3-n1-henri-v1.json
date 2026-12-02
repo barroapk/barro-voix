@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Peser, c'est autre chose. Calibrer, c'est mettre ensemble les légumes de même taille.",
+ "texte_prononce": "Peser, c'est autre chose. Calibrer, c'est mettre ensemble les légumes de même taille.",
+ "substitutions": [],
+ "duree_ms": 6888,
+ "reperes": [
+  {
+   "texte": "Peser",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 838,
+   "duree_ms": 149
+  },
+  {
+   "texte": "autre",
+   "debut_ms": 1001,
+   "duree_ms": 326
+  },
+  {
+   "texte": "chose",
+   "debut_ms": 1341,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Calibrer",
+   "debut_ms": 2785,
+   "duree_ms": 625
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3777,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mettre",
+   "debut_ms": 3913,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 4185,
+   "duree_ms": 448
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4647,
+   "duree_ms": 82
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4742,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5122,
+   "duree_ms": 109
+  },
+  {
+   "texte": "même",
+   "debut_ms": 5245,
+   "duree_ms": 204
+  },
+  {
+   "texte": "taille",
+   "debut_ms": 5462,
+   "duree_ms": 476
+  }
+ ]
+}

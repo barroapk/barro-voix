@@ -1,0 +1,147 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le téléphone contient la vie privée du client : ses photos, ses messages, ses comptes de mobile money. Tu ne fouilles jamais dedans, et tu ne copies rien.",
+ "texte_prononce": "Le téléphone contient la vie privée du client : ses photos, ses messages, ses comptes de mobile money. Tu ne fouilles jamais dedans, et tu ne copies rien.",
+ "substitutions": [],
+ "duree_ms": 9576,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 312,
+   "duree_ms": 462
+  },
+  {
+   "texte": "contient",
+   "debut_ms": 788,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1125,
+   "duree_ms": 100
+  },
+  {
+   "texte": "vie",
+   "debut_ms": 1238,
+   "duree_ms": 138
+  },
+  {
+   "texte": "privée",
+   "debut_ms": 1388,
+   "duree_ms": 288
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1812,
+   "duree_ms": 400
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 2475,
+   "duree_ms": 138
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 2625,
+   "duree_ms": 438
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 3388,
+   "duree_ms": 112
+  },
+  {
+   "texte": "messages",
+   "debut_ms": 3512,
+   "duree_ms": 550
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4325,
+   "duree_ms": 138
+  },
+  {
+   "texte": "comptes",
+   "debut_ms": 4475,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4712,
+   "duree_ms": 100
+  },
+  {
+   "texte": "mobile",
+   "debut_ms": 4825,
+   "duree_ms": 300
+  },
+  {
+   "texte": "money",
+   "debut_ms": 5138,
+   "duree_ms": 350
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 6350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 6500,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fouilles",
+   "debut_ms": 6638,
+   "duree_ms": 200
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 6850,
+   "duree_ms": 288
+  },
+  {
+   "texte": "dedans",
+   "debut_ms": 7150,
+   "duree_ms": 388
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7800,
+   "duree_ms": 62
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 7875,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 8012,
+   "duree_ms": 100
+  },
+  {
+   "texte": "copies",
+   "debut_ms": 8125,
+   "duree_ms": 275
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 8412,
+   "duree_ms": 300
+  }
+ ]
+}

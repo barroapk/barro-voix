@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tu changes de place, tes clients ne savent plus où te trouver.",
+ "texte_prononce": "Si tu changes de place, tes clients ne savent plus où te trouver.",
+ "substitutions": [],
+ "duree_ms": 4488,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 376,
+   "duree_ms": 163
+  },
+  {
+   "texte": "changes",
+   "debut_ms": 553,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 811,
+   "duree_ms": 136
+  },
+  {
+   "texte": "place",
+   "debut_ms": 960,
+   "duree_ms": 476
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1748,
+   "duree_ms": 136
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1898,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2265,
+   "duree_ms": 122
+  },
+  {
+   "texte": "savent",
+   "debut_ms": 2401,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2645,
+   "duree_ms": 204
+  },
+  {
+   "texte": "où",
+   "debut_ms": 2862,
+   "duree_ms": 54
+  },
+  {
+   "texte": "te",
+   "debut_ms": 2930,
+   "duree_ms": 122
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 3066,
+   "duree_ms": 462
+  }
+ ]
+}

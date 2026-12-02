@@ -1,0 +1,127 @@
+{
+ "scene": "maraichage-scene-0302",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : l'ombre, le tri, la propreté et une belle présentation. Un légume frais et bien rangé se vend plus vite, et plus cher.",
+ "texte_prononce": "Retiens : l'ombre, le tri, la propreté et une belle présentation. Un légume frais et bien rangé se vend plus vite, et plus cher.",
+ "substitutions": [],
+ "duree_ms": 9072,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 525
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 900,
+   "duree_ms": 400
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1612,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tri",
+   "debut_ms": 1750,
+   "duree_ms": 288
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2362,
+   "duree_ms": 150
+  },
+  {
+   "texte": "propreté",
+   "debut_ms": 2525,
+   "duree_ms": 538
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3075,
+   "duree_ms": 62
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3150,
+   "duree_ms": 138
+  },
+  {
+   "texte": "belle",
+   "debut_ms": 3300,
+   "duree_ms": 188
+  },
+  {
+   "texte": "présentation",
+   "debut_ms": 3500,
+   "duree_ms": 700
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 5062,
+   "duree_ms": 150
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 5225,
+   "duree_ms": 338
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 5575,
+   "duree_ms": 238
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5825,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5900,
+   "duree_ms": 212
+  },
+  {
+   "texte": "rangé",
+   "debut_ms": 6125,
+   "duree_ms": 338
+  },
+  {
+   "texte": "se",
+   "debut_ms": 6475,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 6625,
+   "duree_ms": 138
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6775,
+   "duree_ms": 175
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 6962,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7500,
+   "duree_ms": 50
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 7562,
+   "duree_ms": 162
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 7738,
+   "duree_ms": 450
+  }
+ ]
+}

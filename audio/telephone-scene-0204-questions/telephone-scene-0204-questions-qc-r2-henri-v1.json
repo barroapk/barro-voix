@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0204-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, il faut encore remettre le compte et les sauvegardes : prévois ce temps dans ton prix.",
+ "texte_prononce": "Ensuite, il faut encore remettre le compte et les sauvegardes : prévois ce temps dans ton prix.",
+ "substitutions": [],
+ "duree_ms": 5880,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "il",
+   "debut_ms": 892,
+   "duree_ms": 122
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1028,
+   "duree_ms": 149
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1191,
+   "duree_ms": 326
+  },
+  {
+   "texte": "remettre",
+   "debut_ms": 1531,
+   "duree_ms": 421
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1966,
+   "duree_ms": 109
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 2088,
+   "duree_ms": 299
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2401,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2441,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sauvegardes",
+   "debut_ms": 2564,
+   "duree_ms": 652
+  },
+  {
+   "texte": "prévois",
+   "debut_ms": 3515,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3909,
+   "duree_ms": 163
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 4085,
+   "duree_ms": 177
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4276,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4425,
+   "duree_ms": 163
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4602,
+   "duree_ms": 340
+  }
+ ]
+}

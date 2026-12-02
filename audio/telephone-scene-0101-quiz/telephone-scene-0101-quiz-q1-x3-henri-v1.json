@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est le téléphone que tu répareras le plus souvent.",
+ "texte_prononce": "C'est le téléphone que tu répareras le plus souvent.",
+ "substitutions": [],
+ "duree_ms": 3576,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "le",
+   "debut_ms": 335,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 458,
+   "duree_ms": 543
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1015,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1164,
+   "duree_ms": 149
+  },
+  {
+   "texte": "répareras",
+   "debut_ms": 1327,
+   "duree_ms": 476
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1816,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1939,
+   "duree_ms": 190
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 2142,
+   "duree_ms": 476
+  }
+ ]
+}

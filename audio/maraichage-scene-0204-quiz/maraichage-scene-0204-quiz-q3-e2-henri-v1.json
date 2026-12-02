@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un pesticide chimique : qui doit te conseiller ?",
+ "texte_prononce": "Un pesticide chimique : qui doit te conseiller ?",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "pesticide",
+   "debut_ms": 262,
+   "duree_ms": 525
+  },
+  {
+   "texte": "chimique",
+   "debut_ms": 800,
+   "duree_ms": 462
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 1675,
+   "duree_ms": 138
+  },
+  {
+   "texte": "te",
+   "debut_ms": 1825,
+   "duree_ms": 100
+  },
+  {
+   "texte": "conseiller",
+   "debut_ms": 1938,
+   "duree_ms": 550
+  }
+ ]
+}

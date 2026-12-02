@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Huit mille divisé par quarante, cela fait deux cents.",
+ "texte_prononce": "Huit mille divisé par quarante, cela fait deux cents.",
+ "substitutions": [],
+ "duree_ms": 3792,
+ "reperes": [
+  {
+   "texte": "Huit",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 335,
+   "duree_ms": 149
+  },
+  {
+   "texte": "divisé",
+   "debut_ms": 498,
+   "duree_ms": 435
+  },
+  {
+   "texte": "par",
+   "debut_ms": 947,
+   "duree_ms": 177
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 1137,
+   "duree_ms": 516
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 1925,
+   "duree_ms": 245
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 2183,
+   "duree_ms": 163
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2360,
+   "duree_ms": 177
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 2550,
+   "duree_ms": 299
+  }
+ ]
+}

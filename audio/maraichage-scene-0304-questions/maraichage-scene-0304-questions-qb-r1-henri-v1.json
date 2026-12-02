@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0304-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avec un nouveau client, fais payer à la livraison, en espèces ou par paiement mobile.",
+ "texte_prononce": "Avec un nouveau client, fais payer à la livraison, en espèces ou par paiement mobile.",
+ "substitutions": [],
+ "duree_ms": 5688,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "un",
+   "debut_ms": 485,
+   "duree_ms": 68
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 566,
+   "duree_ms": 258
+  },
+  {
+   "texte": "client",
+   "debut_ms": 838,
+   "duree_ms": 476
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 1640,
+   "duree_ms": 149
+  },
+  {
+   "texte": "payer",
+   "debut_ms": 1803,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2115,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2183,
+   "duree_ms": 68
+  },
+  {
+   "texte": "livraison",
+   "debut_ms": 2265,
+   "duree_ms": 584
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3053,
+   "duree_ms": 41
+  },
+  {
+   "texte": "espèces",
+   "debut_ms": 3107,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3583,
+   "duree_ms": 68
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3664,
+   "duree_ms": 217
+  },
+  {
+   "texte": "paiement",
+   "debut_ms": 3895,
+   "duree_ms": 285
+  },
+  {
+   "texte": "mobile",
+   "debut_ms": 4194,
+   "duree_ms": 543
+  }
+ ]
+}

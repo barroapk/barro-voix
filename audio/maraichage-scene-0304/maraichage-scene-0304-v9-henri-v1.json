@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au marché, elle sert avec le sourire, donne le bon poids, et ajoute parfois un petit cadeau. Ses clientes reviennent chaque semaine.",
+ "texte_prononce": "Au marché, elle sert avec le sourire, donne le bon poids, et ajoute parfois un petit cadeau. Ses clientes reviennent chaque semaine.",
+ "substitutions": [],
+ "duree_ms": 8592,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 238,
+   "duree_ms": 450
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 925,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 1062,
+   "duree_ms": 225
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1300,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1512,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sourire",
+   "debut_ms": 1650,
+   "duree_ms": 462
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 2425,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2638,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 2762,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 2938,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3538,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ajoute",
+   "debut_ms": 3612,
+   "duree_ms": 262
+  },
+  {
+   "texte": "parfois",
+   "debut_ms": 3888,
+   "duree_ms": 388
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4288,
+   "duree_ms": 62
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 4362,
+   "duree_ms": 238
+  },
+  {
+   "texte": "cadeau",
+   "debut_ms": 4612,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Ses",
+   "debut_ms": 5912,
+   "duree_ms": 238
+  },
+  {
+   "texte": "clientes",
+   "debut_ms": 6162,
+   "duree_ms": 425
+  },
+  {
+   "texte": "reviennent",
+   "debut_ms": 6600,
+   "duree_ms": 325
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 6938,
+   "duree_ms": 250
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 7200,
+   "duree_ms": 512
+  }
+ ]
+}

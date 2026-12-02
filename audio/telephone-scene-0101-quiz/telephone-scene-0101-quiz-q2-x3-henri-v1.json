@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Et le client garde son téléphone, avec ses habitudes.",
+ "texte_prononce": "Et le client garde son téléphone, avec ses habitudes.",
+ "substitutions": [],
+ "duree_ms": 4200,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 254,
+   "duree_ms": 136
+  },
+  {
+   "texte": "client",
+   "debut_ms": 403,
+   "duree_ms": 312
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 729,
+   "duree_ms": 299
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1042,
+   "duree_ms": 136
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1191,
+   "duree_ms": 639
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2102,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 2360,
+   "duree_ms": 136
+  },
+  {
+   "texte": "habitudes",
+   "debut_ms": 2509,
+   "duree_ms": 734
+  }
+ ]
+}

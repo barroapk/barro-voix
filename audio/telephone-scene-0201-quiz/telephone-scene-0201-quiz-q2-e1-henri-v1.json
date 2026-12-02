@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avec quoi nettoyer le connecteur ?",
+ "texte_prononce": "Avec quoi nettoyer le connecteur ?",
+ "substitutions": [],
+ "duree_ms": 2688,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 425,
+   "duree_ms": 175
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 612,
+   "duree_ms": 388
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1012,
+   "duree_ms": 88
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 1112,
+   "duree_ms": 700
+  }
+ ]
+}

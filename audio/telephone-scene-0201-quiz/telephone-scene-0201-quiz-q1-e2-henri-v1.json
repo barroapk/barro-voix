@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle est la première étape quand un téléphone ne charge plus ?",
+ "texte_prononce": "Quelle est la première étape quand un téléphone ne charge plus ?",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "est",
+   "debut_ms": 300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "première",
+   "debut_ms": 450,
+   "duree_ms": 350
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 812,
+   "duree_ms": 288
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 1112,
+   "duree_ms": 138
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1412,
+   "duree_ms": 488
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 2050,
+   "duree_ms": 288
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2350,
+   "duree_ms": 262
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0303",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, commence ton cahier de dépenses, et calcule ce que te coûte un kilo de ton légume. Dans la prochaine leçon, nous trouverons tes clients.",
+ "texte_prononce": "Avant la prochaine leçon, commence ton cahier de dépenses, et calcule ce que te coûte un kilo de ton légume. Dans la prochaine leçon, nous trouverons tes clients.",
+ "substitutions": [],
+ "duree_ms": 9720,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 375
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 1600,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1950,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2112,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 2488,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3338,
+   "duree_ms": 38
+  },
+  {
+   "texte": "calcule",
+   "debut_ms": 3388,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3812,
+   "duree_ms": 125
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3950,
+   "duree_ms": 125
+  },
+  {
+   "texte": "te",
+   "debut_ms": 4088,
+   "duree_ms": 112
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 4212,
+   "duree_ms": 238
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4462,
+   "duree_ms": 62
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 4538,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4812,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4950,
+   "duree_ms": 150
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 5112,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 6462,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6662,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 6762,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 7162,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7775,
+   "duree_ms": 88
+  },
+  {
+   "texte": "trouverons",
+   "debut_ms": 7875,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 8275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 8412,
+   "duree_ms": 425
+  }
+ ]
+}

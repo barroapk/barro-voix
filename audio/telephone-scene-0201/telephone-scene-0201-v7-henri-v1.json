@@ -1,0 +1,162 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour nettoyer, éteins d'abord le téléphone. Prends un outil qui n'est pas en métal, comme un cure-dent en bois ou une petite brosse douce et sèche, et une bonne lampe.",
+ "texte_prononce": "Pour nettoyer, éteins d'abord le téléphone. Prends un outil qui n'est pas en métal, comme un cure-dent en bois ou une petite brosse douce et sèche, et une bonne lampe.",
+ "substitutions": [],
+ "duree_ms": 9720,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 312,
+   "duree_ms": 525
+  },
+  {
+   "texte": "éteins",
+   "debut_ms": 1025,
+   "duree_ms": 238
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 1275,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1612,
+   "duree_ms": 88
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1712,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Prends",
+   "debut_ms": 3212,
+   "duree_ms": 262
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3488,
+   "duree_ms": 50
+  },
+  {
+   "texte": "outil",
+   "debut_ms": 3550,
+   "duree_ms": 312
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3875,
+   "duree_ms": 125
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 4012,
+   "duree_ms": 125
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4150,
+   "duree_ms": 150
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4312,
+   "duree_ms": 125
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 4450,
+   "duree_ms": 500
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 5288,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5488,
+   "duree_ms": 62
+  },
+  {
+   "texte": "cure-dent",
+   "debut_ms": 5562,
+   "duree_ms": 362
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5938,
+   "duree_ms": 88
+  },
+  {
+   "texte": "bois",
+   "debut_ms": 6038,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6262,
+   "duree_ms": 62
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6338,
+   "duree_ms": 138
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 6488,
+   "duree_ms": 312
+  },
+  {
+   "texte": "brosse",
+   "debut_ms": 6812,
+   "duree_ms": 250
+  },
+  {
+   "texte": "douce",
+   "debut_ms": 7075,
+   "duree_ms": 250
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7338,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 7412,
+   "duree_ms": 388
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8025,
+   "duree_ms": 38
+  },
+  {
+   "texte": "une",
+   "debut_ms": 8075,
+   "duree_ms": 138
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 8225,
+   "duree_ms": 200
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 8438,
+   "duree_ms": 400
+  }
+ ]
+}

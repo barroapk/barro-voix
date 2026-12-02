@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa remplir son cahier, un soir, après le marché.",
+ "texte_prononce": "Regarde Awa remplir son cahier, un soir, après le marché.",
+ "substitutions": [],
+ "duree_ms": 4368,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 562,
+   "duree_ms": 175
+  },
+  {
+   "texte": "remplir",
+   "debut_ms": 750,
+   "duree_ms": 400
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1162,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 1325,
+   "duree_ms": 400
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1988,
+   "duree_ms": 112
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 2112,
+   "duree_ms": 400
+  },
+  {
+   "texte": "après",
+   "debut_ms": 2675,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2925,
+   "duree_ms": 62
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 3000,
+   "duree_ms": 488
+  }
+ ]
+}

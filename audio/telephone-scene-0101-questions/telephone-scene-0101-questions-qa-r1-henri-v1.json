@@ -1,0 +1,142 @@
+{
+ "scene": "telephone-scene-0101-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Beaucoup de réparateurs ont appris en atelier, à côté d'un ancien. Ce parcours, plus un stage chez un réparateur sérieux du quartier, est un bon départ.",
+ "texte_prononce": "Beaucoup de réparateurs ont appris en atelier, à côté d'un ancien. Ce parcours, plus un stage chez un réparateur sérieux du quartier, est un bon départ.",
+ "substitutions": [],
+ "duree_ms": 10968,
+ "reperes": [
+  {
+   "texte": "Beaucoup",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 526,
+   "duree_ms": 122
+  },
+  {
+   "texte": "réparateurs",
+   "debut_ms": 661,
+   "duree_ms": 707
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 1382,
+   "duree_ms": 68
+  },
+  {
+   "texte": "appris",
+   "debut_ms": 1463,
+   "duree_ms": 394
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1871,
+   "duree_ms": 68
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 1952,
+   "duree_ms": 571
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2781,
+   "duree_ms": 122
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 2917,
+   "duree_ms": 340
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 3270,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ancien",
+   "debut_ms": 3420,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Ce",
+   "debut_ms": 4878,
+   "duree_ms": 245
+  },
+  {
+   "texte": "parcours",
+   "debut_ms": 5136,
+   "duree_ms": 611
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6005,
+   "duree_ms": 285
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6304,
+   "duree_ms": 82
+  },
+  {
+   "texte": "stage",
+   "debut_ms": 6399,
+   "duree_ms": 326
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 6739,
+   "duree_ms": 190
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6943,
+   "duree_ms": 136
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 7092,
+   "duree_ms": 666
+  },
+  {
+   "texte": "sérieux",
+   "debut_ms": 7772,
+   "duree_ms": 299
+  },
+  {
+   "texte": "du",
+   "debut_ms": 8084,
+   "duree_ms": 109
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 8207,
+   "duree_ms": 530
+  },
+  {
+   "texte": "est",
+   "debut_ms": 9022,
+   "duree_ms": 54
+  },
+  {
+   "texte": "un",
+   "debut_ms": 9090,
+   "duree_ms": 177
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 9280,
+   "duree_ms": 136
+  },
+  {
+   "texte": "départ",
+   "debut_ms": 9429,
+   "duree_ms": 598
+  }
+ ]
+}

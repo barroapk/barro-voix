@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ainsi, tu ne changes que la pièce vraiment abîmée.",
+ "texte_prononce": "Ainsi, tu ne changes que la pièce vraiment abîmée.",
+ "substitutions": [],
+ "duree_ms": 3960,
+ "reperes": [
+  {
+   "texte": "Ainsi",
+   "debut_ms": 104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 988,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1137,
+   "duree_ms": 136
+  },
+  {
+   "texte": "changes",
+   "debut_ms": 1286,
+   "duree_ms": 326
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1626,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1748,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1871,
+   "duree_ms": 272
+  },
+  {
+   "texte": "vraiment",
+   "debut_ms": 2156,
+   "duree_ms": 367
+  },
+  {
+   "texte": "abîmée",
+   "debut_ms": 2536,
+   "duree_ms": 476
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non : seul le fumier bien décomposé nourrit la terre sans abîmer les plants.",
+ "texte_prononce": "Non : seul le fumier bien décomposé nourrit la terre sans abîmer les plants.",
+ "substitutions": [],
+ "duree_ms": 5040,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "seul",
+   "debut_ms": 797,
+   "duree_ms": 217
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1028,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 1178,
+   "duree_ms": 326
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1517,
+   "duree_ms": 217
+  },
+  {
+   "texte": "décomposé",
+   "debut_ms": 1748,
+   "duree_ms": 598
+  },
+  {
+   "texte": "nourrit",
+   "debut_ms": 2360,
+   "duree_ms": 285
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2659,
+   "duree_ms": 136
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2808,
+   "duree_ms": 245
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 3066,
+   "duree_ms": 163
+  },
+  {
+   "texte": "abîmer",
+   "debut_ms": 3243,
+   "duree_ms": 353
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3610,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 3746,
+   "duree_ms": 353
+  }
+ ]
+}

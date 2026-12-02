@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0201-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Coupe un bâton à la bonne longueur, et sers-t'en comme règle pour chaque trou.",
+ "texte_prononce": "Coupe un bâton à la bonne longueur, et sers-t'en comme règle pour chaque trou.",
+ "substitutions": [],
+ "duree_ms": 4992,
+ "reperes": [
+  {
+   "texte": "Coupe",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "un",
+   "debut_ms": 390,
+   "duree_ms": 82
+  },
+  {
+   "texte": "bâton",
+   "debut_ms": 485,
+   "duree_ms": 353
+  },
+  {
+   "texte": "à",
+   "debut_ms": 852,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 920,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 1042,
+   "duree_ms": 217
+  },
+  {
+   "texte": "longueur",
+   "debut_ms": 1273,
+   "duree_ms": 571
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2142,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sers-t'en",
+   "debut_ms": 2224,
+   "duree_ms": 408
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 2645,
+   "duree_ms": 217
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 2876,
+   "duree_ms": 353
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3243,
+   "duree_ms": 204
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3460,
+   "duree_ms": 231
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 3705,
+   "duree_ms": 340
+  }
+ ]
+}

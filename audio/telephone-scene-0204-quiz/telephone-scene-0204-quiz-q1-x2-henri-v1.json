@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une erreur peut tout effacer.",
+ "texte_prononce": "Une erreur peut tout effacer.",
+ "substitutions": [],
+ "duree_ms": 2640,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "erreur",
+   "debut_ms": 349,
+   "duree_ms": 312
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 675,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 852,
+   "duree_ms": 149
+  },
+  {
+   "texte": "effacer",
+   "debut_ms": 1015,
+   "duree_ms": 666
+  }
+ ]
+}

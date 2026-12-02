@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0104-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il reprend son téléphone, dans l'état où il l'a apporté. Si tu fais payer le diagnostic, dis-le avant de commencer.",
+ "texte_prononce": "Il reprend son téléphone, dans l'état où il l'a apporté. Si tu fais payer le diagnostic, dis-le avant de commencer.",
+ "substitutions": [],
+ "duree_ms": 8448,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "reprend",
+   "debut_ms": 322,
+   "duree_ms": 367
+  },
+  {
+   "texte": "son",
+   "debut_ms": 702,
+   "duree_ms": 149
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 865,
+   "duree_ms": 652
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1816,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'état",
+   "debut_ms": 1939,
+   "duree_ms": 353
+  },
+  {
+   "texte": "où",
+   "debut_ms": 2305,
+   "duree_ms": 82
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2401,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'a",
+   "debut_ms": 2523,
+   "duree_ms": 109
+  },
+  {
+   "texte": "apporté",
+   "debut_ms": 2645,
+   "duree_ms": 639
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 4239,
+   "duree_ms": 231
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4484,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 4647,
+   "duree_ms": 163
+  },
+  {
+   "texte": "payer",
+   "debut_ms": 4823,
+   "duree_ms": 285
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5122,
+   "duree_ms": 109
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 5245,
+   "duree_ms": 761
+  },
+  {
+   "texte": "dis-le",
+   "debut_ms": 6264,
+   "duree_ms": 272
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 6549,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6780,
+   "duree_ms": 109
+  },
+  {
+   "texte": "commencer",
+   "debut_ms": 6902,
+   "duree_ms": 611
+  }
+ ]
+}

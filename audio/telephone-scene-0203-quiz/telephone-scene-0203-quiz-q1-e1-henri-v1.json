@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "De quoi est fait un écran de téléphone ?",
+ "texte_prononce": "De quoi est fait un écran de téléphone ?",
+ "substitutions": [],
+ "duree_ms": 2880,
+ "reperes": [
+  {
+   "texte": "De",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 338,
+   "duree_ms": 225
+  },
+  {
+   "texte": "est",
+   "debut_ms": 575,
+   "duree_ms": 50
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 638,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 838,
+   "duree_ms": 75
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 925,
+   "duree_ms": 325
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1262,
+   "duree_ms": 112
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1388,
+   "duree_ms": 625
+  }
+ ]
+}

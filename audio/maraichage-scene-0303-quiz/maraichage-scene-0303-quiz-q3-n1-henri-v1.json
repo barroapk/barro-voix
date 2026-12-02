@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non : une partie de l'argent rembourse tes dépenses. La marge, c'est seulement ce qui reste après.",
+ "texte_prononce": "Non : une partie de l'argent rembourse tes dépenses. La marge, c'est seulement ce qui reste après.",
+ "substitutions": [],
+ "duree_ms": 7512,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "une",
+   "debut_ms": 784,
+   "duree_ms": 136
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 933,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1273,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 1409,
+   "duree_ms": 380
+  },
+  {
+   "texte": "rembourse",
+   "debut_ms": 1803,
+   "duree_ms": 448
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2265,
+   "duree_ms": 136
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 2414,
+   "duree_ms": 679
+  },
+  {
+   "texte": "La",
+   "debut_ms": 4035,
+   "duree_ms": 217
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 4266,
+   "duree_ms": 408
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4946,
+   "duree_ms": 177
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 5136,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 5503,
+   "duree_ms": 149
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5666,
+   "duree_ms": 163
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 5842,
+   "duree_ms": 285
+  },
+  {
+   "texte": "après",
+   "debut_ms": 6141,
+   "duree_ms": 435
+  }
+ ]
+}

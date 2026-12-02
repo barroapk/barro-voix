@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le délai avant récolte, c'est quoi ?",
+ "texte_prononce": "Le délai avant récolte, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2832,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "délai",
+   "debut_ms": 300,
+   "duree_ms": 238
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 550,
+   "duree_ms": 200
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 762,
+   "duree_ms": 475
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1475,
+   "duree_ms": 138
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1625,
+   "duree_ms": 325
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0301-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Appelle-le avec le numéro de l'étiquette, et rappelle-le quelques jours après s'il ne répond pas.",
+ "texte_prononce": "Appelle-le avec le numéro de l'étiquette, et rappelle-le quelques jours après s'il ne répond pas.",
+ "substitutions": [],
+ "duree_ms": 5688,
+ "reperes": [
+  {
+   "texte": "Appelle-le",
+   "debut_ms": 104,
+   "duree_ms": 489
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 607,
+   "duree_ms": 258
+  },
+  {
+   "texte": "le",
+   "debut_ms": 879,
+   "duree_ms": 82
+  },
+  {
+   "texte": "numéro",
+   "debut_ms": 974,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1327,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'étiquette",
+   "debut_ms": 1436,
+   "duree_ms": 598
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2346,
+   "duree_ms": 41
+  },
+  {
+   "texte": "rappelle-le",
+   "debut_ms": 2401,
+   "duree_ms": 476
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 2890,
+   "duree_ms": 367
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 3270,
+   "duree_ms": 245
+  },
+  {
+   "texte": "après",
+   "debut_ms": 3528,
+   "duree_ms": 272
+  },
+  {
+   "texte": "s'il",
+   "debut_ms": 3814,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4031,
+   "duree_ms": 95
+  },
+  {
+   "texte": "répond",
+   "debut_ms": 4140,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4452,
+   "duree_ms": 299
+  }
+ ]
+}

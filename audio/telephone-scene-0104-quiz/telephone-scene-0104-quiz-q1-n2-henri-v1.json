@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'argent vient après. Le diagnostic, c'est chercher la panne.",
+ "texte_prononce": "L'argent vient après. Le diagnostic, c'est chercher la panne.",
+ "substitutions": [],
+ "duree_ms": 5520,
+ "reperes": [
+  {
+   "texte": "L'argent",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 580,
+   "duree_ms": 217
+  },
+  {
+   "texte": "après",
+   "debut_ms": 811,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2201,
+   "duree_ms": 217
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 2432,
+   "duree_ms": 761
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3438,
+   "duree_ms": 163
+  },
+  {
+   "texte": "chercher",
+   "debut_ms": 3614,
+   "duree_ms": 367
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3995,
+   "duree_ms": 122
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 4130,
+   "duree_ms": 448
+  }
+ ]
+}

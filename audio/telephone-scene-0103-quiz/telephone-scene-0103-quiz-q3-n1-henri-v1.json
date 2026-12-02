@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Jamais de charge : une batterie gonflée peut chauffer et prendre feu.",
+ "texte_prononce": "Jamais de charge : une batterie gonflée peut chauffer et prendre feu.",
+ "substitutions": [],
+ "duree_ms": 4728,
+ "reperes": [
+  {
+   "texte": "Jamais",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 498,
+   "duree_ms": 136
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 648,
+   "duree_ms": 448
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1422,
+   "duree_ms": 122
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1558,
+   "duree_ms": 340
+  },
+  {
+   "texte": "gonflée",
+   "debut_ms": 1911,
+   "duree_ms": 435
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2360,
+   "duree_ms": 190
+  },
+  {
+   "texte": "chauffer",
+   "debut_ms": 2564,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2985,
+   "duree_ms": 68
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 3066,
+   "duree_ms": 380
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 3460,
+   "duree_ms": 326
+  }
+ ]
+}

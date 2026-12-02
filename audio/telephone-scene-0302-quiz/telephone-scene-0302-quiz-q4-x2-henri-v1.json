@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle reste simple : la pièce, la durée, et ce qu'elle ne couvre pas.",
+ "texte_prononce": "Elle reste simple : la pièce, la durée, et ce qu'elle ne couvre pas.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 335,
+   "duree_ms": 326
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 675,
+   "duree_ms": 421
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1327,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1504,
+   "duree_ms": 503
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2265,
+   "duree_ms": 149
+  },
+  {
+   "texte": "durée",
+   "debut_ms": 2428,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3161,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3257,
+   "duree_ms": 149
+  },
+  {
+   "texte": "qu'elle",
+   "debut_ms": 3420,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3623,
+   "duree_ms": 109
+  },
+  {
+   "texte": "couvre",
+   "debut_ms": 3746,
+   "duree_ms": 340
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4099,
+   "duree_ms": 272
+  }
+ ]
+}

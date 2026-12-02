@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'argent gagné, c'est la recette. Le coût de revient, ce sont tes dépenses pour un kilo.",
+ "texte_prononce": "L'argent gagné, c'est la recette. Le coût de revient, ce sont tes dépenses pour un kilo.",
+ "substitutions": [],
+ "duree_ms": 6984,
+ "reperes": [
+  {
+   "texte": "L'argent",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 580,
+   "duree_ms": 435
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1259,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1395,
+   "duree_ms": 95
+  },
+  {
+   "texte": "recette",
+   "debut_ms": 1504,
+   "duree_ms": 666
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3111,
+   "duree_ms": 231
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 3356,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3533,
+   "duree_ms": 109
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 3655,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4429,
+   "duree_ms": 109
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 4552,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4715,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 4851,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 5326,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5543,
+   "duree_ms": 54
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 5611,
+   "duree_ms": 435
+  }
+ ]
+}

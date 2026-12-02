@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il se vend plus vite, et souvent un peu plus cher.",
+ "texte_prononce": "Il se vend plus vite, et souvent un peu plus cher.",
+ "substitutions": [],
+ "duree_ms": 3696,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "se",
+   "debut_ms": 322,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 471,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 634,
+   "duree_ms": 190
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 838,
+   "duree_ms": 299
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1422,
+   "duree_ms": 68
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1504,
+   "duree_ms": 340
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1857,
+   "duree_ms": 54
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1925,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2074,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 2251,
+   "duree_ms": 489
+  }
+ ]
+}

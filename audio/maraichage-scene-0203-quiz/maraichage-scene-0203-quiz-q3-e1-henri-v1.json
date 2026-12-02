@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi faire la rotation ?",
+ "texte_prononce": "Pourquoi faire la rotation ?",
+ "substitutions": [],
+ "duree_ms": 2208,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 500,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 700,
+   "duree_ms": 75
+  },
+  {
+   "texte": "rotation",
+   "debut_ms": 788,
+   "duree_ms": 538
+  }
+ ]
+}

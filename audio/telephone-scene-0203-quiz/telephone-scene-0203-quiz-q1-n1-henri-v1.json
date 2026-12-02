@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le verre n'est que la vitre. Dessous, l'afficheur fait l'image.",
+ "texte_prononce": "Le verre n'est que la vitre. Dessous, l'afficheur fait l'image.",
+ "substitutions": [],
+ "duree_ms": 5640,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "verre",
+   "debut_ms": 308,
+   "duree_ms": 231
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 553,
+   "duree_ms": 149
+  },
+  {
+   "texte": "que",
+   "debut_ms": 716,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 865,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vitre",
+   "debut_ms": 988,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Dessous",
+   "debut_ms": 2405,
+   "duree_ms": 584
+  },
+  {
+   "texte": "l'afficheur",
+   "debut_ms": 3342,
+   "duree_ms": 584
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 3940,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'image",
+   "debut_ms": 4103,
+   "duree_ms": 598
+  }
+ ]
+}

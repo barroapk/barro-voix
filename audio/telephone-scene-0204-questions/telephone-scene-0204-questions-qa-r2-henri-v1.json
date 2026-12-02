@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0204-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "N'essaie jamais de contourner ce blocage : il protège les téléphones volés.",
+ "texte_prononce": "N'essaie jamais de contourner ce blocage : il protège les téléphones volés.",
+ "substitutions": [],
+ "duree_ms": 5184,
+ "reperes": [
+  {
+   "texte": "N'essaie",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 526,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 838,
+   "duree_ms": 122
+  },
+  {
+   "texte": "contourner",
+   "debut_ms": 974,
+   "duree_ms": 489
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1477,
+   "duree_ms": 149
+  },
+  {
+   "texte": "blocage",
+   "debut_ms": 1640,
+   "duree_ms": 584
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2564,
+   "duree_ms": 109
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 2686,
+   "duree_ms": 476
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3175,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 3297,
+   "duree_ms": 516
+  },
+  {
+   "texte": "volés",
+   "debut_ms": 3827,
+   "duree_ms": 408
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un sachet fermé chauffe et garde l'humidité : les légumes pourrissent.",
+ "texte_prononce": "Un sachet fermé chauffe et garde l'humidité : les légumes pourrissent.",
+ "substitutions": [],
+ "duree_ms": 4848,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "sachet",
+   "debut_ms": 308,
+   "duree_ms": 353
+  },
+  {
+   "texte": "fermé",
+   "debut_ms": 675,
+   "duree_ms": 353
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 1042,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1368,
+   "duree_ms": 54
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 1436,
+   "duree_ms": 299
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 1748,
+   "duree_ms": 652
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2713,
+   "duree_ms": 136
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2862,
+   "duree_ms": 340
+  },
+  {
+   "texte": "pourrissent",
+   "debut_ms": 3216,
+   "duree_ms": 679
+  }
+ ]
+}

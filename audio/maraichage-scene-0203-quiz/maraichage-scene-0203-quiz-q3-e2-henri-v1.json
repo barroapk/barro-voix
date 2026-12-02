@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quoi sert la rotation des cultures ?",
+ "texte_prononce": "À quoi sert la rotation des cultures ?",
+ "substitutions": [],
+ "duree_ms": 2736,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 250,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 462,
+   "duree_ms": 162
+  },
+  {
+   "texte": "la",
+   "debut_ms": 638,
+   "duree_ms": 75
+  },
+  {
+   "texte": "rotation",
+   "debut_ms": 725,
+   "duree_ms": 425
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1162,
+   "duree_ms": 100
+  },
+  {
+   "texte": "cultures",
+   "debut_ms": 1275,
+   "duree_ms": 588
+  }
+ ]
+}

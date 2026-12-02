@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La pièce, c'est ce que tu paies au vendeur.",
+ "texte_prononce": "La pièce, c'est ce que tu paies au vendeur.",
+ "substitutions": [],
+ "duree_ms": 3696,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 335,
+   "duree_ms": 476
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1123,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1300,
+   "duree_ms": 136
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1449,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1626,
+   "duree_ms": 163
+  },
+  {
+   "texte": "paies",
+   "debut_ms": 1803,
+   "duree_ms": 177
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1993,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 2088,
+   "duree_ms": 639
+  }
+ ]
+}

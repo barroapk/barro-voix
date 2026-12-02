@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0103-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non. Un tournevis trop gros abîme la tête des petites vis, et tu ne peux plus les enlever.",
+ "texte_prononce": "Non. Un tournevis trop gros abîme la tête des petites vis, et tu ne peux plus les enlever.",
+ "substitutions": [],
+ "duree_ms": 6888,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1413,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tournevis",
+   "debut_ms": 1590,
+   "duree_ms": 543
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 2147,
+   "duree_ms": 204
+  },
+  {
+   "texte": "gros",
+   "debut_ms": 2364,
+   "duree_ms": 217
+  },
+  {
+   "texte": "abîme",
+   "debut_ms": 2595,
+   "duree_ms": 394
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3003,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tête",
+   "debut_ms": 3139,
+   "duree_ms": 217
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3370,
+   "duree_ms": 122
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 3505,
+   "duree_ms": 353
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 3872,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4565,
+   "duree_ms": 54
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4633,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4796,
+   "duree_ms": 136
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 4946,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5109,
+   "duree_ms": 190
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5312,
+   "duree_ms": 82
+  },
+  {
+   "texte": "enlever",
+   "debut_ms": 5408,
+   "duree_ms": 530
+  }
+ ]
+}

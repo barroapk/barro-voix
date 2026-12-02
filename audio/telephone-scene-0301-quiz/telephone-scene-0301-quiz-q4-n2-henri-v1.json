@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La chaleur augmente le risque de feu. Range-la à l'abri du soleil.",
+ "texte_prononce": "La chaleur augmente le risque de feu. Range-la à l'abri du soleil.",
+ "substitutions": [],
+ "duree_ms": 5616,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 322,
+   "duree_ms": 353
+  },
+  {
+   "texte": "augmente",
+   "debut_ms": 689,
+   "duree_ms": 408
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1110,
+   "duree_ms": 109
+  },
+  {
+   "texte": "risque",
+   "debut_ms": 1232,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1558,
+   "duree_ms": 136
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 1708,
+   "duree_ms": 340
+  },
+  {
+   "texte": "Range-la",
+   "debut_ms": 2989,
+   "duree_ms": 530
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3533,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'abri",
+   "debut_ms": 3601,
+   "duree_ms": 312
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3927,
+   "duree_ms": 122
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 4062,
+   "duree_ms": 598
+  }
+ ]
+}

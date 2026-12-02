@@ -1,0 +1,152 @@
+{
+ "scene": "telephone-scene-0102",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En bas du téléphone, il y a le connecteur de charge : la prise où l'on branche le câble du chargeur. Avec la poussière des poches, il s'abîme souvent.",
+ "texte_prononce": "En bas du téléphone, il y a le connecteur de charge : la prise où l'on branche le câble du chargeur. Avec la poussière des poches, il s'abîme souvent.",
+ "substitutions": [],
+ "duree_ms": 9504,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 275,
+   "duree_ms": 138
+  },
+  {
+   "texte": "du",
+   "debut_ms": 425,
+   "duree_ms": 125
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 562,
+   "duree_ms": 612
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1500,
+   "duree_ms": 50
+  },
+  {
+   "texte": "y",
+   "debut_ms": 1562,
+   "duree_ms": 75
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1650,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1700,
+   "duree_ms": 100
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 1812,
+   "duree_ms": 462
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2288,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 2425,
+   "duree_ms": 412
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3150,
+   "duree_ms": 125
+  },
+  {
+   "texte": "prise",
+   "debut_ms": 3288,
+   "duree_ms": 275
+  },
+  {
+   "texte": "où",
+   "debut_ms": 3575,
+   "duree_ms": 62
+  },
+  {
+   "texte": "l'on",
+   "debut_ms": 3650,
+   "duree_ms": 125
+  },
+  {
+   "texte": "branche",
+   "debut_ms": 3788,
+   "duree_ms": 300
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 4225,
+   "duree_ms": 288
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4525,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 4650,
+   "duree_ms": 650
+  },
+  {
+   "texte": "Avec",
+   "debut_ms": 6162,
+   "duree_ms": 300
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6475,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poussière",
+   "debut_ms": 6575,
+   "duree_ms": 375
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6962,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poches",
+   "debut_ms": 7100,
+   "duree_ms": 400
+  },
+  {
+   "texte": "il",
+   "debut_ms": 7788,
+   "duree_ms": 112
+  },
+  {
+   "texte": "s'abîme",
+   "debut_ms": 7912,
+   "duree_ms": 325
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 8250,
+   "duree_ms": 388
+  }
+ ]
+}

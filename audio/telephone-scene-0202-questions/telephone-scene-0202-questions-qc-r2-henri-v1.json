@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0202-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour l'éviter, ne laisse jamais une batterie en charge sans surveillance à l'atelier.",
+ "texte_prononce": "Pour l'éviter, ne laisse jamais une batterie en charge sans surveillance à l'atelier.",
+ "substitutions": [],
+ "duree_ms": 5304,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "l'éviter",
+   "debut_ms": 308,
+   "duree_ms": 543
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1191,
+   "duree_ms": 82
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 1286,
+   "duree_ms": 177
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 1477,
+   "duree_ms": 312
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1803,
+   "duree_ms": 136
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1952,
+   "duree_ms": 394
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2360,
+   "duree_ms": 82
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 2455,
+   "duree_ms": 380
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2849,
+   "duree_ms": 177
+  },
+  {
+   "texte": "surveillance",
+   "debut_ms": 3039,
+   "duree_ms": 598
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3651,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'atelier",
+   "debut_ms": 3718,
+   "duree_ms": 625
+  }
+ ]
+}

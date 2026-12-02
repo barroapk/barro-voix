@@ -1,0 +1,157 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le gombo : cueille les fruits jeunes, tendres et bien verts, souvent trois à sept jours après la fleur. Passe souvent : un gombo oublié devient dur et plein de fils.",
+ "texte_prononce": "Le gombo : cueille les fruits jeunes, tendres et bien verts, souvent trois à sept jours après la fleur. Passe souvent : un gombo oublié devient dur et plein de fils.",
+ "substitutions": [],
+ "duree_ms": 10080,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "gombo",
+   "debut_ms": 300,
+   "duree_ms": 400
+  },
+  {
+   "texte": "cueille",
+   "debut_ms": 962,
+   "duree_ms": 212
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1188,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fruits",
+   "debut_ms": 1300,
+   "duree_ms": 225
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 1538,
+   "duree_ms": 325
+  },
+  {
+   "texte": "tendres",
+   "debut_ms": 2200,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2475,
+   "duree_ms": 38
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2525,
+   "duree_ms": 212
+  },
+  {
+   "texte": "verts",
+   "debut_ms": 2750,
+   "duree_ms": 312
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 3312,
+   "duree_ms": 275
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 3600,
+   "duree_ms": 250
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3862,
+   "duree_ms": 38
+  },
+  {
+   "texte": "sept",
+   "debut_ms": 3912,
+   "duree_ms": 212
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 4138,
+   "duree_ms": 212
+  },
+  {
+   "texte": "après",
+   "debut_ms": 4362,
+   "duree_ms": 212
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fleur",
+   "debut_ms": 4700,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Passe",
+   "debut_ms": 6062,
+   "duree_ms": 238
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 6312,
+   "duree_ms": 388
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7000,
+   "duree_ms": 100
+  },
+  {
+   "texte": "gombo",
+   "debut_ms": 7112,
+   "duree_ms": 338
+  },
+  {
+   "texte": "oublié",
+   "debut_ms": 7462,
+   "duree_ms": 338
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 7812,
+   "duree_ms": 300
+  },
+  {
+   "texte": "dur",
+   "debut_ms": 8125,
+   "duree_ms": 238
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8375,
+   "duree_ms": 62
+  },
+  {
+   "texte": "plein",
+   "debut_ms": 8450,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8650,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fils",
+   "debut_ms": 8788,
+   "duree_ms": 412
+  }
+ ]
+}

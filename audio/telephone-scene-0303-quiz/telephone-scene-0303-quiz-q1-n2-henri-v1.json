@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Copier les données d'un client, c'est trahir sa confiance. Ne garde rien.",
+ "texte_prononce": "Copier les données d'un client, c'est trahir sa confiance. Ne garde rien.",
+ "substitutions": [],
+ "duree_ms": 5976,
+ "reperes": [
+  {
+   "texte": "Copier",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "les",
+   "debut_ms": 526,
+   "duree_ms": 109
+  },
+  {
+   "texte": "données",
+   "debut_ms": 648,
+   "duree_ms": 258
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 920,
+   "duree_ms": 149
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1083,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1830,
+   "duree_ms": 122
+  },
+  {
+   "texte": "trahir",
+   "debut_ms": 1966,
+   "duree_ms": 340
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 2319,
+   "duree_ms": 136
+  },
+  {
+   "texte": "confiance",
+   "debut_ms": 2468,
+   "duree_ms": 788
+  },
+  {
+   "texte": "Ne",
+   "debut_ms": 4198,
+   "duree_ms": 204
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 4416,
+   "duree_ms": 258
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 4688,
+   "duree_ms": 353
+  }
+ ]
+}

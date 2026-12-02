@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0304-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tes beaux légumes parlent pour toi : un étal propre et bien rangé attire déjà les clients.",
+ "texte_prononce": "Tes beaux légumes parlent pour toi : un étal propre et bien rangé attire déjà les clients.",
+ "substitutions": [],
+ "duree_ms": 5640,
+ "reperes": [
+  {
+   "texte": "Tes",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "beaux",
+   "debut_ms": 308,
+   "duree_ms": 163
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 485,
+   "duree_ms": 353
+  },
+  {
+   "texte": "parlent",
+   "debut_ms": 852,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1123,
+   "duree_ms": 204
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 1341,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1993,
+   "duree_ms": 68
+  },
+  {
+   "texte": "étal",
+   "debut_ms": 2074,
+   "duree_ms": 326
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 2414,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2808,
+   "duree_ms": 54
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2876,
+   "duree_ms": 231
+  },
+  {
+   "texte": "rangé",
+   "debut_ms": 3121,
+   "duree_ms": 353
+  },
+  {
+   "texte": "attire",
+   "debut_ms": 3488,
+   "duree_ms": 285
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 3786,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4099,
+   "duree_ms": 109
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 4221,
+   "duree_ms": 462
+  }
+ ]
+}

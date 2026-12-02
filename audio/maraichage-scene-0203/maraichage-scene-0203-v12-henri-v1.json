@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, fais le plan de tes planches, avec le légume de chaque saison. Dans la prochaine leçon, nous protégerons tes légumes contre les insectes et les maladies.",
+ "texte_prononce": "Avant la prochaine leçon, fais le plan de tes planches, avec le légume de chaque saison. Dans la prochaine leçon, nous protégerons tes légumes contre les insectes et les maladies.",
+ "substitutions": [],
+ "duree_ms": 10056,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 250
+  },
+  {
+   "texte": "la",
+   "debut_ms": 362,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 475,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 862,
+   "duree_ms": 375
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 1500,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1625,
+   "duree_ms": 112
+  },
+  {
+   "texte": "plan",
+   "debut_ms": 1750,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2050,
+   "duree_ms": 125
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 2188,
+   "duree_ms": 438
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2912,
+   "duree_ms": 238
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3162,
+   "duree_ms": 88
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 3262,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3588,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3738,
+   "duree_ms": 238
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 3988,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 5250,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5450,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 5550,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 5938,
+   "duree_ms": 375
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 6562,
+   "duree_ms": 88
+  },
+  {
+   "texte": "protégerons",
+   "debut_ms": 6662,
+   "duree_ms": 475
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 7150,
+   "duree_ms": 138
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 7300,
+   "duree_ms": 338
+  },
+  {
+   "texte": "contre",
+   "debut_ms": 7650,
+   "duree_ms": 300
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7962,
+   "duree_ms": 88
+  },
+  {
+   "texte": "insectes",
+   "debut_ms": 8062,
+   "duree_ms": 500
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8575,
+   "duree_ms": 25
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8612,
+   "duree_ms": 62
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 8688,
+   "duree_ms": 488
+  }
+ ]
+}

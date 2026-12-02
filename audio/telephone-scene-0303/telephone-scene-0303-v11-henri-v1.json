@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : respecte les données, tiens tes délais, soigne chaque client, et note tout dans ton cahier.",
+ "texte_prononce": "Retiens : respecte les données, tiens tes délais, soigne chaque client, et note tout dans ton cahier.",
+ "substitutions": [],
+ "duree_ms": 6408,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 562
+  },
+  {
+   "texte": "respecte",
+   "debut_ms": 962,
+   "duree_ms": 475
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1450,
+   "duree_ms": 88
+  },
+  {
+   "texte": "données",
+   "debut_ms": 1550,
+   "duree_ms": 350
+  },
+  {
+   "texte": "tiens",
+   "debut_ms": 2188,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2400,
+   "duree_ms": 125
+  },
+  {
+   "texte": "délais",
+   "debut_ms": 2538,
+   "duree_ms": 312
+  },
+  {
+   "texte": "soigne",
+   "debut_ms": 3175,
+   "duree_ms": 262
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3450,
+   "duree_ms": 238
+  },
+  {
+   "texte": "client",
+   "debut_ms": 3700,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4375,
+   "duree_ms": 50
+  },
+  {
+   "texte": "note",
+   "debut_ms": 4438,
+   "duree_ms": 262
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4712,
+   "duree_ms": 125
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4850,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4962,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 5112,
+   "duree_ms": 425
+  }
+ ]
+}

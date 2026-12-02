@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On supprime, avec le client, ce qui ne sert plus.",
+ "texte_prononce": "On supprime, avec le client, ce qui ne sert plus.",
+ "substitutions": [],
+ "duree_ms": 4104,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "supprime",
+   "debut_ms": 281,
+   "duree_ms": 557
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1151,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1409,
+   "duree_ms": 109
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1531,
+   "duree_ms": 421
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2292,
+   "duree_ms": 109
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2414,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2564,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 2699,
+   "duree_ms": 204
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2917,
+   "duree_ms": 245
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La caméra prend les images, pas la voix.",
+ "texte_prononce": "La caméra prend les images, pas la voix.",
+ "substitutions": [],
+ "duree_ms": 3504,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "caméra",
+   "debut_ms": 349,
+   "duree_ms": 435
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 797,
+   "duree_ms": 204
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1015,
+   "duree_ms": 122
+  },
+  {
+   "texte": "images",
+   "debut_ms": 1151,
+   "duree_ms": 503
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1952,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2102,
+   "duree_ms": 109
+  },
+  {
+   "texte": "voix",
+   "debut_ms": 2224,
+   "duree_ms": 326
+  }
+ ]
+}

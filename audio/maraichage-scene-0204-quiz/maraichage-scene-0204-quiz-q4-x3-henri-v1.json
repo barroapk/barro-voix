@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Récolter trop tôt, c'est vendre du poison à tes clients.",
+ "texte_prononce": "Récolter trop tôt, c'est vendre du poison à tes clients.",
+ "substitutions": [],
+ "duree_ms": 4152,
+ "reperes": [
+  {
+   "texte": "Récolter",
+   "debut_ms": 104,
+   "duree_ms": 598
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 716,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 933,
+   "duree_ms": 299
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1517,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 1667,
+   "duree_ms": 299
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1979,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poison",
+   "debut_ms": 2129,
+   "duree_ms": 380
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2523,
+   "duree_ms": 68
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2604,
+   "duree_ms": 122
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 2740,
+   "duree_ms": 462
+  }
+ ]
+}

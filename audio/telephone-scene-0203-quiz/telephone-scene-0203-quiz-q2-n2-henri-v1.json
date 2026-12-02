@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le devis compte la pièce et aussi ton travail.",
+ "texte_prononce": "Le devis compte la pièce et aussi ton travail.",
+ "substitutions": [],
+ "duree_ms": 3528,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 335,
+   "duree_ms": 299
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 648,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 920,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1055,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1395,
+   "duree_ms": 68
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 1477,
+   "duree_ms": 299
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1789,
+   "duree_ms": 136
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 1939,
+   "duree_ms": 639
+  }
+ ]
+}

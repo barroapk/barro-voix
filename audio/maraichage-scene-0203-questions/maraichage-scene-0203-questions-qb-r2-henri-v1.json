@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0203-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le compost reste la base : il nourrit la terre pour longtemps, et il ne coûte presque rien.",
+ "texte_prononce": "Le compost reste la base : il nourrit la terre pour longtemps, et il ne coûte presque rien.",
+ "substitutions": [],
+ "duree_ms": 6048,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 335,
+   "duree_ms": 516
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 865,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1178,
+   "duree_ms": 122
+  },
+  {
+   "texte": "base",
+   "debut_ms": 1314,
+   "duree_ms": 380
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2020,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nourrit",
+   "debut_ms": 2129,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2360,
+   "duree_ms": 122
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2496,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2808,
+   "duree_ms": 190
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 3012,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3786,
+   "duree_ms": 68
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3868,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3963,
+   "duree_ms": 122
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 4099,
+   "duree_ms": 245
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 4357,
+   "duree_ms": 367
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 4738,
+   "duree_ms": 340
+  }
+ ]
+}

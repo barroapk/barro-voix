@@ -1,0 +1,177 @@
+{
+ "scene": "telephone-scene-0104",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quatrième étape : le devis. Un devis, c'est le prix annoncé avant le travail, avec la pièce et la main-d'œuvre. Le client dit oui ou non, et tu ne répares rien sans son accord.",
+ "texte_prononce": "Quatrième étape : le devis. Un devis, c'est le prix annoncé avant le travail, avec la pièce et la main-d'œuvre. Le client dit oui ou non, et tu ne répares rien sans son accord.",
+ "substitutions": [],
+ "duree_ms": 11952,
+ "reperes": [
+  {
+   "texte": "Quatrième",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 588,
+   "duree_ms": 375
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1250,
+   "duree_ms": 162
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 1425,
+   "duree_ms": 400
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2700,
+   "duree_ms": 162
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 2875,
+   "duree_ms": 375
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3812,
+   "duree_ms": 200
+  },
+  {
+   "texte": "annoncé",
+   "debut_ms": 4025,
+   "duree_ms": 400
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 4438,
+   "duree_ms": 188
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4638,
+   "duree_ms": 88
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 4738,
+   "duree_ms": 488
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 5562,
+   "duree_ms": 225
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5800,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 5925,
+   "duree_ms": 300
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6238,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6275,
+   "duree_ms": 75
+  },
+  {
+   "texte": "main-d'œuvre",
+   "debut_ms": 6362,
+   "duree_ms": 600
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 7825,
+   "duree_ms": 200
+  },
+  {
+   "texte": "client",
+   "debut_ms": 8038,
+   "duree_ms": 288
+  },
+  {
+   "texte": "dit",
+   "debut_ms": 8338,
+   "duree_ms": 150
+  },
+  {
+   "texte": "oui",
+   "debut_ms": 8500,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 8662,
+   "duree_ms": 88
+  },
+  {
+   "texte": "non",
+   "debut_ms": 8762,
+   "duree_ms": 250
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9312,
+   "duree_ms": 50
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 9375,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 9512,
+   "duree_ms": 100
+  },
+  {
+   "texte": "répares",
+   "debut_ms": 9625,
+   "duree_ms": 312
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 9950,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 10175,
+   "duree_ms": 162
+  },
+  {
+   "texte": "son",
+   "debut_ms": 10350,
+   "duree_ms": 138
+  },
+  {
+   "texte": "accord",
+   "debut_ms": 10500,
+   "duree_ms": 588
+  }
+ ]
+}

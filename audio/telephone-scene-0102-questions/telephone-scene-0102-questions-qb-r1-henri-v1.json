@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0102-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les pièces sont presque toujours les mêmes, mais leur place et leur forme changent selon la marque et le modèle.",
+ "texte_prononce": "Les pièces sont presque toujours les mêmes, mais leur place et leur forme changent selon la marque et le modèle.",
+ "substitutions": [],
+ "duree_ms": 6336,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 335,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 661,
+   "duree_ms": 163
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 838,
+   "duree_ms": 394
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 1246,
+   "duree_ms": 367
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1626,
+   "duree_ms": 109
+  },
+  {
+   "texte": "mêmes",
+   "debut_ms": 1748,
+   "duree_ms": 340
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 2441,
+   "duree_ms": 82
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 2536,
+   "duree_ms": 163
+  },
+  {
+   "texte": "place",
+   "debut_ms": 2713,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3053,
+   "duree_ms": 41
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 3107,
+   "duree_ms": 163
+  },
+  {
+   "texte": "forme",
+   "debut_ms": 3284,
+   "duree_ms": 299
+  },
+  {
+   "texte": "changent",
+   "debut_ms": 3596,
+   "duree_ms": 326
+  },
+  {
+   "texte": "selon",
+   "debut_ms": 3936,
+   "duree_ms": 272
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4221,
+   "duree_ms": 95
+  },
+  {
+   "texte": "marque",
+   "debut_ms": 4330,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4670,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4724,
+   "duree_ms": 95
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 4833,
+   "duree_ms": 557
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le prix ne suffit pas : la pièce doit être du modèle exact du téléphone.",
+ "texte_prononce": "Le prix ne suffit pas : la pièce doit être du modèle exact du téléphone.",
+ "substitutions": [],
+ "duree_ms": 5352,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 362,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 566,
+   "duree_ms": 136
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 716,
+   "duree_ms": 340
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1069,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1640,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1816,
+   "duree_ms": 299
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 2129,
+   "duree_ms": 163
+  },
+  {
+   "texte": "être",
+   "debut_ms": 2305,
+   "duree_ms": 299
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2618,
+   "duree_ms": 109
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 2740,
+   "duree_ms": 340
+  },
+  {
+   "texte": "exact",
+   "debut_ms": 3093,
+   "duree_ms": 448
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3555,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3678,
+   "duree_ms": 720
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il écrit le devis sur son carnet : l'écran, le travail, le total, et le jour où ce sera prêt. La cliente lit, elle est d'accord, et elle signe.",
+ "texte_prononce": "Il écrit le devis sur son carnet : l'écran, le travail, le total, et le jour où ce sera prêt. La cliente lit, elle est d'accord, et elle signe.",
+ "substitutions": [],
+ "duree_ms": 10296,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "écrit",
+   "debut_ms": 300,
+   "duree_ms": 262
+  },
+  {
+   "texte": "le",
+   "debut_ms": 575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 688,
+   "duree_ms": 275
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 975,
+   "duree_ms": 175
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "carnet",
+   "debut_ms": 1312,
+   "duree_ms": 450
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 1975,
+   "duree_ms": 475
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2750,
+   "duree_ms": 88
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 2850,
+   "duree_ms": 500
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "total",
+   "debut_ms": 3700,
+   "duree_ms": 500
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4512,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 4700,
+   "duree_ms": 225
+  },
+  {
+   "texte": "où",
+   "debut_ms": 4938,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 5012,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sera",
+   "debut_ms": 5175,
+   "duree_ms": 225
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 5412,
+   "duree_ms": 350
+  },
+  {
+   "texte": "La",
+   "debut_ms": 6625,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cliente",
+   "debut_ms": 6850,
+   "duree_ms": 438
+  },
+  {
+   "texte": "lit",
+   "debut_ms": 7300,
+   "duree_ms": 200
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 7750,
+   "duree_ms": 125
+  },
+  {
+   "texte": "est",
+   "debut_ms": 7888,
+   "duree_ms": 38
+  },
+  {
+   "texte": "d'accord",
+   "debut_ms": 7938,
+   "duree_ms": 512
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8738,
+   "duree_ms": 75
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 8825,
+   "duree_ms": 112
+  },
+  {
+   "texte": "signe",
+   "debut_ms": 8950,
+   "duree_ms": 475
+  }
+ ]
+}

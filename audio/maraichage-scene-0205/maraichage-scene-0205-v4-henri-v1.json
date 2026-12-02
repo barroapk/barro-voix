@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Note aussi les problèmes : un ravageur, une maladie, un traitement. Ainsi, la saison suivante, tu sauras quoi surveiller.",
+ "texte_prononce": "Note aussi les problèmes : un ravageur, une maladie, un traitement. Ainsi, la saison suivante, tu sauras quoi surveiller.",
+ "substitutions": [],
+ "duree_ms": 9024,
+ "reperes": [
+  {
+   "texte": "Note",
+   "debut_ms": 100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 425,
+   "duree_ms": 250
+  },
+  {
+   "texte": "les",
+   "debut_ms": 688,
+   "duree_ms": 100
+  },
+  {
+   "texte": "problèmes",
+   "debut_ms": 800,
+   "duree_ms": 475
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1525,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ravageur",
+   "debut_ms": 1600,
+   "duree_ms": 638
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2538,
+   "duree_ms": 100
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 2650,
+   "duree_ms": 450
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3362,
+   "duree_ms": 62
+  },
+  {
+   "texte": "traitement",
+   "debut_ms": 3438,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Ainsi",
+   "debut_ms": 4825,
+   "duree_ms": 488
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5588,
+   "duree_ms": 162
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 5762,
+   "duree_ms": 300
+  },
+  {
+   "texte": "suivante",
+   "debut_ms": 6075,
+   "duree_ms": 562
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 6962,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sauras",
+   "debut_ms": 7125,
+   "duree_ms": 250
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 7388,
+   "duree_ms": 188
+  },
+  {
+   "texte": "surveiller",
+   "debut_ms": 7588,
+   "duree_ms": 562
+  }
+ ]
+}

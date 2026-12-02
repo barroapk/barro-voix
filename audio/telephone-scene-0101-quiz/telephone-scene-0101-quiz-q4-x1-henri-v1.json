@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le téléphone contient photos, messages et comptes de mobile money.",
+ "texte_prononce": "Le téléphone contient photos, messages et comptes de mobile money.",
+ "substitutions": [],
+ "duree_ms": 4632,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 335,
+   "duree_ms": 489
+  },
+  {
+   "texte": "contient",
+   "debut_ms": 838,
+   "duree_ms": 367
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 1218,
+   "duree_ms": 462
+  },
+  {
+   "texte": "messages",
+   "debut_ms": 1993,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2468,
+   "duree_ms": 54
+  },
+  {
+   "texte": "comptes",
+   "debut_ms": 2536,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2822,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mobile",
+   "debut_ms": 2958,
+   "duree_ms": 326
+  },
+  {
+   "texte": "money",
+   "debut_ms": 3297,
+   "duree_ms": 380
+  }
+ ]
+}

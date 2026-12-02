@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0201-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est fréquent le premier jour. Arrose au pied, matin et soir : en quelques jours, ils se redressent.",
+ "texte_prononce": "C'est fréquent le premier jour. Arrose au pied, matin et soir : en quelques jours, ils se redressent.",
+ "substitutions": [],
+ "duree_ms": 8112,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "fréquent",
+   "debut_ms": 362,
+   "duree_ms": 380
+  },
+  {
+   "texte": "le",
+   "debut_ms": 757,
+   "duree_ms": 109
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 879,
+   "duree_ms": 340
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1232,
+   "duree_ms": 530
+  },
+  {
+   "texte": "Arrose",
+   "debut_ms": 2717,
+   "duree_ms": 421
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3152,
+   "duree_ms": 68
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 3234,
+   "duree_ms": 340
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 3913,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4321,
+   "duree_ms": 82
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 4416,
+   "duree_ms": 435
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5109,
+   "duree_ms": 82
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 5204,
+   "duree_ms": 394
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 5611,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 6182,
+   "duree_ms": 122
+  },
+  {
+   "texte": "se",
+   "debut_ms": 6318,
+   "duree_ms": 122
+  },
+  {
+   "texte": "redressent",
+   "debut_ms": 6454,
+   "duree_ms": 707
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pièce à quinze mille francs, travail à cinq mille. Combien paie le client ?",
+ "texte_prononce": "Pièce à quinze mille francs, travail à cinq mille. Combien paie le client ?",
+ "substitutions": [],
+ "duree_ms": 5376,
+ "reperes": [
+  {
+   "texte": "Pièce",
+   "debut_ms": 100,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 425,
+   "duree_ms": 75
+  },
+  {
+   "texte": "quinze",
+   "debut_ms": 512,
+   "duree_ms": 262
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 788,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 962,
+   "duree_ms": 288
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 1575,
+   "duree_ms": 388
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1975,
+   "duree_ms": 62
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 2050,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 2238,
+   "duree_ms": 375
+  },
+  {
+   "texte": "Combien",
+   "debut_ms": 3475,
+   "duree_ms": 362
+  },
+  {
+   "texte": "paie",
+   "debut_ms": 3850,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3975,
+   "duree_ms": 100
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4088,
+   "duree_ms": 412
+  }
+ ]
+}

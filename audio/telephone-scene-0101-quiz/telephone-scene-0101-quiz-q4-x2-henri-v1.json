@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu ne fouilles jamais dedans, et tu ne copies rien.",
+ "texte_prononce": "Tu ne fouilles jamais dedans, et tu ne copies rien.",
+ "substitutions": [],
+ "duree_ms": 3624,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 267,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fouilles",
+   "debut_ms": 417,
+   "duree_ms": 217
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 648,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dedans",
+   "debut_ms": 974,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1680,
+   "duree_ms": 68
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1762,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1911,
+   "duree_ms": 109
+  },
+  {
+   "texte": "copies",
+   "debut_ms": 2034,
+   "duree_ms": 299
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 2346,
+   "duree_ms": 326
+  }
+ ]
+}

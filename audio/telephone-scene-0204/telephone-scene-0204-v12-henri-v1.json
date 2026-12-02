@@ -1,0 +1,197 @@
+{
+ "scene": "telephone-scene-0204",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bravo, tu as fini le deuxième module ! Tu sais régler la charge, la batterie, l'écran et le logiciel. Avant le prochain module, entraîne-toi à sauvegarder un téléphone. Dans le module trois, tu apprendras à ouvrir ton atelier.",
+ "texte_prononce": "Bravo, tu as fini le deuxième module ! Tu sais régler la charge, la batterie, l'écran et le logiciel. Avant le prochain module, entraîne-toi à sauvegarder un téléphone. Dans le module trois, tu apprendras à ouvrir ton atelier.",
+ "substitutions": [],
+ "duree_ms": 15912,
+ "reperes": [
+  {
+   "texte": "Bravo",
+   "debut_ms": 100,
+   "duree_ms": 512
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 912,
+   "duree_ms": 162
+  },
+  {
+   "texte": "as",
+   "debut_ms": 1088,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fini",
+   "debut_ms": 1162,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1450,
+   "duree_ms": 100
+  },
+  {
+   "texte": "deuxième",
+   "debut_ms": 1562,
+   "duree_ms": 338
+  },
+  {
+   "texte": "module",
+   "debut_ms": 1912,
+   "duree_ms": 538
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 3312,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 3512,
+   "duree_ms": 162
+  },
+  {
+   "texte": "régler",
+   "debut_ms": 3688,
+   "duree_ms": 300
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4000,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 4138,
+   "duree_ms": 450
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4862,
+   "duree_ms": 112
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 4988,
+   "duree_ms": 450
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 5738,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6162,
+   "duree_ms": 62
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6238,
+   "duree_ms": 100
+  },
+  {
+   "texte": "logiciel",
+   "debut_ms": 6350,
+   "duree_ms": 725
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 7938,
+   "duree_ms": 250
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8200,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochain",
+   "debut_ms": 8312,
+   "duree_ms": 325
+  },
+  {
+   "texte": "module",
+   "debut_ms": 8650,
+   "duree_ms": 338
+  },
+  {
+   "texte": "entraîne-toi",
+   "debut_ms": 9275,
+   "duree_ms": 512
+  },
+  {
+   "texte": "à",
+   "debut_ms": 9800,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sauvegarder",
+   "debut_ms": 9875,
+   "duree_ms": 538
+  },
+  {
+   "texte": "un",
+   "debut_ms": 10425,
+   "duree_ms": 75
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 10512,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 12012,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 12225,
+   "duree_ms": 88
+  },
+  {
+   "texte": "module",
+   "debut_ms": 12325,
+   "duree_ms": 300
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 12638,
+   "duree_ms": 338
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 13275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "apprendras",
+   "debut_ms": 13412,
+   "duree_ms": 438
+  },
+  {
+   "texte": "à",
+   "debut_ms": 13862,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 13938,
+   "duree_ms": 350
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 14300,
+   "duree_ms": 125
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 14438,
+   "duree_ms": 588
+  }
+ ]
+}

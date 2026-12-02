@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le coût de revient, c'est quoi ?",
+ "texte_prononce": "Le coût de revient, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2568,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 312,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 488,
+   "duree_ms": 88
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 588,
+   "duree_ms": 412
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1212,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1350,
+   "duree_ms": 338
+  }
+ ]
+}

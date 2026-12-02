@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque plant a besoin de sa part d'eau, de lumière et de nourriture.",
+ "texte_prononce": "Chaque plant a besoin de sa part d'eau, de lumière et de nourriture.",
+ "substitutions": [],
+ "duree_ms": 4752,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 485,
+   "duree_ms": 245
+  },
+  {
+   "texte": "a",
+   "debut_ms": 743,
+   "duree_ms": 68
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 824,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1178,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 1327,
+   "duree_ms": 149
+  },
+  {
+   "texte": "part",
+   "debut_ms": 1490,
+   "duree_ms": 231
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 1735,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2305,
+   "duree_ms": 109
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 2428,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2862,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2917,
+   "duree_ms": 122
+  },
+  {
+   "texte": "nourriture",
+   "debut_ms": 3053,
+   "duree_ms": 747
+  }
+ ]
+}

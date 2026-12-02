@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les deux ensemble font le prix juste.",
+ "texte_prononce": "Les deux ensemble font le prix juste.",
+ "substitutions": [],
+ "duree_ms": 3192,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 349,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 526,
+   "duree_ms": 571
+  },
+  {
+   "texte": "font",
+   "debut_ms": 1110,
+   "duree_ms": 190
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1314,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1436,
+   "duree_ms": 217
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 1667,
+   "duree_ms": 571
+  }
+ ]
+}

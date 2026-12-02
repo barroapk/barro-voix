@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0102-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chez les vendeurs de pièces de téléphone, au marché ou en ville. Donne toujours la marque et le modèle exacts.",
+ "texte_prononce": "Chez les vendeurs de pièces de téléphone, au marché ou en ville. Donne toujours la marque et le modèle exacts.",
+ "substitutions": [],
+ "duree_ms": 7536,
+ "reperes": [
+  {
+   "texte": "Chez",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "les",
+   "debut_ms": 322,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vendeurs",
+   "debut_ms": 430,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 784,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 947,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1232,
+   "duree_ms": 149
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1395,
+   "duree_ms": 639
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2238,
+   "duree_ms": 27
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 2278,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2686,
+   "duree_ms": 68
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2767,
+   "duree_ms": 95
+  },
+  {
+   "texte": "ville",
+   "debut_ms": 2876,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Donne",
+   "debut_ms": 4266,
+   "duree_ms": 367
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 4647,
+   "duree_ms": 367
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5027,
+   "duree_ms": 109
+  },
+  {
+   "texte": "marque",
+   "debut_ms": 5149,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5476,
+   "duree_ms": 54
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5543,
+   "duree_ms": 109
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 5666,
+   "duree_ms": 299
+  },
+  {
+   "texte": "exacts",
+   "debut_ms": 5978,
+   "duree_ms": 625
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle commande tout, comme un cerveau.",
+ "texte_prononce": "Elle commande tout, comme un cerveau.",
+ "substitutions": [],
+ "duree_ms": 3168,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "commande",
+   "debut_ms": 349,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 743,
+   "duree_ms": 272
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1354,
+   "duree_ms": 217
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1585,
+   "duree_ms": 68
+  },
+  {
+   "texte": "cerveau",
+   "debut_ms": 1667,
+   "duree_ms": 557
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tu ne comptes que la pièce, tu travailles gratuitement. Ton temps et ton savoir ont un prix.",
+ "texte_prononce": "Si tu ne comptes que la pièce, tu travailles gratuitement. Ton temps et ton savoir ont un prix.",
+ "substitutions": [],
+ "duree_ms": 6768,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 362,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 526,
+   "duree_ms": 122
+  },
+  {
+   "texte": "comptes",
+   "debut_ms": 661,
+   "duree_ms": 285
+  },
+  {
+   "texte": "que",
+   "debut_ms": 960,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1069,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1191,
+   "duree_ms": 503
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1898,
+   "duree_ms": 122
+  },
+  {
+   "texte": "travailles",
+   "debut_ms": 2034,
+   "duree_ms": 367
+  },
+  {
+   "texte": "gratuitement",
+   "debut_ms": 2414,
+   "duree_ms": 761
+  },
+  {
+   "texte": "Ton",
+   "debut_ms": 4130,
+   "duree_ms": 190
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 4334,
+   "duree_ms": 204
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4552,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4633,
+   "duree_ms": 177
+  },
+  {
+   "texte": "savoir",
+   "debut_ms": 4823,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 5245,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5353,
+   "duree_ms": 82
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 5448,
+   "duree_ms": 367
+  }
+ ]
+}

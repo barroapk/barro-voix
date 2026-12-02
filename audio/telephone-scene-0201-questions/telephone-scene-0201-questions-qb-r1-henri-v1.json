@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0201-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sur certains téléphones, il est sur une petite carte séparée, qu'on change entière avec quelques vis.",
+ "texte_prononce": "Sur certains téléphones, il est sur une petite carte séparée, qu'on change entière avec quelques vis.",
+ "substitutions": [],
+ "duree_ms": 6648,
+ "reperes": [
+  {
+   "texte": "Sur",
+   "debut_ms": 104,
+   "duree_ms": 285
+  },
+  {
+   "texte": "certains",
+   "debut_ms": 403,
+   "duree_ms": 380
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 797,
+   "duree_ms": 625
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1762,
+   "duree_ms": 82
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1857,
+   "duree_ms": 41
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1911,
+   "duree_ms": 177
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2102,
+   "duree_ms": 109
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 2224,
+   "duree_ms": 340
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 2577,
+   "duree_ms": 299
+  },
+  {
+   "texte": "séparée",
+   "debut_ms": 2890,
+   "duree_ms": 516
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 3759,
+   "duree_ms": 190
+  },
+  {
+   "texte": "change",
+   "debut_ms": 3963,
+   "duree_ms": 272
+  },
+  {
+   "texte": "entière",
+   "debut_ms": 4248,
+   "duree_ms": 367
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4629,
+   "duree_ms": 217
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 4860,
+   "duree_ms": 353
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 5227,
+   "duree_ms": 476
+  }
+ ]
+}

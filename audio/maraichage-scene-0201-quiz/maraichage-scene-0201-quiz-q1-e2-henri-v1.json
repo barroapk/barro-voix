@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand repiquer les jeunes plants ?",
+ "texte_prononce": "Quand repiquer les jeunes plants ?",
+ "substitutions": [],
+ "duree_ms": 2304,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 312,
+   "duree_ms": 450
+  },
+  {
+   "texte": "les",
+   "debut_ms": 775,
+   "duree_ms": 100
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 888,
+   "duree_ms": 212
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 1112,
+   "duree_ms": 312
+  }
+ ]
+}

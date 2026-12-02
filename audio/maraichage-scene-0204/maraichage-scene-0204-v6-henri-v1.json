@@ -1,0 +1,157 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa préparer un produit naturel avec le neem. Le neem, c'est un arbre bien connu au Burkina : ses feuilles servent à faire un liquide qui éloigne certains insectes.",
+ "texte_prononce": "Regarde Awa préparer un produit naturel avec le neem. Le neem, c'est un arbre bien connu au Burkina : ses feuilles servent à faire un liquide qui éloigne certains insectes.",
+ "substitutions": [],
+ "duree_ms": 10368,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 562,
+   "duree_ms": 212
+  },
+  {
+   "texte": "préparer",
+   "debut_ms": 788,
+   "duree_ms": 462
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1262,
+   "duree_ms": 75
+  },
+  {
+   "texte": "produit",
+   "debut_ms": 1350,
+   "duree_ms": 262
+  },
+  {
+   "texte": "naturel",
+   "debut_ms": 1625,
+   "duree_ms": 462
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2338,
+   "duree_ms": 75
+  },
+  {
+   "texte": "neem",
+   "debut_ms": 2425,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3700,
+   "duree_ms": 212
+  },
+  {
+   "texte": "neem",
+   "debut_ms": 3925,
+   "duree_ms": 300
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4538,
+   "duree_ms": 100
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4650,
+   "duree_ms": 125
+  },
+  {
+   "texte": "arbre",
+   "debut_ms": 4788,
+   "duree_ms": 300
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "connu",
+   "debut_ms": 5325,
+   "duree_ms": 275
+  },
+  {
+   "texte": "au",
+   "debut_ms": 5612,
+   "duree_ms": 75
+  },
+  {
+   "texte": "Burkina",
+   "debut_ms": 5700,
+   "duree_ms": 550
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 6562,
+   "duree_ms": 162
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 6738,
+   "duree_ms": 225
+  },
+  {
+   "texte": "servent",
+   "debut_ms": 6975,
+   "duree_ms": 275
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7262,
+   "duree_ms": 62
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 7338,
+   "duree_ms": 238
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7588,
+   "duree_ms": 38
+  },
+  {
+   "texte": "liquide",
+   "debut_ms": 7638,
+   "duree_ms": 362
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 8012,
+   "duree_ms": 188
+  },
+  {
+   "texte": "éloigne",
+   "debut_ms": 8212,
+   "duree_ms": 275
+  },
+  {
+   "texte": "certains",
+   "debut_ms": 8500,
+   "duree_ms": 362
+  },
+  {
+   "texte": "insectes",
+   "debut_ms": 8875,
+   "duree_ms": 625
+  }
+ ]
+}

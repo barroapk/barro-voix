@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0301-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ne les mélange pas aux beaux : un légume pourri fait vite pourrir ses voisins.",
+ "texte_prononce": "Ne les mélange pas aux beaux : un légume pourri fait vite pourrir ses voisins.",
+ "substitutions": [],
+ "duree_ms": 4872,
+ "reperes": [
+  {
+   "texte": "Ne",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "les",
+   "debut_ms": 308,
+   "duree_ms": 82
+  },
+  {
+   "texte": "mélange",
+   "debut_ms": 403,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 797,
+   "duree_ms": 149
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 960,
+   "duree_ms": 109
+  },
+  {
+   "texte": "beaux",
+   "debut_ms": 1083,
+   "duree_ms": 258
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1680,
+   "duree_ms": 68
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 1762,
+   "duree_ms": 367
+  },
+  {
+   "texte": "pourri",
+   "debut_ms": 2142,
+   "duree_ms": 299
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 2455,
+   "duree_ms": 190
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 2659,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pourrir",
+   "debut_ms": 2930,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 3311,
+   "duree_ms": 122
+  },
+  {
+   "texte": "voisins",
+   "debut_ms": 3447,
+   "duree_ms": 462
+  }
+ ]
+}

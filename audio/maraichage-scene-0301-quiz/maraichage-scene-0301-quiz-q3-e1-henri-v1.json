@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quel moment de la journée récolter ?",
+ "texte_prononce": "À quel moment de la journée récolter ?",
+ "substitutions": [],
+ "duree_ms": 2616,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 238,
+   "duree_ms": 188
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 438,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 688,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 788,
+   "duree_ms": 75
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 875,
+   "duree_ms": 288
+  },
+  {
+   "texte": "récolter",
+   "debut_ms": 1175,
+   "duree_ms": 575
+  }
+ ]
+}

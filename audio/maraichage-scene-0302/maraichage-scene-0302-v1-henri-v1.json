@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0302",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Un légume bien récolté peut encore se perdre avant la vente. Aujourd'hui, tu apprends à garder tes légumes frais, et à les présenter pour bien vendre.",
+ "texte_prononce": "Bonjour ! Un légume bien récolté peut encore se perdre avant la vente. Aujourd'hui, tu apprends à garder tes légumes frais, et à les présenter pour bien vendre.",
+ "substitutions": [],
+ "duree_ms": 10728,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1600,
+   "duree_ms": 150
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 1762,
+   "duree_ms": 312
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2088,
+   "duree_ms": 200
+  },
+  {
+   "texte": "récolté",
+   "debut_ms": 2300,
+   "duree_ms": 500
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2812,
+   "duree_ms": 162
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2988,
+   "duree_ms": 325
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3325,
+   "duree_ms": 138
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 3475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3800,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3988,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 4112,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 5425,
+   "duree_ms": 562
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 6275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "apprends",
+   "debut_ms": 6412,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6712,
+   "duree_ms": 62
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 6788,
+   "duree_ms": 312
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 7112,
+   "duree_ms": 125
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 7250,
+   "duree_ms": 300
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 7562,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8200,
+   "duree_ms": 75
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8288,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "présenter",
+   "debut_ms": 8450,
+   "duree_ms": 450
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 8912,
+   "duree_ms": 212
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 9138,
+   "duree_ms": 200
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 9350,
+   "duree_ms": 488
+  }
+ ]
+}

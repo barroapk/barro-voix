@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Respecte l'écartement, c'est-à-dire la distance à laisser entre deux plants. Trop serrés, ils se volent l'eau, la lumière et la nourriture.",
+ "texte_prononce": "Respecte l'écartement, c'est-à-dire la distance à laisser entre deux plants. Trop serrés, ils se volent l'eau, la lumière et la nourriture.",
+ "substitutions": [],
+ "duree_ms": 8832,
+ "reperes": [
+  {
+   "texte": "Respecte",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "l'écartement",
+   "debut_ms": 662,
+   "duree_ms": 638
+  },
+  {
+   "texte": "c'est-à-dire",
+   "debut_ms": 1600,
+   "duree_ms": 462
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2075,
+   "duree_ms": 88
+  },
+  {
+   "texte": "distance",
+   "debut_ms": 2175,
+   "duree_ms": 462
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2650,
+   "duree_ms": 62
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 2725,
+   "duree_ms": 325
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 3062,
+   "duree_ms": 250
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 3325,
+   "duree_ms": 138
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 3475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Trop",
+   "debut_ms": 4650,
+   "duree_ms": 238
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 4900,
+   "duree_ms": 425
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 5550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "se",
+   "debut_ms": 5688,
+   "duree_ms": 138
+  },
+  {
+   "texte": "volent",
+   "debut_ms": 5838,
+   "duree_ms": 200
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 6050,
+   "duree_ms": 225
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 6700,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7125,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7162,
+   "duree_ms": 75
+  },
+  {
+   "texte": "nourriture",
+   "debut_ms": 7250,
+   "duree_ms": 700
+  }
+ ]
+}

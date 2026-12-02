@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0304-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, sois régulier : un restaurant a besoin de légumes chaque jour, sans faute.",
+ "texte_prononce": "Ensuite, sois régulier : un restaurant a besoin de légumes chaque jour, sans faute.",
+ "substitutions": [],
+ "duree_ms": 6120,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "sois",
+   "debut_ms": 988,
+   "duree_ms": 149
+  },
+  {
+   "texte": "régulier",
+   "debut_ms": 1151,
+   "duree_ms": 584
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2074,
+   "duree_ms": 68
+  },
+  {
+   "texte": "restaurant",
+   "debut_ms": 2156,
+   "duree_ms": 503
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2672,
+   "duree_ms": 68
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 2754,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3134,
+   "duree_ms": 109
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 3257,
+   "duree_ms": 312
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3583,
+   "duree_ms": 245
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 3841,
+   "duree_ms": 380
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 4466,
+   "duree_ms": 163
+  },
+  {
+   "texte": "faute",
+   "debut_ms": 4642,
+   "duree_ms": 530
+  }
+ ]
+}

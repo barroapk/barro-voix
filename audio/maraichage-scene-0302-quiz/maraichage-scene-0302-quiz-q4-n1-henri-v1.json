@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Des paniers trop pleins écrasent les légumes du fond : ils s'abîment.",
+ "texte_prononce": "Des paniers trop pleins écrasent les légumes du fond : ils s'abîment.",
+ "substitutions": [],
+ "duree_ms": 4416,
+ "reperes": [
+  {
+   "texte": "Des",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "paniers",
+   "debut_ms": 349,
+   "duree_ms": 299
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 661,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pleins",
+   "debut_ms": 906,
+   "duree_ms": 245
+  },
+  {
+   "texte": "écrasent",
+   "debut_ms": 1164,
+   "duree_ms": 408
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1585,
+   "duree_ms": 95
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1694,
+   "duree_ms": 340
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2047,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fond",
+   "debut_ms": 2197,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2727,
+   "duree_ms": 122
+  },
+  {
+   "texte": "s'abîment",
+   "debut_ms": 2862,
+   "duree_ms": 611
+  }
+ ]
+}

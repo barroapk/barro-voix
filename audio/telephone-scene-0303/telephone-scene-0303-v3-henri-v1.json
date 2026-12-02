@@ -1,0 +1,182 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant de réparer, conseille au client de sauvegarder ses photos et ses contacts, et de garder sa carte SIM et sa carte mémoire. Demande son code secret seulement si la réparation en a besoin.",
+ "texte_prononce": "Avant de réparer, conseille au client de sauvegarder ses photos et ses contacts, et de garder sa carte SIM et sa carte mémoire. Demande son code secret seulement si la réparation en a besoin.",
+ "substitutions": [],
+ "duree_ms": 11304,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réparer",
+   "debut_ms": 488,
+   "duree_ms": 512
+  },
+  {
+   "texte": "conseille",
+   "debut_ms": 1312,
+   "duree_ms": 400
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1725,
+   "duree_ms": 50
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1788,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sauvegarder",
+   "debut_ms": 2238,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 2725,
+   "duree_ms": 112
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 2850,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3200,
+   "duree_ms": 75
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 3288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "contacts",
+   "debut_ms": 3412,
+   "duree_ms": 525
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4225,
+   "duree_ms": 38
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4275,
+   "duree_ms": 112
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 4400,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 4725,
+   "duree_ms": 138
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 4875,
+   "duree_ms": 288
+  },
+  {
+   "texte": "SIM",
+   "debut_ms": 5175,
+   "duree_ms": 225
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5412,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 5488,
+   "duree_ms": 138
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 5638,
+   "duree_ms": 262
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 5912,
+   "duree_ms": 588
+  },
+  {
+   "texte": "Demande",
+   "debut_ms": 7362,
+   "duree_ms": 425
+  },
+  {
+   "texte": "son",
+   "debut_ms": 7800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "code",
+   "debut_ms": 7962,
+   "duree_ms": 225
+  },
+  {
+   "texte": "secret",
+   "debut_ms": 8200,
+   "duree_ms": 338
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 8550,
+   "duree_ms": 362
+  },
+  {
+   "texte": "si",
+   "debut_ms": 8925,
+   "duree_ms": 162
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9100,
+   "duree_ms": 75
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 9188,
+   "duree_ms": 600
+  },
+  {
+   "texte": "en",
+   "debut_ms": 9800,
+   "duree_ms": 50
+  },
+  {
+   "texte": "a",
+   "debut_ms": 9862,
+   "duree_ms": 100
+  },
+  {
+   "texte": "besoin",
+   "debut_ms": 9975,
+   "duree_ms": 450
+  }
+ ]
+}

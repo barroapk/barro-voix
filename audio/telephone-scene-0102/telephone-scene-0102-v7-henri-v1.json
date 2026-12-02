@@ -1,0 +1,127 @@
+{
+ "scene": "telephone-scene-0102",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Issa ouvrir un téléphone sur sa table. D'un côté, il pose l'écran. De l'autre, on voit la carte mère et la batterie.",
+ "texte_prononce": "Regarde Issa ouvrir un téléphone sur sa table. D'un côté, il pose l'écran. De l'autre, on voit la carte mère et la batterie.",
+ "substitutions": [],
+ "duree_ms": 9288,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Issa",
+   "debut_ms": 562,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 838,
+   "duree_ms": 362
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1288,
+   "duree_ms": 512
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1812,
+   "duree_ms": 162
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 1988,
+   "duree_ms": 138
+  },
+  {
+   "texte": "table",
+   "debut_ms": 2138,
+   "duree_ms": 450
+  },
+  {
+   "texte": "D'un",
+   "debut_ms": 3450,
+   "duree_ms": 238
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 3700,
+   "duree_ms": 412
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 4525,
+   "duree_ms": 212
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 4750,
+   "duree_ms": 412
+  },
+  {
+   "texte": "De",
+   "debut_ms": 6038,
+   "duree_ms": 225
+  },
+  {
+   "texte": "l'autre",
+   "debut_ms": 6275,
+   "duree_ms": 338
+  },
+  {
+   "texte": "on",
+   "debut_ms": 6888,
+   "duree_ms": 50
+  },
+  {
+   "texte": "voit",
+   "debut_ms": 6950,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7100,
+   "duree_ms": 100
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 7212,
+   "duree_ms": 325
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 7550,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7825,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7862,
+   "duree_ms": 88
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 7962,
+   "duree_ms": 450
+  }
+ ]
+}

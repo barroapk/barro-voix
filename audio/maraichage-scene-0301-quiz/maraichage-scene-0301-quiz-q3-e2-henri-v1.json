@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel est le meilleur moment pour récolter ?",
+ "texte_prononce": "Quel est le meilleur moment pour récolter ?",
+ "substitutions": [],
+ "duree_ms": 2784,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "est",
+   "debut_ms": 300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "meilleur",
+   "debut_ms": 450,
+   "duree_ms": 312
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 775,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "récolter",
+   "debut_ms": 1288,
+   "duree_ms": 612
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À la fin de la saison, tu auras oublié beaucoup de dépenses et de ventes.",
+ "texte_prononce": "À la fin de la saison, tu auras oublié beaucoup de dépenses et de ventes.",
+ "substitutions": [],
+ "duree_ms": 4968,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 254,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 376,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 593,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 702,
+   "duree_ms": 95
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 811,
+   "duree_ms": 421
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1504,
+   "duree_ms": 149
+  },
+  {
+   "texte": "auras",
+   "debut_ms": 1667,
+   "duree_ms": 190
+  },
+  {
+   "texte": "oublié",
+   "debut_ms": 1871,
+   "duree_ms": 421
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 2305,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2672,
+   "duree_ms": 95
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 2781,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3257,
+   "duree_ms": 54
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3324,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ventes",
+   "debut_ms": 3474,
+   "duree_ms": 530
+  }
+ ]
+}

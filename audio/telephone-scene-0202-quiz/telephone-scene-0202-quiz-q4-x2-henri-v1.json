@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On couvre ses contacts de ruban isolant, et on la met seule dans un sachet.",
+ "texte_prononce": "On couvre ses contacts de ruban isolant, et on la met seule dans un sachet.",
+ "substitutions": [],
+ "duree_ms": 4968,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "couvre",
+   "debut_ms": 281,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 661,
+   "duree_ms": 122
+  },
+  {
+   "texte": "contacts",
+   "debut_ms": 797,
+   "duree_ms": 476
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1286,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ruban",
+   "debut_ms": 1422,
+   "duree_ms": 272
+  },
+  {
+   "texte": "isolant",
+   "debut_ms": 1708,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2523,
+   "duree_ms": 95
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2632,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2699,
+   "duree_ms": 109
+  },
+  {
+   "texte": "met",
+   "debut_ms": 2822,
+   "duree_ms": 149
+  },
+  {
+   "texte": "seule",
+   "debut_ms": 2985,
+   "duree_ms": 245
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3243,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3379,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sachet",
+   "debut_ms": 3528,
+   "duree_ms": 489
+  }
+ ]
+}

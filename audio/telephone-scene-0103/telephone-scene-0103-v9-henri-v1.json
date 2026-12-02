@@ -1,0 +1,192 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il retire la batterie doucement, avec un outil en plastique. Il ne la perce jamais, ne la plie jamais, et ne la chauffe jamais. Puis il la pose dans une boîte en métal remplie de sable.",
+ "texte_prononce": "Il retire la batterie doucement, avec un outil en plastique. Il ne la perce jamais, ne la plie jamais, et ne la chauffe jamais. Puis il la pose dans une boîte en métal remplie de sable.",
+ "substitutions": [],
+ "duree_ms": 11952,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "retire",
+   "debut_ms": 312,
+   "duree_ms": 350
+  },
+  {
+   "texte": "la",
+   "debut_ms": 675,
+   "duree_ms": 100
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 788,
+   "duree_ms": 312
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 1112,
+   "duree_ms": 450
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1862,
+   "duree_ms": 262
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2138,
+   "duree_ms": 62
+  },
+  {
+   "texte": "outil",
+   "debut_ms": 2212,
+   "duree_ms": 312
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2538,
+   "duree_ms": 88
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 2638,
+   "duree_ms": 675
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4188,
+   "duree_ms": 162
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4362,
+   "duree_ms": 75
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4450,
+   "duree_ms": 100
+  },
+  {
+   "texte": "perce",
+   "debut_ms": 4562,
+   "duree_ms": 262
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 4838,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5525,
+   "duree_ms": 75
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5612,
+   "duree_ms": 100
+  },
+  {
+   "texte": "plie",
+   "debut_ms": 5725,
+   "duree_ms": 188
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 5925,
+   "duree_ms": 400
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6600,
+   "duree_ms": 75
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 6688,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6788,
+   "duree_ms": 100
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 6900,
+   "duree_ms": 225
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 7138,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 8412,
+   "duree_ms": 188
+  },
+  {
+   "texte": "il",
+   "debut_ms": 8612,
+   "duree_ms": 125
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8750,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 8875,
+   "duree_ms": 262
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 9150,
+   "duree_ms": 125
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9288,
+   "duree_ms": 162
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 9462,
+   "duree_ms": 275
+  },
+  {
+   "texte": "en",
+   "debut_ms": 9750,
+   "duree_ms": 50
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 9812,
+   "duree_ms": 350
+  },
+  {
+   "texte": "remplie",
+   "debut_ms": 10175,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 10488,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 10638,
+   "duree_ms": 438
+  }
+ ]
+}

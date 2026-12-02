@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0103-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi ouvrir avec une spatule en plastique ?",
+ "texte_prononce": "Pourquoi ouvrir avec une spatule en plastique ?",
+ "substitutions": [],
+ "duree_ms": 3096,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ouvrir",
+   "debut_ms": 450,
+   "duree_ms": 338
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 800,
+   "duree_ms": 200
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1012,
+   "duree_ms": 100
+  },
+  {
+   "texte": "spatule",
+   "debut_ms": 1125,
+   "duree_ms": 375
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1512,
+   "duree_ms": 62
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 1588,
+   "duree_ms": 625
+  }
+ ]
+}

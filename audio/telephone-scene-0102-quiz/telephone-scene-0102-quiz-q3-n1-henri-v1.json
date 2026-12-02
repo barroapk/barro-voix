@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ici, la nappe n'est pas un tissu : c'est un câble plat, comme un petit ruban.",
+ "texte_prononce": "Ici, la nappe n'est pas un tissu : c'est un câble plat, comme un petit ruban.",
+ "substitutions": [],
+ "duree_ms": 5640,
+ "reperes": [
+  {
+   "texte": "Ici",
+   "debut_ms": 104,
+   "duree_ms": 489
+  },
+  {
+   "texte": "la",
+   "debut_ms": 920,
+   "duree_ms": 122
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 1055,
+   "duree_ms": 245
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 1314,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1477,
+   "duree_ms": 163
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1653,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tissu",
+   "debut_ms": 1789,
+   "duree_ms": 408
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2455,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2591,
+   "duree_ms": 163
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 2767,
+   "duree_ms": 326
+  },
+  {
+   "texte": "plat",
+   "debut_ms": 3107,
+   "duree_ms": 299
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 3691,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3909,
+   "duree_ms": 54
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 3977,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ruban",
+   "debut_ms": 4276,
+   "duree_ms": 421
+  }
+ ]
+}

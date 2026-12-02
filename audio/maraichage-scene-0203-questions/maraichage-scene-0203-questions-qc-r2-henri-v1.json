@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0203-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Note dans ton cahier quel légume était où, pour ne pas te tromper.",
+ "texte_prononce": "Note dans ton cahier quel légume était où, pour ne pas te tromper.",
+ "substitutions": [],
+ "duree_ms": 4464,
+ "reperes": [
+  {
+   "texte": "Note",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 430,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 566,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 743,
+   "duree_ms": 340
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 1096,
+   "duree_ms": 204
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 1314,
+   "duree_ms": 367
+  },
+  {
+   "texte": "était",
+   "debut_ms": 1694,
+   "duree_ms": 272
+  },
+  {
+   "texte": "où",
+   "debut_ms": 1979,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2414,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2591,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2713,
+   "duree_ms": 149
+  },
+  {
+   "texte": "te",
+   "debut_ms": 2876,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tromper",
+   "debut_ms": 3012,
+   "duree_ms": 503
+  }
+ ]
+}

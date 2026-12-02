@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sans le mot de passe, il peut rester bloqué.",
+ "texte_prononce": "Sans le mot de passe, il peut rester bloqué.",
+ "substitutions": [],
+ "duree_ms": 3624,
+ "reperes": [
+  {
+   "texte": "Sans",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 390,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mot",
+   "debut_ms": 498,
+   "duree_ms": 122
+  },
+  {
+   "texte": "de",
+   "debut_ms": 634,
+   "duree_ms": 136
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 784,
+   "duree_ms": 448
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1463,
+   "duree_ms": 122
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1599,
+   "duree_ms": 149
+  },
+  {
+   "texte": "rester",
+   "debut_ms": 1762,
+   "duree_ms": 340
+  },
+  {
+   "texte": "bloqué",
+   "debut_ms": 2115,
+   "duree_ms": 557
+  }
+ ]
+}

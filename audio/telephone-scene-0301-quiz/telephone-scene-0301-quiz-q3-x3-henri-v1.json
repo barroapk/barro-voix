@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les pièces de chaque téléphone vont dans leur propre tiroir.",
+ "texte_prononce": "Les pièces de chaque téléphone vont dans leur propre tiroir.",
+ "substitutions": [],
+ "duree_ms": 4104,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 349,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 661,
+   "duree_ms": 163
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 838,
+   "duree_ms": 245
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1096,
+   "duree_ms": 516
+  },
+  {
+   "texte": "vont",
+   "debut_ms": 1626,
+   "duree_ms": 149
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1789,
+   "duree_ms": 122
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 1925,
+   "duree_ms": 163
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 2102,
+   "duree_ms": 326
+  },
+  {
+   "texte": "tiroir",
+   "debut_ms": 2441,
+   "duree_ms": 707
+  }
+ ]
+}

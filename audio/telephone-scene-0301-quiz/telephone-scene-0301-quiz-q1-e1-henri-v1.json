@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Où installer son atelier ?",
+ "texte_prononce": "Où installer son atelier ?",
+ "substitutions": [],
+ "duree_ms": 2256,
+ "reperes": [
+  {
+   "texte": "Où",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "installer",
+   "debut_ms": 262,
+   "duree_ms": 412
+  },
+  {
+   "texte": "son",
+   "debut_ms": 688,
+   "duree_ms": 125
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 825,
+   "duree_ms": 562
+  }
+ ]
+}

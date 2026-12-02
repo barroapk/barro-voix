@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le fumier doit être comment ?",
+ "texte_prononce": "Le fumier doit être comment ?",
+ "substitutions": [],
+ "duree_ms": 2328,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 325,
+   "duree_ms": 275
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 612,
+   "duree_ms": 138
+  },
+  {
+   "texte": "être",
+   "debut_ms": 762,
+   "duree_ms": 300
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 1075,
+   "duree_ms": 388
+  }
+ ]
+}

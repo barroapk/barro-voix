@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu le notes devant le client : pas de dispute après.",
+ "texte_prononce": "Tu le notes devant le client : pas de dispute après.",
+ "substitutions": [],
+ "duree_ms": 3912,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 281,
+   "duree_ms": 95
+  },
+  {
+   "texte": "notes",
+   "debut_ms": 390,
+   "duree_ms": 245
+  },
+  {
+   "texte": "devant",
+   "debut_ms": 648,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 906,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1042,
+   "duree_ms": 435
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1830,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1993,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dispute",
+   "debut_ms": 2115,
+   "duree_ms": 421
+  },
+  {
+   "texte": "après",
+   "debut_ms": 2550,
+   "duree_ms": 421
+  }
+ ]
+}

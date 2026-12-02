@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0201-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tends une ficelle entre deux piquets : tes lignes seront bien droites.",
+ "texte_prononce": "Tends une ficelle entre deux piquets : tes lignes seront bien droites.",
+ "substitutions": [],
+ "duree_ms": 4560,
+ "reperes": [
+  {
+   "texte": "Tends",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "une",
+   "debut_ms": 295,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ficelle",
+   "debut_ms": 430,
+   "duree_ms": 408
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 852,
+   "duree_ms": 285
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1151,
+   "duree_ms": 149
+  },
+  {
+   "texte": "piquets",
+   "debut_ms": 1314,
+   "duree_ms": 462
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2102,
+   "duree_ms": 149
+  },
+  {
+   "texte": "lignes",
+   "debut_ms": 2265,
+   "duree_ms": 272
+  },
+  {
+   "texte": "seront",
+   "debut_ms": 2550,
+   "duree_ms": 258
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2822,
+   "duree_ms": 204
+  },
+  {
+   "texte": "droites",
+   "debut_ms": 3039,
+   "duree_ms": 584
+  }
+ ]
+}

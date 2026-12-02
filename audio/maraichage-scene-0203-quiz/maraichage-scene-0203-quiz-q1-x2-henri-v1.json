@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il nourrit la terre sans brûler les racines.",
+ "texte_prononce": "Il nourrit la terre sans brûler les racines.",
+ "substitutions": [],
+ "duree_ms": 3192,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "nourrit",
+   "debut_ms": 322,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 593,
+   "duree_ms": 136
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 743,
+   "duree_ms": 272
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1028,
+   "duree_ms": 163
+  },
+  {
+   "texte": "brûler",
+   "debut_ms": 1205,
+   "duree_ms": 285
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1504,
+   "duree_ms": 95
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 1612,
+   "duree_ms": 639
+  }
+ ]
+}

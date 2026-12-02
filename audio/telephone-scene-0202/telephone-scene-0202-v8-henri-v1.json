@@ -1,0 +1,137 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si elle chauffe, fume ou sent fort, pose-la tout de suite dans la boîte de sable, dehors, loin de tout. Ne respire pas la fumée.",
+ "texte_prononce": "Si elle chauffe, fume ou sent fort, pose-la tout de suite dans la boîte de sable, dehors, loin de tout. Ne respire pas la fumée.",
+ "substitutions": [],
+ "duree_ms": 8568,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 350,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 475,
+   "duree_ms": 400
+  },
+  {
+   "texte": "fume",
+   "debut_ms": 1125,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1350,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 1438,
+   "duree_ms": 175
+  },
+  {
+   "texte": "fort",
+   "debut_ms": 1625,
+   "duree_ms": 388
+  },
+  {
+   "texte": "pose-la",
+   "debut_ms": 2300,
+   "duree_ms": 350
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2662,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2812,
+   "duree_ms": 50
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 2875,
+   "duree_ms": 212
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3225,
+   "duree_ms": 75
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 3312,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 3688,
+   "duree_ms": 400
+  },
+  {
+   "texte": "dehors",
+   "debut_ms": 4312,
+   "duree_ms": 425
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 4950,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5150,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5288,
+   "duree_ms": 275
+  },
+  {
+   "texte": "Ne",
+   "debut_ms": 6425,
+   "duree_ms": 188
+  },
+  {
+   "texte": "respire",
+   "debut_ms": 6625,
+   "duree_ms": 388
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 7025,
+   "duree_ms": 125
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7162,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fumée",
+   "debut_ms": 7275,
+   "duree_ms": 425
+  }
+ ]
+}

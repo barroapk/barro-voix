@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un câble ou un chargeur fatigué donne la même panne qu'un téléphone abîmé.",
+ "texte_prononce": "Un câble ou un chargeur fatigué donne la même panne qu'un téléphone abîmé.",
+ "substitutions": [],
+ "duree_ms": 4776,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 295,
+   "duree_ms": 326
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 634,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 716,
+   "duree_ms": 82
+  },
+  {
+   "texte": "chargeur",
+   "debut_ms": 811,
+   "duree_ms": 462
+  },
+  {
+   "texte": "fatigué",
+   "debut_ms": 1286,
+   "duree_ms": 503
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1803,
+   "duree_ms": 204
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2020,
+   "duree_ms": 122
+  },
+  {
+   "texte": "même",
+   "debut_ms": 2156,
+   "duree_ms": 258
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 2428,
+   "duree_ms": 231
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 2672,
+   "duree_ms": 149
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2835,
+   "duree_ms": 503
+  },
+  {
+   "texte": "abîmé",
+   "debut_ms": 3352,
+   "duree_ms": 476
+  }
+ ]
+}

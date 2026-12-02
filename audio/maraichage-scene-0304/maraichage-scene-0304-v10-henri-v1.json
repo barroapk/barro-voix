@@ -1,0 +1,152 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le soir, il lui reste quelques laitues qui commencent à faner. Elle baisse un peu le prix, et vend tout : mieux vaut gagner un peu que tout perdre.",
+ "texte_prononce": "Le soir, il lui reste quelques laitues qui commencent à faner. Elle baisse un peu le prix, et vend tout : mieux vaut gagner un peu que tout perdre.",
+ "substitutions": [],
+ "duree_ms": 8688,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 325,
+   "duree_ms": 350
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1000,
+   "duree_ms": 75
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 1088,
+   "duree_ms": 138
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 1238,
+   "duree_ms": 262
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 1512,
+   "duree_ms": 312
+  },
+  {
+   "texte": "laitues",
+   "debut_ms": 1838,
+   "duree_ms": 262
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2112,
+   "duree_ms": 138
+  },
+  {
+   "texte": "commencent",
+   "debut_ms": 2262,
+   "duree_ms": 338
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2612,
+   "duree_ms": 62
+  },
+  {
+   "texte": "faner",
+   "debut_ms": 2688,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 3938,
+   "duree_ms": 200
+  },
+  {
+   "texte": "baisse",
+   "debut_ms": 4150,
+   "duree_ms": 225
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4388,
+   "duree_ms": 75
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4475,
+   "duree_ms": 125
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4612,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4725,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5325,
+   "duree_ms": 62
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 5400,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5575,
+   "duree_ms": 262
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 6100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "vaut",
+   "debut_ms": 6288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "gagner",
+   "debut_ms": 6412,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6738,
+   "duree_ms": 75
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 6825,
+   "duree_ms": 150
+  },
+  {
+   "texte": "que",
+   "debut_ms": 6988,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 7162,
+   "duree_ms": 150
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 7325,
+   "duree_ms": 500
+  }
+ ]
+}

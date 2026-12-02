@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On arrose moins, et les mauvaises herbes poussent moins.",
+ "texte_prononce": "On arrose moins, et les mauvaises herbes poussent moins.",
+ "substitutions": [],
+ "duree_ms": 3624,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 281,
+   "duree_ms": 380
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 675,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1314,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1368,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mauvaises",
+   "debut_ms": 1477,
+   "duree_ms": 408
+  },
+  {
+   "texte": "herbes",
+   "debut_ms": 1898,
+   "duree_ms": 190
+  },
+  {
+   "texte": "poussent",
+   "debut_ms": 2102,
+   "duree_ms": 231
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2346,
+   "duree_ms": 326
+  }
+ ]
+}

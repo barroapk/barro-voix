@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0301",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : du passage, de la lumière, un courant stable, et chaque téléphone étiqueté et rangé à part.",
+ "texte_prononce": "Retiens : du passage, de la lumière, un courant stable, et chaque téléphone étiqueté et rangé à part.",
+ "substitutions": [],
+ "duree_ms": 6744,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 538
+  },
+  {
+   "texte": "du",
+   "debut_ms": 812,
+   "duree_ms": 112
+  },
+  {
+   "texte": "passage",
+   "debut_ms": 938,
+   "duree_ms": 550
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1662,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1788,
+   "duree_ms": 75
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 1875,
+   "duree_ms": 500
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2638,
+   "duree_ms": 88
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 2738,
+   "duree_ms": 275
+  },
+  {
+   "texte": "stable",
+   "debut_ms": 3025,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3700,
+   "duree_ms": 75
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3788,
+   "duree_ms": 225
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4025,
+   "duree_ms": 438
+  },
+  {
+   "texte": "étiqueté",
+   "debut_ms": 4475,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4950,
+   "duree_ms": 62
+  },
+  {
+   "texte": "rangé",
+   "debut_ms": 5025,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5350,
+   "duree_ms": 62
+  },
+  {
+   "texte": "part",
+   "debut_ms": 5425,
+   "duree_ms": 438
+  }
+ ]
+}

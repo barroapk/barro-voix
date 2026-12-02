@@ -1,0 +1,162 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le soir, il ouvre son cahier des réparations. Pour chaque téléphone, il note la date, le client, son numéro, la panne, le prix, la garantie et le jour de remise.",
+ "texte_prononce": "Le soir, il ouvre son cahier des réparations. Pour chaque téléphone, il note la date, le client, son numéro, la panne, le prix, la garantie et le jour de remise.",
+ "substitutions": [],
+ "duree_ms": 11280,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 325,
+   "duree_ms": 362
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1012,
+   "duree_ms": 88
+  },
+  {
+   "texte": "ouvre",
+   "debut_ms": 1112,
+   "duree_ms": 238
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1362,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 1525,
+   "duree_ms": 262
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1800,
+   "duree_ms": 100
+  },
+  {
+   "texte": "réparations",
+   "debut_ms": 1912,
+   "duree_ms": 688
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 3475,
+   "duree_ms": 225
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3712,
+   "duree_ms": 212
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3938,
+   "duree_ms": 600
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4762,
+   "duree_ms": 100
+  },
+  {
+   "texte": "note",
+   "debut_ms": 4875,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5088,
+   "duree_ms": 125
+  },
+  {
+   "texte": "date",
+   "debut_ms": 5225,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5788,
+   "duree_ms": 125
+  },
+  {
+   "texte": "client",
+   "debut_ms": 5925,
+   "duree_ms": 400
+  },
+  {
+   "texte": "son",
+   "debut_ms": 6525,
+   "duree_ms": 112
+  },
+  {
+   "texte": "numéro",
+   "debut_ms": 6650,
+   "duree_ms": 438
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7375,
+   "duree_ms": 138
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 7525,
+   "duree_ms": 338
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8062,
+   "duree_ms": 125
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 8200,
+   "duree_ms": 275
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8788,
+   "duree_ms": 100
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 8900,
+   "duree_ms": 475
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9388,
+   "duree_ms": 38
+  },
+  {
+   "texte": "le",
+   "debut_ms": 9438,
+   "duree_ms": 125
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 9575,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9800,
+   "duree_ms": 75
+  },
+  {
+   "texte": "remise",
+   "debut_ms": 9888,
+   "duree_ms": 525
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel est le premier geste avant de toucher au logiciel ?",
+ "texte_prononce": "Quel est le premier geste avant de toucher au logiciel ?",
+ "substitutions": [],
+ "duree_ms": 3384,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "est",
+   "debut_ms": 300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 338,
+   "duree_ms": 112
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 462,
+   "duree_ms": 325
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 800,
+   "duree_ms": 275
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1088,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1300,
+   "duree_ms": 125
+  },
+  {
+   "texte": "toucher",
+   "debut_ms": 1438,
+   "duree_ms": 338
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1788,
+   "duree_ms": 38
+  },
+  {
+   "texte": "logiciel",
+   "debut_ms": 1838,
+   "duree_ms": 650
+  }
+ ]
+}

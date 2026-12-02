@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, on les met vite à l'ombre.",
+ "texte_prononce": "Ensuite, on les met vite à l'ombre.",
+ "substitutions": [],
+ "duree_ms": 2953,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "on",
+   "debut_ms": 879,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 933,
+   "duree_ms": 109
+  },
+  {
+   "texte": "met",
+   "debut_ms": 1055,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1218,
+   "duree_ms": 231
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1463,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1531,
+   "duree_ms": 462
+  }
+ ]
+}

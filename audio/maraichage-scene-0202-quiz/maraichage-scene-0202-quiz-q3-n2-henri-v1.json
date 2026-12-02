@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les chèvres, ce n'est pas le sujet : le paillage, c'est couvrir le sol autour des plants.",
+ "texte_prononce": "Les chèvres, ce n'est pas le sujet : le paillage, c'est couvrir le sol autour des plants.",
+ "substitutions": [],
+ "duree_ms": 5952,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chèvres",
+   "debut_ms": 349,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1069,
+   "duree_ms": 109
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 1191,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1314,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1477,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sujet",
+   "debut_ms": 1612,
+   "duree_ms": 421
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2319,
+   "duree_ms": 136
+  },
+  {
+   "texte": "paillage",
+   "debut_ms": 2468,
+   "duree_ms": 557
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3297,
+   "duree_ms": 136
+  },
+  {
+   "texte": "couvrir",
+   "debut_ms": 3447,
+   "duree_ms": 408
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3868,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 4004,
+   "duree_ms": 231
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 4248,
+   "duree_ms": 245
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4507,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 4656,
+   "duree_ms": 340
+  }
+ ]
+}

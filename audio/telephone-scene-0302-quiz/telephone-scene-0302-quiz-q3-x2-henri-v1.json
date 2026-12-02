@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Puis le devis, que le client lit et accepte.",
+ "texte_prononce": "Puis le devis, que le client lit et accepte.",
+ "substitutions": [],
+ "duree_ms": 3672,
+ "reperes": [
+  {
+   "texte": "Puis",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "le",
+   "debut_ms": 322,
+   "duree_ms": 109
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 444,
+   "duree_ms": 408
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1164,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1286,
+   "duree_ms": 109
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1409,
+   "duree_ms": 367
+  },
+  {
+   "texte": "lit",
+   "debut_ms": 1789,
+   "duree_ms": 163
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1966,
+   "duree_ms": 68
+  },
+  {
+   "texte": "accepte",
+   "debut_ms": 2047,
+   "duree_ms": 652
+  }
+ ]
+}

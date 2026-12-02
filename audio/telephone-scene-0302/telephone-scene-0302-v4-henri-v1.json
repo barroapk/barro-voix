@@ -1,0 +1,147 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ces chiffres sont seulement un exemple. Demande les prix chez plusieurs vendeurs, regarde ce que font les autres réparateurs, et refais le calcul avec tes vrais prix.",
+ "texte_prononce": "Ces chiffres sont seulement un exemple. Demande les prix chez plusieurs vendeurs, regarde ce que font les autres réparateurs, et refais le calcul avec tes vrais prix.",
+ "substitutions": [],
+ "duree_ms": 9984,
+ "reperes": [
+  {
+   "texte": "Ces",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "chiffres",
+   "debut_ms": 350,
+   "duree_ms": 362
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 725,
+   "duree_ms": 162
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 900,
+   "duree_ms": 375
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1288,
+   "duree_ms": 50
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 1350,
+   "duree_ms": 600
+  },
+  {
+   "texte": "Demande",
+   "debut_ms": 2812,
+   "duree_ms": 438
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3262,
+   "duree_ms": 112
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3388,
+   "duree_ms": 212
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 3612,
+   "duree_ms": 162
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 3788,
+   "duree_ms": 388
+  },
+  {
+   "texte": "vendeurs",
+   "debut_ms": 4188,
+   "duree_ms": 512
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 5025,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 5412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "que",
+   "debut_ms": 5550,
+   "duree_ms": 150
+  },
+  {
+   "texte": "font",
+   "debut_ms": 5712,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5875,
+   "duree_ms": 100
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 5988,
+   "duree_ms": 300
+  },
+  {
+   "texte": "réparateurs",
+   "debut_ms": 6300,
+   "duree_ms": 738
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7350,
+   "duree_ms": 38
+  },
+  {
+   "texte": "refais",
+   "debut_ms": 7400,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7688,
+   "duree_ms": 100
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 7800,
+   "duree_ms": 425
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 8238,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 8450,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vrais",
+   "debut_ms": 8575,
+   "duree_ms": 188
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 8775,
+   "duree_ms": 325
+  }
+ ]
+}

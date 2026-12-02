@@ -1,0 +1,27 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce qu'un diagnostic ?",
+ "texte_prononce": "Qu'est-ce qu'un diagnostic ?",
+ "substitutions": [],
+ "duree_ms": 2136,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 338,
+   "duree_ms": 150
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 500,
+   "duree_ms": 775
+  }
+ ]
+}

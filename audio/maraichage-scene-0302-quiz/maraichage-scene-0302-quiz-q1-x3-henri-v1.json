@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un sac de jute mouillé aide la laitue et le chou.",
+ "texte_prononce": "Un sac de jute mouillé aide la laitue et le chou.",
+ "substitutions": [],
+ "duree_ms": 3432,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "sac",
+   "debut_ms": 308,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 593,
+   "duree_ms": 122
+  },
+  {
+   "texte": "jute",
+   "debut_ms": 729,
+   "duree_ms": 245
+  },
+  {
+   "texte": "mouillé",
+   "debut_ms": 988,
+   "duree_ms": 340
+  },
+  {
+   "texte": "aide",
+   "debut_ms": 1341,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1490,
+   "duree_ms": 95
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 1599,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1952,
+   "duree_ms": 54
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2020,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 2170,
+   "duree_ms": 326
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un téléphone neuf coûte cher.",
+ "texte_prononce": "Un téléphone neuf coûte cher.",
+ "substitutions": [],
+ "duree_ms": 2760,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 281,
+   "duree_ms": 503
+  },
+  {
+   "texte": "neuf",
+   "debut_ms": 797,
+   "duree_ms": 258
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 1069,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1300,
+   "duree_ms": 503
+  }
+ ]
+}

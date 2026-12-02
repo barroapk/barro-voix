@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu écoutes, tu testes, tu notes.",
+ "texte_prononce": "Tu écoutes, tu testes, tu notes.",
+ "substitutions": [],
+ "duree_ms": 3432,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "écoutes",
+   "debut_ms": 322,
+   "duree_ms": 448
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1042,
+   "duree_ms": 136
+  },
+  {
+   "texte": "testes",
+   "debut_ms": 1191,
+   "duree_ms": 435
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1843,
+   "duree_ms": 136
+  },
+  {
+   "texte": "notes",
+   "debut_ms": 1993,
+   "duree_ms": 489
+  }
+ ]
+}

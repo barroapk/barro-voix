@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ils mangent ou abîment les feuilles, les fruits ou les racines.",
+ "texte_prononce": "Ils mangent ou abîment les feuilles, les fruits ou les racines.",
+ "substitutions": [],
+ "duree_ms": 4032,
+ "reperes": [
+  {
+   "texte": "Ils",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 335,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 621,
+   "duree_ms": 82
+  },
+  {
+   "texte": "abîment",
+   "debut_ms": 716,
+   "duree_ms": 272
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1001,
+   "duree_ms": 136
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 1151,
+   "duree_ms": 367
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1803,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fruits",
+   "debut_ms": 1966,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2292,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2346,
+   "duree_ms": 109
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 2468,
+   "duree_ms": 625
+  }
+ ]
+}

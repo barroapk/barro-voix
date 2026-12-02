@@ -1,0 +1,127 @@
+{
+ "scene": "telephone-scene-0103-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En attendant, touche souvent une partie en métal reliée à la terre avant de toucher la carte mère, et évite les tissus synthétiques.",
+ "texte_prononce": "En attendant, touche souvent une partie en métal reliée à la terre avant de toucher la carte mère, et évite les tissus synthétiques.",
+ "substitutions": [],
+ "duree_ms": 7944,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "attendant",
+   "debut_ms": 267,
+   "duree_ms": 557
+  },
+  {
+   "texte": "touche",
+   "debut_ms": 1164,
+   "duree_ms": 245
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1422,
+   "duree_ms": 312
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1748,
+   "duree_ms": 136
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 1898,
+   "duree_ms": 380
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2292,
+   "duree_ms": 68
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 2373,
+   "duree_ms": 340
+  },
+  {
+   "texte": "reliée",
+   "debut_ms": 2727,
+   "duree_ms": 326
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3066,
+   "duree_ms": 54
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3134,
+   "duree_ms": 122
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3270,
+   "duree_ms": 258
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3542,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3746,
+   "duree_ms": 136
+  },
+  {
+   "texte": "toucher",
+   "debut_ms": 3895,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4208,
+   "duree_ms": 109
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 4330,
+   "duree_ms": 326
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 4670,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5349,
+   "duree_ms": 54
+  },
+  {
+   "texte": "évite",
+   "debut_ms": 5417,
+   "duree_ms": 326
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5757,
+   "duree_ms": 109
+  },
+  {
+   "texte": "tissus",
+   "debut_ms": 5879,
+   "duree_ms": 326
+  },
+  {
+   "texte": "synthétiques",
+   "debut_ms": 6218,
+   "duree_ms": 774
+  }
+ ]
+}

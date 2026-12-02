@@ -1,0 +1,27 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelques minutes suffisent.",
+ "texte_prononce": "Quelques minutes suffisent.",
+ "substitutions": [],
+ "duree_ms": 2448,
+ "reperes": [
+  {
+   "texte": "Quelques",
+   "debut_ms": 104,
+   "duree_ms": 394
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 512,
+   "duree_ms": 353
+  },
+  {
+   "texte": "suffisent",
+   "debut_ms": 879,
+   "duree_ms": 611
+  }
+ ]
+}

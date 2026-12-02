@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi tester avant d'ouvrir ?",
+ "texte_prononce": "Pourquoi tester avant d'ouvrir ?",
+ "substitutions": [],
+ "duree_ms": 2400,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "tester",
+   "debut_ms": 450,
+   "duree_ms": 350
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 812,
+   "duree_ms": 188
+  },
+  {
+   "texte": "d'ouvrir",
+   "debut_ms": 1012,
+   "duree_ms": 525
+  }
+ ]
+}

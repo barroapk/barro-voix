@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comment savoir que l'oignon est mûr ?",
+ "texte_prononce": "Comment savoir que l'oignon est mûr ?",
+ "substitutions": [],
+ "duree_ms": 2592,
+ "reperes": [
+  {
+   "texte": "Comment",
+   "debut_ms": 100,
+   "duree_ms": 288
+  },
+  {
+   "texte": "savoir",
+   "debut_ms": 400,
+   "duree_ms": 350
+  },
+  {
+   "texte": "que",
+   "debut_ms": 762,
+   "duree_ms": 125
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 900,
+   "duree_ms": 300
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "mûr",
+   "debut_ms": 1288,
+   "duree_ms": 425
+  }
+ ]
+}

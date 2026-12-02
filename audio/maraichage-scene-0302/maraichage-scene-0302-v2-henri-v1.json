@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0302",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Premier ennemi : le soleil. Un légume laissé au soleil fane en quelques heures. Dès la récolte, mets les paniers à l'ombre, sous un arbre ou un hangar.",
+ "texte_prononce": "Premier ennemi : le soleil. Un légume laissé au soleil fane en quelques heures. Dès la récolte, mets les paniers à l'ombre, sous un arbre ou un hangar.",
+ "substitutions": [],
+ "duree_ms": 10440,
+ "reperes": [
+  {
+   "texte": "Premier",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "ennemi",
+   "debut_ms": 488,
+   "duree_ms": 338
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1062,
+   "duree_ms": 162
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 1238,
+   "duree_ms": 550
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2650,
+   "duree_ms": 162
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 2825,
+   "duree_ms": 325
+  },
+  {
+   "texte": "laissé",
+   "debut_ms": 3162,
+   "duree_ms": 338
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3512,
+   "duree_ms": 75
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 3600,
+   "duree_ms": 362
+  },
+  {
+   "texte": "fane",
+   "debut_ms": 3975,
+   "duree_ms": 250
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4238,
+   "duree_ms": 62
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 4312,
+   "duree_ms": 362
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 4688,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Dès",
+   "debut_ms": 5962,
+   "duree_ms": 212
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6188,
+   "duree_ms": 88
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 6288,
+   "duree_ms": 512
+  },
+  {
+   "texte": "mets",
+   "debut_ms": 7050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7162,
+   "duree_ms": 88
+  },
+  {
+   "texte": "paniers",
+   "debut_ms": 7262,
+   "duree_ms": 275
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7550,
+   "duree_ms": 62
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 7625,
+   "duree_ms": 325
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 8188,
+   "duree_ms": 125
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "arbre",
+   "debut_ms": 8462,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 8888,
+   "duree_ms": 88
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8988,
+   "duree_ms": 75
+  },
+  {
+   "texte": "hangar",
+   "debut_ms": 9075,
+   "duree_ms": 500
+  }
+ ]
+}

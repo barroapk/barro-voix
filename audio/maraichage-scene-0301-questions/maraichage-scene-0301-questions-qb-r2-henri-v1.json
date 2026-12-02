@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0301-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mange ceux qui sont encore bons à la maison, et mets les autres au compost.",
+ "texte_prononce": "Mange ceux qui sont encore bons à la maison, et mets les autres au compost.",
+ "substitutions": [],
+ "duree_ms": 4872,
+ "reperes": [
+  {
+   "texte": "Mange",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ceux",
+   "debut_ms": 458,
+   "duree_ms": 163
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 634,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 811,
+   "duree_ms": 149
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 974,
+   "duree_ms": 435
+  },
+  {
+   "texte": "bons",
+   "debut_ms": 1422,
+   "duree_ms": 163
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1599,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1653,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maison",
+   "debut_ms": 1762,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2523,
+   "duree_ms": 68
+  },
+  {
+   "texte": "mets",
+   "debut_ms": 2604,
+   "duree_ms": 136
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2754,
+   "duree_ms": 109
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 2876,
+   "duree_ms": 285
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3175,
+   "duree_ms": 41
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 3229,
+   "duree_ms": 693
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'heure compte : le matin, les légumes sont frais et gonflés d'eau.",
+ "texte_prononce": "L'heure compte : le matin, les légumes sont frais et gonflés d'eau.",
+ "substitutions": [],
+ "duree_ms": 4680,
+ "reperes": [
+  {
+   "texte": "L'heure",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 390,
+   "duree_ms": 380
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1028,
+   "duree_ms": 122
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 1164,
+   "duree_ms": 462
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1939,
+   "duree_ms": 149
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2102,
+   "duree_ms": 367
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2482,
+   "duree_ms": 177
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 2672,
+   "duree_ms": 245
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2930,
+   "duree_ms": 68
+  },
+  {
+   "texte": "gonflés",
+   "debut_ms": 3012,
+   "duree_ms": 408
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 3433,
+   "duree_ms": 299
+  }
+ ]
+}

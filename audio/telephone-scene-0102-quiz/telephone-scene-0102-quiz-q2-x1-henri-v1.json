@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le connecteur est en bas du téléphone.",
+ "texte_prononce": "Le connecteur est en bas du téléphone.",
+ "substitutions": [],
+ "duree_ms": 3216,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 362,
+   "duree_ms": 571
+  },
+  {
+   "texte": "est",
+   "debut_ms": 947,
+   "duree_ms": 54
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1015,
+   "duree_ms": 204
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 1232,
+   "duree_ms": 149
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1395,
+   "duree_ms": 136
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1545,
+   "duree_ms": 734
+  }
+ ]
+}

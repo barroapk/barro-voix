@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est l'inverse : tu gagnes un peu moins par kilo, car elles doivent aussi gagner leur vie.",
+ "texte_prononce": "C'est l'inverse : tu gagnes un peu moins par kilo, car elles doivent aussi gagner leur vie.",
+ "substitutions": [],
+ "duree_ms": 5688,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'inverse",
+   "debut_ms": 349,
+   "duree_ms": 598
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1191,
+   "duree_ms": 136
+  },
+  {
+   "texte": "gagnes",
+   "debut_ms": 1341,
+   "duree_ms": 272
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1626,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1708,
+   "duree_ms": 136
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1857,
+   "duree_ms": 177
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2047,
+   "duree_ms": 204
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 2265,
+   "duree_ms": 408
+  },
+  {
+   "texte": "car",
+   "debut_ms": 3012,
+   "duree_ms": 204
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 3229,
+   "duree_ms": 95
+  },
+  {
+   "texte": "doivent",
+   "debut_ms": 3338,
+   "duree_ms": 231
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 3583,
+   "duree_ms": 299
+  },
+  {
+   "texte": "gagner",
+   "debut_ms": 3895,
+   "duree_ms": 353
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 4262,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vie",
+   "debut_ms": 4439,
+   "duree_ms": 285
+  }
+ ]
+}

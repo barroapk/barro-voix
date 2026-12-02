@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0301-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Garde une lampe rechargeable et une batterie externe chargée. Tu peux finir le travail en cours.",
+ "texte_prononce": "Garde une lampe rechargeable et une batterie externe chargée. Tu peux finir le travail en cours.",
+ "substitutions": [],
+ "duree_ms": 7152,
+ "reperes": [
+  {
+   "texte": "Garde",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "une",
+   "debut_ms": 498,
+   "duree_ms": 109
+  },
+  {
+   "texte": "lampe",
+   "debut_ms": 621,
+   "duree_ms": 231
+  },
+  {
+   "texte": "rechargeable",
+   "debut_ms": 865,
+   "duree_ms": 707
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1585,
+   "duree_ms": 54
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1653,
+   "duree_ms": 136
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1803,
+   "duree_ms": 394
+  },
+  {
+   "texte": "externe",
+   "debut_ms": 2210,
+   "duree_ms": 435
+  },
+  {
+   "texte": "chargée",
+   "debut_ms": 2659,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 4212,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 4416,
+   "duree_ms": 177
+  },
+  {
+   "texte": "finir",
+   "debut_ms": 4606,
+   "duree_ms": 394
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5014,
+   "duree_ms": 95
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 5122,
+   "duree_ms": 394
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5530,
+   "duree_ms": 82
+  },
+  {
+   "texte": "cours",
+   "debut_ms": 5625,
+   "duree_ms": 571
+  }
+ ]
+}

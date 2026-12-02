@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le nombre de prises aide, mais le vrai but est de protéger les appareils quand le courant varie.",
+ "texte_prononce": "Le nombre de prises aide, mais le vrai but est de protéger les appareils quand le courant varie.",
+ "substitutions": [],
+ "duree_ms": 5616,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "nombre",
+   "debut_ms": 295,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 607,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prises",
+   "debut_ms": 729,
+   "duree_ms": 272
+  },
+  {
+   "texte": "aide",
+   "debut_ms": 1015,
+   "duree_ms": 245
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 1585,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1721,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vrai",
+   "debut_ms": 1843,
+   "duree_ms": 217
+  },
+  {
+   "texte": "but",
+   "debut_ms": 2074,
+   "duree_ms": 190
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2278,
+   "duree_ms": 68
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2360,
+   "duree_ms": 136
+  },
+  {
+   "texte": "protéger",
+   "debut_ms": 2509,
+   "duree_ms": 462
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2985,
+   "duree_ms": 95
+  },
+  {
+   "texte": "appareils",
+   "debut_ms": 3093,
+   "duree_ms": 543
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 3651,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3814,
+   "duree_ms": 109
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 3936,
+   "duree_ms": 299
+  },
+  {
+   "texte": "varie",
+   "debut_ms": 4248,
+   "duree_ms": 421
+  }
+ ]
+}

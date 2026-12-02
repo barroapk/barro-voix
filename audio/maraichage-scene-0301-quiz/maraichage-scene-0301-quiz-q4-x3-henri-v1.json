@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On arrête d'arroser quelques jours avant, souvent trois à quatre jours.",
+ "texte_prononce": "On arrête d'arroser quelques jours avant, souvent trois à quatre jours.",
+ "substitutions": [],
+ "duree_ms": 4656,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "arrête",
+   "debut_ms": 267,
+   "duree_ms": 299
+  },
+  {
+   "texte": "d'arroser",
+   "debut_ms": 580,
+   "duree_ms": 435
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 1028,
+   "duree_ms": 380
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 1422,
+   "duree_ms": 217
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1653,
+   "duree_ms": 285
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 2224,
+   "duree_ms": 299
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 2536,
+   "duree_ms": 258
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2808,
+   "duree_ms": 54
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 2876,
+   "duree_ms": 312
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 3202,
+   "duree_ms": 503
+  }
+ ]
+}

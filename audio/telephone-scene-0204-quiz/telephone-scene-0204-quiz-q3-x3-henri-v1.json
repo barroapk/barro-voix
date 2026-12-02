@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Et seulement avec l'accord écrit et signé du client.",
+ "texte_prononce": "Et seulement avec l'accord écrit et signé du client.",
+ "substitutions": [],
+ "duree_ms": 3672,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 281,
+   "duree_ms": 367
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 661,
+   "duree_ms": 258
+  },
+  {
+   "texte": "l'accord",
+   "debut_ms": 933,
+   "duree_ms": 394
+  },
+  {
+   "texte": "écrit",
+   "debut_ms": 1341,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1708,
+   "duree_ms": 82
+  },
+  {
+   "texte": "signé",
+   "debut_ms": 1803,
+   "duree_ms": 312
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2129,
+   "duree_ms": 109
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2251,
+   "duree_ms": 476
+  }
+ ]
+}

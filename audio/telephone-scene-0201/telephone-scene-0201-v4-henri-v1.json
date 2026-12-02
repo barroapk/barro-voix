@@ -1,0 +1,177 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde aussi le câble de près : un fil dénudé, une fiche tordue ou noircie, et on le jette. Change aussi de prise de courant, puis laisse charger environ une demi-heure avant de conclure.",
+ "texte_prononce": "Regarde aussi le câble de près : un fil dénudé, une fiche tordue ou noircie, et on le jette. Change aussi de prise de courant, puis laisse charger environ une demi-heure avant de conclure.",
+ "substitutions": [],
+ "duree_ms": 11664,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 600,
+   "duree_ms": 250
+  },
+  {
+   "texte": "le",
+   "debut_ms": 862,
+   "duree_ms": 112
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 988,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1275,
+   "duree_ms": 125
+  },
+  {
+   "texte": "près",
+   "debut_ms": 1412,
+   "duree_ms": 300
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1975,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fil",
+   "debut_ms": 2088,
+   "duree_ms": 212
+  },
+  {
+   "texte": "dénudé",
+   "debut_ms": 2312,
+   "duree_ms": 475
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fiche",
+   "debut_ms": 3238,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tordue",
+   "debut_ms": 3488,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3812,
+   "duree_ms": 50
+  },
+  {
+   "texte": "noircie",
+   "debut_ms": 3875,
+   "duree_ms": 475
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4662,
+   "duree_ms": 88
+  },
+  {
+   "texte": "on",
+   "debut_ms": 4762,
+   "duree_ms": 62
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "jette",
+   "debut_ms": 4975,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Change",
+   "debut_ms": 6325,
+   "duree_ms": 338
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 6675,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "prise",
+   "debut_ms": 7050,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7300,
+   "duree_ms": 125
+  },
+  {
+   "texte": "courant",
+   "debut_ms": 7438,
+   "duree_ms": 388
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 8150,
+   "duree_ms": 150
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 8312,
+   "duree_ms": 200
+  },
+  {
+   "texte": "charger",
+   "debut_ms": 8525,
+   "duree_ms": 350
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 8888,
+   "duree_ms": 338
+  },
+  {
+   "texte": "une",
+   "debut_ms": 9238,
+   "duree_ms": 138
+  },
+  {
+   "texte": "demi-heure",
+   "debut_ms": 9388,
+   "duree_ms": 450
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 9850,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 10050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "conclure",
+   "debut_ms": 10162,
+   "duree_ms": 625
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0203-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dis toujours au client quelle qualité tu poses, et écris-la sur le devis.",
+ "texte_prononce": "Dis toujours au client quelle qualité tu poses, et écris-la sur le devis.",
+ "substitutions": [],
+ "duree_ms": 5040,
+ "reperes": [
+  {
+   "texte": "Dis",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 362,
+   "duree_ms": 353
+  },
+  {
+   "texte": "au",
+   "debut_ms": 729,
+   "duree_ms": 68
+  },
+  {
+   "texte": "client",
+   "debut_ms": 811,
+   "duree_ms": 380
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 1205,
+   "duree_ms": 231
+  },
+  {
+   "texte": "qualité",
+   "debut_ms": 1449,
+   "duree_ms": 421
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1884,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poses",
+   "debut_ms": 2047,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2795,
+   "duree_ms": 54
+  },
+  {
+   "texte": "écris-la",
+   "debut_ms": 2862,
+   "duree_ms": 448
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 3324,
+   "duree_ms": 190
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3528,
+   "duree_ms": 82
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 3623,
+   "duree_ms": 448
+  }
+ ]
+}

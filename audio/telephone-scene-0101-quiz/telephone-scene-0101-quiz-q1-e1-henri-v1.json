@@ -1,0 +1,27 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce qu'un smartphone ?",
+ "texte_prononce": "Qu'est-ce qu'un smartphone ?",
+ "substitutions": [],
+ "duree_ms": 2040,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 325,
+   "duree_ms": 150
+  },
+  {
+   "texte": "smartphone",
+   "debut_ms": 488,
+   "duree_ms": 675
+  }
+ ]
+}

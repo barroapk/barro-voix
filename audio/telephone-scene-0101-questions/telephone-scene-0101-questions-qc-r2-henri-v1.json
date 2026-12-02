@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0101-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Écris le type de pièce et le prix sur un papier que tu lui donnes : pas de dispute après.",
+ "texte_prononce": "Écris le type de pièce et le prix sur un papier que tu lui donnes : pas de dispute après.",
+ "substitutions": [],
+ "duree_ms": 5760,
+ "reperes": [
+  {
+   "texte": "Écris",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 471,
+   "duree_ms": 122
+  },
+  {
+   "texte": "type",
+   "debut_ms": 607,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 838,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 988,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1327,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1382,
+   "duree_ms": 136
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1531,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1776,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1993,
+   "duree_ms": 54
+  },
+  {
+   "texte": "papier",
+   "debut_ms": 2061,
+   "duree_ms": 380
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2455,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2618,
+   "duree_ms": 149
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 2781,
+   "duree_ms": 177
+  },
+  {
+   "texte": "donnes",
+   "debut_ms": 2971,
+   "duree_ms": 326
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3651,
+   "duree_ms": 136
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3800,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dispute",
+   "debut_ms": 3936,
+   "duree_ms": 435
+  },
+  {
+   "texte": "après",
+   "debut_ms": 4384,
+   "duree_ms": 421
+  }
+ ]
+}

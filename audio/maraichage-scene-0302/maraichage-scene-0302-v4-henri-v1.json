@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0302",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, trie. D'un côté les beaux légumes, de l'autre les petits, et à part les abîmés. Un fruit pourri fait vite pourrir ses voisins.",
+ "texte_prononce": "Ensuite, trie. D'un côté les beaux légumes, de l'autre les petits, et à part les abîmés. Un fruit pourri fait vite pourrir ses voisins.",
+ "substitutions": [],
+ "duree_ms": 9456,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 500
+  },
+  {
+   "texte": "trie",
+   "debut_ms": 812,
+   "duree_ms": 362
+  },
+  {
+   "texte": "D'un",
+   "debut_ms": 2038,
+   "duree_ms": 225
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 2275,
+   "duree_ms": 325
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2612,
+   "duree_ms": 138
+  },
+  {
+   "texte": "beaux",
+   "debut_ms": 2762,
+   "duree_ms": 138
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2912,
+   "duree_ms": 450
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3538,
+   "duree_ms": 112
+  },
+  {
+   "texte": "l'autre",
+   "debut_ms": 3662,
+   "duree_ms": 275
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3950,
+   "duree_ms": 100
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 4062,
+   "duree_ms": 388
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4788,
+   "duree_ms": 75
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4875,
+   "duree_ms": 62
+  },
+  {
+   "texte": "part",
+   "debut_ms": 4950,
+   "duree_ms": 175
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5138,
+   "duree_ms": 50
+  },
+  {
+   "texte": "abîmés",
+   "debut_ms": 5200,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 6575,
+   "duree_ms": 162
+  },
+  {
+   "texte": "fruit",
+   "debut_ms": 6750,
+   "duree_ms": 250
+  },
+  {
+   "texte": "pourri",
+   "debut_ms": 7012,
+   "duree_ms": 262
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 7288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 7450,
+   "duree_ms": 238
+  },
+  {
+   "texte": "pourrir",
+   "debut_ms": 7700,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 8025,
+   "duree_ms": 112
+  },
+  {
+   "texte": "voisins",
+   "debut_ms": 8150,
+   "duree_ms": 425
+  }
+ ]
+}

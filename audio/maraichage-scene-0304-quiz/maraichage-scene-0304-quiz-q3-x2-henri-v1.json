@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un prix un peu plus bas attire les derniers clients.",
+ "texte_prononce": "Un prix un peu plus bas attire les derniers clients.",
+ "substitutions": [],
+ "duree_ms": 3384,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 295,
+   "duree_ms": 231
+  },
+  {
+   "texte": "un",
+   "debut_ms": 539,
+   "duree_ms": 82
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 634,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 797,
+   "duree_ms": 190
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 1001,
+   "duree_ms": 163
+  },
+  {
+   "texte": "attire",
+   "debut_ms": 1178,
+   "duree_ms": 340
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1531,
+   "duree_ms": 95
+  },
+  {
+   "texte": "derniers",
+   "debut_ms": 1640,
+   "duree_ms": 312
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1966,
+   "duree_ms": 476
+  }
+ ]
+}

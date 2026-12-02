@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La terre se repose de ce légume.",
+ "texte_prononce": "La terre se repose de ce légume.",
+ "substitutions": [],
+ "duree_ms": 2976,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 335,
+   "duree_ms": 299
+  },
+  {
+   "texte": "se",
+   "debut_ms": 648,
+   "duree_ms": 136
+  },
+  {
+   "texte": "repose",
+   "debut_ms": 797,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1178,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1341,
+   "duree_ms": 122
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 1477,
+   "duree_ms": 557
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Même à la même taille, un autre modèle n'entre pas, ou sa nappe ne se branche pas.",
+ "texte_prononce": "Même à la même taille, un autre modèle n'entre pas, ou sa nappe ne se branche pas.",
+ "substitutions": [],
+ "duree_ms": 5472,
+ "reperes": [
+  {
+   "texte": "Même",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 430,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 471,
+   "duree_ms": 95
+  },
+  {
+   "texte": "même",
+   "debut_ms": 580,
+   "duree_ms": 231
+  },
+  {
+   "texte": "taille",
+   "debut_ms": 824,
+   "duree_ms": 408
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1572,
+   "duree_ms": 68
+  },
+  {
+   "texte": "autre",
+   "debut_ms": 1653,
+   "duree_ms": 299
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 1966,
+   "duree_ms": 326
+  },
+  {
+   "texte": "n'entre",
+   "debut_ms": 2305,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2632,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3148,
+   "duree_ms": 82
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 3243,
+   "duree_ms": 149
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 3406,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3651,
+   "duree_ms": 136
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3800,
+   "duree_ms": 136
+  },
+  {
+   "texte": "branche",
+   "debut_ms": 3949,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4262,
+   "duree_ms": 272
+  }
+ ]
+}

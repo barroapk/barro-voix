@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les restaurants et les maquis achètent chaque jour, et en quantité. Propose-leur un prix fixe et une livraison régulière.",
+ "texte_prononce": "Les restaurants et les maquis achètent chaque jour, et en quantité. Propose-leur un prix fixe et une livraison régulière.",
+ "substitutions": [],
+ "duree_ms": 7488,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "restaurants",
+   "debut_ms": 312,
+   "duree_ms": 488
+  },
+  {
+   "texte": "et",
+   "debut_ms": 812,
+   "duree_ms": 50
+  },
+  {
+   "texte": "les",
+   "debut_ms": 875,
+   "duree_ms": 88
+  },
+  {
+   "texte": "maquis",
+   "debut_ms": 975,
+   "duree_ms": 312
+  },
+  {
+   "texte": "achètent",
+   "debut_ms": 1300,
+   "duree_ms": 300
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1612,
+   "duree_ms": 212
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1838,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2475,
+   "duree_ms": 50
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2538,
+   "duree_ms": 88
+  },
+  {
+   "texte": "quantité",
+   "debut_ms": 2638,
+   "duree_ms": 588
+  },
+  {
+   "texte": "Propose-leur",
+   "debut_ms": 4088,
+   "duree_ms": 575
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4675,
+   "duree_ms": 62
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4750,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fixe",
+   "debut_ms": 4950,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5288,
+   "duree_ms": 50
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5350,
+   "duree_ms": 112
+  },
+  {
+   "texte": "livraison",
+   "debut_ms": 5475,
+   "duree_ms": 450
+  },
+  {
+   "texte": "régulière",
+   "debut_ms": 5938,
+   "duree_ms": 675
+  }
+ ]
+}

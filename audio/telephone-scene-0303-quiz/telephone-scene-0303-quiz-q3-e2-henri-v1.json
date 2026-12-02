@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce qui amène le plus de clients au quartier ?",
+ "texte_prononce": "Qu'est-ce qui amène le plus de clients au quartier ?",
+ "substitutions": [],
+ "duree_ms": 3096,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 338,
+   "duree_ms": 150
+  },
+  {
+   "texte": "amène",
+   "debut_ms": 500,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 788,
+   "duree_ms": 112
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 912,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1312,
+   "duree_ms": 300
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1625,
+   "duree_ms": 50
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 1688,
+   "duree_ms": 538
+  }
+ ]
+}

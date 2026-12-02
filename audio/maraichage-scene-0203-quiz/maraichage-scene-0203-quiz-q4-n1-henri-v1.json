@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au contraire : la laitue et le chou s'associent bien.",
+ "texte_prononce": "Au contraire : la laitue et le chou s'associent bien.",
+ "substitutions": [],
+ "duree_ms": 3960,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "contraire",
+   "debut_ms": 267,
+   "duree_ms": 584
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1205,
+   "duree_ms": 95
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 1314,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1680,
+   "duree_ms": 68
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1762,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 1925,
+   "duree_ms": 204
+  },
+  {
+   "texte": "s'associent",
+   "debut_ms": 2142,
+   "duree_ms": 516
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 2672,
+   "duree_ms": 340
+  }
+ ]
+}

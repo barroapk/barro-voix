@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, observe bien ton téléphone : ses boutons, ses petits trous, sa prise de charge. Dans la prochaine leçon, nous verrons ce qu'il y a dedans, pièce par pièce.",
+ "texte_prononce": "Avant la prochaine leçon, observe bien ton téléphone : ses boutons, ses petits trous, sa prise de charge. Dans la prochaine leçon, nous verrons ce qu'il y a dedans, pièce par pièce.",
+ "substitutions": [],
+ "duree_ms": 11496,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 375
+  },
+  {
+   "texte": "observe",
+   "debut_ms": 1538,
+   "duree_ms": 400
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1950,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2312,
+   "duree_ms": 588
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 3188,
+   "duree_ms": 150
+  },
+  {
+   "texte": "boutons",
+   "debut_ms": 3350,
+   "duree_ms": 388
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4012,
+   "duree_ms": 125
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 4150,
+   "duree_ms": 238
+  },
+  {
+   "texte": "trous",
+   "debut_ms": 4400,
+   "duree_ms": 275
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 5012,
+   "duree_ms": 138
+  },
+  {
+   "texte": "prise",
+   "debut_ms": 5162,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5425,
+   "duree_ms": 138
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 5575,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 6888,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7075,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 7175,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 7562,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 8200,
+   "duree_ms": 88
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 8300,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 8538,
+   "duree_ms": 138
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 8688,
+   "duree_ms": 162
+  },
+  {
+   "texte": "y",
+   "debut_ms": 8862,
+   "duree_ms": 88
+  },
+  {
+   "texte": "a",
+   "debut_ms": 8962,
+   "duree_ms": 50
+  },
+  {
+   "texte": "dedans",
+   "debut_ms": 9025,
+   "duree_ms": 350
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 9625,
+   "duree_ms": 250
+  },
+  {
+   "texte": "par",
+   "debut_ms": 9888,
+   "duree_ms": 188
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 10088,
+   "duree_ms": 538
+  }
+ ]
+}

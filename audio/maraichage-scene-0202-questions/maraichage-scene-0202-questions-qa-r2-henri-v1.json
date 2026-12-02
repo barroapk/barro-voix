@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0202-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Évite les herbes pleines de graines : elles germeraient dans ta planche.",
+ "texte_prononce": "Évite les herbes pleines de graines : elles germeraient dans ta planche.",
+ "substitutions": [],
+ "duree_ms": 4656,
+ "reperes": [
+  {
+   "texte": "Évite",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "les",
+   "debut_ms": 526,
+   "duree_ms": 136
+  },
+  {
+   "texte": "herbes",
+   "debut_ms": 675,
+   "duree_ms": 299
+  },
+  {
+   "texte": "pleines",
+   "debut_ms": 988,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1246,
+   "duree_ms": 136
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 1395,
+   "duree_ms": 394
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 2156,
+   "duree_ms": 109
+  },
+  {
+   "texte": "germeraient",
+   "debut_ms": 2278,
+   "duree_ms": 476
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2767,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2917,
+   "duree_ms": 149
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 3080,
+   "duree_ms": 625
+  }
+ ]
+}

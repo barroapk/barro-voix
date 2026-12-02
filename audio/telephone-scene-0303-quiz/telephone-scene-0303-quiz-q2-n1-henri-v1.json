@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le client vient pour rien, il se fâche, et il le raconte au quartier.",
+ "texte_prononce": "Le client vient pour rien, il se fâche, et il le raconte au quartier.",
+ "substitutions": [],
+ "duree_ms": 5040,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "client",
+   "debut_ms": 335,
+   "duree_ms": 326
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 675,
+   "duree_ms": 204
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 892,
+   "duree_ms": 190
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1096,
+   "duree_ms": 312
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1680,
+   "duree_ms": 122
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1816,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fâche",
+   "debut_ms": 1979,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2713,
+   "duree_ms": 54
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2781,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2917,
+   "duree_ms": 82
+  },
+  {
+   "texte": "raconte",
+   "debut_ms": 3012,
+   "duree_ms": 421
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3447,
+   "duree_ms": 41
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 3501,
+   "duree_ms": 584
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "f4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est juste, continue comme ça !",
+ "texte_prononce": "C'est juste, continue comme ça !",
+ "substitutions": [],
+ "duree_ms": 2808,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 350,
+   "duree_ms": 350
+  },
+  {
+   "texte": "continue",
+   "debut_ms": 962,
+   "duree_ms": 425
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1400,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ça",
+   "debut_ms": 1638,
+   "duree_ms": 300
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0202",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa pailler ses planches.",
+ "texte_prononce": "Regarde Awa pailler ses planches.",
+ "substitutions": [],
+ "duree_ms": 2640,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 550,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pailler",
+   "debut_ms": 762,
+   "duree_ms": 288
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1062,
+   "duree_ms": 138
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 1212,
+   "duree_ms": 562
+  }
+ ]
+}

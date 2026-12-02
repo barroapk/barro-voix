@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0304-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Commence par tes voisins et ta famille : c'est plus facile, et ils parleront de toi.",
+ "texte_prononce": "Commence par tes voisins et ta famille : c'est plus facile, et ils parleront de toi.",
+ "substitutions": [],
+ "duree_ms": 5472,
+ "reperes": [
+  {
+   "texte": "Commence",
+   "debut_ms": 104,
+   "duree_ms": 435
+  },
+  {
+   "texte": "par",
+   "debut_ms": 553,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 743,
+   "duree_ms": 136
+  },
+  {
+   "texte": "voisins",
+   "debut_ms": 892,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1300,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 1382,
+   "duree_ms": 136
+  },
+  {
+   "texte": "famille",
+   "debut_ms": 1531,
+   "duree_ms": 476
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2305,
+   "duree_ms": 163
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2482,
+   "duree_ms": 177
+  },
+  {
+   "texte": "facile",
+   "debut_ms": 2672,
+   "duree_ms": 476
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3392,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 3460,
+   "duree_ms": 122
+  },
+  {
+   "texte": "parleront",
+   "debut_ms": 3596,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3990,
+   "duree_ms": 149
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 4153,
+   "duree_ms": 367
+  }
+ ]
+}

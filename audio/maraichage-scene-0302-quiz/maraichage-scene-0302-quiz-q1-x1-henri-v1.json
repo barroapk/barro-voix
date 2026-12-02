@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le soleil est le premier ennemi du légume récolté.",
+ "texte_prononce": "Le soleil est le premier ennemi du légume récolté.",
+ "substitutions": [],
+ "duree_ms": 3840,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 376,
+   "duree_ms": 380
+  },
+  {
+   "texte": "est",
+   "debut_ms": 770,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 824,
+   "duree_ms": 136
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 974,
+   "duree_ms": 326
+  },
+  {
+   "texte": "ennemi",
+   "debut_ms": 1314,
+   "duree_ms": 272
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1599,
+   "duree_ms": 122
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 1735,
+   "duree_ms": 353
+  },
+  {
+   "texte": "récolté",
+   "debut_ms": 2102,
+   "duree_ms": 774
+  }
+ ]
+}

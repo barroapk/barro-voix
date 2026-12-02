@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La facture vient après. Le devis est annoncé avant, pour que le client dise oui.",
+ "texte_prononce": "La facture vient après. Le devis est annoncé avant, pour que le client dise oui.",
+ "substitutions": [],
+ "duree_ms": 6456,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "facture",
+   "debut_ms": 335,
+   "duree_ms": 462
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 811,
+   "duree_ms": 217
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1042,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2432,
+   "duree_ms": 231
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 2677,
+   "duree_ms": 326
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3016,
+   "duree_ms": 54
+  },
+  {
+   "texte": "annoncé",
+   "debut_ms": 3084,
+   "duree_ms": 516
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3614,
+   "duree_ms": 326
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4226,
+   "duree_ms": 163
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4402,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4524,
+   "duree_ms": 109
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4647,
+   "duree_ms": 326
+  },
+  {
+   "texte": "dise",
+   "debut_ms": 4986,
+   "duree_ms": 258
+  },
+  {
+   "texte": "oui",
+   "debut_ms": 5258,
+   "duree_ms": 258
+  }
+ ]
+}

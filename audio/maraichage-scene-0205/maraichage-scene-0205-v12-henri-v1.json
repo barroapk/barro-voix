@@ -1,0 +1,197 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bravo, tu as fini le deuxième module ! Avant le prochain module, ouvre ton cahier et note ta première dépense. Dans le module trois, Récolter et vendre, tu apprendras à récolter au bon moment et à bien vendre.",
+ "texte_prononce": "Bravo, tu as fini le deuxième module ! Avant le prochain module, ouvre ton cahier et note ta première dépense. Dans le module trois, Récolter et vendre, tu apprendras à récolter au bon moment et à bien vendre.",
+ "substitutions": [],
+ "duree_ms": 13632,
+ "reperes": [
+  {
+   "texte": "Bravo",
+   "debut_ms": 100,
+   "duree_ms": 512
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 912,
+   "duree_ms": 162
+  },
+  {
+   "texte": "as",
+   "debut_ms": 1088,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fini",
+   "debut_ms": 1162,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1450,
+   "duree_ms": 100
+  },
+  {
+   "texte": "deuxième",
+   "debut_ms": 1562,
+   "duree_ms": 338
+  },
+  {
+   "texte": "module",
+   "debut_ms": 1912,
+   "duree_ms": 538
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 3312,
+   "duree_ms": 262
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochain",
+   "debut_ms": 3700,
+   "duree_ms": 325
+  },
+  {
+   "texte": "module",
+   "debut_ms": 4038,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ouvre",
+   "debut_ms": 4650,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4862,
+   "duree_ms": 162
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 5038,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5375,
+   "duree_ms": 50
+  },
+  {
+   "texte": "note",
+   "debut_ms": 5438,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 5675,
+   "duree_ms": 112
+  },
+  {
+   "texte": "première",
+   "debut_ms": 5800,
+   "duree_ms": 325
+  },
+  {
+   "texte": "dépense",
+   "debut_ms": 6138,
+   "duree_ms": 625
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 7625,
+   "duree_ms": 200
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7838,
+   "duree_ms": 88
+  },
+  {
+   "texte": "module",
+   "debut_ms": 7938,
+   "duree_ms": 288
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 8238,
+   "duree_ms": 350
+  },
+  {
+   "texte": "Récolter",
+   "debut_ms": 8900,
+   "duree_ms": 500
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9412,
+   "duree_ms": 62
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 9488,
+   "duree_ms": 412
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 10112,
+   "duree_ms": 138
+  },
+  {
+   "texte": "apprendras",
+   "debut_ms": 10262,
+   "duree_ms": 412
+  },
+  {
+   "texte": "à",
+   "debut_ms": 10688,
+   "duree_ms": 50
+  },
+  {
+   "texte": "récolter",
+   "debut_ms": 10750,
+   "duree_ms": 475
+  },
+  {
+   "texte": "au",
+   "debut_ms": 11238,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 11325,
+   "duree_ms": 150
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 11488,
+   "duree_ms": 350
+  },
+  {
+   "texte": "et",
+   "debut_ms": 11850,
+   "duree_ms": 88
+  },
+  {
+   "texte": "à",
+   "debut_ms": 11950,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 12025,
+   "duree_ms": 212
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 12250,
+   "duree_ms": 488
+  }
+ ]
+}

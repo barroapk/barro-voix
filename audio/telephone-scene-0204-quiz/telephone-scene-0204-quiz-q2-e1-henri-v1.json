@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi un téléphone devient-il souvent lent ?",
+ "texte_prononce": "Pourquoi un téléphone devient-il souvent lent ?",
+ "substitutions": [],
+ "duree_ms": 3048,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 412
+  },
+  {
+   "texte": "un",
+   "debut_ms": 525,
+   "duree_ms": 62
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 600,
+   "duree_ms": 500
+  },
+  {
+   "texte": "devient-il",
+   "debut_ms": 1112,
+   "duree_ms": 500
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1625,
+   "duree_ms": 300
+  },
+  {
+   "texte": "lent",
+   "debut_ms": 1938,
+   "duree_ms": 250
+  }
+ ]
+}

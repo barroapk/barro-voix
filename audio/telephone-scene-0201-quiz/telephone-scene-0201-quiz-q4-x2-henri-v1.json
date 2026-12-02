@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Signe clair : le téléphone ne charge qu'avec le câble penché.",
+ "texte_prononce": "Signe clair : le téléphone ne charge qu'avec le câble penché.",
+ "substitutions": [],
+ "duree_ms": 4656,
+ "reperes": [
+  {
+   "texte": "Signe",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "clair",
+   "debut_ms": 458,
+   "duree_ms": 435
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1218,
+   "duree_ms": 82
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1314,
+   "duree_ms": 530
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1857,
+   "duree_ms": 136
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 2007,
+   "duree_ms": 326
+  },
+  {
+   "texte": "qu'avec",
+   "debut_ms": 2346,
+   "duree_ms": 340
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2699,
+   "duree_ms": 109
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 2822,
+   "duree_ms": 340
+  },
+  {
+   "texte": "penché",
+   "debut_ms": 3175,
+   "duree_ms": 530
+  }
+ ]
+}

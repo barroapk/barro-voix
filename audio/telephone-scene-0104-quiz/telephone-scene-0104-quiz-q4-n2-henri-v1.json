@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le client doit savoir ce que tu fais et combien il paiera. D'abord son accord.",
+ "texte_prononce": "Le client doit savoir ce que tu fais et combien il paiera. D'abord son accord.",
+ "substitutions": [],
+ "duree_ms": 6072,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "client",
+   "debut_ms": 322,
+   "duree_ms": 312
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 648,
+   "duree_ms": 163
+  },
+  {
+   "texte": "savoir",
+   "debut_ms": 824,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1218,
+   "duree_ms": 122
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1354,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1504,
+   "duree_ms": 163
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 1680,
+   "duree_ms": 190
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1884,
+   "duree_ms": 82
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1979,
+   "duree_ms": 367
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2360,
+   "duree_ms": 109
+  },
+  {
+   "texte": "paiera",
+   "debut_ms": 2482,
+   "duree_ms": 435
+  },
+  {
+   "texte": "D'abord",
+   "debut_ms": 3859,
+   "duree_ms": 476
+  },
+  {
+   "texte": "son",
+   "debut_ms": 4348,
+   "duree_ms": 136
+  },
+  {
+   "texte": "accord",
+   "debut_ms": 4497,
+   "duree_ms": 639
+  }
+ ]
+}

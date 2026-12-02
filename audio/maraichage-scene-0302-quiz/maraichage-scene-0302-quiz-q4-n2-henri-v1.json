@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce que tu ne peux pas vendre vite finit par s'abîmer. Récolte selon tes ventes.",
+ "texte_prononce": "Ce que tu ne peux pas vendre vite finit par s'abîmer. Récolte selon tes ventes.",
+ "substitutions": [],
+ "duree_ms": 6168,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "que",
+   "debut_ms": 335,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 485,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 634,
+   "duree_ms": 122
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 770,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 933,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 1096,
+   "duree_ms": 340
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1449,
+   "duree_ms": 217
+  },
+  {
+   "texte": "finit",
+   "debut_ms": 1680,
+   "duree_ms": 312
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2007,
+   "duree_ms": 190
+  },
+  {
+   "texte": "s'abîmer",
+   "debut_ms": 2210,
+   "duree_ms": 543
+  },
+  {
+   "texte": "Récolte",
+   "debut_ms": 3696,
+   "duree_ms": 571
+  },
+  {
+   "texte": "selon",
+   "debut_ms": 4280,
+   "duree_ms": 258
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4552,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ventes",
+   "debut_ms": 4715,
+   "duree_ms": 503
+  }
+ ]
+}

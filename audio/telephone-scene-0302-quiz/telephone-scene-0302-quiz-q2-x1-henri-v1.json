@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On ajoute la pièce et le travail.",
+ "texte_prononce": "On ajoute la pièce et le travail.",
+ "substitutions": [],
+ "duree_ms": 2904,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ajoute",
+   "debut_ms": 281,
+   "duree_ms": 367
+  },
+  {
+   "texte": "la",
+   "debut_ms": 661,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 811,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1164,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1218,
+   "duree_ms": 109
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 1341,
+   "duree_ms": 611
+  }
+ ]
+}

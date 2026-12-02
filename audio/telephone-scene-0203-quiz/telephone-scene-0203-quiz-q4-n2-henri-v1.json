@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une pièce neuve peut avoir un défaut. On teste toujours avant de coller.",
+ "texte_prononce": "Une pièce neuve peut avoir un défaut. On teste toujours avant de coller.",
+ "substitutions": [],
+ "duree_ms": 5568,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 349,
+   "duree_ms": 326
+  },
+  {
+   "texte": "neuve",
+   "debut_ms": 689,
+   "duree_ms": 258
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 960,
+   "duree_ms": 136
+  },
+  {
+   "texte": "avoir",
+   "debut_ms": 1110,
+   "duree_ms": 340
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1463,
+   "duree_ms": 54
+  },
+  {
+   "texte": "défaut",
+   "debut_ms": 1531,
+   "duree_ms": 489
+  },
+  {
+   "texte": "On",
+   "debut_ms": 2962,
+   "duree_ms": 149
+  },
+  {
+   "texte": "teste",
+   "debut_ms": 3125,
+   "duree_ms": 340
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 3478,
+   "duree_ms": 380
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3872,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4090,
+   "duree_ms": 109
+  },
+  {
+   "texte": "coller",
+   "debut_ms": 4212,
+   "duree_ms": 408
+  }
+ ]
+}

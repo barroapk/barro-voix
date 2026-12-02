@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On y note les dépenses, les récoltes et les ventes.",
+ "texte_prononce": "On y note les dépenses, les récoltes et les ventes.",
+ "substitutions": [],
+ "duree_ms": 3960,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "y",
+   "debut_ms": 267,
+   "duree_ms": 95
+  },
+  {
+   "texte": "note",
+   "debut_ms": 376,
+   "duree_ms": 245
+  },
+  {
+   "texte": "les",
+   "debut_ms": 634,
+   "duree_ms": 95
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 743,
+   "duree_ms": 639
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1612,
+   "duree_ms": 149
+  },
+  {
+   "texte": "récoltes",
+   "debut_ms": 1776,
+   "duree_ms": 489
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2278,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2333,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ventes",
+   "debut_ms": 2468,
+   "duree_ms": 530
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0303",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Première règle : respecter les données du client. Son téléphone, c'est sa vie privée : ses photos, ses messages, son argent mobile. Ne regarde jamais son contenu, ne copie rien, ne partage rien.",
+ "texte_prononce": "Première règle : respecter les données du client. Son téléphone, c'est sa vie privée : ses photos, ses messages, son argent mobile. Ne regarde jamais son contenu, ne copie rien, ne partage rien.",
+ "substitutions": [],
+ "duree_ms": 13752,
+ "reperes": [
+  {
+   "texte": "Première",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 500,
+   "duree_ms": 375
+  },
+  {
+   "texte": "respecter",
+   "debut_ms": 1175,
+   "duree_ms": 550
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1738,
+   "duree_ms": 112
+  },
+  {
+   "texte": "données",
+   "debut_ms": 1862,
+   "duree_ms": 238
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2112,
+   "duree_ms": 100
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2225,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Son",
+   "debut_ms": 3525,
+   "duree_ms": 225
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3762,
+   "duree_ms": 600
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4638,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 4800,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vie",
+   "debut_ms": 4950,
+   "duree_ms": 138
+  },
+  {
+   "texte": "privée",
+   "debut_ms": 5100,
+   "duree_ms": 400
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 5788,
+   "duree_ms": 138
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 5938,
+   "duree_ms": 450
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 6688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "messages",
+   "debut_ms": 6812,
+   "duree_ms": 538
+  },
+  {
+   "texte": "son",
+   "debut_ms": 7575,
+   "duree_ms": 125
+  },
+  {
+   "texte": "argent",
+   "debut_ms": 7712,
+   "duree_ms": 325
+  },
+  {
+   "texte": "mobile",
+   "debut_ms": 8050,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Ne",
+   "debut_ms": 9412,
+   "duree_ms": 175
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 9600,
+   "duree_ms": 350
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 9962,
+   "duree_ms": 288
+  },
+  {
+   "texte": "son",
+   "debut_ms": 10262,
+   "duree_ms": 150
+  },
+  {
+   "texte": "contenu",
+   "debut_ms": 10425,
+   "duree_ms": 438
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 11162,
+   "duree_ms": 100
+  },
+  {
+   "texte": "copie",
+   "debut_ms": 11275,
+   "duree_ms": 288
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 11575,
+   "duree_ms": 288
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 12062,
+   "duree_ms": 88
+  },
+  {
+   "texte": "partage",
+   "debut_ms": 12162,
+   "duree_ms": 400
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 12575,
+   "duree_ms": 300
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sous ton coût, tu perds de l'argent à chaque vente : tu travailles pour rien.",
+ "texte_prononce": "Sous ton coût, tu perds de l'argent à chaque vente : tu travailles pour rien.",
+ "substitutions": [],
+ "duree_ms": 5112,
+ "reperes": [
+  {
+   "texte": "Sous",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 362,
+   "duree_ms": 190
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 566,
+   "duree_ms": 285
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1218,
+   "duree_ms": 163
+  },
+  {
+   "texte": "perds",
+   "debut_ms": 1395,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1612,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 1721,
+   "duree_ms": 367
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2102,
+   "duree_ms": 68
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2183,
+   "duree_ms": 272
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 2468,
+   "duree_ms": 394
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3080,
+   "duree_ms": 122
+  },
+  {
+   "texte": "travailles",
+   "debut_ms": 3216,
+   "duree_ms": 394
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3623,
+   "duree_ms": 190
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 3827,
+   "duree_ms": 326
+  }
+ ]
+}

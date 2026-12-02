@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un légume abîmé ne se vend pas plus cher : il se vend mal, ou pas du tout.",
+ "texte_prononce": "Un légume abîmé ne se vend pas plus cher : il se vend mal, ou pas du tout.",
+ "substitutions": [],
+ "duree_ms": 5160,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 281,
+   "duree_ms": 353
+  },
+  {
+   "texte": "abîmé",
+   "debut_ms": 648,
+   "duree_ms": 326
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 988,
+   "duree_ms": 136
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1137,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 1273,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1422,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1572,
+   "duree_ms": 177
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1762,
+   "duree_ms": 380
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2455,
+   "duree_ms": 122
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2591,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 2754,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 2930,
+   "duree_ms": 326
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3528,
+   "duree_ms": 68
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3610,
+   "duree_ms": 149
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3773,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 3936,
+   "duree_ms": 285
+  }
+ ]
+}

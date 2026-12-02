@@ -1,0 +1,162 @@
+{
+ "scene": "telephone-scene-0101-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un petit kit de tournevis de précision, avec spatules et ventouse, se trouve souvent pour quelques milliers de francs CFA. C'est un exemple : compare chez les vendeurs de ton quartier.",
+ "texte_prononce": "Un petit kit de tournevis de précision, avec spatules et ventouse, se trouve souvent pour quelques milliers de francs CFA. C'est un exemple : compare chez les vendeurs de ton quartier.",
+ "substitutions": [],
+ "duree_ms": 12048,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 281,
+   "duree_ms": 312
+  },
+  {
+   "texte": "kit",
+   "debut_ms": 607,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 838,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tournevis",
+   "debut_ms": 988,
+   "duree_ms": 516
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1517,
+   "duree_ms": 136
+  },
+  {
+   "texte": "précision",
+   "debut_ms": 1667,
+   "duree_ms": 639
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2591,
+   "duree_ms": 272
+  },
+  {
+   "texte": "spatules",
+   "debut_ms": 2876,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3324,
+   "duree_ms": 41
+  },
+  {
+   "texte": "ventouse",
+   "debut_ms": 3379,
+   "duree_ms": 557
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4262,
+   "duree_ms": 122
+  },
+  {
+   "texte": "trouve",
+   "debut_ms": 4398,
+   "duree_ms": 258
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 4670,
+   "duree_ms": 353
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 5036,
+   "duree_ms": 204
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 5254,
+   "duree_ms": 353
+  },
+  {
+   "texte": "milliers",
+   "debut_ms": 5621,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5947,
+   "duree_ms": 149
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 6110,
+   "duree_ms": 217
+  },
+  {
+   "texte": "CFA",
+   "debut_ms": 6341,
+   "duree_ms": 598
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 7880,
+   "duree_ms": 217
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8111,
+   "duree_ms": 136
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 8261,
+   "duree_ms": 625
+  },
+  {
+   "texte": "compare",
+   "debut_ms": 9239,
+   "duree_ms": 394
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 9647,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 9783,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vendeurs",
+   "debut_ms": 9878,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 10245,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 10380,
+   "duree_ms": 149
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 10543,
+   "duree_ms": 571
+  }
+ ]
+}

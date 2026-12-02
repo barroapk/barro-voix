@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0204-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non. Sans étiquette, tu ne sais ni ce qu'il contient, ni la dose, ni le délai à attendre.",
+ "texte_prononce": "Non. Sans étiquette, tu ne sais ni ce qu'il contient, ni la dose, ni le délai à attendre.",
+ "substitutions": [],
+ "duree_ms": 7680,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Sans",
+   "debut_ms": 1413,
+   "duree_ms": 272
+  },
+  {
+   "texte": "étiquette",
+   "debut_ms": 1698,
+   "duree_ms": 652
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2690,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2826,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 2976,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 3125,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3302,
+   "duree_ms": 136
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 3451,
+   "duree_ms": 204
+  },
+  {
+   "texte": "contient",
+   "debut_ms": 3668,
+   "duree_ms": 503
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 4484,
+   "duree_ms": 122
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4620,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dose",
+   "debut_ms": 4755,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 5462,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5598,
+   "duree_ms": 95
+  },
+  {
+   "texte": "délai",
+   "debut_ms": 5707,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6019,
+   "duree_ms": 82
+  },
+  {
+   "texte": "attendre",
+   "debut_ms": 6114,
+   "duree_ms": 625
+  }
+ ]
+}

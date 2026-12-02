@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non, le smartphone est le téléphone entier, avec son grand écran tactile et ses applications.",
+ "texte_prononce": "Non, le smartphone est le téléphone entier, avec son grand écran tactile et ses applications.",
+ "substitutions": [],
+ "duree_ms": 6456,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 380
+  },
+  {
+   "texte": "le",
+   "debut_ms": 797,
+   "duree_ms": 163
+  },
+  {
+   "texte": "smartphone",
+   "debut_ms": 974,
+   "duree_ms": 516
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1504,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1558,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1680,
+   "duree_ms": 462
+  },
+  {
+   "texte": "entier",
+   "debut_ms": 2156,
+   "duree_ms": 408
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2876,
+   "duree_ms": 299
+  },
+  {
+   "texte": "son",
+   "debut_ms": 3189,
+   "duree_ms": 136
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 3338,
+   "duree_ms": 217
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 3569,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tactile",
+   "debut_ms": 3963,
+   "duree_ms": 489
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4466,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4547,
+   "duree_ms": 136
+  },
+  {
+   "texte": "applications",
+   "debut_ms": 4697,
+   "duree_ms": 802
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En changeant de place, tu récoltes mieux, avec moins de traitements.",
+ "texte_prononce": "En changeant de place, tu récoltes mieux, avec moins de traitements.",
+ "substitutions": [],
+ "duree_ms": 4728,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "changeant",
+   "debut_ms": 281,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 648,
+   "duree_ms": 136
+  },
+  {
+   "texte": "place",
+   "debut_ms": 797,
+   "duree_ms": 476
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1449,
+   "duree_ms": 149
+  },
+  {
+   "texte": "récoltes",
+   "debut_ms": 1612,
+   "duree_ms": 448
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 2074,
+   "duree_ms": 326
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2659,
+   "duree_ms": 272
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2944,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3134,
+   "duree_ms": 95
+  },
+  {
+   "texte": "traitements",
+   "debut_ms": 3243,
+   "duree_ms": 530
+  }
+ ]
+}

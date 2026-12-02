@@ -1,0 +1,182 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le même légume, au même endroit, mange toujours la même nourriture, et ses maladies restent dans le sol. Pour la tomate, attends souvent deux à trois ans avant de revenir sur la même planche.",
+ "texte_prononce": "Le même légume, au même endroit, mange toujours la même nourriture, et ses maladies restent dans le sol. Pour la tomate, attends souvent deux à trois ans avant de revenir sur la même planche.",
+ "substitutions": [],
+ "duree_ms": 11328,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "même",
+   "debut_ms": 325,
+   "duree_ms": 212
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 550,
+   "duree_ms": 450
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1275,
+   "duree_ms": 50
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1338,
+   "duree_ms": 188
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 1538,
+   "duree_ms": 388
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 2238,
+   "duree_ms": 212
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 2462,
+   "duree_ms": 338
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2812,
+   "duree_ms": 88
+  },
+  {
+   "texte": "même",
+   "debut_ms": 2912,
+   "duree_ms": 212
+  },
+  {
+   "texte": "nourriture",
+   "debut_ms": 3138,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3975,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4050,
+   "duree_ms": 138
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 4200,
+   "duree_ms": 362
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 4575,
+   "duree_ms": 300
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4888,
+   "duree_ms": 100
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5000,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 5125,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 6400,
+   "duree_ms": 162
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 6688,
+   "duree_ms": 475
+  },
+  {
+   "texte": "attends",
+   "debut_ms": 7400,
+   "duree_ms": 238
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 7650,
+   "duree_ms": 312
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 7975,
+   "duree_ms": 150
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8138,
+   "duree_ms": 88
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 8238,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ans",
+   "debut_ms": 8475,
+   "duree_ms": 175
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 8662,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8888,
+   "duree_ms": 100
+  },
+  {
+   "texte": "revenir",
+   "debut_ms": 9000,
+   "duree_ms": 450
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 9462,
+   "duree_ms": 150
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9625,
+   "duree_ms": 88
+  },
+  {
+   "texte": "même",
+   "debut_ms": 9725,
+   "duree_ms": 175
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 9912,
+   "duree_ms": 550
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les semences font partie des dépenses. La marge, c'est le prix de vente moins le coût de revient.",
+ "texte_prononce": "Les semences font partie des dépenses. La marge, c'est le prix de vente moins le coût de revient.",
+ "substitutions": [],
+ "duree_ms": 6984,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "semences",
+   "debut_ms": 349,
+   "duree_ms": 435
+  },
+  {
+   "texte": "font",
+   "debut_ms": 797,
+   "duree_ms": 163
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 974,
+   "duree_ms": 353
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1341,
+   "duree_ms": 95
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1449,
+   "duree_ms": 707
+  },
+  {
+   "texte": "La",
+   "debut_ms": 3098,
+   "duree_ms": 204
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 3315,
+   "duree_ms": 435
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4035,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4198,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4321,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4524,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 4674,
+   "duree_ms": 272
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 4959,
+   "duree_ms": 204
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5177,
+   "duree_ms": 109
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 5299,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5476,
+   "duree_ms": 95
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 5584,
+   "duree_ms": 462
+  }
+ ]
+}

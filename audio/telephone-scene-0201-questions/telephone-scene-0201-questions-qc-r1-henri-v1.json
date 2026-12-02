@@ -1,0 +1,137 @@
+{
+ "scene": "telephone-scene-0201-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est un travail rapide : un petit prix, par exemple cinq cents à mille francs CFA. Ce n'est qu'un exemple : regarde les prix de ton quartier.",
+ "texte_prononce": "C'est un travail rapide : un petit prix, par exemple cinq cents à mille francs CFA. Ce n'est qu'un exemple : regarde les prix de ton quartier.",
+ "substitutions": [],
+ "duree_ms": 10152,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 322,
+   "duree_ms": 149
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 485,
+   "duree_ms": 394
+  },
+  {
+   "texte": "rapide",
+   "debut_ms": 892,
+   "duree_ms": 516
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1721,
+   "duree_ms": 95
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 1830,
+   "duree_ms": 299
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2142,
+   "duree_ms": 299
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2795,
+   "duree_ms": 177
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 2985,
+   "duree_ms": 476
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 3474,
+   "duree_ms": 177
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 3664,
+   "duree_ms": 353
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4031,
+   "duree_ms": 68
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 4112,
+   "duree_ms": 190
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 4316,
+   "duree_ms": 217
+  },
+  {
+   "texte": "CFA",
+   "debut_ms": 4547,
+   "duree_ms": 584
+  },
+  {
+   "texte": "Ce",
+   "debut_ms": 6073,
+   "duree_ms": 245
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 6332,
+   "duree_ms": 109
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 6454,
+   "duree_ms": 163
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 6630,
+   "duree_ms": 598
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 7554,
+   "duree_ms": 394
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7962,
+   "duree_ms": 122
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 8098,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8302,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 8424,
+   "duree_ms": 149
+  },
+  {
+   "texte": "quartier",
+   "debut_ms": 8587,
+   "duree_ms": 598
+  }
+ ]
+}

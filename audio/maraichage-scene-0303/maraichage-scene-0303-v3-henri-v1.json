@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0303",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "N'oublie pas les petites dépenses : un sachet ici, un taxi-moto là. Une fois additionnées, elles font beaucoup.",
+ "texte_prononce": "N'oublie pas les petites dépenses : un sachet ici, un taxi-moto là. Une fois additionnées, elles font beaucoup.",
+ "substitutions": [],
+ "duree_ms": 7776,
+ "reperes": [
+  {
+   "texte": "N'oublie",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 500,
+   "duree_ms": 112
+  },
+  {
+   "texte": "les",
+   "debut_ms": 625,
+   "duree_ms": 100
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 738,
+   "duree_ms": 288
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1038,
+   "duree_ms": 550
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1812,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sachet",
+   "debut_ms": 1938,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ici",
+   "debut_ms": 2250,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2912,
+   "duree_ms": 62
+  },
+  {
+   "texte": "taxi-moto",
+   "debut_ms": 2988,
+   "duree_ms": 600
+  },
+  {
+   "texte": "là",
+   "debut_ms": 3600,
+   "duree_ms": 250
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 4712,
+   "duree_ms": 200
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 4925,
+   "duree_ms": 200
+  },
+  {
+   "texte": "additionnées",
+   "debut_ms": 5138,
+   "duree_ms": 662
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 6062,
+   "duree_ms": 150
+  },
+  {
+   "texte": "font",
+   "debut_ms": 6225,
+   "duree_ms": 175
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 6412,
+   "duree_ms": 500
+  }
+ ]
+}

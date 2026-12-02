@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0203",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Fais d'abord ton diagnostic : redémarre le téléphone. Un tactile bloqué revient parfois après un simple redémarrage, sans aucune pièce.",
+ "texte_prononce": "Fais d'abord ton diagnostic : redémarre le téléphone. Un tactile bloqué revient parfois après un simple redémarrage, sans aucune pièce.",
+ "substitutions": [],
+ "duree_ms": 9168,
+ "reperes": [
+  {
+   "texte": "Fais",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 312,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 650,
+   "duree_ms": 150
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 812,
+   "duree_ms": 700
+  },
+  {
+   "texte": "redémarre",
+   "debut_ms": 1762,
+   "duree_ms": 425
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2200,
+   "duree_ms": 75
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 2288,
+   "duree_ms": 675
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3825,
+   "duree_ms": 150
+  },
+  {
+   "texte": "tactile",
+   "debut_ms": 3988,
+   "duree_ms": 400
+  },
+  {
+   "texte": "bloqué",
+   "debut_ms": 4400,
+   "duree_ms": 375
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 4788,
+   "duree_ms": 312
+  },
+  {
+   "texte": "parfois",
+   "debut_ms": 5112,
+   "duree_ms": 362
+  },
+  {
+   "texte": "après",
+   "debut_ms": 5488,
+   "duree_ms": 262
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5762,
+   "duree_ms": 100
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 5875,
+   "duree_ms": 362
+  },
+  {
+   "texte": "redémarrage",
+   "debut_ms": 6250,
+   "duree_ms": 688
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 7175,
+   "duree_ms": 175
+  },
+  {
+   "texte": "aucune",
+   "debut_ms": 7362,
+   "duree_ms": 350
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 7725,
+   "duree_ms": 562
+  }
+ ]
+}

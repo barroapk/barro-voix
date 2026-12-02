@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0102-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sur les anciens téléphones, elle s'enlevait à la main, sous un couvercle. Nous verrons la bonne méthode avec les outils.",
+ "texte_prononce": "Sur les anciens téléphones, elle s'enlevait à la main, sous un couvercle. Nous verrons la bonne méthode avec les outils.",
+ "substitutions": [],
+ "duree_ms": 7992,
+ "reperes": [
+  {
+   "texte": "Sur",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "les",
+   "debut_ms": 376,
+   "duree_ms": 82
+  },
+  {
+   "texte": "anciens",
+   "debut_ms": 471,
+   "duree_ms": 353
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 838,
+   "duree_ms": 639
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1748,
+   "duree_ms": 149
+  },
+  {
+   "texte": "s'enlevait",
+   "debut_ms": 1911,
+   "duree_ms": 353
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2278,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2333,
+   "duree_ms": 122
+  },
+  {
+   "texte": "main",
+   "debut_ms": 2468,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 2985,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3121,
+   "duree_ms": 149
+  },
+  {
+   "texte": "couvercle",
+   "debut_ms": 3284,
+   "duree_ms": 652
+  },
+  {
+   "texte": "Nous",
+   "debut_ms": 4878,
+   "duree_ms": 204
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 5095,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5367,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 5503,
+   "duree_ms": 217
+  },
+  {
+   "texte": "méthode",
+   "debut_ms": 5734,
+   "duree_ms": 435
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 6182,
+   "duree_ms": 245
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6440,
+   "duree_ms": 109
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 6562,
+   "duree_ms": 489
+  }
+ ]
+}

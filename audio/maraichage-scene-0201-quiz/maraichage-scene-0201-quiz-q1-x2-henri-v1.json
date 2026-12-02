@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le soir, la fraîcheur de la nuit l'aide à s'installer.",
+ "texte_prononce": "Le soir, la fraîcheur de la nuit l'aide à s'installer.",
+ "substitutions": [],
+ "duree_ms": 4056,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 349,
+   "duree_ms": 421
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1137,
+   "duree_ms": 163
+  },
+  {
+   "texte": "fraîcheur",
+   "debut_ms": 1314,
+   "duree_ms": 448
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1776,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1884,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 1979,
+   "duree_ms": 163
+  },
+  {
+   "texte": "l'aide",
+   "debut_ms": 2156,
+   "duree_ms": 204
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2373,
+   "duree_ms": 68
+  },
+  {
+   "texte": "s'installer",
+   "debut_ms": 2455,
+   "duree_ms": 652
+  }
+ ]
+}

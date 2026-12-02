@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0103",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si le téléphone est brûlant, s'il sent fort ou s'il fume, ne l'ouvre pas : pose-le dehors, sur du sable ou du ciment, loin des gens, et ne respire pas la fumée.",
+ "texte_prononce": "Si le téléphone est brûlant, s'il sent fort ou s'il fume, ne l'ouvre pas : pose-le dehors, sur du sable ou du ciment, loin des gens, et ne respire pas la fumée.",
+ "substitutions": [],
+ "duree_ms": 9624,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "le",
+   "debut_ms": 338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 450,
+   "duree_ms": 475
+  },
+  {
+   "texte": "est",
+   "debut_ms": 938,
+   "duree_ms": 50
+  },
+  {
+   "texte": "brûlant",
+   "debut_ms": 1000,
+   "duree_ms": 388
+  },
+  {
+   "texte": "s'il",
+   "debut_ms": 1725,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 1938,
+   "duree_ms": 162
+  },
+  {
+   "texte": "fort",
+   "debut_ms": 2112,
+   "duree_ms": 250
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2375,
+   "duree_ms": 62
+  },
+  {
+   "texte": "s'il",
+   "debut_ms": 2450,
+   "duree_ms": 225
+  },
+  {
+   "texte": "fume",
+   "debut_ms": 2688,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3288,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'ouvre",
+   "debut_ms": 3388,
+   "duree_ms": 250
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3650,
+   "duree_ms": 225
+  },
+  {
+   "texte": "pose-le",
+   "debut_ms": 4150,
+   "duree_ms": 362
+  },
+  {
+   "texte": "dehors",
+   "debut_ms": 4525,
+   "duree_ms": 400
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 5150,
+   "duree_ms": 150
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 5462,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5775,
+   "duree_ms": 38
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5825,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ciment",
+   "debut_ms": 5962,
+   "duree_ms": 375
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 6650,
+   "duree_ms": 175
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6838,
+   "duree_ms": 138
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 6988,
+   "duree_ms": 238
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7512,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 7588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "respire",
+   "debut_ms": 7700,
+   "duree_ms": 375
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 8088,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8238,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fumée",
+   "debut_ms": 8350,
+   "duree_ms": 412
+  }
+ ]
+}

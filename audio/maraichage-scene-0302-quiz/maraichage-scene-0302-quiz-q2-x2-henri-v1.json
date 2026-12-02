@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En triant tout de suite, tu sauves les beaux légumes.",
+ "texte_prononce": "En triant tout de suite, tu sauves les beaux légumes.",
+ "substitutions": [],
+ "duree_ms": 3960,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "triant",
+   "debut_ms": 295,
+   "duree_ms": 353
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 661,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 838,
+   "duree_ms": 136
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 988,
+   "duree_ms": 394
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1667,
+   "duree_ms": 177
+  },
+  {
+   "texte": "sauves",
+   "debut_ms": 1857,
+   "duree_ms": 258
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2129,
+   "duree_ms": 109
+  },
+  {
+   "texte": "beaux",
+   "debut_ms": 2251,
+   "duree_ms": 163
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2428,
+   "duree_ms": 584
+  }
+ ]
+}

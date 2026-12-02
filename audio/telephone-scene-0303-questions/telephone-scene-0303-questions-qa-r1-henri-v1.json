@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0303-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Rassure-le, et propose-lui de rester pendant la réparation s'il le souhaite. La transparence rassure.",
+ "texte_prononce": "Rassure-le, et propose-lui de rester pendant la réparation s'il le souhaite. La transparence rassure.",
+ "substitutions": [],
+ "duree_ms": 7752,
+ "reperes": [
+  {
+   "texte": "Rassure-le",
+   "debut_ms": 104,
+   "duree_ms": 734
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1205,
+   "duree_ms": 68
+  },
+  {
+   "texte": "propose-lui",
+   "debut_ms": 1286,
+   "duree_ms": 543
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1843,
+   "duree_ms": 122
+  },
+  {
+   "texte": "rester",
+   "debut_ms": 1979,
+   "duree_ms": 367
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 2360,
+   "duree_ms": 285
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2659,
+   "duree_ms": 95
+  },
+  {
+   "texte": "réparation",
+   "debut_ms": 2767,
+   "duree_ms": 611
+  },
+  {
+   "texte": "s'il",
+   "debut_ms": 3392,
+   "duree_ms": 231
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3637,
+   "duree_ms": 136
+  },
+  {
+   "texte": "souhaite",
+   "debut_ms": 3786,
+   "duree_ms": 530
+  },
+  {
+   "texte": "La",
+   "debut_ms": 5258,
+   "duree_ms": 217
+  },
+  {
+   "texte": "transparence",
+   "debut_ms": 5489,
+   "duree_ms": 693
+  },
+  {
+   "texte": "rassure",
+   "debut_ms": 6196,
+   "duree_ms": 611
+  }
+ ]
+}

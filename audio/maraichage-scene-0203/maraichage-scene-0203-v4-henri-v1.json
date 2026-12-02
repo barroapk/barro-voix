@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comme repère, on met souvent deux à trois kilos de fumier décomposé par mètre carré, comme pour le compost.",
+ "texte_prononce": "Comme repère, on met souvent deux à trois kilos de fumier décomposé par mètre carré, comme pour le compost.",
+ "substitutions": [],
+ "duree_ms": 6528,
+ "reperes": [
+  {
+   "texte": "Comme",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 312,
+   "duree_ms": 475
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1038,
+   "duree_ms": 38
+  },
+  {
+   "texte": "met",
+   "debut_ms": 1088,
+   "duree_ms": 138
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1238,
+   "duree_ms": 312
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1562,
+   "duree_ms": 150
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1725,
+   "duree_ms": 75
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1812,
+   "duree_ms": 225
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 2050,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 2462,
+   "duree_ms": 275
+  },
+  {
+   "texte": "décomposé",
+   "debut_ms": 2750,
+   "duree_ms": 562
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3325,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 3512,
+   "duree_ms": 275
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 3800,
+   "duree_ms": 362
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 4488,
+   "duree_ms": 225
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4725,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4888,
+   "duree_ms": 62
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 4962,
+   "duree_ms": 688
+  }
+ ]
+}

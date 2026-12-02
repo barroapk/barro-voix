@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le ruban isolant protège des courts-circuits : c'est un bon geste.",
+ "texte_prononce": "Le ruban isolant protège des courts-circuits : c'est un bon geste.",
+ "substitutions": [],
+ "duree_ms": 4656,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ruban",
+   "debut_ms": 322,
+   "duree_ms": 299
+  },
+  {
+   "texte": "isolant",
+   "debut_ms": 634,
+   "duree_ms": 394
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 1042,
+   "duree_ms": 421
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1477,
+   "duree_ms": 122
+  },
+  {
+   "texte": "courts-circuits",
+   "debut_ms": 1612,
+   "duree_ms": 707
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2591,
+   "duree_ms": 149
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2754,
+   "duree_ms": 177
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 2944,
+   "duree_ms": 163
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 3121,
+   "duree_ms": 584
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si elle est encore humide, tu peux attendre.",
+ "texte_prononce": "Si elle est encore humide, tu peux attendre.",
+ "substitutions": [],
+ "duree_ms": 3456,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 376,
+   "duree_ms": 82
+  },
+  {
+   "texte": "est",
+   "debut_ms": 471,
+   "duree_ms": 54
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 539,
+   "duree_ms": 340
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 892,
+   "duree_ms": 408
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1558,
+   "duree_ms": 149
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 1721,
+   "duree_ms": 163
+  },
+  {
+   "texte": "attendre",
+   "debut_ms": 1898,
+   "duree_ms": 611
+  }
+ ]
+}

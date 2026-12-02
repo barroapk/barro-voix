@@ -1,0 +1,32 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu donnes le devis.",
+ "texte_prononce": "Tu donnes le devis.",
+ "substitutions": [],
+ "duree_ms": 2040,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "donnes",
+   "debut_ms": 308,
+   "duree_ms": 217
+  },
+  {
+   "texte": "le",
+   "debut_ms": 539,
+   "duree_ms": 109
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 661,
+   "duree_ms": 435
+  }
+ ]
+}

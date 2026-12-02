@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce n'est qu'un exemple : refais le calcul avec tes vrais prix.",
+ "texte_prononce": "Ce n'est qu'un exemple : refais le calcul avec tes vrais prix.",
+ "substitutions": [],
+ "duree_ms": 4392,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 349,
+   "duree_ms": 109
+  },
+  {
+   "texte": "qu'un",
+   "debut_ms": 471,
+   "duree_ms": 163
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 648,
+   "duree_ms": 598
+  },
+  {
+   "texte": "refais",
+   "debut_ms": 1545,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1830,
+   "duree_ms": 122
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 1966,
+   "duree_ms": 476
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2455,
+   "duree_ms": 231
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2699,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vrais",
+   "debut_ms": 2862,
+   "duree_ms": 204
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3080,
+   "duree_ms": 353
+  }
+ ]
+}

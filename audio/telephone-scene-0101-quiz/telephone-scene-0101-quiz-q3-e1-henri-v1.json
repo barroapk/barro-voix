@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que dis-tu au client sur la pièce ?",
+ "texte_prononce": "Que dis-tu au client sur la pièce ?",
+ "substitutions": [],
+ "duree_ms": 2688,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "dis-tu",
+   "debut_ms": 275,
+   "duree_ms": 300
+  },
+  {
+   "texte": "au",
+   "debut_ms": 588,
+   "duree_ms": 62
+  },
+  {
+   "texte": "client",
+   "debut_ms": 662,
+   "duree_ms": 325
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1000,
+   "duree_ms": 150
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1162,
+   "duree_ms": 88
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1262,
+   "duree_ms": 562
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Brûler la paille ne protège rien : le paillage, c'est laisser la paille couvrir le sol.",
+ "texte_prononce": "Brûler la paille ne protège rien : le paillage, c'est laisser la paille couvrir le sol.",
+ "substitutions": [],
+ "duree_ms": 5760,
+ "reperes": [
+  {
+   "texte": "Brûler",
+   "debut_ms": 104,
+   "duree_ms": 394
+  },
+  {
+   "texte": "la",
+   "debut_ms": 512,
+   "duree_ms": 136
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 661,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 906,
+   "duree_ms": 109
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 1028,
+   "duree_ms": 408
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1449,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2020,
+   "duree_ms": 136
+  },
+  {
+   "texte": "paillage",
+   "debut_ms": 2170,
+   "duree_ms": 571
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2998,
+   "duree_ms": 149
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 3161,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3474,
+   "duree_ms": 95
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 3583,
+   "duree_ms": 231
+  },
+  {
+   "texte": "couvrir",
+   "debut_ms": 3827,
+   "duree_ms": 394
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4235,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 4371,
+   "duree_ms": 448
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On teste l'image, la lumière et le tactile partout.",
+ "texte_prononce": "On teste l'image, la lumière et le tactile partout.",
+ "substitutions": [],
+ "duree_ms": 4200,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "teste",
+   "debut_ms": 281,
+   "duree_ms": 326
+  },
+  {
+   "texte": "l'image",
+   "debut_ms": 621,
+   "duree_ms": 543
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1504,
+   "duree_ms": 122
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 1640,
+   "duree_ms": 476
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2129,
+   "duree_ms": 41
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2183,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tactile",
+   "debut_ms": 2333,
+   "duree_ms": 408
+  },
+  {
+   "texte": "partout",
+   "debut_ms": 2754,
+   "duree_ms": 489
+  }
+ ]
+}

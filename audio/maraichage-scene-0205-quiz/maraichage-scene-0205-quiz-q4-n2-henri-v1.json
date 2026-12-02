@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tu attends d'avoir le temps, tu n'écris jamais. Quelques minutes le soir suffisent.",
+ "texte_prononce": "Si tu attends d'avoir le temps, tu n'écris jamais. Quelques minutes le soir suffisent.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 362,
+   "duree_ms": 163
+  },
+  {
+   "texte": "attends",
+   "debut_ms": 539,
+   "duree_ms": 258
+  },
+  {
+   "texte": "d'avoir",
+   "debut_ms": 811,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1123,
+   "duree_ms": 136
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 1273,
+   "duree_ms": 272
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1871,
+   "duree_ms": 122
+  },
+  {
+   "texte": "n'écris",
+   "debut_ms": 2007,
+   "duree_ms": 353
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 2373,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Quelques",
+   "debut_ms": 3777,
+   "duree_ms": 394
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 4185,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4565,
+   "duree_ms": 136
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 4715,
+   "duree_ms": 272
+  },
+  {
+   "texte": "suffisent",
+   "debut_ms": 5000,
+   "duree_ms": 625
+  }
+ ]
+}

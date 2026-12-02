@@ -1,0 +1,27 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'écartement, c'est quoi ?",
+ "texte_prononce": "L'écartement, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 2424,
+ "reperes": [
+  {
+   "texte": "L'écartement",
+   "debut_ms": 100,
+   "duree_ms": 750
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1238,
+   "duree_ms": 312
+  }
+ ]
+}

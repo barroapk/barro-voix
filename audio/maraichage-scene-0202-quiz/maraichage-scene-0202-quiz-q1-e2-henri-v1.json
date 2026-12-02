@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quelle est la meilleure heure pour arroser ?",
+ "texte_prononce": "Quelle est la meilleure heure pour arroser ?",
+ "substitutions": [],
+ "duree_ms": 2520,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "est",
+   "debut_ms": 325,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 362,
+   "duree_ms": 100
+  },
+  {
+   "texte": "meilleure",
+   "debut_ms": 475,
+   "duree_ms": 312
+  },
+  {
+   "texte": "heure",
+   "debut_ms": 800,
+   "duree_ms": 175
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 988,
+   "duree_ms": 175
+  },
+  {
+   "texte": "arroser",
+   "debut_ms": 1175,
+   "duree_ms": 462
+  }
+ ]
+}

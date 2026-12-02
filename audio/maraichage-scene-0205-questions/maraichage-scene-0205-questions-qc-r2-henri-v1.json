@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0205-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Range-le dans un sac plastique, à l'abri de l'eau et des termites.",
+ "texte_prononce": "Range-le dans un sac plastique, à l'abri de l'eau et des termites.",
+ "substitutions": [],
+ "duree_ms": 4536,
+ "reperes": [
+  {
+   "texte": "Range-le",
+   "debut_ms": 104,
+   "duree_ms": 503
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 621,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 757,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sac",
+   "debut_ms": 933,
+   "duree_ms": 245
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 1191,
+   "duree_ms": 571
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2047,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'abri",
+   "debut_ms": 2102,
+   "duree_ms": 299
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2414,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2550,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2740,
+   "duree_ms": 54
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2808,
+   "duree_ms": 122
+  },
+  {
+   "texte": "termites",
+   "debut_ms": 2944,
+   "duree_ms": 639
+  }
+ ]
+}

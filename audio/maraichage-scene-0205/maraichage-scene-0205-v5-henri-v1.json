@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deuxième partie : les dépenses. Note chaque franc dépensé : semences, fumier, sacs, transport, location de la parcelle.",
+ "texte_prononce": "Deuxième partie : les dépenses. Note chaque franc dépensé : semences, fumier, sacs, transport, location de la parcelle.",
+ "substitutions": [],
+ "duree_ms": 9432,
+ "reperes": [
+  {
+   "texte": "Deuxième",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 562,
+   "duree_ms": 462
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1438,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Note",
+   "debut_ms": 2938,
+   "duree_ms": 288
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3238,
+   "duree_ms": 238
+  },
+  {
+   "texte": "franc",
+   "debut_ms": 3488,
+   "duree_ms": 188
+  },
+  {
+   "texte": "dépensé",
+   "debut_ms": 3688,
+   "duree_ms": 562
+  },
+  {
+   "texte": "semences",
+   "debut_ms": 4450,
+   "duree_ms": 525
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 5225,
+   "duree_ms": 438
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 5950,
+   "duree_ms": 362
+  },
+  {
+   "texte": "transport",
+   "debut_ms": 6488,
+   "duree_ms": 612
+  },
+  {
+   "texte": "location",
+   "debut_ms": 7312,
+   "duree_ms": 438
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7762,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7862,
+   "duree_ms": 75
+  },
+  {
+   "texte": "parcelle",
+   "debut_ms": 7950,
+   "duree_ms": 600
+  }
+ ]
+}

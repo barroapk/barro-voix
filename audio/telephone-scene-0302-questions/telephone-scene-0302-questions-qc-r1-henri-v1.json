@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0302-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Arrête-toi et appelle le client. Explique la nouvelle panne et donne un nouveau devis.",
+ "texte_prononce": "Arrête-toi et appelle le client. Explique la nouvelle panne et donne un nouveau devis.",
+ "substitutions": [],
+ "duree_ms": 6168,
+ "reperes": [
+  {
+   "texte": "Arrête-toi",
+   "debut_ms": 104,
+   "duree_ms": 611
+  },
+  {
+   "texte": "et",
+   "debut_ms": 729,
+   "duree_ms": 68
+  },
+  {
+   "texte": "appelle",
+   "debut_ms": 811,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1137,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1273,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Explique",
+   "debut_ms": 2677,
+   "duree_ms": 571
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3261,
+   "duree_ms": 109
+  },
+  {
+   "texte": "nouvelle",
+   "debut_ms": 3383,
+   "duree_ms": 380
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 3777,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4062,
+   "duree_ms": 68
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 4144,
+   "duree_ms": 245
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4402,
+   "duree_ms": 54
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 4470,
+   "duree_ms": 285
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 4769,
+   "duree_ms": 462
+  }
+ ]
+}

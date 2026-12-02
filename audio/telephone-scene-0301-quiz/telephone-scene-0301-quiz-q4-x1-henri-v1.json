@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0301-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une batterie au lithium abîmée peut chauffer et prendre feu.",
+ "texte_prononce": "Une batterie au lithium abîmée peut chauffer et prendre feu.",
+ "substitutions": [],
+ "duree_ms": 4080,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 362,
+   "duree_ms": 408
+  },
+  {
+   "texte": "au",
+   "debut_ms": 784,
+   "duree_ms": 54
+  },
+  {
+   "texte": "lithium",
+   "debut_ms": 852,
+   "duree_ms": 408
+  },
+  {
+   "texte": "abîmée",
+   "debut_ms": 1273,
+   "duree_ms": 353
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1640,
+   "duree_ms": 190
+  },
+  {
+   "texte": "chauffer",
+   "debut_ms": 1843,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2265,
+   "duree_ms": 82
+  },
+  {
+   "texte": "prendre",
+   "debut_ms": 2360,
+   "duree_ms": 408
+  },
+  {
+   "texte": "feu",
+   "debut_ms": 2781,
+   "duree_ms": 340
+  }
+ ]
+}

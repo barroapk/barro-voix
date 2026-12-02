@@ -1,0 +1,142 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une cliente apporte un téléphone à l'écran cassé. Avant de commencer, Issa lui dit le prix, et il lui montre la pièce neuve qu'il va poser.",
+ "texte_prononce": "Une cliente apporte un téléphone à l'écran cassé. Avant de commencer, Issa lui dit le prix, et il lui montre la pièce neuve qu'il va poser.",
+ "substitutions": [],
+ "duree_ms": 8616,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cliente",
+   "debut_ms": 312,
+   "duree_ms": 400
+  },
+  {
+   "texte": "apporte",
+   "debut_ms": 725,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1075,
+   "duree_ms": 50
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1138,
+   "duree_ms": 525
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1675,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 1725,
+   "duree_ms": 300
+  },
+  {
+   "texte": "cassé",
+   "debut_ms": 2038,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Avant",
+   "debut_ms": 3375,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3662,
+   "duree_ms": 112
+  },
+  {
+   "texte": "commencer",
+   "debut_ms": 3788,
+   "duree_ms": 538
+  },
+  {
+   "texte": "Issa",
+   "debut_ms": 4550,
+   "duree_ms": 238
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 4800,
+   "duree_ms": 125
+  },
+  {
+   "texte": "dit",
+   "debut_ms": 4938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5050,
+   "duree_ms": 112
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 5175,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5750,
+   "duree_ms": 62
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5825,
+   "duree_ms": 112
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 5950,
+   "duree_ms": 125
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 6088,
+   "duree_ms": 275
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 6488,
+   "duree_ms": 275
+  },
+  {
+   "texte": "neuve",
+   "debut_ms": 6775,
+   "duree_ms": 225
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 7012,
+   "duree_ms": 175
+  },
+  {
+   "texte": "va",
+   "debut_ms": 7200,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poser",
+   "debut_ms": 7312,
+   "duree_ms": 425
+  }
+ ]
+}

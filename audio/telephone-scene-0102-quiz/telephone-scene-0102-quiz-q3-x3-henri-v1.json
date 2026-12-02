@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle est fine : on la débranche doucement.",
+ "texte_prononce": "Elle est fine : on la débranche doucement.",
+ "substitutions": [],
+ "duree_ms": 3216,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "est",
+   "debut_ms": 335,
+   "duree_ms": 54
+  },
+  {
+   "texte": "fine",
+   "debut_ms": 403,
+   "duree_ms": 394
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1055,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1110,
+   "duree_ms": 109
+  },
+  {
+   "texte": "débranche",
+   "debut_ms": 1232,
+   "duree_ms": 462
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 1708,
+   "duree_ms": 557
+  }
+ ]
+}

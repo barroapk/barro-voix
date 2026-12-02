@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si on ne t'entend plus, on pense d'abord au micro.",
+ "texte_prononce": "Si on ne t'entend plus, on pense d'abord au micro.",
+ "substitutions": [],
+ "duree_ms": 3792,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "on",
+   "debut_ms": 376,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 444,
+   "duree_ms": 109
+  },
+  {
+   "texte": "t'entend",
+   "debut_ms": 566,
+   "duree_ms": 312
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 892,
+   "duree_ms": 285
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1490,
+   "duree_ms": 82
+  },
+  {
+   "texte": "pense",
+   "debut_ms": 1585,
+   "duree_ms": 272
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 1871,
+   "duree_ms": 380
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2265,
+   "duree_ms": 41
+  },
+  {
+   "texte": "micro",
+   "debut_ms": 2319,
+   "duree_ms": 516
+  }
+ ]
+}

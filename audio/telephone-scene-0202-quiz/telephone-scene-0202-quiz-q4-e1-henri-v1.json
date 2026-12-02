@@ -1,0 +1,37 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que faire de l'ancienne batterie ?",
+ "texte_prononce": "Que faire de l'ancienne batterie ?",
+ "substitutions": [],
+ "duree_ms": 2328,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 288,
+   "duree_ms": 212
+  },
+  {
+   "texte": "de",
+   "debut_ms": 512,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'ancienne",
+   "debut_ms": 612,
+   "duree_ms": 375
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1000,
+   "duree_ms": 450
+  }
+ ]
+}

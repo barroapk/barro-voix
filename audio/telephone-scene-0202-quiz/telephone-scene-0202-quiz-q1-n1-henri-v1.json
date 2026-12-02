@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le son n'a rien à voir avec la batterie. Une batterie gonflée pousse la coque ou l'écran.",
+ "texte_prononce": "Le son n'a rien à voir avec la batterie. Une batterie gonflée pousse la coque ou l'écran.",
+ "substitutions": [],
+ "duree_ms": 6312,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "son",
+   "debut_ms": 376,
+   "duree_ms": 163
+  },
+  {
+   "texte": "n'a",
+   "debut_ms": 553,
+   "duree_ms": 109
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 675,
+   "duree_ms": 231
+  },
+  {
+   "texte": "à",
+   "debut_ms": 920,
+   "duree_ms": 109
+  },
+  {
+   "texte": "voir",
+   "debut_ms": 1042,
+   "duree_ms": 231
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1286,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1517,
+   "duree_ms": 95
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1626,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 3030,
+   "duree_ms": 245
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 3288,
+   "duree_ms": 353
+  },
+  {
+   "texte": "gonflée",
+   "debut_ms": 3655,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pousse",
+   "debut_ms": 4130,
+   "duree_ms": 231
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4375,
+   "duree_ms": 136
+  },
+  {
+   "texte": "coque",
+   "debut_ms": 4524,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4823,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 4891,
+   "duree_ms": 476
+  }
+ ]
+}

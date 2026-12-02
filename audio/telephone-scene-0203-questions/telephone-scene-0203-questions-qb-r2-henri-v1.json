@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0203-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Au début, change le bloc entier : c'est plus sûr pour toi et pour le client.",
+ "texte_prononce": "Au début, change le bloc entier : c'est plus sûr pour toi et pour le client.",
+ "substitutions": [],
+ "duree_ms": 5280,
+ "reperes": [
+  {
+   "texte": "Au",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "début",
+   "debut_ms": 295,
+   "duree_ms": 367
+  },
+  {
+   "texte": "change",
+   "debut_ms": 947,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1259,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bloc",
+   "debut_ms": 1395,
+   "duree_ms": 258
+  },
+  {
+   "texte": "entier",
+   "debut_ms": 1667,
+   "duree_ms": 408
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2373,
+   "duree_ms": 163
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2550,
+   "duree_ms": 217
+  },
+  {
+   "texte": "sûr",
+   "debut_ms": 2781,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3053,
+   "duree_ms": 204
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 3270,
+   "duree_ms": 245
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3528,
+   "duree_ms": 54
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3596,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3786,
+   "duree_ms": 82
+  },
+  {
+   "texte": "client",
+   "debut_ms": 3882,
+   "duree_ms": 462
+  }
+ ]
+}

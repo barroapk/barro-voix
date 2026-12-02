@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0201-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vérifie aussi la profondeur : une graine trop enterrée n'arrive pas à sortir.",
+ "texte_prononce": "Vérifie aussi la profondeur : une graine trop enterrée n'arrive pas à sortir.",
+ "substitutions": [],
+ "duree_ms": 5520,
+ "reperes": [
+  {
+   "texte": "Vérifie",
+   "debut_ms": 104,
+   "duree_ms": 557
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 675,
+   "duree_ms": 272
+  },
+  {
+   "texte": "la",
+   "debut_ms": 960,
+   "duree_ms": 109
+  },
+  {
+   "texte": "profondeur",
+   "debut_ms": 1083,
+   "duree_ms": 720
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2156,
+   "duree_ms": 109
+  },
+  {
+   "texte": "graine",
+   "debut_ms": 2278,
+   "duree_ms": 272
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 2564,
+   "duree_ms": 204
+  },
+  {
+   "texte": "enterrée",
+   "debut_ms": 2781,
+   "duree_ms": 408
+  },
+  {
+   "texte": "n'arrive",
+   "debut_ms": 3202,
+   "duree_ms": 353
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3569,
+   "duree_ms": 163
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3746,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sortir",
+   "debut_ms": 3895,
+   "duree_ms": 666
+  }
+ ]
+}

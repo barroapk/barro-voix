@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde ce jeune réparateur. Une cliente arrive au comptoir : son téléphone ne charge plus depuis deux jours.",
+ "texte_prononce": "Regarde ce jeune réparateur. Une cliente arrive au comptoir : son téléphone ne charge plus depuis deux jours.",
+ "substitutions": [],
+ "duree_ms": 7464,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 588,
+   "duree_ms": 150
+  },
+  {
+   "texte": "jeune",
+   "debut_ms": 750,
+   "duree_ms": 212
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 975,
+   "duree_ms": 838
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 2688,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cliente",
+   "debut_ms": 2900,
+   "duree_ms": 412
+  },
+  {
+   "texte": "arrive",
+   "debut_ms": 3325,
+   "duree_ms": 225
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3562,
+   "duree_ms": 50
+  },
+  {
+   "texte": "comptoir",
+   "debut_ms": 3625,
+   "duree_ms": 525
+  },
+  {
+   "texte": "son",
+   "debut_ms": 4425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4550,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5038,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 5175,
+   "duree_ms": 325
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5512,
+   "duree_ms": 162
+  },
+  {
+   "texte": "depuis",
+   "debut_ms": 5688,
+   "duree_ms": 262
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5962,
+   "duree_ms": 138
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 6112,
+   "duree_ms": 475
+  }
+ ]
+}

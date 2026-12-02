@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "fin_parfait-2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est un sans-faute ! Je suis content de toi.",
+ "texte_prononce": "C'est un sans-faute ! Je suis content de toi.",
+ "substitutions": [],
+ "duree_ms": 4056,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 300,
+   "duree_ms": 162
+  },
+  {
+   "texte": "sans-faute",
+   "debut_ms": 475,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Je",
+   "debut_ms": 1975,
+   "duree_ms": 212
+  },
+  {
+   "texte": "suis",
+   "debut_ms": 2200,
+   "duree_ms": 150
+  },
+  {
+   "texte": "content",
+   "debut_ms": 2362,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2688,
+   "duree_ms": 125
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 2825,
+   "duree_ms": 350
+  }
+ ]
+}

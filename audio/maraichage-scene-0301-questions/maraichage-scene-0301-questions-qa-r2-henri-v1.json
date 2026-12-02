@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0301-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Puis garde les légumes à l'ombre, au frais et à l'air, toute la nuit.",
+ "texte_prononce": "Puis garde les légumes à l'ombre, au frais et à l'air, toute la nuit.",
+ "substitutions": [],
+ "duree_ms": 4656,
+ "reperes": [
+  {
+   "texte": "Puis",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 322,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 634,
+   "duree_ms": 95
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 743,
+   "duree_ms": 367
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1123,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1191,
+   "duree_ms": 367
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1803,
+   "duree_ms": 68
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 1884,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2170,
+   "duree_ms": 82
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2265,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 2333,
+   "duree_ms": 353
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 2998,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3229,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 3324,
+   "duree_ms": 380
+  }
+ ]
+}

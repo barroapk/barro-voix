@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce sont des exemples : refais le calcul avec tes propres prix.",
+ "texte_prononce": "Ce sont des exemples : refais le calcul avec tes propres prix.",
+ "substitutions": [],
+ "duree_ms": 4536,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 362,
+   "duree_ms": 149
+  },
+  {
+   "texte": "des",
+   "debut_ms": 526,
+   "duree_ms": 109
+  },
+  {
+   "texte": "exemples",
+   "debut_ms": 648,
+   "duree_ms": 652
+  },
+  {
+   "texte": "refais",
+   "debut_ms": 1612,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1925,
+   "duree_ms": 122
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 2061,
+   "duree_ms": 489
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2564,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2781,
+   "duree_ms": 122
+  },
+  {
+   "texte": "propres",
+   "debut_ms": 2917,
+   "duree_ms": 326
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3257,
+   "duree_ms": 340
+  }
+ ]
+}

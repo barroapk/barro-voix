@@ -1,0 +1,122 @@
+{
+ "scene": "telephone-scene-0203-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il existe plusieurs qualités d'écran, à des prix différents. Une copie coûte moins, mais l'image ou le tactile peuvent être moins bons.",
+ "texte_prononce": "Il existe plusieurs qualités d'écran, à des prix différents. Une copie coûte moins, mais l'image ou le tactile peuvent être moins bons.",
+ "substitutions": [],
+ "duree_ms": 8976,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "existe",
+   "debut_ms": 322,
+   "duree_ms": 435
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 770,
+   "duree_ms": 462
+  },
+  {
+   "texte": "qualités",
+   "debut_ms": 1246,
+   "duree_ms": 435
+  },
+  {
+   "texte": "d'écran",
+   "debut_ms": 1694,
+   "duree_ms": 462
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2387,
+   "duree_ms": 68
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2468,
+   "duree_ms": 136
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2618,
+   "duree_ms": 190
+  },
+  {
+   "texte": "différents",
+   "debut_ms": 2822,
+   "duree_ms": 557
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 4321,
+   "duree_ms": 231
+  },
+  {
+   "texte": "copie",
+   "debut_ms": 4565,
+   "duree_ms": 326
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 4905,
+   "duree_ms": 272
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 5190,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 5856,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'image",
+   "debut_ms": 5978,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6386,
+   "duree_ms": 68
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6467,
+   "duree_ms": 109
+  },
+  {
+   "texte": "tactile",
+   "debut_ms": 6590,
+   "duree_ms": 435
+  },
+  {
+   "texte": "peuvent",
+   "debut_ms": 7038,
+   "duree_ms": 204
+  },
+  {
+   "texte": "être",
+   "debut_ms": 7255,
+   "duree_ms": 285
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 7554,
+   "duree_ms": 204
+  },
+  {
+   "texte": "bons",
+   "debut_ms": 7772,
+   "duree_ms": 258
+  }
+ ]
+}

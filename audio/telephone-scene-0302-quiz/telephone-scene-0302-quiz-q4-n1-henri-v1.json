@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La garantie couvre la pièce changée et la même panne, pas un téléphone tombé ou mouillé.",
+ "texte_prononce": "La garantie couvre la pièce changée et la même panne, pas un téléphone tombé ou mouillé.",
+ "substitutions": [],
+ "duree_ms": 5688,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 308,
+   "duree_ms": 476
+  },
+  {
+   "texte": "couvre",
+   "debut_ms": 797,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1123,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1259,
+   "duree_ms": 258
+  },
+  {
+   "texte": "changée",
+   "debut_ms": 1531,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1939,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1993,
+   "duree_ms": 109
+  },
+  {
+   "texte": "même",
+   "debut_ms": 2115,
+   "duree_ms": 245
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 2373,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3093,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3229,
+   "duree_ms": 95
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3338,
+   "duree_ms": 503
+  },
+  {
+   "texte": "tombé",
+   "debut_ms": 3854,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4208,
+   "duree_ms": 68
+  },
+  {
+   "texte": "mouillé",
+   "debut_ms": 4289,
+   "duree_ms": 448
+  }
+ ]
+}

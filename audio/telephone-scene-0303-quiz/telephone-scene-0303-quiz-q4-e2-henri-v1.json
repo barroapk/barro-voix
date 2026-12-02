@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le cahier des réparations sert à noter quoi ?",
+ "texte_prononce": "Le cahier des réparations sert à noter quoi ?",
+ "substitutions": [],
+ "duree_ms": 3000,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 312,
+   "duree_ms": 262
+  },
+  {
+   "texte": "des",
+   "debut_ms": 588,
+   "duree_ms": 88
+  },
+  {
+   "texte": "réparations",
+   "debut_ms": 688,
+   "duree_ms": 562
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 1262,
+   "duree_ms": 225
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1500,
+   "duree_ms": 25
+  },
+  {
+   "texte": "noter",
+   "debut_ms": 1538,
+   "duree_ms": 262
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1812,
+   "duree_ms": 312
+  }
+ ]
+}

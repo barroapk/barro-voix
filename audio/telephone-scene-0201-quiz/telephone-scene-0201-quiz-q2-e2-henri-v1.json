@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel outil utiliser pour nettoyer la prise de charge ?",
+ "texte_prononce": "Quel outil utiliser pour nettoyer la prise de charge ?",
+ "substitutions": [],
+ "duree_ms": 3456,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "outil",
+   "debut_ms": 325,
+   "duree_ms": 238
+  },
+  {
+   "texte": "utiliser",
+   "debut_ms": 575,
+   "duree_ms": 475
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1062,
+   "duree_ms": 162
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 1238,
+   "duree_ms": 388
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1638,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prise",
+   "debut_ms": 1750,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2000,
+   "duree_ms": 138
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 2150,
+   "duree_ms": 438
+  }
+ ]
+}

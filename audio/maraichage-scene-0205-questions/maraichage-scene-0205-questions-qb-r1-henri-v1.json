@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0205-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Oui, note-les aussi, avec leur prix au marché : ils font partie de ce que ton jardin te rapporte.",
+ "texte_prononce": "Oui, note-les aussi, avec leur prix au marché : ils font partie de ce que ton jardin te rapporte.",
+ "substitutions": [],
+ "duree_ms": 6888,
+ "reperes": [
+  {
+   "texte": "Oui",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "note-les",
+   "debut_ms": 757,
+   "duree_ms": 380
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 1151,
+   "duree_ms": 448
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1925,
+   "duree_ms": 299
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 2238,
+   "duree_ms": 163
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2414,
+   "duree_ms": 204
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2632,
+   "duree_ms": 54
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 2699,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 3501,
+   "duree_ms": 109
+  },
+  {
+   "texte": "font",
+   "debut_ms": 3623,
+   "duree_ms": 149
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 3786,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4140,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4289,
+   "duree_ms": 122
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4425,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4574,
+   "duree_ms": 136
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 4724,
+   "duree_ms": 408
+  },
+  {
+   "texte": "te",
+   "debut_ms": 5145,
+   "duree_ms": 122
+  },
+  {
+   "texte": "rapporte",
+   "debut_ms": 5281,
+   "duree_ms": 652
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, prépare ta boîte en métal avec du sable, et achète un rouleau de ruban isolant. Dans la prochaine leçon, nous changerons un écran cassé.",
+ "texte_prononce": "Avant la prochaine leçon, prépare ta boîte en métal avec du sable, et achète un rouleau de ruban isolant. Dans la prochaine leçon, nous changerons un écran cassé.",
+ "substitutions": [],
+ "duree_ms": 9864,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 375
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 1575,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 1925,
+   "duree_ms": 125
+  },
+  {
+   "texte": "boîte",
+   "debut_ms": 2062,
+   "duree_ms": 262
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2338,
+   "duree_ms": 62
+  },
+  {
+   "texte": "métal",
+   "debut_ms": 2412,
+   "duree_ms": 350
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2775,
+   "duree_ms": 212
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3000,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 3150,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3775,
+   "duree_ms": 62
+  },
+  {
+   "texte": "achète",
+   "debut_ms": 3850,
+   "duree_ms": 325
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4188,
+   "duree_ms": 62
+  },
+  {
+   "texte": "rouleau",
+   "debut_ms": 4262,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4538,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ruban",
+   "debut_ms": 4662,
+   "duree_ms": 288
+  },
+  {
+   "texte": "isolant",
+   "debut_ms": 4962,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 6275,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6475,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 6575,
+   "duree_ms": 362
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6950,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "changerons",
+   "debut_ms": 7700,
+   "duree_ms": 412
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8125,
+   "duree_ms": 62
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 8200,
+   "duree_ms": 325
+  },
+  {
+   "texte": "cassé",
+   "debut_ms": 8538,
+   "duree_ms": 450
+  }
+ ]
+}

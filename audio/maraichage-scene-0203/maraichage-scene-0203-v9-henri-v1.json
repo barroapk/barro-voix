@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Troisième règle : l'association de cultures, c'est faire pousser ensemble, sur la même planche, des légumes qui s'aident.",
+ "texte_prononce": "Troisième règle : l'association de cultures, c'est faire pousser ensemble, sur la même planche, des légumes qui s'aident.",
+ "substitutions": [],
+ "duree_ms": 7320,
+ "reperes": [
+  {
+   "texte": "Troisième",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 575,
+   "duree_ms": 338
+  },
+  {
+   "texte": "l'association",
+   "debut_ms": 1200,
+   "duree_ms": 625
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1838,
+   "duree_ms": 100
+  },
+  {
+   "texte": "cultures",
+   "debut_ms": 1950,
+   "duree_ms": 550
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2775,
+   "duree_ms": 138
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2925,
+   "duree_ms": 212
+  },
+  {
+   "texte": "pousser",
+   "debut_ms": 3150,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 3475,
+   "duree_ms": 488
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4412,
+   "duree_ms": 88
+  },
+  {
+   "texte": "même",
+   "debut_ms": 4512,
+   "duree_ms": 188
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 4712,
+   "duree_ms": 462
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5375,
+   "duree_ms": 125
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 5512,
+   "duree_ms": 325
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5850,
+   "duree_ms": 162
+  },
+  {
+   "texte": "s'aident",
+   "debut_ms": 6025,
+   "duree_ms": 425
+  }
+ ]
+}

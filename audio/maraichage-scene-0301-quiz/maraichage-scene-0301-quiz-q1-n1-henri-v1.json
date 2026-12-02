@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trop tôt : une tomate petite et verte n'a pas fini de grandir, elle reste sans goût.",
+ "texte_prononce": "Trop tôt : une tomate petite et verte n'a pas fini de grandir, elle reste sans goût.",
+ "substitutions": [],
+ "duree_ms": 5832,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 390,
+   "duree_ms": 312
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1042,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 1191,
+   "duree_ms": 394
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 1599,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1993,
+   "duree_ms": 54
+  },
+  {
+   "texte": "verte",
+   "debut_ms": 2061,
+   "duree_ms": 367
+  },
+  {
+   "texte": "n'a",
+   "debut_ms": 2441,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2604,
+   "duree_ms": 149
+  },
+  {
+   "texte": "fini",
+   "debut_ms": 2767,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3066,
+   "duree_ms": 109
+  },
+  {
+   "texte": "grandir",
+   "debut_ms": 3189,
+   "duree_ms": 543
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 3949,
+   "duree_ms": 109
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 4072,
+   "duree_ms": 326
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 4411,
+   "duree_ms": 163
+  },
+  {
+   "texte": "goût",
+   "debut_ms": 4588,
+   "duree_ms": 285
+  }
+ ]
+}

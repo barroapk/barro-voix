@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Reste proche d'eux, avec des légumes plus beaux.",
+ "texte_prononce": "Reste proche d'eux, avec des légumes plus beaux.",
+ "substitutions": [],
+ "duree_ms": 3672,
+ "reperes": [
+  {
+   "texte": "Reste",
+   "debut_ms": 104,
+   "duree_ms": 421
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 539,
+   "duree_ms": 326
+  },
+  {
+   "texte": "d'eux",
+   "debut_ms": 879,
+   "duree_ms": 258
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1422,
+   "duree_ms": 272
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1708,
+   "duree_ms": 122
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1843,
+   "duree_ms": 340
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2197,
+   "duree_ms": 204
+  },
+  {
+   "texte": "beaux",
+   "debut_ms": 2414,
+   "duree_ms": 312
+  }
+ ]
+}

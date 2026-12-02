@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La lumière de l'écran ne dit rien de la batterie. On regarde si la coque se soulève.",
+ "texte_prononce": "La lumière de l'écran ne dit rien de la batterie. On regarde si la coque se soulève.",
+ "substitutions": [],
+ "duree_ms": 6216,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 322,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 716,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 838,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1218,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dit",
+   "debut_ms": 1341,
+   "duree_ms": 136
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1490,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1721,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1830,
+   "duree_ms": 82
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1925,
+   "duree_ms": 476
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3342,
+   "duree_ms": 163
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 3519,
+   "duree_ms": 421
+  },
+  {
+   "texte": "si",
+   "debut_ms": 3954,
+   "duree_ms": 149
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4117,
+   "duree_ms": 109
+  },
+  {
+   "texte": "coque",
+   "debut_ms": 4239,
+   "duree_ms": 285
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4538,
+   "duree_ms": 136
+  },
+  {
+   "texte": "soulève",
+   "debut_ms": 4688,
+   "duree_ms": 584
+  }
+ ]
+}

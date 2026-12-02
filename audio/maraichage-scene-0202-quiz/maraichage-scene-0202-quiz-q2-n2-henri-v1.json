@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans les allées, il n'y a pas de racines : c'est de l'eau perdue.",
+ "texte_prononce": "Dans les allées, il n'y a pas de racines : c'est de l'eau perdue.",
+ "substitutions": [],
+ "duree_ms": 4320,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "les",
+   "debut_ms": 322,
+   "duree_ms": 109
+  },
+  {
+   "texte": "allées",
+   "debut_ms": 444,
+   "duree_ms": 380
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1191,
+   "duree_ms": 82
+  },
+  {
+   "texte": "n'y",
+   "debut_ms": 1286,
+   "duree_ms": 68
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1368,
+   "duree_ms": 54
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1436,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1599,
+   "duree_ms": 109
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 1721,
+   "duree_ms": 503
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2468,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2645,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2754,
+   "duree_ms": 95
+  },
+  {
+   "texte": "perdue",
+   "debut_ms": 2862,
+   "duree_ms": 489
+  }
+ ]
+}

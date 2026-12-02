@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0202",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Arrose doucement, avec la pomme de l'arrosoir. Un jet trop fort creuse la terre, et laisse les racines à nu.",
+ "texte_prononce": "Arrose doucement, avec la pomme de l'arrosoir. Un jet trop fort creuse la terre, et laisse les racines à nu.",
+ "substitutions": [],
+ "duree_ms": 7464,
+ "reperes": [
+  {
+   "texte": "Arrose",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 475,
+   "duree_ms": 475
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1250,
+   "duree_ms": 225
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1488,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pomme",
+   "debut_ms": 1600,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1862,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'arrosoir",
+   "debut_ms": 1975,
+   "duree_ms": 738
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3588,
+   "duree_ms": 162
+  },
+  {
+   "texte": "jet",
+   "debut_ms": 3762,
+   "duree_ms": 138
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 3912,
+   "duree_ms": 212
+  },
+  {
+   "texte": "fort",
+   "debut_ms": 4138,
+   "duree_ms": 238
+  },
+  {
+   "texte": "creuse",
+   "debut_ms": 4388,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4662,
+   "duree_ms": 125
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 4800,
+   "duree_ms": 362
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5488,
+   "duree_ms": 62
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 5562,
+   "duree_ms": 212
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5788,
+   "duree_ms": 112
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 5912,
+   "duree_ms": 362
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6288,
+   "duree_ms": 50
+  },
+  {
+   "texte": "nu",
+   "debut_ms": 6350,
+   "duree_ms": 250
+  }
+ ]
+}

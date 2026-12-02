@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le devis compte la pièce et la main-d'œuvre.",
+ "texte_prononce": "Le devis compte la pièce et la main-d'œuvre.",
+ "substitutions": [],
+ "duree_ms": 3288,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 335,
+   "duree_ms": 299
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 648,
+   "duree_ms": 285
+  },
+  {
+   "texte": "la",
+   "debut_ms": 947,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1083,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1449,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1490,
+   "duree_ms": 109
+  },
+  {
+   "texte": "main-d'œuvre",
+   "debut_ms": 1612,
+   "duree_ms": 720
+  }
+ ]
+}

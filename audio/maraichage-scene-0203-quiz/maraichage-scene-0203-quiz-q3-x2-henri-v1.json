@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ses maladies restent dans le sol, et attaquent la culture suivante.",
+ "texte_prononce": "Ses maladies restent dans le sol, et attaquent la culture suivante.",
+ "substitutions": [],
+ "duree_ms": 4680,
+ "reperes": [
+  {
+   "texte": "Ses",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 376,
+   "duree_ms": 408
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 797,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1123,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1246,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 1382,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2088,
+   "duree_ms": 68
+  },
+  {
+   "texte": "attaquent",
+   "debut_ms": 2170,
+   "duree_ms": 353
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2536,
+   "duree_ms": 95
+  },
+  {
+   "texte": "culture",
+   "debut_ms": 2645,
+   "duree_ms": 421
+  },
+  {
+   "texte": "suivante",
+   "debut_ms": 3080,
+   "duree_ms": 652
+  }
+ ]
+}

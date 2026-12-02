@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sur la pièce que tu poses, que dois-tu dire au client ?",
+ "texte_prononce": "Sur la pièce que tu poses, que dois-tu dire au client ?",
+ "substitutions": [],
+ "duree_ms": 3672,
+ "reperes": [
+  {
+   "texte": "Sur",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "la",
+   "debut_ms": 338,
+   "duree_ms": 88
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 438,
+   "duree_ms": 262
+  },
+  {
+   "texte": "que",
+   "debut_ms": 712,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 850,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poses",
+   "debut_ms": 988,
+   "duree_ms": 412
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "dois-tu",
+   "debut_ms": 1812,
+   "duree_ms": 288
+  },
+  {
+   "texte": "dire",
+   "debut_ms": 2112,
+   "duree_ms": 200
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2325,
+   "duree_ms": 50
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2388,
+   "duree_ms": 412
+  }
+ ]
+}

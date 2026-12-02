@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dépenses : quinze mille. Ventes : quarante mille. Combien gagne Awa ?",
+ "texte_prononce": "Dépenses : quinze mille. Ventes : quarante mille. Combien gagne Awa ?",
+ "substitutions": [],
+ "duree_ms": 6432,
+ "reperes": [
+  {
+   "texte": "Dépenses",
+   "debut_ms": 100,
+   "duree_ms": 588
+  },
+  {
+   "texte": "quinze",
+   "debut_ms": 875,
+   "duree_ms": 262
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1150,
+   "duree_ms": 362
+  },
+  {
+   "texte": "Ventes",
+   "debut_ms": 2375,
+   "duree_ms": 425
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 3050,
+   "duree_ms": 362
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 3425,
+   "duree_ms": 362
+  },
+  {
+   "texte": "Combien",
+   "debut_ms": 4650,
+   "duree_ms": 350
+  },
+  {
+   "texte": "gagne",
+   "debut_ms": 5012,
+   "duree_ms": 212
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 5238,
+   "duree_ms": 312
+  }
+ ]
+}

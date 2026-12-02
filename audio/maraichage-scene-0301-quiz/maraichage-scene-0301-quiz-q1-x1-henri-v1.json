@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0301-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une tomate qui commence à rougir finit de mûrir en chemin.",
+ "texte_prononce": "Une tomate qui commence à rougir finit de mûrir en chemin.",
+ "substitutions": [],
+ "duree_ms": 4104,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 335,
+   "duree_ms": 380
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 729,
+   "duree_ms": 136
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 879,
+   "duree_ms": 408
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1300,
+   "duree_ms": 68
+  },
+  {
+   "texte": "rougir",
+   "debut_ms": 1382,
+   "duree_ms": 394
+  },
+  {
+   "texte": "finit",
+   "debut_ms": 1789,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2088,
+   "duree_ms": 109
+  },
+  {
+   "texte": "mûrir",
+   "debut_ms": 2210,
+   "duree_ms": 380
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2604,
+   "duree_ms": 68
+  },
+  {
+   "texte": "chemin",
+   "debut_ms": 2686,
+   "duree_ms": 476
+  }
+ ]
+}

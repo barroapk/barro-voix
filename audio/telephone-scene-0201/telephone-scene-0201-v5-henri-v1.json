@@ -1,0 +1,167 @@
+{
+ "scene": "telephone-scene-0201",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deuxième étape : le connecteur de charge. Le connecteur, c'est la petite prise du téléphone où l'on branche le câble. Avec le temps, la poussière de la poche s'y tasse au fond.",
+ "texte_prononce": "Deuxième étape : le connecteur de charge. Le connecteur, c'est la petite prise du téléphone où l'on branche le câble. Avec le temps, la poussière de la poche s'y tasse au fond.",
+ "substitutions": [],
+ "duree_ms": 11544,
+ "reperes": [
+  {
+   "texte": "Deuxième",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 562,
+   "duree_ms": 388
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1212,
+   "duree_ms": 125
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 1350,
+   "duree_ms": 475
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1838,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 1975,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3288,
+   "duree_ms": 225
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 3525,
+   "duree_ms": 662
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4450,
+   "duree_ms": 112
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 4688,
+   "duree_ms": 300
+  },
+  {
+   "texte": "prise",
+   "debut_ms": 5000,
+   "duree_ms": 250
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 5412,
+   "duree_ms": 488
+  },
+  {
+   "texte": "où",
+   "debut_ms": 5912,
+   "duree_ms": 50
+  },
+  {
+   "texte": "l'on",
+   "debut_ms": 5975,
+   "duree_ms": 150
+  },
+  {
+   "texte": "branche",
+   "debut_ms": 6138,
+   "duree_ms": 288
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 6562,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Avec",
+   "debut_ms": 7875,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8212,
+   "duree_ms": 125
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 8350,
+   "duree_ms": 250
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8938,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poussière",
+   "debut_ms": 9038,
+   "duree_ms": 388
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9438,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9538,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poche",
+   "debut_ms": 9638,
+   "duree_ms": 262
+  },
+  {
+   "texte": "s'y",
+   "debut_ms": 9912,
+   "duree_ms": 150
+  },
+  {
+   "texte": "tasse",
+   "debut_ms": 10075,
+   "duree_ms": 212
+  },
+  {
+   "texte": "au",
+   "debut_ms": 10300,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fond",
+   "debut_ms": 10375,
+   "duree_ms": 275
+  }
+ ]
+}

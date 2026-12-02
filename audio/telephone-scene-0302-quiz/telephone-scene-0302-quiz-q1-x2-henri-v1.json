@@ -1,0 +1,62 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le travail paie ton temps, ton savoir et tes outils.",
+ "texte_prononce": "Le travail paie ton temps, ton savoir et tes outils.",
+ "substitutions": [],
+ "duree_ms": 3936,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 322,
+   "duree_ms": 435
+  },
+  {
+   "texte": "paie",
+   "debut_ms": 770,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 906,
+   "duree_ms": 190
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 1110,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1721,
+   "duree_ms": 149
+  },
+  {
+   "texte": "savoir",
+   "debut_ms": 1884,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2292,
+   "duree_ms": 54
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2360,
+   "duree_ms": 136
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 2509,
+   "duree_ms": 476
+  }
+ ]
+}

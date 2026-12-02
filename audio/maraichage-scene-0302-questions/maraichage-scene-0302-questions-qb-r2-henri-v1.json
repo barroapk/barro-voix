@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0302-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ou garde-les pour ta famille : rien ne se perd.",
+ "texte_prononce": "Ou garde-les pour ta famille : rien ne se perd.",
+ "substitutions": [],
+ "duree_ms": 3792,
+ "reperes": [
+  {
+   "texte": "Ou",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "garde-les",
+   "debut_ms": 281,
+   "duree_ms": 476
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 770,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 947,
+   "duree_ms": 122
+  },
+  {
+   "texte": "famille",
+   "debut_ms": 1083,
+   "duree_ms": 503
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1871,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2088,
+   "duree_ms": 109
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2210,
+   "duree_ms": 149
+  },
+  {
+   "texte": "perd",
+   "debut_ms": 2373,
+   "duree_ms": 462
+  }
+ ]
+}

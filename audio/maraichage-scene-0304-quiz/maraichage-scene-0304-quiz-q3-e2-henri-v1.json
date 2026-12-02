@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il te reste des laitues qui fanent en fin de journée. Quel est le bon choix ?",
+ "texte_prononce": "Il te reste des laitues qui fanent en fin de journée. Quel est le bon choix ?",
+ "substitutions": [],
+ "duree_ms": 5136,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "te",
+   "debut_ms": 300,
+   "duree_ms": 138
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 450,
+   "duree_ms": 300
+  },
+  {
+   "texte": "des",
+   "debut_ms": 762,
+   "duree_ms": 100
+  },
+  {
+   "texte": "laitues",
+   "debut_ms": 875,
+   "duree_ms": 300
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1188,
+   "duree_ms": 162
+  },
+  {
+   "texte": "fanent",
+   "debut_ms": 1362,
+   "duree_ms": 225
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1600,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 1675,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1888,
+   "duree_ms": 100
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 2000,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Quel",
+   "debut_ms": 3275,
+   "duree_ms": 225
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3512,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 3688,
+   "duree_ms": 200
+  },
+  {
+   "texte": "choix",
+   "debut_ms": 3900,
+   "duree_ms": 362
+  }
+ ]
+}

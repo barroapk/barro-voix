@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0303-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ton temps aussi a de la valeur : ta marge, c'est le salaire de ton travail.",
+ "texte_prononce": "Ton temps aussi a de la valeur : ta marge, c'est le salaire de ton travail.",
+ "substitutions": [],
+ "duree_ms": 5160,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 322,
+   "duree_ms": 177
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 512,
+   "duree_ms": 312
+  },
+  {
+   "texte": "a",
+   "debut_ms": 838,
+   "duree_ms": 41
+  },
+  {
+   "texte": "de",
+   "debut_ms": 892,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1001,
+   "duree_ms": 95
+  },
+  {
+   "texte": "valeur",
+   "debut_ms": 1110,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 1871,
+   "duree_ms": 149
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 2034,
+   "duree_ms": 421
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2686,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2849,
+   "duree_ms": 109
+  },
+  {
+   "texte": "salaire",
+   "debut_ms": 2971,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3311,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3433,
+   "duree_ms": 136
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 3583,
+   "duree_ms": 639
+  }
+ ]
+}

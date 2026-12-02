@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ajouter des applications ne protège rien. On sauvegarde d'abord les données.",
+ "texte_prononce": "Ajouter des applications ne protège rien. On sauvegarde d'abord les données.",
+ "substitutions": [],
+ "duree_ms": 5832,
+ "reperes": [
+  {
+   "texte": "Ajouter",
+   "debut_ms": 104,
+   "duree_ms": 503
+  },
+  {
+   "texte": "des",
+   "debut_ms": 621,
+   "duree_ms": 109
+  },
+  {
+   "texte": "applications",
+   "debut_ms": 743,
+   "duree_ms": 652
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1409,
+   "duree_ms": 122
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 1545,
+   "duree_ms": 421
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1979,
+   "duree_ms": 340
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3261,
+   "duree_ms": 177
+  },
+  {
+   "texte": "sauvegarde",
+   "debut_ms": 3451,
+   "duree_ms": 503
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 3967,
+   "duree_ms": 367
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4348,
+   "duree_ms": 95
+  },
+  {
+   "texte": "données",
+   "debut_ms": 4457,
+   "duree_ms": 421
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On étale de la paille, des herbes sèches ou des feuilles mortes autour des plants.",
+ "texte_prononce": "On étale de la paille, des herbes sèches ou des feuilles mortes autour des plants.",
+ "substitutions": [],
+ "duree_ms": 4824,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "étale",
+   "debut_ms": 267,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 634,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 743,
+   "duree_ms": 109
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 865,
+   "duree_ms": 421
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1599,
+   "duree_ms": 136
+  },
+  {
+   "texte": "herbes",
+   "debut_ms": 1748,
+   "duree_ms": 272
+  },
+  {
+   "texte": "sèches",
+   "debut_ms": 2034,
+   "duree_ms": 299
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2346,
+   "duree_ms": 68
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2428,
+   "duree_ms": 149
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 2591,
+   "duree_ms": 231
+  },
+  {
+   "texte": "mortes",
+   "debut_ms": 2835,
+   "duree_ms": 285
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 3134,
+   "duree_ms": 258
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3406,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 3542,
+   "duree_ms": 340
+  }
+ ]
+}

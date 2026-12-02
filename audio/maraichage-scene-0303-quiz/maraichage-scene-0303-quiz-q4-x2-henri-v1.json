@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Fais le tour du marché pour connaître les prix des autres.",
+ "texte_prononce": "Fais le tour du marché pour connaître les prix des autres.",
+ "substitutions": [],
+ "duree_ms": 3936,
+ "reperes": [
+  {
+   "texte": "Fais",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "le",
+   "debut_ms": 349,
+   "duree_ms": 122
+  },
+  {
+   "texte": "tour",
+   "debut_ms": 485,
+   "duree_ms": 245
+  },
+  {
+   "texte": "du",
+   "debut_ms": 743,
+   "duree_ms": 122
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 879,
+   "duree_ms": 408
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1300,
+   "duree_ms": 204
+  },
+  {
+   "texte": "connaître",
+   "debut_ms": 1517,
+   "duree_ms": 448
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1979,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2102,
+   "duree_ms": 190
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2305,
+   "duree_ms": 136
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 2455,
+   "duree_ms": 543
+  }
+ ]
+}

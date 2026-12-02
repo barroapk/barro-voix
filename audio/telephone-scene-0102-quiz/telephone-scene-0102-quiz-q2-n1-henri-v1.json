@@ -1,0 +1,97 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le câble est à l'extérieur. Le connecteur est la prise dans le téléphone, où entre le câble.",
+ "texte_prononce": "Le câble est à l'extérieur. Le connecteur est la prise dans le téléphone, où entre le câble.",
+ "substitutions": [],
+ "duree_ms": 6912,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 335,
+   "duree_ms": 326
+  },
+  {
+   "texte": "est",
+   "debut_ms": 675,
+   "duree_ms": 41
+  },
+  {
+   "texte": "à",
+   "debut_ms": 729,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'extérieur",
+   "debut_ms": 852,
+   "duree_ms": 842
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2636,
+   "duree_ms": 245
+  },
+  {
+   "texte": "connecteur",
+   "debut_ms": 2894,
+   "duree_ms": 571
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3478,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3519,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prise",
+   "debut_ms": 3641,
+   "duree_ms": 285
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3940,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4076,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 4198,
+   "duree_ms": 625
+  },
+  {
+   "texte": "où",
+   "debut_ms": 5041,
+   "duree_ms": 41
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 5095,
+   "duree_ms": 258
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5367,
+   "duree_ms": 95
+  },
+  {
+   "texte": "câble",
+   "debut_ms": 5476,
+   "duree_ms": 503
+  }
+ ]
+}

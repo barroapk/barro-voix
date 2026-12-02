@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle arrive au jardin tôt, à la fraîche. Le matin, les légumes sont gonflés d'eau et bien frais : ils tiennent plus longtemps.",
+ "texte_prononce": "Elle arrive au jardin tôt, à la fraîche. Le matin, les légumes sont gonflés d'eau et bien frais : ils tiennent plus longtemps.",
+ "substitutions": [],
+ "duree_ms": 7992,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "arrive",
+   "debut_ms": 300,
+   "duree_ms": 238
+  },
+  {
+   "texte": "au",
+   "debut_ms": 550,
+   "duree_ms": 50
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 612,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 1012,
+   "duree_ms": 262
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1500,
+   "duree_ms": 50
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 1675,
+   "duree_ms": 550
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3088,
+   "duree_ms": 175
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 3275,
+   "duree_ms": 412
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4000,
+   "duree_ms": 125
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4138,
+   "duree_ms": 338
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 4488,
+   "duree_ms": 150
+  },
+  {
+   "texte": "gonflés",
+   "debut_ms": 4650,
+   "duree_ms": 388
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 5050,
+   "duree_ms": 150
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5288,
+   "duree_ms": 225
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 5525,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 6150,
+   "duree_ms": 112
+  },
+  {
+   "texte": "tiennent",
+   "debut_ms": 6275,
+   "duree_ms": 238
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 6525,
+   "duree_ms": 150
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 6688,
+   "duree_ms": 438
+  }
+ ]
+}

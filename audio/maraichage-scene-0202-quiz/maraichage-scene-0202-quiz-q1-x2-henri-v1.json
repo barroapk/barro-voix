@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'eau a le temps d'entrer dans la terre avant de s'évaporer.",
+ "texte_prononce": "L'eau a le temps d'entrer dans la terre avant de s'évaporer.",
+ "substitutions": [],
+ "duree_ms": 3720,
+ "reperes": [
+  {
+   "texte": "L'eau",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "a",
+   "debut_ms": 390,
+   "duree_ms": 54
+  },
+  {
+   "texte": "le",
+   "debut_ms": 458,
+   "duree_ms": 122
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 593,
+   "duree_ms": 177
+  },
+  {
+   "texte": "d'entrer",
+   "debut_ms": 784,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1137,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1259,
+   "duree_ms": 122
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1395,
+   "duree_ms": 272
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1680,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1925,
+   "duree_ms": 136
+  },
+  {
+   "texte": "s'évaporer",
+   "debut_ms": 2074,
+   "duree_ms": 707
+  }
+ ]
+}

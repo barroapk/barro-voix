@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Où faut-il verser l'eau ?",
+ "texte_prononce": "Où faut-il verser l'eau ?",
+ "substitutions": [],
+ "duree_ms": 2088,
+ "reperes": [
+  {
+   "texte": "Où",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 262,
+   "duree_ms": 338
+  },
+  {
+   "texte": "verser",
+   "debut_ms": 612,
+   "duree_ms": 338
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 962,
+   "duree_ms": 262
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Récolte seulement ce que tu peux vendre.",
+ "texte_prononce": "Récolte seulement ce que tu peux vendre.",
+ "substitutions": [],
+ "duree_ms": 3168,
+ "reperes": [
+  {
+   "texte": "Récolte",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 661,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1028,
+   "duree_ms": 149
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1191,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1368,
+   "duree_ms": 163
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 1545,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 1708,
+   "duree_ms": 503
+  }
+ ]
+}

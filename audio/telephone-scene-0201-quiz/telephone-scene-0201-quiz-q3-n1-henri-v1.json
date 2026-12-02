@@ -1,0 +1,112 @@
+{
+ "scene": "telephone-scene-0201-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Changer les pièces au hasard coûte cher et ne règle pas toujours la panne. Le diagnostic cherche la vraie cause.",
+ "texte_prononce": "Changer les pièces au hasard coûte cher et ne règle pas toujours la panne. Le diagnostic cherche la vraie cause.",
+ "substitutions": [],
+ "duree_ms": 7680,
+ "reperes": [
+  {
+   "texte": "Changer",
+   "debut_ms": 104,
+   "duree_ms": 435
+  },
+  {
+   "texte": "les",
+   "debut_ms": 553,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pièces",
+   "debut_ms": 689,
+   "duree_ms": 299
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1001,
+   "duree_ms": 68
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 1083,
+   "duree_ms": 353
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 1449,
+   "duree_ms": 245
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1708,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2034,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2102,
+   "duree_ms": 122
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 2238,
+   "duree_ms": 285
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2536,
+   "duree_ms": 149
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 2699,
+   "duree_ms": 353
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3066,
+   "duree_ms": 109
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 3189,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4592,
+   "duree_ms": 204
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 4810,
+   "duree_ms": 652
+  },
+  {
+   "texte": "cherche",
+   "debut_ms": 5476,
+   "duree_ms": 326
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5815,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vraie",
+   "debut_ms": 5965,
+   "duree_ms": 204
+  },
+  {
+   "texte": "cause",
+   "debut_ms": 6182,
+   "duree_ms": 543
+  }
+ ]
+}

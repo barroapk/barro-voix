@@ -1,0 +1,107 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si le client découvre le prix à la fin, il peut refuser de payer. Le devis vient toujours avant.",
+ "texte_prononce": "Si le client découvre le prix à la fin, il peut refuser de payer. Le devis vient toujours avant.",
+ "substitutions": [],
+ "duree_ms": 7224,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 362,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 498,
+   "duree_ms": 299
+  },
+  {
+   "texte": "découvre",
+   "debut_ms": 811,
+   "duree_ms": 435
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1259,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1382,
+   "duree_ms": 231
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1626,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1680,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 1816,
+   "duree_ms": 285
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2441,
+   "duree_ms": 149
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2604,
+   "duree_ms": 163
+  },
+  {
+   "texte": "refuser",
+   "debut_ms": 2781,
+   "duree_ms": 421
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3216,
+   "duree_ms": 136
+  },
+  {
+   "texte": "payer",
+   "debut_ms": 3365,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4769,
+   "duree_ms": 217
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 5000,
+   "duree_ms": 285
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 5299,
+   "duree_ms": 204
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 5516,
+   "duree_ms": 394
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 5924,
+   "duree_ms": 353
+  }
+ ]
+}

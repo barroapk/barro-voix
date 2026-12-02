@@ -1,0 +1,27 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce qu'une garantie ?",
+ "texte_prononce": "Qu'est-ce qu'une garantie ?",
+ "substitutions": [],
+ "duree_ms": 1968,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "qu'une",
+   "debut_ms": 350,
+   "duree_ms": 175
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 538,
+   "duree_ms": 562
+  }
+ ]
+}

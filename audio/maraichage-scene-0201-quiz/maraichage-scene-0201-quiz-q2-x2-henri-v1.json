@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0201-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trop serrés, les plants restent petits et tombent plus souvent malades.",
+ "texte_prononce": "Trop serrés, les plants restent petits et tombent plus souvent malades.",
+ "substitutions": [],
+ "duree_ms": 4632,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 362,
+   "duree_ms": 435
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1164,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 1327,
+   "duree_ms": 245
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 1585,
+   "duree_ms": 340
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 1939,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2292,
+   "duree_ms": 68
+  },
+  {
+   "texte": "tombent",
+   "debut_ms": 2373,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2618,
+   "duree_ms": 204
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 2835,
+   "duree_ms": 299
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 3148,
+   "duree_ms": 543
+  }
+ ]
+}

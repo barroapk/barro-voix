@@ -1,0 +1,172 @@
+{
+ "scene": "telephone-scene-0203",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Commande la pièce du modèle exact. Lis ce modèle dans les paramètres, à la rubrique « À propos du téléphone ». L'écran d'un modèle voisin n'entre pas, ou sa nappe ne se branche pas.",
+ "texte_prononce": "Commande la pièce du modèle exact. Lis ce modèle dans les paramètres, à la rubrique « À propos du téléphone ». L'écran d'un modèle voisin n'entre pas, ou sa nappe ne se branche pas.",
+ "substitutions": [],
+ "duree_ms": 11568,
+ "reperes": [
+  {
+   "texte": "Commande",
+   "debut_ms": 100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "la",
+   "debut_ms": 462,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 588,
+   "duree_ms": 275
+  },
+  {
+   "texte": "du",
+   "debut_ms": 875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 1000,
+   "duree_ms": 300
+  },
+  {
+   "texte": "exact",
+   "debut_ms": 1312,
+   "duree_ms": 588
+  },
+  {
+   "texte": "Lis",
+   "debut_ms": 2762,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2988,
+   "duree_ms": 125
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 3125,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3450,
+   "duree_ms": 100
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "paramètres",
+   "debut_ms": 3675,
+   "duree_ms": 562
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4488,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4538,
+   "duree_ms": 88
+  },
+  {
+   "texte": "rubrique",
+   "debut_ms": 4638,
+   "duree_ms": 475
+  },
+  {
+   "texte": "À",
+   "debut_ms": 5300,
+   "duree_ms": 50
+  },
+  {
+   "texte": "propos",
+   "debut_ms": 5362,
+   "duree_ms": 300
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5675,
+   "duree_ms": 112
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 5800,
+   "duree_ms": 662
+  },
+  {
+   "texte": "L'écran",
+   "debut_ms": 7325,
+   "duree_ms": 450
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 7788,
+   "duree_ms": 125
+  },
+  {
+   "texte": "modèle",
+   "debut_ms": 7925,
+   "duree_ms": 300
+  },
+  {
+   "texte": "voisin",
+   "debut_ms": 8238,
+   "duree_ms": 312
+  },
+  {
+   "texte": "n'entre",
+   "debut_ms": 8562,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 8888,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 9375,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 9462,
+   "duree_ms": 138
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 9612,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 9850,
+   "duree_ms": 138
+  },
+  {
+   "texte": "se",
+   "debut_ms": 10000,
+   "duree_ms": 138
+  },
+  {
+   "texte": "branche",
+   "debut_ms": 10150,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 10438,
+   "duree_ms": 262
+  }
+ ]
+}

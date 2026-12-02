@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Presque ! Regardons ça ensemble.",
+ "texte_prononce": "Presque ! Regardons ça ensemble.",
+ "substitutions": [],
+ "duree_ms": 3648,
+ "reperes": [
+  {
+   "texte": "Presque",
+   "debut_ms": 100,
+   "duree_ms": 525
+  },
+  {
+   "texte": "Regardons",
+   "debut_ms": 1488,
+   "duree_ms": 562
+  },
+  {
+   "texte": "ça",
+   "debut_ms": 2062,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 2225,
+   "duree_ms": 550
+  }
+ ]
+}

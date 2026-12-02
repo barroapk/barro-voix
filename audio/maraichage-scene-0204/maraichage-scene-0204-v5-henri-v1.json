@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Enlève aussi à la main les chenilles et les œufs que tu trouves. Un filet fin posé sur la pépinière empêche beaucoup d'insectes d'entrer.",
+ "texte_prononce": "Enlève aussi à la main les chenilles et les œufs que tu trouves. Un filet fin posé sur la pépinière empêche beaucoup d'insectes d'entrer.",
+ "substitutions": [],
+ "duree_ms": 7920,
+ "reperes": [
+  {
+   "texte": "Enlève",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 488,
+   "duree_ms": 288
+  },
+  {
+   "texte": "à",
+   "debut_ms": 788,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 838,
+   "duree_ms": 100
+  },
+  {
+   "texte": "main",
+   "debut_ms": 950,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1112,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chenilles",
+   "debut_ms": 1238,
+   "duree_ms": 425
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1675,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1725,
+   "duree_ms": 112
+  },
+  {
+   "texte": "œufs",
+   "debut_ms": 1850,
+   "duree_ms": 138
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2000,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2138,
+   "duree_ms": 125
+  },
+  {
+   "texte": "trouves",
+   "debut_ms": 2275,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3650,
+   "duree_ms": 162
+  },
+  {
+   "texte": "filet",
+   "debut_ms": 3825,
+   "duree_ms": 288
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 4125,
+   "duree_ms": 188
+  },
+  {
+   "texte": "posé",
+   "debut_ms": 4325,
+   "duree_ms": 338
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4675,
+   "duree_ms": 150
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4838,
+   "duree_ms": 88
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 4938,
+   "duree_ms": 475
+  },
+  {
+   "texte": "empêche",
+   "debut_ms": 5425,
+   "duree_ms": 325
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 5762,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'insectes",
+   "debut_ms": 6088,
+   "duree_ms": 450
+  },
+  {
+   "texte": "d'entrer",
+   "debut_ms": 6550,
+   "duree_ms": 488
+  }
+ ]
+}

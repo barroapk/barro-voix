@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'oignon : il est prêt quand environ la moitié des feuilles jaunissent et se couchent. Arrête d'arroser quelques jours avant, souvent trois à quatre jours.",
+ "texte_prononce": "L'oignon : il est prêt quand environ la moitié des feuilles jaunissent et se couchent. Arrête d'arroser quelques jours avant, souvent trois à quatre jours.",
+ "substitutions": [],
+ "duree_ms": 8688,
+ "reperes": [
+  {
+   "texte": "L'oignon",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "il",
+   "debut_ms": 875,
+   "duree_ms": 75
+  },
+  {
+   "texte": "est",
+   "debut_ms": 962,
+   "duree_ms": 50
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 1025,
+   "duree_ms": 200
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 1238,
+   "duree_ms": 150
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 1400,
+   "duree_ms": 400
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1812,
+   "duree_ms": 100
+  },
+  {
+   "texte": "moitié",
+   "debut_ms": 1925,
+   "duree_ms": 325
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2262,
+   "duree_ms": 125
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 2400,
+   "duree_ms": 225
+  },
+  {
+   "texte": "jaunissent",
+   "debut_ms": 2638,
+   "duree_ms": 388
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3038,
+   "duree_ms": 62
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3112,
+   "duree_ms": 138
+  },
+  {
+   "texte": "couchent",
+   "debut_ms": 3262,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Arrête",
+   "debut_ms": 4625,
+   "duree_ms": 300
+  },
+  {
+   "texte": "d'arroser",
+   "debut_ms": 4938,
+   "duree_ms": 400
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 5350,
+   "duree_ms": 350
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 5712,
+   "duree_ms": 200
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 5925,
+   "duree_ms": 262
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 6450,
+   "duree_ms": 288
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 6750,
+   "duree_ms": 238
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7000,
+   "duree_ms": 50
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 7062,
+   "duree_ms": 288
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 7362,
+   "duree_ms": 450
+  }
+ ]
+}

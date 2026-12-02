@@ -1,0 +1,82 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'énergie vient de la batterie. La carte mère, elle, commande tout, comme un cerveau.",
+ "texte_prononce": "L'énergie vient de la batterie. La carte mère, elle, commande tout, comme un cerveau.",
+ "substitutions": [],
+ "duree_ms": 7128,
+ "reperes": [
+  {
+   "texte": "L'énergie",
+   "debut_ms": 104,
+   "duree_ms": 598
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 716,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 920,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1028,
+   "duree_ms": 95
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 1137,
+   "duree_ms": 476
+  },
+  {
+   "texte": "La",
+   "debut_ms": 2554,
+   "duree_ms": 217
+  },
+  {
+   "texte": "carte",
+   "debut_ms": 2785,
+   "duree_ms": 353
+  },
+  {
+   "texte": "mère",
+   "debut_ms": 3152,
+   "duree_ms": 353
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 3764,
+   "duree_ms": 272
+  },
+  {
+   "texte": "commande",
+   "debut_ms": 4375,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4769,
+   "duree_ms": 272
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 5340,
+   "duree_ms": 204
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5557,
+   "duree_ms": 68
+  },
+  {
+   "texte": "cerveau",
+   "debut_ms": 5639,
+   "duree_ms": 543
+  }
+ ]
+}

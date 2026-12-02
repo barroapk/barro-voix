@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est ton cahier de travail à toi, pour suivre ton jardin.",
+ "texte_prononce": "C'est ton cahier de travail à toi, pour suivre ton jardin.",
+ "substitutions": [],
+ "duree_ms": 4248,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 349,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 526,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 824,
+   "duree_ms": 109
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 947,
+   "duree_ms": 408
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1368,
+   "duree_ms": 68
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 1449,
+   "duree_ms": 326
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2088,
+   "duree_ms": 204
+  },
+  {
+   "texte": "suivre",
+   "debut_ms": 2305,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2659,
+   "duree_ms": 136
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 2808,
+   "duree_ms": 503
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "scene": "telephone-scene-0101",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Aujourd'hui, tu commences un nouveau métier : réparer les téléphones. Tu vas surtout travailler sur le smartphone, c'est-à-dire un téléphone à grand écran tactile, qui va sur internet et fait tourner des applications.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, tu commences un nouveau métier : réparer les téléphones. Tu vas surtout travailler sur le smartphone, c'est-à-dire un téléphone à grand écran tactile, qui va sur internet et fait tourner des applications.",
+ "substitutions": [],
+ "duree_ms": 13944,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 1600,
+   "duree_ms": 588
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "commences",
+   "debut_ms": 2562,
+   "duree_ms": 362
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2938,
+   "duree_ms": 62
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 3012,
+   "duree_ms": 238
+  },
+  {
+   "texte": "métier",
+   "debut_ms": 3262,
+   "duree_ms": 438
+  },
+  {
+   "texte": "réparer",
+   "debut_ms": 3975,
+   "duree_ms": 412
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4400,
+   "duree_ms": 88
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 4500,
+   "duree_ms": 662
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 6025,
+   "duree_ms": 175
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 6212,
+   "duree_ms": 125
+  },
+  {
+   "texte": "surtout",
+   "debut_ms": 6350,
+   "duree_ms": 325
+  },
+  {
+   "texte": "travailler",
+   "debut_ms": 6688,
+   "duree_ms": 425
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 7125,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7275,
+   "duree_ms": 100
+  },
+  {
+   "texte": "smartphone",
+   "debut_ms": 7388,
+   "duree_ms": 588
+  },
+  {
+   "texte": "c'est-à-dire",
+   "debut_ms": 8262,
+   "duree_ms": 462
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8738,
+   "duree_ms": 50
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 8800,
+   "duree_ms": 475
+  },
+  {
+   "texte": "à",
+   "debut_ms": 9288,
+   "duree_ms": 50
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 9350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 9562,
+   "duree_ms": 338
+  },
+  {
+   "texte": "tactile",
+   "debut_ms": 9912,
+   "duree_ms": 562
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 10775,
+   "duree_ms": 150
+  },
+  {
+   "texte": "va",
+   "debut_ms": 10938,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 11075,
+   "duree_ms": 175
+  },
+  {
+   "texte": "internet",
+   "debut_ms": 11262,
+   "duree_ms": 438
+  },
+  {
+   "texte": "et",
+   "debut_ms": 11712,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 11788,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tourner",
+   "debut_ms": 11962,
+   "duree_ms": 288
+  },
+  {
+   "texte": "des",
+   "debut_ms": 12262,
+   "duree_ms": 88
+  },
+  {
+   "texte": "applications",
+   "debut_ms": 12362,
+   "duree_ms": 712
+  }
+ ]
+}

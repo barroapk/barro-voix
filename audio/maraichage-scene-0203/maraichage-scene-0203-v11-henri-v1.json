@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : du compost ou du fumier bien décomposé à chaque culture, la rotation, et des légumes qui s'aident.",
+ "texte_prononce": "Retiens : du compost ou du fumier bien décomposé à chaque culture, la rotation, et des légumes qui s'aident.",
+ "substitutions": [],
+ "duree_ms": 6793,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "du",
+   "debut_ms": 825,
+   "duree_ms": 100
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 938,
+   "duree_ms": 450
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1400,
+   "duree_ms": 38
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1450,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 1588,
+   "duree_ms": 300
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1900,
+   "duree_ms": 188
+  },
+  {
+   "texte": "décomposé",
+   "debut_ms": 2100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2662,
+   "duree_ms": 75
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2750,
+   "duree_ms": 250
+  },
+  {
+   "texte": "culture",
+   "debut_ms": 3012,
+   "duree_ms": 538
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3850,
+   "duree_ms": 100
+  },
+  {
+   "texte": "rotation",
+   "debut_ms": 3962,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4788,
+   "duree_ms": 62
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4862,
+   "duree_ms": 112
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4988,
+   "duree_ms": 325
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5325,
+   "duree_ms": 162
+  },
+  {
+   "texte": "s'aident",
+   "debut_ms": 5500,
+   "duree_ms": 412
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0302-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Explique-lui calmement le prix de la pièce et celui du travail. Un client qui comprend accepte plus facilement.",
+ "texte_prononce": "Explique-lui calmement le prix de la pièce et celui du travail. Un client qui comprend accepte plus facilement.",
+ "substitutions": [],
+ "duree_ms": 7656,
+ "reperes": [
+  {
+   "texte": "Explique-lui",
+   "debut_ms": 104,
+   "duree_ms": 707
+  },
+  {
+   "texte": "calmement",
+   "debut_ms": 824,
+   "duree_ms": 489
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1327,
+   "duree_ms": 122
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1463,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1653,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1748,
+   "duree_ms": 109
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1871,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2210,
+   "duree_ms": 82
+  },
+  {
+   "texte": "celui",
+   "debut_ms": 2305,
+   "duree_ms": 272
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2591,
+   "duree_ms": 122
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 2727,
+   "duree_ms": 639
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 4307,
+   "duree_ms": 177
+  },
+  {
+   "texte": "client",
+   "debut_ms": 4497,
+   "duree_ms": 353
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4864,
+   "duree_ms": 149
+  },
+  {
+   "texte": "comprend",
+   "debut_ms": 5027,
+   "duree_ms": 394
+  },
+  {
+   "texte": "accepte",
+   "debut_ms": 5435,
+   "duree_ms": 476
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5924,
+   "duree_ms": 177
+  },
+  {
+   "texte": "facilement",
+   "debut_ms": 6114,
+   "duree_ms": 584
+  }
+ ]
+}

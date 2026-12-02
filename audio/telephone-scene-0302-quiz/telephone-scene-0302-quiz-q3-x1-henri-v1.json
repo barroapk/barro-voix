@@ -1,0 +1,52 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "D'abord le diagnostic, pour trouver la vraie panne.",
+ "texte_prononce": "D'abord le diagnostic, pour trouver la vraie panne.",
+ "substitutions": [],
+ "duree_ms": 4008,
+ "reperes": [
+  {
+   "texte": "D'abord",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 580,
+   "duree_ms": 109
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 702,
+   "duree_ms": 747
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1708,
+   "duree_ms": 177
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 1898,
+   "duree_ms": 326
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2238,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vraie",
+   "debut_ms": 2346,
+   "duree_ms": 217
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 2577,
+   "duree_ms": 489
+  }
+ ]
+}

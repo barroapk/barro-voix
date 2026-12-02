@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0204-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle peut durer jusqu'à une heure environ. Garde le téléphone branché et ne l'éteins pas pendant ce temps.",
+ "texte_prononce": "Elle peut durer jusqu'à une heure environ. Garde le téléphone branché et ne l'éteins pas pendant ce temps.",
+ "substitutions": [],
+ "duree_ms": 6912,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 335,
+   "duree_ms": 177
+  },
+  {
+   "texte": "durer",
+   "debut_ms": 526,
+   "duree_ms": 312
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 852,
+   "duree_ms": 367
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1232,
+   "duree_ms": 163
+  },
+  {
+   "texte": "heure",
+   "debut_ms": 1409,
+   "duree_ms": 136
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 1558,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Garde",
+   "debut_ms": 2976,
+   "duree_ms": 380
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3370,
+   "duree_ms": 109
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3492,
+   "duree_ms": 476
+  },
+  {
+   "texte": "branché",
+   "debut_ms": 3981,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4443,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 4524,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'éteins",
+   "debut_ms": 4647,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4973,
+   "duree_ms": 217
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 5204,
+   "duree_ms": 299
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 5516,
+   "duree_ms": 163
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 5693,
+   "duree_ms": 285
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Huit mille francs de dépenses, quarante kilos récoltés : quel coût par kilo ?",
+ "texte_prononce": "Huit mille francs de dépenses, quarante kilos récoltés : quel coût par kilo ?",
+ "substitutions": [],
+ "duree_ms": 4704,
+ "reperes": [
+  {
+   "texte": "Huit",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 450,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 650,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 762,
+   "duree_ms": 538
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 1525,
+   "duree_ms": 288
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 1825,
+   "duree_ms": 250
+  },
+  {
+   "texte": "récoltés",
+   "debut_ms": 2088,
+   "duree_ms": 562
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 2900,
+   "duree_ms": 188
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 3100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3262,
+   "duree_ms": 162
+  },
+  {
+   "texte": "kilo",
+   "debut_ms": 3438,
+   "duree_ms": 400
+  }
+ ]
+}

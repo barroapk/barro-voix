@@ -1,0 +1,92 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sauter le test, c'est risquer de chercher au mauvais endroit, ou d'être accusé d'une panne d'avant.",
+ "texte_prononce": "Sauter le test, c'est risquer de chercher au mauvais endroit, ou d'être accusé d'une panne d'avant.",
+ "substitutions": [],
+ "duree_ms": 6216,
+ "reperes": [
+  {
+   "texte": "Sauter",
+   "debut_ms": 104,
+   "duree_ms": 421
+  },
+  {
+   "texte": "le",
+   "debut_ms": 539,
+   "duree_ms": 122
+  },
+  {
+   "texte": "test",
+   "debut_ms": 675,
+   "duree_ms": 394
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1354,
+   "duree_ms": 136
+  },
+  {
+   "texte": "risquer",
+   "debut_ms": 1504,
+   "duree_ms": 353
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1871,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chercher",
+   "debut_ms": 2020,
+   "duree_ms": 408
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2441,
+   "duree_ms": 68
+  },
+  {
+   "texte": "mauvais",
+   "debut_ms": 2523,
+   "duree_ms": 272
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 2808,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3610,
+   "duree_ms": 82
+  },
+  {
+   "texte": "d'être",
+   "debut_ms": 3705,
+   "duree_ms": 258
+  },
+  {
+   "texte": "accusé",
+   "debut_ms": 3977,
+   "duree_ms": 394
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 4384,
+   "duree_ms": 204
+  },
+  {
+   "texte": "panne",
+   "debut_ms": 4602,
+   "duree_ms": 231
+  },
+  {
+   "texte": "d'avant",
+   "debut_ms": 4846,
+   "duree_ms": 421
+  }
+ ]
+}

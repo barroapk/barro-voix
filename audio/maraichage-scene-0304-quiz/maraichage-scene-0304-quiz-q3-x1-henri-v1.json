@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La laitue fane vite et ne se garde pas.",
+ "texte_prononce": "La laitue fane vite et ne se garde pas.",
+ "substitutions": [],
+ "duree_ms": 3024,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 308,
+   "duree_ms": 299
+  },
+  {
+   "texte": "fane",
+   "debut_ms": 621,
+   "duree_ms": 258
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 892,
+   "duree_ms": 245
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1151,
+   "duree_ms": 41
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1205,
+   "duree_ms": 136
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1354,
+   "duree_ms": 136
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 1504,
+   "duree_ms": 272
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1789,
+   "duree_ms": 299
+  }
+ ]
+}

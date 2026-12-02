@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand les feuilles tombent, le plant souffre déjà. On arrose avant, au bon moment.",
+ "texte_prononce": "Quand les feuilles tombent, le plant souffre déjà. On arrose avant, au bon moment.",
+ "substitutions": [],
+ "duree_ms": 6216,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "les",
+   "debut_ms": 295,
+   "duree_ms": 122
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 430,
+   "duree_ms": 231
+  },
+  {
+   "texte": "tombent",
+   "debut_ms": 675,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1300,
+   "duree_ms": 122
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 1436,
+   "duree_ms": 217
+  },
+  {
+   "texte": "souffre",
+   "debut_ms": 1667,
+   "duree_ms": 367
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 2047,
+   "duree_ms": 476
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3465,
+   "duree_ms": 163
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 3641,
+   "duree_ms": 394
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 4049,
+   "duree_ms": 326
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4592,
+   "duree_ms": 68
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 4674,
+   "duree_ms": 163
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 4851,
+   "duree_ms": 408
+  }
+ ]
+}

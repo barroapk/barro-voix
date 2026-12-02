@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand faut-il écrire dans son cahier ?",
+ "texte_prononce": "Quand faut-il écrire dans son cahier ?",
+ "substitutions": [],
+ "duree_ms": 2568,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 288,
+   "duree_ms": 325
+  },
+  {
+   "texte": "écrire",
+   "debut_ms": 625,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 950,
+   "duree_ms": 138
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 1250,
+   "duree_ms": 438
+  }
+ ]
+}

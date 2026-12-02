@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0203-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est justement ce qu'il faut éviter : la terre s'épuise et les maladies restent.",
+ "texte_prononce": "C'est justement ce qu'il faut éviter : la terre s'épuise et les maladies restent.",
+ "substitutions": [],
+ "duree_ms": 5232,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "justement",
+   "debut_ms": 376,
+   "duree_ms": 489
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 879,
+   "duree_ms": 136
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 1028,
+   "duree_ms": 190
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1232,
+   "duree_ms": 149
+  },
+  {
+   "texte": "éviter",
+   "debut_ms": 1395,
+   "duree_ms": 598
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2292,
+   "duree_ms": 149
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2455,
+   "duree_ms": 231
+  },
+  {
+   "texte": "s'épuise",
+   "debut_ms": 2699,
+   "duree_ms": 516
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3229,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3284,
+   "duree_ms": 68
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 3365,
+   "duree_ms": 380
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 3759,
+   "duree_ms": 516
+  }
+ ]
+}

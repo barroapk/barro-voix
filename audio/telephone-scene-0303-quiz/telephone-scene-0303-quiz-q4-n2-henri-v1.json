@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0303-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La mémoire oublie. Le cahier garde tout, même après des mois.",
+ "texte_prononce": "La mémoire oublie. Le cahier garde tout, même après des mois.",
+ "substitutions": [],
+ "duree_ms": 5424,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 322,
+   "duree_ms": 380
+  },
+  {
+   "texte": "oublie",
+   "debut_ms": 716,
+   "duree_ms": 421
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2079,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2310,
+   "duree_ms": 285
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 2609,
+   "duree_ms": 285
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2908,
+   "duree_ms": 285
+  },
+  {
+   "texte": "même",
+   "debut_ms": 3492,
+   "duree_ms": 204
+  },
+  {
+   "texte": "après",
+   "debut_ms": 3709,
+   "duree_ms": 245
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3967,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 4103,
+   "duree_ms": 353
+  }
+ ]
+}

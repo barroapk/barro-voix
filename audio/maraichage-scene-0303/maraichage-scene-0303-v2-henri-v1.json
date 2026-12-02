@@ -1,0 +1,157 @@
+{
+ "scene": "maraichage-scene-0303",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "D'abord, note toutes tes dépenses dans un cahier : les semences, le fumier ou le compost acheté, l'eau ou le carburant de la pompe, le transport, et les petits outils.",
+ "texte_prononce": "D'abord, note toutes tes dépenses dans un cahier : les semences, le fumier ou le compost acheté, l'eau ou le carburant de la pompe, le transport, et les petits outils.",
+ "substitutions": [],
+ "duree_ms": 10008,
+ "reperes": [
+  {
+   "texte": "D'abord",
+   "debut_ms": 100,
+   "duree_ms": 562
+  },
+  {
+   "texte": "note",
+   "debut_ms": 950,
+   "duree_ms": 238
+  },
+  {
+   "texte": "toutes",
+   "debut_ms": 1200,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1525,
+   "duree_ms": 375
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2050,
+   "duree_ms": 125
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2188,
+   "duree_ms": 400
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2875,
+   "duree_ms": 125
+  },
+  {
+   "texte": "semences",
+   "debut_ms": 3012,
+   "duree_ms": 550
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3862,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 4000,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4350,
+   "duree_ms": 50
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4412,
+   "duree_ms": 88
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 4512,
+   "duree_ms": 450
+  },
+  {
+   "texte": "acheté",
+   "debut_ms": 4975,
+   "duree_ms": 425
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5725,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5912,
+   "duree_ms": 62
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5988,
+   "duree_ms": 100
+  },
+  {
+   "texte": "carburant",
+   "debut_ms": 6100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6575,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6675,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pompe",
+   "debut_ms": 6788,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7338,
+   "duree_ms": 100
+  },
+  {
+   "texte": "transport",
+   "debut_ms": 7450,
+   "duree_ms": 588
+  },
+  {
+   "texte": "et",
+   "debut_ms": 8325,
+   "duree_ms": 25
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8362,
+   "duree_ms": 75
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 8450,
+   "duree_ms": 262
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 8725,
+   "duree_ms": 412
+  }
+ ]
+}

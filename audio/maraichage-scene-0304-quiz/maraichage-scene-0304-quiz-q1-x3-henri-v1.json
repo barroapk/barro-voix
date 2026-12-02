@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu récoltes juste ce qui est vendu : presque aucune perte.",
+ "texte_prononce": "Tu récoltes juste ce qui est vendu : presque aucune perte.",
+ "substitutions": [],
+ "duree_ms": 4416,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "récoltes",
+   "debut_ms": 295,
+   "duree_ms": 476
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 784,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1164,
+   "duree_ms": 136
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1314,
+   "duree_ms": 177
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1504,
+   "duree_ms": 68
+  },
+  {
+   "texte": "vendu",
+   "debut_ms": 1585,
+   "duree_ms": 394
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 2265,
+   "duree_ms": 353
+  },
+  {
+   "texte": "aucune",
+   "debut_ms": 2632,
+   "duree_ms": 285
+  },
+  {
+   "texte": "perte",
+   "debut_ms": 2930,
+   "duree_ms": 530
+  }
+ ]
+}

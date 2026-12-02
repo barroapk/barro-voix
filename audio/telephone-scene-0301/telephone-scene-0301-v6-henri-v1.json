@@ -1,0 +1,202 @@
+{
+ "scene": "telephone-scene-0301",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pose un tapis propre sur ta table : les petites vis ne roulent pas et ne se perdent pas. Plus tard, avec tes premiers gains, tu achèteras un fer à souder, un outil chaud qui colle les petits fils.",
+ "texte_prononce": "Pose un tapis propre sur ta table : les petites vis ne roulent pas et ne se perdent pas. Plus tard, avec tes premiers gains, tu achèteras un fer à souder, un outil chaud qui colle les petits fils.",
+ "substitutions": [],
+ "duree_ms": 11424,
+ "reperes": [
+  {
+   "texte": "Pose",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "un",
+   "debut_ms": 375,
+   "duree_ms": 62
+  },
+  {
+   "texte": "tapis",
+   "debut_ms": 450,
+   "duree_ms": 288
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 750,
+   "duree_ms": 350
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1112,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 1275,
+   "duree_ms": 138
+  },
+  {
+   "texte": "table",
+   "debut_ms": 1425,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2100,
+   "duree_ms": 100
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 2212,
+   "duree_ms": 338
+  },
+  {
+   "texte": "vis",
+   "debut_ms": 2562,
+   "duree_ms": 250
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2825,
+   "duree_ms": 125
+  },
+  {
+   "texte": "roulent",
+   "debut_ms": 2962,
+   "duree_ms": 200
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3175,
+   "duree_ms": 150
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3338,
+   "duree_ms": 38
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3388,
+   "duree_ms": 125
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "perdent",
+   "debut_ms": 3675,
+   "duree_ms": 262
+  },
+  {
+   "texte": "pas.",
+   "debut_ms": 3950,
+   "duree_ms": 262
+  },
+  {
+   "texte": "Plus",
+   "debut_ms": 5075,
+   "duree_ms": 212
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 5300,
+   "duree_ms": 312
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 5900,
+   "duree_ms": 212
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6125,
+   "duree_ms": 112
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 6250,
+   "duree_ms": 312
+  },
+  {
+   "texte": "gains",
+   "debut_ms": 6575,
+   "duree_ms": 262
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 7125,
+   "duree_ms": 138
+  },
+  {
+   "texte": "achèteras",
+   "debut_ms": 7275,
+   "duree_ms": 412
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7700,
+   "duree_ms": 75
+  },
+  {
+   "texte": "fer",
+   "debut_ms": 7788,
+   "duree_ms": 238
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8038,
+   "duree_ms": 62
+  },
+  {
+   "texte": "souder",
+   "debut_ms": 8112,
+   "duree_ms": 400
+  },
+  {
+   "texte": "un",
+   "debut_ms": 8812,
+   "duree_ms": 75
+  },
+  {
+   "texte": "outil",
+   "debut_ms": 8900,
+   "duree_ms": 288
+  },
+  {
+   "texte": "chaud",
+   "debut_ms": 9200,
+   "duree_ms": 175
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 9388,
+   "duree_ms": 150
+  },
+  {
+   "texte": "colle",
+   "debut_ms": 9550,
+   "duree_ms": 200
+  },
+  {
+   "texte": "les",
+   "debut_ms": 9762,
+   "duree_ms": 88
+  },
+  {
+   "texte": "petits",
+   "debut_ms": 9862,
+   "duree_ms": 275
+  },
+  {
+   "texte": "fils",
+   "debut_ms": 10150,
+   "duree_ms": 400
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Awa dépense quinze mille francs et vend pour quarante mille francs. Quel est son gain ?",
+ "texte_prononce": "Awa dépense quinze mille francs et vend pour quarante mille francs. Quel est son gain ?",
+ "substitutions": [],
+ "duree_ms": 5352,
+ "reperes": [
+  {
+   "texte": "Awa",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "dépense",
+   "debut_ms": 375,
+   "duree_ms": 400
+  },
+  {
+   "texte": "quinze",
+   "debut_ms": 788,
+   "duree_ms": 262
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1062,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 1238,
+   "duree_ms": 262
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1512,
+   "duree_ms": 75
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 1600,
+   "duree_ms": 250
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1862,
+   "duree_ms": 200
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 2075,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 2400,
+   "duree_ms": 150
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 2562,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Quel",
+   "debut_ms": 3738,
+   "duree_ms": 225
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3975,
+   "duree_ms": 62
+  },
+  {
+   "texte": "son",
+   "debut_ms": 4050,
+   "duree_ms": 150
+  },
+  {
+   "texte": "gain",
+   "debut_ms": 4212,
+   "duree_ms": 262
+  }
+ ]
+}

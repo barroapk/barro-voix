@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0302-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une promesse orale s'oublie. Écris la pièce, la durée et ce qui n'est pas couvert.",
+ "texte_prononce": "Une promesse orale s'oublie. Écris la pièce, la durée et ce qui n'est pas couvert.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "promesse",
+   "debut_ms": 349,
+   "duree_ms": 421
+  },
+  {
+   "texte": "orale",
+   "debut_ms": 784,
+   "duree_ms": 272
+  },
+  {
+   "texte": "s'oublie",
+   "debut_ms": 1069,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Écris",
+   "debut_ms": 2514,
+   "duree_ms": 380
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2908,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 3043,
+   "duree_ms": 503
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3859,
+   "duree_ms": 136
+  },
+  {
+   "texte": "durée",
+   "debut_ms": 4008,
+   "duree_ms": 353
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4375,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4457,
+   "duree_ms": 149
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4620,
+   "duree_ms": 136
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 4769,
+   "duree_ms": 122
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4905,
+   "duree_ms": 136
+  },
+  {
+   "texte": "couvert",
+   "debut_ms": 5054,
+   "duree_ms": 571
+  }
+ ]
+}

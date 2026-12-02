@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La réinitialisation, c'est à quel moment ?",
+ "texte_prononce": "La réinitialisation, c'est à quel moment ?",
+ "substitutions": [],
+ "duree_ms": 3288,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "réinitialisation",
+   "debut_ms": 312,
+   "duree_ms": 988
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 1812,
+   "duree_ms": 200
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 2025,
+   "duree_ms": 388
+  }
+ ]
+}

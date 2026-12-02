@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On met les gros ensemble, et les moyens ensemble.",
+ "texte_prononce": "On met les gros ensemble, et les moyens ensemble.",
+ "substitutions": [],
+ "duree_ms": 3792,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "met",
+   "debut_ms": 295,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 471,
+   "duree_ms": 95
+  },
+  {
+   "texte": "gros",
+   "debut_ms": 580,
+   "duree_ms": 217
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 811,
+   "duree_ms": 557
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1694,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1735,
+   "duree_ms": 95
+  },
+  {
+   "texte": "moyens",
+   "debut_ms": 1843,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ensemble",
+   "debut_ms": 2197,
+   "duree_ms": 639
+  }
+ ]
+}

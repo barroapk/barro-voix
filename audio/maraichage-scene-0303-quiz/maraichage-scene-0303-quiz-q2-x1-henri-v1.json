@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On divise le total des dépenses par le nombre de kilos.",
+ "texte_prononce": "On divise le total des dépenses par le nombre de kilos.",
+ "substitutions": [],
+ "duree_ms": 4008,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "divise",
+   "debut_ms": 267,
+   "duree_ms": 394
+  },
+  {
+   "texte": "le",
+   "debut_ms": 675,
+   "duree_ms": 122
+  },
+  {
+   "texte": "total",
+   "debut_ms": 811,
+   "duree_ms": 408
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1232,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1368,
+   "duree_ms": 489
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1871,
+   "duree_ms": 177
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2061,
+   "duree_ms": 95
+  },
+  {
+   "texte": "nombre",
+   "debut_ms": 2170,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2496,
+   "duree_ms": 109
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 2618,
+   "duree_ms": 448
+  }
+ ]
+}

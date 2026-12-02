@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu gagnes de l'eau, et de la fatigue.",
+ "texte_prononce": "Tu gagnes de l'eau, et de la fatigue.",
+ "substitutions": [],
+ "duree_ms": 3120,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "gagnes",
+   "debut_ms": 295,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 566,
+   "duree_ms": 136
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 716,
+   "duree_ms": 258
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1273,
+   "duree_ms": 54
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1341,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1449,
+   "duree_ms": 95
+  },
+  {
+   "texte": "fatigue",
+   "debut_ms": 1558,
+   "duree_ms": 611
+  }
+ ]
+}

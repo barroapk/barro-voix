@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0302-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel geste fait perdre moins de légumes ?",
+ "texte_prononce": "Quel geste fait perdre moins de légumes ?",
+ "substitutions": [],
+ "duree_ms": 2856,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 325,
+   "duree_ms": 338
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 675,
+   "duree_ms": 175
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 862,
+   "duree_ms": 325
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1200,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1375,
+   "duree_ms": 88
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1475,
+   "duree_ms": 512
+  }
+ ]
+}

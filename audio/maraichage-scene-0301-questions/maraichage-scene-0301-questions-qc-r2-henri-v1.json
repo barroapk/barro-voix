@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0301-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Récolte souvent : plus tu cueilles, plus le plant donne de nouveaux fruits.",
+ "texte_prononce": "Récolte souvent : plus tu cueilles, plus le plant donne de nouveaux fruits.",
+ "substitutions": [],
+ "duree_ms": 5160,
+ "reperes": [
+  {
+   "texte": "Récolte",
+   "debut_ms": 104,
+   "duree_ms": 557
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 675,
+   "duree_ms": 408
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1341,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1558,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cueilles",
+   "debut_ms": 1721,
+   "duree_ms": 421
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2414,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2699,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 2862,
+   "duree_ms": 245
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 3121,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3365,
+   "duree_ms": 109
+  },
+  {
+   "texte": "nouveaux",
+   "debut_ms": 3488,
+   "duree_ms": 258
+  },
+  {
+   "texte": "fruits",
+   "debut_ms": 3759,
+   "duree_ms": 448
+  }
+ ]
+}

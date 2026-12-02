@@ -1,0 +1,57 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le haut-parleur fait sortir le son et la sonnerie.",
+ "texte_prononce": "Le haut-parleur fait sortir le son et la sonnerie.",
+ "substitutions": [],
+ "duree_ms": 3480,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "haut-parleur",
+   "debut_ms": 349,
+   "duree_ms": 462
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 824,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sortir",
+   "debut_ms": 1001,
+   "duree_ms": 448
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1463,
+   "duree_ms": 136
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1612,
+   "duree_ms": 217
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1843,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1884,
+   "duree_ms": 122
+  },
+  {
+   "texte": "sonnerie",
+   "debut_ms": 2020,
+   "duree_ms": 503
+  }
+ ]
+}

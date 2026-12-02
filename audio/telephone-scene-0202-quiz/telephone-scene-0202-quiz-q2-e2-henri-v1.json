@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0202-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel est le premier geste après l'ouverture ?",
+ "texte_prononce": "Quel est le premier geste après l'ouverture ?",
+ "substitutions": [],
+ "duree_ms": 2880,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "est",
+   "debut_ms": 300,
+   "duree_ms": 25
+  },
+  {
+   "texte": "le",
+   "debut_ms": 338,
+   "duree_ms": 112
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 462,
+   "duree_ms": 325
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 800,
+   "duree_ms": 288
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "l'ouverture",
+   "debut_ms": 1338,
+   "duree_ms": 662
+  }
+ ]
+}

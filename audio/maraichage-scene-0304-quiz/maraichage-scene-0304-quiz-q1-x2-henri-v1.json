@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les clients commandent à l'avance.",
+ "texte_prononce": "Les clients commandent à l'avance.",
+ "substitutions": [],
+ "duree_ms": 2784,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 322,
+   "duree_ms": 353
+  },
+  {
+   "texte": "commandent",
+   "debut_ms": 689,
+   "duree_ms": 394
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1096,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'avance",
+   "debut_ms": 1151,
+   "duree_ms": 693
+  }
+ ]
+}

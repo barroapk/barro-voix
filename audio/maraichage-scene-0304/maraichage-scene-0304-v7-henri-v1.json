@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa avec son téléphone.",
+ "texte_prononce": "Regarde Awa avec son téléphone.",
+ "substitutions": [],
+ "duree_ms": 2784,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 562,
+   "duree_ms": 262
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 838,
+   "duree_ms": 225
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1075,
+   "duree_ms": 112
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1200,
+   "duree_ms": 700
+  }
+ ]
+}

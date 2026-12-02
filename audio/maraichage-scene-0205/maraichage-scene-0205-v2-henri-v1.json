@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0205",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En notant, tu sauras ce qui marche, ce qui ne marche pas, et si ton jardin te rapporte vraiment de l'argent.",
+ "texte_prononce": "En notant, tu sauras ce qui marche, ce qui ne marche pas, et si ton jardin te rapporte vraiment de l'argent.",
+ "substitutions": [],
+ "duree_ms": 6504,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "notant",
+   "debut_ms": 262,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sauras",
+   "debut_ms": 1125,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "marche",
+   "debut_ms": 1675,
+   "duree_ms": 388
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2300,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2425,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "marche",
+   "debut_ms": 2675,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2962,
+   "duree_ms": 212
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3450,
+   "duree_ms": 75
+  },
+  {
+   "texte": "si",
+   "debut_ms": 3538,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3700,
+   "duree_ms": 138
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 3850,
+   "duree_ms": 362
+  },
+  {
+   "texte": "te",
+   "debut_ms": 4225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "rapporte",
+   "debut_ms": 4350,
+   "duree_ms": 388
+  },
+  {
+   "texte": "vraiment",
+   "debut_ms": 4750,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5100,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 5200,
+   "duree_ms": 438
+  }
+ ]
+}

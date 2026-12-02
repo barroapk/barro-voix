@@ -1,0 +1,122 @@
+{
+ "scene": "telephone-scene-0204",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il sauvegarde d'abord les photos du client. Puis il libère la mémoire et fait les mises à jour. Le téléphone redevient rapide.",
+ "texte_prononce": "Il sauvegarde d'abord les photos du client. Puis il libère la mémoire et fait les mises à jour. Le téléphone redevient rapide.",
+ "substitutions": [],
+ "duree_ms": 8688,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "sauvegarde",
+   "debut_ms": 312,
+   "duree_ms": 462
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 788,
+   "duree_ms": 325
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1125,
+   "duree_ms": 100
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 1238,
+   "duree_ms": 288
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1538,
+   "duree_ms": 112
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1662,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 2950,
+   "duree_ms": 188
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3150,
+   "duree_ms": 138
+  },
+  {
+   "texte": "libère",
+   "debut_ms": 3300,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3638,
+   "duree_ms": 75
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 3725,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4150,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4225,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4388,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mises",
+   "debut_ms": 4488,
+   "duree_ms": 212
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4712,
+   "duree_ms": 50
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 4775,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 6112,
+   "duree_ms": 200
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 6325,
+   "duree_ms": 475
+  },
+  {
+   "texte": "redevient",
+   "debut_ms": 6812,
+   "duree_ms": 425
+  },
+  {
+   "texte": "rapide",
+   "debut_ms": 7250,
+   "duree_ms": 562
+  }
+ ]
+}

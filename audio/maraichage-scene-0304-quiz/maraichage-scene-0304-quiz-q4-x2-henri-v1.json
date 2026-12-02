@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0304-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Reste au même endroit, et livre à l'heure promise.",
+ "texte_prononce": "Reste au même endroit, et livre à l'heure promise.",
+ "substitutions": [],
+ "duree_ms": 3720,
+ "reperes": [
+  {
+   "texte": "Reste",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "au",
+   "debut_ms": 526,
+   "duree_ms": 54
+  },
+  {
+   "texte": "même",
+   "debut_ms": 593,
+   "duree_ms": 204
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 811,
+   "duree_ms": 448
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1572,
+   "duree_ms": 54
+  },
+  {
+   "texte": "livre",
+   "debut_ms": 1640,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1952,
+   "duree_ms": 27
+  },
+  {
+   "texte": "l'heure",
+   "debut_ms": 1993,
+   "duree_ms": 149
+  },
+  {
+   "texte": "promise",
+   "debut_ms": 2156,
+   "duree_ms": 611
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La réinitialisation efface tout : c'est le dernier recours, jamais le premier geste.",
+ "texte_prononce": "La réinitialisation efface tout : c'est le dernier recours, jamais le premier geste.",
+ "substitutions": [],
+ "duree_ms": 5928,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "réinitialisation",
+   "debut_ms": 308,
+   "duree_ms": 965
+  },
+  {
+   "texte": "efface",
+   "debut_ms": 1286,
+   "duree_ms": 353
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1653,
+   "duree_ms": 245
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2197,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2346,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dernier",
+   "debut_ms": 2468,
+   "duree_ms": 312
+  },
+  {
+   "texte": "recours",
+   "debut_ms": 2795,
+   "duree_ms": 530
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 3596,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3936,
+   "duree_ms": 122
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 4072,
+   "duree_ms": 326
+  },
+  {
+   "texte": "geste",
+   "debut_ms": 4411,
+   "duree_ms": 557
+  }
+ ]
+}

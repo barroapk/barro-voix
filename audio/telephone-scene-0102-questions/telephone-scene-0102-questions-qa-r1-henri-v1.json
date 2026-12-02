@@ -1,0 +1,122 @@
+{
+ "scene": "telephone-scene-0102-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans beaucoup de smartphones récents, la batterie est collée pour gagner de la place. On ne la retire jamais en tirant fort.",
+ "texte_prononce": "Dans beaucoup de smartphones récents, la batterie est collée pour gagner de la place. On ne la retire jamais en tirant fort.",
+ "substitutions": [],
+ "duree_ms": 8520,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 362,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 716,
+   "duree_ms": 136
+  },
+  {
+   "texte": "smartphones",
+   "debut_ms": 865,
+   "duree_ms": 489
+  },
+  {
+   "texte": "récents",
+   "debut_ms": 1368,
+   "duree_ms": 435
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2156,
+   "duree_ms": 95
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 2265,
+   "duree_ms": 394
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2672,
+   "duree_ms": 54
+  },
+  {
+   "texte": "collée",
+   "debut_ms": 2740,
+   "duree_ms": 353
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3107,
+   "duree_ms": 217
+  },
+  {
+   "texte": "gagner",
+   "debut_ms": 3338,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3664,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3773,
+   "duree_ms": 95
+  },
+  {
+   "texte": "place",
+   "debut_ms": 3882,
+   "duree_ms": 598
+  },
+  {
+   "texte": "On",
+   "debut_ms": 5421,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5584,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5693,
+   "duree_ms": 95
+  },
+  {
+   "texte": "retire",
+   "debut_ms": 5802,
+   "duree_ms": 353
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 6168,
+   "duree_ms": 367
+  },
+  {
+   "texte": "en",
+   "debut_ms": 6549,
+   "duree_ms": 95
+  },
+  {
+   "texte": "tirant",
+   "debut_ms": 6658,
+   "duree_ms": 326
+  },
+  {
+   "texte": "fort",
+   "debut_ms": 6997,
+   "duree_ms": 571
+  }
+ ]
+}

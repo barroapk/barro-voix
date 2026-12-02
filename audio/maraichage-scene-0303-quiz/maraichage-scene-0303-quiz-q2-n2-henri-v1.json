@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0303-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Huit mille, c'est le total des dépenses. Il faut le partager entre les quarante kilos.",
+ "texte_prononce": "Huit mille, c'est le total des dépenses. Il faut le partager entre les quarante kilos.",
+ "substitutions": [],
+ "duree_ms": 6432,
+ "reperes": [
+  {
+   "texte": "Huit",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 362,
+   "duree_ms": 258
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 906,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1042,
+   "duree_ms": 109
+  },
+  {
+   "texte": "total",
+   "debut_ms": 1164,
+   "duree_ms": 394
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1572,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1694,
+   "duree_ms": 707
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3342,
+   "duree_ms": 204
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 3560,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3736,
+   "duree_ms": 109
+  },
+  {
+   "texte": "partager",
+   "debut_ms": 3859,
+   "duree_ms": 530
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 4402,
+   "duree_ms": 231
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4647,
+   "duree_ms": 95
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 4755,
+   "duree_ms": 326
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 5095,
+   "duree_ms": 394
+  }
+ ]
+}

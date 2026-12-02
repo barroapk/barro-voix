@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0102-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans un téléphone, une nappe, c'est quoi ?",
+ "texte_prononce": "Dans un téléphone, une nappe, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 3240,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 325,
+   "duree_ms": 125
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 462,
+   "duree_ms": 562
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1250,
+   "duree_ms": 112
+  },
+  {
+   "texte": "nappe",
+   "debut_ms": 1375,
+   "duree_ms": 288
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1912,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 2050,
+   "duree_ms": 325
+  }
+ ]
+}

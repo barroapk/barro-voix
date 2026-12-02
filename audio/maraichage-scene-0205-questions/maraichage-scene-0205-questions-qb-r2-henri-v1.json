@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0205-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ainsi, tu vois la vraie valeur de ton jardin.",
+ "texte_prononce": "Ainsi, tu vois la vraie valeur de ton jardin.",
+ "substitutions": [],
+ "duree_ms": 3648,
+ "reperes": [
+  {
+   "texte": "Ainsi",
+   "debut_ms": 104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 974,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vois",
+   "debut_ms": 1110,
+   "duree_ms": 163
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1286,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vraie",
+   "debut_ms": 1409,
+   "duree_ms": 204
+  },
+  {
+   "texte": "valeur",
+   "debut_ms": 1626,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1925,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2061,
+   "duree_ms": 136
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 2210,
+   "duree_ms": 489
+  }
+ ]
+}

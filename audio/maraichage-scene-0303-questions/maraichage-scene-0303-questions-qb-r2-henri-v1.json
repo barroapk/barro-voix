@@ -1,0 +1,107 @@
+{
+ "scene": "maraichage-scene-0303-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les prix baissent quand tout le monde récolte en même temps. Décale un peu ta récolte, si tu peux.",
+ "texte_prononce": "Les prix baissent quand tout le monde récolte en même temps. Décale un peu ta récolte, si tu peux.",
+ "substitutions": [],
+ "duree_ms": 6793,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 322,
+   "duree_ms": 217
+  },
+  {
+   "texte": "baissent",
+   "debut_ms": 553,
+   "duree_ms": 272
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 838,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1001,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1164,
+   "duree_ms": 68
+  },
+  {
+   "texte": "monde",
+   "debut_ms": 1246,
+   "duree_ms": 231
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 1490,
+   "duree_ms": 462
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1966,
+   "duree_ms": 68
+  },
+  {
+   "texte": "même",
+   "debut_ms": 2047,
+   "duree_ms": 217
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 2278,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Décale",
+   "debut_ms": 3533,
+   "duree_ms": 476
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4022,
+   "duree_ms": 82
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4117,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 4293,
+   "duree_ms": 136
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 4443,
+   "duree_ms": 530
+  },
+  {
+   "texte": "si",
+   "debut_ms": 5245,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5394,
+   "duree_ms": 149
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 5557,
+   "duree_ms": 285
+  }
+ ]
+}

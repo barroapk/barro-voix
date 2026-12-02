@@ -1,0 +1,157 @@
+{
+ "scene": "maraichage-scene-0203",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sur chaque planche, elle change de légume chaque saison : la tomate, puis le haricot, puis l'oignon ou le chou. Le haricot enrichit même la terre pour le légume suivant.",
+ "texte_prononce": "Sur chaque planche, elle change de légume chaque saison : la tomate, puis le haricot, puis l'oignon ou le chou. Le haricot enrichit même la terre pour le légume suivant.",
+ "substitutions": [],
+ "duree_ms": 10368,
+ "reperes": [
+  {
+   "texte": "Sur",
+   "debut_ms": 100,
+   "duree_ms": 288
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 400,
+   "duree_ms": 225
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 638,
+   "duree_ms": 438
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "change",
+   "debut_ms": 1438,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1712,
+   "duree_ms": 112
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 1838,
+   "duree_ms": 288
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2138,
+   "duree_ms": 250
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 2400,
+   "duree_ms": 350
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3012,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 3150,
+   "duree_ms": 438
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 3800,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3950,
+   "duree_ms": 125
+  },
+  {
+   "texte": "haricot",
+   "debut_ms": 4088,
+   "duree_ms": 438
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 4850,
+   "duree_ms": 175
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 5038,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5375,
+   "duree_ms": 75
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5462,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 5612,
+   "duree_ms": 300
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 6775,
+   "duree_ms": 225
+  },
+  {
+   "texte": "haricot",
+   "debut_ms": 7012,
+   "duree_ms": 362
+  },
+  {
+   "texte": "enrichit",
+   "debut_ms": 7388,
+   "duree_ms": 388
+  },
+  {
+   "texte": "même",
+   "debut_ms": 7788,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7988,
+   "duree_ms": 112
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 8112,
+   "duree_ms": 325
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 8450,
+   "duree_ms": 162
+  },
+  {
+   "texte": "le",
+   "debut_ms": 8625,
+   "duree_ms": 75
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 8712,
+   "duree_ms": 300
+  },
+  {
+   "texte": "suivant",
+   "debut_ms": 9025,
+   "duree_ms": 462
+  }
+ ]
+}

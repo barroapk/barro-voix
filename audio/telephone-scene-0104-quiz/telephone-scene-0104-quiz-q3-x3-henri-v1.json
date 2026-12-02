@@ -1,0 +1,42 @@
+{
+ "scene": "telephone-scene-0104-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le client accepte, ou il refuse.",
+ "texte_prononce": "Le client accepte, ou il refuse.",
+ "substitutions": [],
+ "duree_ms": 3288,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "client",
+   "debut_ms": 349,
+   "duree_ms": 340
+  },
+  {
+   "texte": "accepte",
+   "debut_ms": 702,
+   "duree_ms": 530
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1504,
+   "duree_ms": 54
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1572,
+   "duree_ms": 109
+  },
+  {
+   "texte": "refuse",
+   "debut_ms": 1694,
+   "duree_ms": 652
+  }
+ ]
+}

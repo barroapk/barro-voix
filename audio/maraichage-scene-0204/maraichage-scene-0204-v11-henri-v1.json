@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0204",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Porte des gants, un masque et des manches longues. Garde les produits loin des enfants, et ne réutilise jamais un bidon vide pour l'eau ou la nourriture.",
+ "texte_prononce": "Porte des gants, un masque et des manches longues. Garde les produits loin des enfants, et ne réutilise jamais un bidon vide pour l'eau ou la nourriture.",
+ "substitutions": [],
+ "duree_ms": 8808,
+ "reperes": [
+  {
+   "texte": "Porte",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "des",
+   "debut_ms": 412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "gants",
+   "debut_ms": 550,
+   "duree_ms": 250
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1138,
+   "duree_ms": 62
+  },
+  {
+   "texte": "masque",
+   "debut_ms": 1212,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1538,
+   "duree_ms": 38
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1588,
+   "duree_ms": 112
+  },
+  {
+   "texte": "manches",
+   "debut_ms": 1712,
+   "duree_ms": 250
+  },
+  {
+   "texte": "longues",
+   "debut_ms": 1975,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Garde",
+   "debut_ms": 3225,
+   "duree_ms": 338
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3575,
+   "duree_ms": 112
+  },
+  {
+   "texte": "produits",
+   "debut_ms": 3700,
+   "duree_ms": 288
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 4000,
+   "duree_ms": 162
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4175,
+   "duree_ms": 112
+  },
+  {
+   "texte": "enfants",
+   "debut_ms": 4300,
+   "duree_ms": 438
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5075,
+   "duree_ms": 62
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5150,
+   "duree_ms": 112
+  },
+  {
+   "texte": "réutilise",
+   "debut_ms": 5275,
+   "duree_ms": 500
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 5788,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6112,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bidon",
+   "debut_ms": 6200,
+   "duree_ms": 288
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 6500,
+   "duree_ms": 262
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6775,
+   "duree_ms": 188
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 6975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 7125,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7175,
+   "duree_ms": 75
+  },
+  {
+   "texte": "nourriture",
+   "debut_ms": 7262,
+   "duree_ms": 675
+  }
+ ]
+}

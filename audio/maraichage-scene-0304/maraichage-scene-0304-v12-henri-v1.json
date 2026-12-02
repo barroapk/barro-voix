@@ -1,0 +1,187 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Félicitations ! Tu as terminé tout le parcours de maraîchage. Tu sais préparer ta terre, cultiver, récolter, conserver, fixer ton prix et vendre. L'examen final est maintenant disponible : passe-le quand tu te sens prêt. Bonne chance !",
+ "texte_prononce": "Félicitations ! Tu as terminé tout le parcours de maraîchage. Tu sais préparer ta terre, cultiver, récolter, conserver, fixer ton prix et vendre. L'examen final est maintenant disponible : passe-le quand tu te sens prêt. Bonne chance !",
+ "substitutions": [],
+ "duree_ms": 17592,
+ "reperes": [
+  {
+   "texte": "Félicitations",
+   "debut_ms": 100,
+   "duree_ms": 925
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 1888,
+   "duree_ms": 188
+  },
+  {
+   "texte": "as",
+   "debut_ms": 2088,
+   "duree_ms": 75
+  },
+  {
+   "texte": "terminé",
+   "debut_ms": 2175,
+   "duree_ms": 475
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2662,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2825,
+   "duree_ms": 100
+  },
+  {
+   "texte": "parcours",
+   "debut_ms": 2938,
+   "duree_ms": 388
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3338,
+   "duree_ms": 75
+  },
+  {
+   "texte": "maraîchage",
+   "debut_ms": 3425,
+   "duree_ms": 675
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 4962,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 5162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "préparer",
+   "debut_ms": 5312,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 5738,
+   "duree_ms": 138
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 5888,
+   "duree_ms": 375
+  },
+  {
+   "texte": "cultiver",
+   "debut_ms": 6538,
+   "duree_ms": 575
+  },
+  {
+   "texte": "récolter",
+   "debut_ms": 7400,
+   "duree_ms": 600
+  },
+  {
+   "texte": "conserver",
+   "debut_ms": 8300,
+   "duree_ms": 575
+  },
+  {
+   "texte": "fixer",
+   "debut_ms": 9188,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 9538,
+   "duree_ms": 162
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 9712,
+   "duree_ms": 238
+  },
+  {
+   "texte": "et",
+   "debut_ms": 9962,
+   "duree_ms": 50
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 10025,
+   "duree_ms": 462
+  },
+  {
+   "texte": "L'examen",
+   "debut_ms": 11362,
+   "duree_ms": 512
+  },
+  {
+   "texte": "final",
+   "debut_ms": 11888,
+   "duree_ms": 350
+  },
+  {
+   "texte": "est",
+   "debut_ms": 12250,
+   "duree_ms": 38
+  },
+  {
+   "texte": "maintenant",
+   "debut_ms": 12300,
+   "duree_ms": 362
+  },
+  {
+   "texte": "disponible",
+   "debut_ms": 12675,
+   "duree_ms": 675
+  },
+  {
+   "texte": "passe-le",
+   "debut_ms": 13600,
+   "duree_ms": 350
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 13962,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 14138,
+   "duree_ms": 150
+  },
+  {
+   "texte": "te",
+   "debut_ms": 14300,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sens",
+   "debut_ms": 14462,
+   "duree_ms": 162
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 14638,
+   "duree_ms": 350
+  },
+  {
+   "texte": "Bonne",
+   "debut_ms": 15850,
+   "duree_ms": 300
+  },
+  {
+   "texte": "chance",
+   "debut_ms": 16162,
+   "duree_ms": 562
+  }
+ ]
+}

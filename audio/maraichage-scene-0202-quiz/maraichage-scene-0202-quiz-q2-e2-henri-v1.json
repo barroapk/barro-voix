@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0202-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quand tu arroses, où vises-tu ?",
+ "texte_prononce": "Quand tu arroses, où vises-tu ?",
+ "substitutions": [],
+ "duree_ms": 2616,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 275,
+   "duree_ms": 150
+  },
+  {
+   "texte": "arroses",
+   "debut_ms": 438,
+   "duree_ms": 425
+  },
+  {
+   "texte": "où",
+   "debut_ms": 1150,
+   "duree_ms": 50
+  },
+  {
+   "texte": "vises-tu",
+   "debut_ms": 1212,
+   "duree_ms": 512
+  }
+ ]
+}

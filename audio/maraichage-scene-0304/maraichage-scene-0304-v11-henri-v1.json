@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0304",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : plusieurs sortes de clients, des commandes à l'avance, un service honnête, et vendre vite ce qui s'abîme.",
+ "texte_prononce": "Retiens : plusieurs sortes de clients, des commandes à l'avance, un service honnête, et vendre vite ce qui s'abîme.",
+ "substitutions": [],
+ "duree_ms": 7176,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 525
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 900,
+   "duree_ms": 450
+  },
+  {
+   "texte": "sortes",
+   "debut_ms": 1362,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1638,
+   "duree_ms": 125
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1775,
+   "duree_ms": 412
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2500,
+   "duree_ms": 112
+  },
+  {
+   "texte": "commandes",
+   "debut_ms": 2625,
+   "duree_ms": 325
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2962,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'avance",
+   "debut_ms": 3012,
+   "duree_ms": 512
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3738,
+   "duree_ms": 62
+  },
+  {
+   "texte": "service",
+   "debut_ms": 3812,
+   "duree_ms": 425
+  },
+  {
+   "texte": "honnête",
+   "debut_ms": 4250,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4912,
+   "duree_ms": 50
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 4975,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 5300,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 5525,
+   "duree_ms": 112
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5650,
+   "duree_ms": 138
+  },
+  {
+   "texte": "s'abîme",
+   "debut_ms": 5800,
+   "duree_ms": 512
+  }
+ ]
+}

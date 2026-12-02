@@ -1,0 +1,27 @@
+{
+ "scene": "telephone-scene-0203-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Quel écran commander ?",
+ "texte_prononce": "Quel écran commander ?",
+ "substitutions": [],
+ "duree_ms": 2040,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "écran",
+   "debut_ms": 312,
+   "duree_ms": 288
+  },
+  {
+   "texte": "commander",
+   "debut_ms": 612,
+   "duree_ms": 550
+  }
+ ]
+}

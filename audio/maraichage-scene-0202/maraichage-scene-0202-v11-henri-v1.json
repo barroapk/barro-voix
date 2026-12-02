@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0202",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : arroser tôt le matin ou le soir, au pied, en profondeur, et couvrir le sol de paille.",
+ "texte_prononce": "Retiens : arroser tôt le matin ou le soir, au pied, en profondeur, et couvrir le sol de paille.",
+ "substitutions": [],
+ "duree_ms": 6456,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 562
+  },
+  {
+   "texte": "arroser",
+   "debut_ms": 900,
+   "duree_ms": 375
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 1288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1438,
+   "duree_ms": 88
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 1538,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1862,
+   "duree_ms": 50
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1925,
+   "duree_ms": 112
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 2050,
+   "duree_ms": 362
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2662,
+   "duree_ms": 62
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 2738,
+   "duree_ms": 312
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3238,
+   "duree_ms": 75
+  },
+  {
+   "texte": "profondeur",
+   "debut_ms": 3325,
+   "duree_ms": 662
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4262,
+   "duree_ms": 25
+  },
+  {
+   "texte": "couvrir",
+   "debut_ms": 4300,
+   "duree_ms": 375
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 4812,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5050,
+   "duree_ms": 125
+  },
+  {
+   "texte": "paille",
+   "debut_ms": 5188,
+   "duree_ms": 400
+  }
+ ]
+}

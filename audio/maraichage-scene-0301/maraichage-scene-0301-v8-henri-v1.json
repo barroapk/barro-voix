@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0301",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa, un matin de récolte.",
+ "texte_prononce": "Regarde Awa, un matin de récolte.",
+ "substitutions": [],
+ "duree_ms": 3192,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 562,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1175,
+   "duree_ms": 62
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 1250,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 1675,
+   "duree_ms": 625
+  }
+ ]
+}

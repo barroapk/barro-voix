@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0205-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Il ne faut pas additionner : on enlève les dépenses des ventes.",
+ "texte_prononce": "Il ne faut pas additionner : on enlève les dépenses des ventes.",
+ "substitutions": [],
+ "duree_ms": 4320,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 281,
+   "duree_ms": 109
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 403,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 580,
+   "duree_ms": 149
+  },
+  {
+   "texte": "additionner",
+   "debut_ms": 743,
+   "duree_ms": 720
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1721,
+   "duree_ms": 68
+  },
+  {
+   "texte": "enlève",
+   "debut_ms": 1803,
+   "duree_ms": 380
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2197,
+   "duree_ms": 82
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 2292,
+   "duree_ms": 380
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2686,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ventes",
+   "debut_ms": 2822,
+   "duree_ms": 543
+  }
+ ]
+}

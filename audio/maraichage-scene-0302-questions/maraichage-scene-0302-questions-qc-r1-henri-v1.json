@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0302-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pas toujours. Une tomate propre, un coup de chiffon suffit.",
+ "texte_prononce": "Pas toujours. Une tomate propre, un coup de chiffon suffit.",
+ "substitutions": [],
+ "duree_ms": 5376,
+ "reperes": [
+  {
+   "texte": "Pas",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 295,
+   "duree_ms": 571
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 1807,
+   "duree_ms": 231
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 2052,
+   "duree_ms": 340
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 2405,
+   "duree_ms": 448
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3166,
+   "duree_ms": 95
+  },
+  {
+   "texte": "coup",
+   "debut_ms": 3274,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3451,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chiffon",
+   "debut_ms": 3601,
+   "duree_ms": 340
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 3954,
+   "duree_ms": 489
+  }
+ ]
+}

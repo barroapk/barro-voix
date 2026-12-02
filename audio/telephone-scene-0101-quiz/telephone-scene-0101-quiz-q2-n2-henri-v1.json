@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les téléphones neufs se vendent partout. Mais ils coûtent cher, alors on préfère souvent réparer.",
+ "texte_prononce": "Les téléphones neufs se vendent partout. Mais ils coûtent cher, alors on préfère souvent réparer.",
+ "substitutions": [],
+ "duree_ms": 6936,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "téléphones",
+   "debut_ms": 335,
+   "duree_ms": 503
+  },
+  {
+   "texte": "neufs",
+   "debut_ms": 852,
+   "duree_ms": 217
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1083,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vendent",
+   "debut_ms": 1246,
+   "duree_ms": 245
+  },
+  {
+   "texte": "partout",
+   "debut_ms": 1504,
+   "duree_ms": 516
+  },
+  {
+   "texte": "Mais",
+   "debut_ms": 2962,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 3207,
+   "duree_ms": 122
+  },
+  {
+   "texte": "coûtent",
+   "debut_ms": 3342,
+   "duree_ms": 245
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 3601,
+   "duree_ms": 408
+  },
+  {
+   "texte": "alors",
+   "debut_ms": 4348,
+   "duree_ms": 217
+  },
+  {
+   "texte": "on",
+   "debut_ms": 4579,
+   "duree_ms": 82
+  },
+  {
+   "texte": "préfère",
+   "debut_ms": 4674,
+   "duree_ms": 421
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 5109,
+   "duree_ms": 285
+  },
+  {
+   "texte": "réparer",
+   "debut_ms": 5408,
+   "duree_ms": 584
+  }
+ ]
+}

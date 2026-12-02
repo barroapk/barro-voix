@@ -1,0 +1,77 @@
+{
+ "scene": "telephone-scene-0301-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avec tes premiers gains, tu loueras un petit local. Grandis pas à pas.",
+ "texte_prononce": "Avec tes premiers gains, tu loueras un petit local. Grandis pas à pas.",
+ "substitutions": [],
+ "duree_ms": 5905,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 458,
+   "duree_ms": 136
+  },
+  {
+   "texte": "premiers",
+   "debut_ms": 607,
+   "duree_ms": 353
+  },
+  {
+   "texte": "gains",
+   "debut_ms": 974,
+   "duree_ms": 285
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1545,
+   "duree_ms": 149
+  },
+  {
+   "texte": "loueras",
+   "debut_ms": 1708,
+   "duree_ms": 299
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2020,
+   "duree_ms": 68
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 2102,
+   "duree_ms": 258
+  },
+  {
+   "texte": "local",
+   "debut_ms": 2373,
+   "duree_ms": 611
+  },
+  {
+   "texte": "Grandis",
+   "debut_ms": 3927,
+   "duree_ms": 435
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4375,
+   "duree_ms": 136
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4524,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4674,
+   "duree_ms": 285
+  }
+ ]
+}

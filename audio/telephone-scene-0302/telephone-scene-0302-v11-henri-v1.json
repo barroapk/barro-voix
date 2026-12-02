@@ -1,0 +1,122 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : le prix, c'est la pièce plus le travail. Le diagnostic d'abord, le devis ensuite, et la garantie écrite à la fin.",
+ "texte_prononce": "Retiens : le prix, c'est la pièce plus le travail. Le diagnostic d'abord, le devis ensuite, et la garantie écrite à la fin.",
+ "substitutions": [],
+ "duree_ms": 8736,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 512
+  },
+  {
+   "texte": "le",
+   "debut_ms": 862,
+   "duree_ms": 175
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1050,
+   "duree_ms": 275
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1688,
+   "duree_ms": 100
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 1800,
+   "duree_ms": 275
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2088,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 2488,
+   "duree_ms": 562
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3912,
+   "duree_ms": 188
+  },
+  {
+   "texte": "diagnostic",
+   "debut_ms": 4112,
+   "duree_ms": 538
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 4662,
+   "duree_ms": 500
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5412,
+   "duree_ms": 62
+  },
+  {
+   "texte": "devis",
+   "debut_ms": 5488,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ensuite",
+   "debut_ms": 5762,
+   "duree_ms": 400
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6450,
+   "duree_ms": 25
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6488,
+   "duree_ms": 100
+  },
+  {
+   "texte": "garantie",
+   "debut_ms": 6600,
+   "duree_ms": 438
+  },
+  {
+   "texte": "écrite",
+   "debut_ms": 7050,
+   "duree_ms": 325
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7388,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 7562,
+   "duree_ms": 288
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "telephone-scene-0204-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Une batterie pleine ne ralentit pas le téléphone. C'est la mémoire pleine qui le ralentit.",
+ "texte_prononce": "Une batterie pleine ne ralentit pas le téléphone. C'est la mémoire pleine qui le ralentit.",
+ "substitutions": [],
+ "duree_ms": 6504,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 362,
+   "duree_ms": 380
+  },
+  {
+   "texte": "pleine",
+   "debut_ms": 757,
+   "duree_ms": 299
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1069,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ralentit",
+   "debut_ms": 1218,
+   "duree_ms": 448
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1680,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1843,
+   "duree_ms": 122
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1979,
+   "duree_ms": 693
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 3614,
+   "duree_ms": 231
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3859,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mémoire",
+   "debut_ms": 3967,
+   "duree_ms": 394
+  },
+  {
+   "texte": "pleine",
+   "debut_ms": 4375,
+   "duree_ms": 312
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4701,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4864,
+   "duree_ms": 82
+  },
+  {
+   "texte": "ralentit",
+   "debut_ms": 4959,
+   "duree_ms": 611
+  }
+ ]
+}

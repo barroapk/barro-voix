@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans le compost, la maladie peut survivre, et revenir dans tes planches.",
+ "texte_prononce": "Dans le compost, la maladie peut survivre, et revenir dans tes planches.",
+ "substitutions": [],
+ "duree_ms": 5352,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "le",
+   "debut_ms": 335,
+   "duree_ms": 109
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 458,
+   "duree_ms": 571
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1341,
+   "duree_ms": 149
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 1504,
+   "duree_ms": 394
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1911,
+   "duree_ms": 177
+  },
+  {
+   "texte": "survivre",
+   "debut_ms": 2102,
+   "duree_ms": 639
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3026,
+   "duree_ms": 41
+  },
+  {
+   "texte": "revenir",
+   "debut_ms": 3080,
+   "duree_ms": 408
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3501,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 3651,
+   "duree_ms": 136
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 3800,
+   "duree_ms": 598
+  }
+ ]
+}

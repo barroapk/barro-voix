@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0204-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'acheteur, lui, paie tes légumes. Le ravageur les mange sans payer.",
+ "texte_prononce": "L'acheteur, lui, paie tes légumes. Le ravageur les mange sans payer.",
+ "substitutions": [],
+ "duree_ms": 6288,
+ "reperes": [
+  {
+   "texte": "L'acheteur",
+   "debut_ms": 104,
+   "duree_ms": 747
+  },
+  {
+   "texte": "lui",
+   "debut_ms": 1164,
+   "duree_ms": 258
+  },
+  {
+   "texte": "paie",
+   "debut_ms": 1762,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1925,
+   "duree_ms": 149
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2088,
+   "duree_ms": 543
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3573,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ravageur",
+   "debut_ms": 3777,
+   "duree_ms": 516
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4307,
+   "duree_ms": 109
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 4429,
+   "duree_ms": 272
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 4715,
+   "duree_ms": 177
+  },
+  {
+   "texte": "payer",
+   "debut_ms": 4905,
+   "duree_ms": 435
+  }
+ ]
+}

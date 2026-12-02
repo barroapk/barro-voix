@@ -1,0 +1,67 @@
+{
+ "scene": "telephone-scene-0302",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde ce réparateur avec une cliente. Son téléphone a l'écran cassé.",
+ "texte_prononce": "Regarde ce réparateur avec une cliente. Son téléphone a l'écran cassé.",
+ "substitutions": [],
+ "duree_ms": 5616,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 575,
+   "duree_ms": 112
+  },
+  {
+   "texte": "réparateur",
+   "debut_ms": 700,
+   "duree_ms": 638
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1350,
+   "duree_ms": 212
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "cliente",
+   "debut_ms": 1688,
+   "duree_ms": 600
+  },
+  {
+   "texte": "Son",
+   "debut_ms": 3150,
+   "duree_ms": 225
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3388,
+   "duree_ms": 488
+  },
+  {
+   "texte": "a",
+   "debut_ms": 3888,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'écran",
+   "debut_ms": 3938,
+   "duree_ms": 312
+  },
+  {
+   "texte": "cassé",
+   "debut_ms": 4262,
+   "duree_ms": 475
+  }
+ ]
+}

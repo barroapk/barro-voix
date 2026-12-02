@@ -1,0 +1,47 @@
+{
+ "scene": "telephone-scene-0101-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Changer une pièce coûte souvent bien moins.",
+ "texte_prononce": "Changer une pièce coûte souvent bien moins.",
+ "substitutions": [],
+ "duree_ms": 3144,
+ "reperes": [
+  {
+   "texte": "Changer",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "une",
+   "debut_ms": 580,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pièce",
+   "debut_ms": 729,
+   "duree_ms": 340
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 1083,
+   "duree_ms": 231
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1327,
+   "duree_ms": 299
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1640,
+   "duree_ms": 217
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1871,
+   "duree_ms": 326
+  }
+ ]
+}

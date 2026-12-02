@@ -1,0 +1,102 @@
+{
+ "scene": "telephone-scene-0202-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Couvre-la de sable, ou utilise un extincteur, ou beaucoup d'eau. Puis éloigne-toi, et ne respire pas la fumée.",
+ "texte_prononce": "Couvre-la de sable, ou utilise un extincteur, ou beaucoup d'eau. Puis éloigne-toi, et ne respire pas la fumée.",
+ "substitutions": [],
+ "duree_ms": 8424,
+ "reperes": [
+  {
+   "texte": "Couvre-la",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "de",
+   "debut_ms": 593,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sable",
+   "debut_ms": 743,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1477,
+   "duree_ms": 41
+  },
+  {
+   "texte": "utilise",
+   "debut_ms": 1531,
+   "duree_ms": 435
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1979,
+   "duree_ms": 54
+  },
+  {
+   "texte": "extincteur",
+   "debut_ms": 2047,
+   "duree_ms": 815
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3093,
+   "duree_ms": 54
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 3161,
+   "duree_ms": 340
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 3515,
+   "duree_ms": 340
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 4796,
+   "duree_ms": 231
+  },
+  {
+   "texte": "éloigne-toi",
+   "debut_ms": 5041,
+   "duree_ms": 761
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6141,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 6223,
+   "duree_ms": 109
+  },
+  {
+   "texte": "respire",
+   "debut_ms": 6345,
+   "duree_ms": 421
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 6780,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6929,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fumée",
+   "debut_ms": 7052,
+   "duree_ms": 435
+  }
+ ]
+}

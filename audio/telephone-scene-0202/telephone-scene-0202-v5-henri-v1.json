@@ -1,0 +1,187 @@
+{
+ "scene": "telephone-scene-0202",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Étape un : éteins le téléphone. Si tu peux, laisse d'abord la batterie descendre sous le quart de sa charge : moins chargée, elle est moins dangereuse. Étape deux : ouvre le téléphone avec des outils en plastique.",
+ "texte_prononce": "Étape un : éteins le téléphone. Si tu peux, laisse d'abord la batterie descendre sous le quart de sa charge : moins chargée, elle est moins dangereuse. Étape deux : ouvre le téléphone avec des outils en plastique.",
+ "substitutions": [],
+ "duree_ms": 13440,
+ "reperes": [
+  {
+   "texte": "Étape",
+   "debut_ms": 100,
+   "duree_ms": 362
+  },
+  {
+   "texte": "un",
+   "debut_ms": 475,
+   "duree_ms": 125
+  },
+  {
+   "texte": "éteins",
+   "debut_ms": 788,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1075,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1188,
+   "duree_ms": 675
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 2725,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 3125,
+   "duree_ms": 262
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 3675,
+   "duree_ms": 200
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 3888,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4225,
+   "duree_ms": 88
+  },
+  {
+   "texte": "batterie",
+   "debut_ms": 4325,
+   "duree_ms": 288
+  },
+  {
+   "texte": "descendre",
+   "debut_ms": 4625,
+   "duree_ms": 475
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 5112,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5238,
+   "duree_ms": 100
+  },
+  {
+   "texte": "quart",
+   "debut_ms": 5350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5562,
+   "duree_ms": 112
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 5688,
+   "duree_ms": 125
+  },
+  {
+   "texte": "charge",
+   "debut_ms": 5825,
+   "duree_ms": 425
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 6538,
+   "duree_ms": 188
+  },
+  {
+   "texte": "chargée",
+   "debut_ms": 6738,
+   "duree_ms": 488
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 7475,
+   "duree_ms": 138
+  },
+  {
+   "texte": "est",
+   "debut_ms": 7625,
+   "duree_ms": 25
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 7662,
+   "duree_ms": 175
+  },
+  {
+   "texte": "dangereuse",
+   "debut_ms": 7850,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Étape",
+   "debut_ms": 9350,
+   "duree_ms": 388
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 9750,
+   "duree_ms": 238
+  },
+  {
+   "texte": "ouvre",
+   "debut_ms": 10275,
+   "duree_ms": 225
+  },
+  {
+   "texte": "le",
+   "debut_ms": 10512,
+   "duree_ms": 100
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 10625,
+   "duree_ms": 500
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 11138,
+   "duree_ms": 188
+  },
+  {
+   "texte": "des",
+   "debut_ms": 11338,
+   "duree_ms": 112
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 11462,
+   "duree_ms": 312
+  },
+  {
+   "texte": "en",
+   "debut_ms": 11788,
+   "duree_ms": 88
+  },
+  {
+   "texte": "plastique",
+   "debut_ms": 11888,
+   "duree_ms": 675
+  }
+ ]
+}
