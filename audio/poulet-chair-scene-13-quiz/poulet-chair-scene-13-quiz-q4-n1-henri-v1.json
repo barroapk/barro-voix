@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le vendeur de maïs connaît le maïs, pas les maladies des poulets. Le programme, c'est le vétérinaire.",
+ "texte_prononce": "Le vendeur de maïs connaît le maïs, pas les maladies des poulets. Le programme, c'est le vétérinaire.",
+ "substitutions": [],
+ "duree_ms": 7584,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 308,
+   "duree_ms": 367
+  },
+  {
+   "texte": "de",
+   "debut_ms": 689,
+   "duree_ms": 122
+  },
+  {
+   "texte": "maïs",
+   "debut_ms": 824,
+   "duree_ms": 326
+  },
+  {
+   "texte": "connaît",
+   "debut_ms": 1164,
+   "duree_ms": 272
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1449,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maïs",
+   "debut_ms": 1558,
+   "duree_ms": 489
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2333,
+   "duree_ms": 122
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2468,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 2577,
+   "duree_ms": 367
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2958,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3093,
+   "duree_ms": 421
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4470,
+   "duree_ms": 204
+  },
+  {
+   "texte": "programme",
+   "debut_ms": 4688,
+   "duree_ms": 571
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5543,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5693,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 5802,
+   "duree_ms": 829
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde Awa faire ce calcul avec ses propres prix.",
+ "texte_prononce": "Regarde Awa faire ce calcul avec ses propres prix.",
+ "substitutions": [],
+ "duree_ms": 3456,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 550,
+   "duree_ms": 200
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 762,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1000,
+   "duree_ms": 125
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 1138,
+   "duree_ms": 450
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1600,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1812,
+   "duree_ms": 112
+  },
+  {
+   "texte": "propres",
+   "debut_ms": 1938,
+   "duree_ms": 300
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2250,
+   "duree_ms": 325
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Lave le sol, les murs, les mangeoires et les abreuvoirs, puis désinfecte tout, comme tu l'as appris dans le premier module.",
+ "texte_prononce": "Lave le sol, les murs, les mangeoires et les abreuvoirs, puis désinfecte tout, comme tu l'as appris dans le premier module.",
+ "substitutions": [],
+ "duree_ms": 7656,
+ "reperes": [
+  {
+   "texte": "Lave",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "le",
+   "debut_ms": 412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 550,
+   "duree_ms": 362
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1212,
+   "duree_ms": 112
+  },
+  {
+   "texte": "murs",
+   "debut_ms": 1338,
+   "duree_ms": 325
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1962,
+   "duree_ms": 100
+  },
+  {
+   "texte": "mangeoires",
+   "debut_ms": 2075,
+   "duree_ms": 438
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2525,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 2688,
+   "duree_ms": 700
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 3612,
+   "duree_ms": 162
+  },
+  {
+   "texte": "désinfecte",
+   "debut_ms": 3788,
+   "duree_ms": 625
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4425,
+   "duree_ms": 238
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 4988,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5200,
+   "duree_ms": 125
+  },
+  {
+   "texte": "l'as",
+   "debut_ms": 5338,
+   "duree_ms": 112
+  },
+  {
+   "texte": "appris",
+   "debut_ms": 5462,
+   "duree_ms": 262
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5738,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5862,
+   "duree_ms": 100
+  },
+  {
+   "texte": "premier",
+   "debut_ms": 5975,
+   "duree_ms": 275
+  },
+  {
+   "texte": "module",
+   "debut_ms": 6262,
+   "duree_ms": 512
+  }
+ ]
+}

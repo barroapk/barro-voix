@@ -1,0 +1,152 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v14",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, fais ce calcul avec les prix de ton marché. Dans la prochaine leçon, nous fixerons ton prix de vente, et nous chercherons des clients.",
+ "texte_prononce": "Avant la prochaine leçon, fais ce calcul avec les prix de ton marché. Dans la prochaine leçon, nous fixerons ton prix de vente, et nous chercherons des clients.",
+ "substitutions": [],
+ "duree_ms": 9480,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 375
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 1550,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1700,
+   "duree_ms": 125
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 1838,
+   "duree_ms": 425
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2275,
+   "duree_ms": 225
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2512,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2625,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2812,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2938,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 3075,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4450,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4638,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 4738,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 5125,
+   "duree_ms": 375
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 5762,
+   "duree_ms": 88
+  },
+  {
+   "texte": "fixerons",
+   "debut_ms": 5862,
+   "duree_ms": 425
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 6300,
+   "duree_ms": 162
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 6475,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6650,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 6788,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7400,
+   "duree_ms": 50
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7462,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chercherons",
+   "debut_ms": 7600,
+   "duree_ms": 450
+  },
+  {
+   "texte": "des",
+   "debut_ms": 8062,
+   "duree_ms": 112
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 8188,
+   "duree_ms": 412
+  }
+ ]
+}

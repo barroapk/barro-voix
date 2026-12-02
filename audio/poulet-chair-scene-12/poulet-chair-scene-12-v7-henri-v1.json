@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-12",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde ce que fait Awa ce matin, en entrant dans son poulailler.",
+ "texte_prononce": "Regarde ce que fait Awa ce matin, en entrant dans son poulailler.",
+ "substitutions": [],
+ "duree_ms": 4248,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 475
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 588,
+   "duree_ms": 125
+  },
+  {
+   "texte": "que",
+   "debut_ms": 725,
+   "duree_ms": 138
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 875,
+   "duree_ms": 162
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 1050,
+   "duree_ms": 238
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1300,
+   "duree_ms": 138
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 1450,
+   "duree_ms": 388
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2100,
+   "duree_ms": 50
+  },
+  {
+   "texte": "entrant",
+   "debut_ms": 2162,
+   "duree_ms": 350
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2525,
+   "duree_ms": 138
+  },
+  {
+   "texte": "son",
+   "debut_ms": 2675,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2850,
+   "duree_ms": 525
+  }
+ ]
+}

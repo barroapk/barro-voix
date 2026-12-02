@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est pour cela qu'on compte les morts chaque jour dans le cahier.",
+ "texte_prononce": "C'est pour cela qu'on compte les morts chaque jour dans le cahier.",
+ "substitutions": [],
+ "duree_ms": 3792,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 376,
+   "duree_ms": 204
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 593,
+   "duree_ms": 217
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 824,
+   "duree_ms": 177
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 1015,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1327,
+   "duree_ms": 109
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 1449,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1694,
+   "duree_ms": 231
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1939,
+   "duree_ms": 245
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2197,
+   "duree_ms": 95
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2305,
+   "duree_ms": 82
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2401,
+   "duree_ms": 448
+  }
+ ]
+}

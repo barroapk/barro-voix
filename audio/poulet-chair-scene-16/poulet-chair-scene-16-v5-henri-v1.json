@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, le nettoyage. Sors toute la litière avec les fientes : c'est du fumier, un très bon engrais pour tes champs.",
+ "texte_prononce": "Ensuite, le nettoyage. Sors toute la litière avec les fientes : c'est du fumier, un très bon engrais pour tes champs.",
+ "substitutions": [],
+ "duree_ms": 7968,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "le",
+   "debut_ms": 838,
+   "duree_ms": 75
+  },
+  {
+   "texte": "nettoyage",
+   "debut_ms": 925,
+   "duree_ms": 725
+  },
+  {
+   "texte": "Sors",
+   "debut_ms": 2512,
+   "duree_ms": 300
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 2825,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3038,
+   "duree_ms": 88
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 3138,
+   "duree_ms": 412
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3562,
+   "duree_ms": 225
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3800,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fientes",
+   "debut_ms": 3912,
+   "duree_ms": 400
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4575,
+   "duree_ms": 150
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4738,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 4875,
+   "duree_ms": 450
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5650,
+   "duree_ms": 75
+  },
+  {
+   "texte": "très",
+   "debut_ms": 5738,
+   "duree_ms": 188
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 5938,
+   "duree_ms": 150
+  },
+  {
+   "texte": "engrais",
+   "debut_ms": 6100,
+   "duree_ms": 350
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6462,
+   "duree_ms": 188
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 6662,
+   "duree_ms": 150
+  },
+  {
+   "texte": "champs",
+   "debut_ms": 6825,
+   "duree_ms": 262
+  }
+ ]
+}

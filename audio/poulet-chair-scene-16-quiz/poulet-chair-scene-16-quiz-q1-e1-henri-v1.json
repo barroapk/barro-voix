@@ -1,0 +1,37 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que note-t-on dans le bilan ?",
+ "texte_prononce": "Que note-t-on dans le bilan ?",
+ "substitutions": [],
+ "duree_ms": 2040,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "note-t-on",
+   "debut_ms": 275,
+   "duree_ms": 300
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "le",
+   "debut_ms": 700,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bilan",
+   "debut_ms": 812,
+   "duree_ms": 350
+  }
+ ]
+}

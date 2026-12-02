@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La vieille litière garde les microbes : la laisser, c'est rendre malade la bande suivante.",
+ "texte_prononce": "La vieille litière garde les microbes : la laisser, c'est rendre malade la bande suivante.",
+ "substitutions": [],
+ "duree_ms": 5905,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "vieille",
+   "debut_ms": 335,
+   "duree_ms": 245
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 593,
+   "duree_ms": 367
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 974,
+   "duree_ms": 285
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1273,
+   "duree_ms": 95
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 1382,
+   "duree_ms": 530
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2251,
+   "duree_ms": 122
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 2387,
+   "duree_ms": 448
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3148,
+   "duree_ms": 122
+  },
+  {
+   "texte": "rendre",
+   "debut_ms": 3284,
+   "duree_ms": 299
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 3596,
+   "duree_ms": 326
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3936,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 4058,
+   "duree_ms": 217
+  },
+  {
+   "texte": "suivante",
+   "debut_ms": 4289,
+   "duree_ms": 666
+  }
+ ]
+}

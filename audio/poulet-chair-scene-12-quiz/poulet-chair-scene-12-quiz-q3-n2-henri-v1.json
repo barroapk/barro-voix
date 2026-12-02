@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Attendre, c'est laisser la maladie gagner toute la bande. Il faut appeler le vétérinaire tout de suite.",
+ "texte_prononce": "Attendre, c'est laisser la maladie gagner toute la bande. Il faut appeler le vétérinaire tout de suite.",
+ "substitutions": [],
+ "duree_ms": 7464,
+ "reperes": [
+  {
+   "texte": "Attendre",
+   "debut_ms": 104,
+   "duree_ms": 598
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1001,
+   "duree_ms": 136
+  },
+  {
+   "texte": "laisser",
+   "debut_ms": 1151,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1463,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 1572,
+   "duree_ms": 394
+  },
+  {
+   "texte": "gagner",
+   "debut_ms": 1979,
+   "duree_ms": 380
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 2373,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2632,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 2767,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4158,
+   "duree_ms": 204
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 4375,
+   "duree_ms": 149
+  },
+  {
+   "texte": "appeler",
+   "debut_ms": 4538,
+   "duree_ms": 394
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4946,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 5068,
+   "duree_ms": 652
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5734,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5897,
+   "duree_ms": 82
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 5992,
+   "duree_ms": 530
+  }
+ ]
+}

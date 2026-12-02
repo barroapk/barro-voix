@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le poulet malade se cache : il reste seul, ne bouge presque plus, et ses plumes sont gonflées.",
+ "texte_prononce": "Le poulet malade se cache : il reste seul, ne bouge presque plus, et ses plumes sont gonflées.",
+ "substitutions": [],
+ "duree_ms": 6648,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 349,
+   "duree_ms": 258
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 621,
+   "duree_ms": 340
+  },
+  {
+   "texte": "se",
+   "debut_ms": 974,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cache",
+   "debut_ms": 1151,
+   "duree_ms": 462
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1843,
+   "duree_ms": 122
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 1979,
+   "duree_ms": 299
+  },
+  {
+   "texte": "seul",
+   "debut_ms": 2292,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2998,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bouge",
+   "debut_ms": 3134,
+   "duree_ms": 258
+  },
+  {
+   "texte": "presque",
+   "debut_ms": 3406,
+   "duree_ms": 380
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3800,
+   "duree_ms": 272
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4398,
+   "duree_ms": 95
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4507,
+   "duree_ms": 163
+  },
+  {
+   "texte": "plumes",
+   "debut_ms": 4683,
+   "duree_ms": 258
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 4955,
+   "duree_ms": 149
+  },
+  {
+   "texte": "gonflées",
+   "debut_ms": 5118,
+   "duree_ms": 571
+  }
+ ]
+}

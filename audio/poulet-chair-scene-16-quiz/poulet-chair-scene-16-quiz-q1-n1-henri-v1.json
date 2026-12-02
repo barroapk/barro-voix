@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'argent gagné ne suffit pas : sans les morts et les dépenses, tu ne sais pas pourquoi tu as gagné ou perdu.",
+ "texte_prononce": "L'argent gagné ne suffit pas : sans les morts et les dépenses, tu ne sais pas pourquoi tu as gagné ou perdu.",
+ "substitutions": [],
+ "duree_ms": 6960,
+ "reperes": [
+  {
+   "texte": "L'argent",
+   "debut_ms": 104,
+   "duree_ms": 476
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 593,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 960,
+   "duree_ms": 149
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 1123,
+   "duree_ms": 326
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1463,
+   "duree_ms": 258
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2088,
+   "duree_ms": 136
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2238,
+   "duree_ms": 122
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 2373,
+   "duree_ms": 285
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2672,
+   "duree_ms": 27
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2713,
+   "duree_ms": 95
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 2822,
+   "duree_ms": 598
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3759,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3909,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 4058,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4221,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pourquoi",
+   "debut_ms": 4398,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4792,
+   "duree_ms": 177
+  },
+  {
+   "texte": "as",
+   "debut_ms": 4982,
+   "duree_ms": 68
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 5064,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5430,
+   "duree_ms": 68
+  },
+  {
+   "texte": "perdu",
+   "debut_ms": 5512,
+   "duree_ms": 503
+  }
+ ]
+}

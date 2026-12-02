@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-12-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Et après un médicament, il faut attendre le nombre de jours donné par le vétérinaire avant de vendre.",
+ "texte_prononce": "Et après un médicament, il faut attendre le nombre de jours donné par le vétérinaire avant de vendre.",
+ "substitutions": [],
+ "duree_ms": 6216,
+ "reperes": [
+  {
+   "texte": "Et",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "après",
+   "debut_ms": 267,
+   "duree_ms": 299
+  },
+  {
+   "texte": "un",
+   "debut_ms": 580,
+   "duree_ms": 82
+  },
+  {
+   "texte": "médicament",
+   "debut_ms": 675,
+   "duree_ms": 639
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1640,
+   "duree_ms": 109
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1762,
+   "duree_ms": 136
+  },
+  {
+   "texte": "attendre",
+   "debut_ms": 1911,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2387,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nombre",
+   "debut_ms": 2482,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2808,
+   "duree_ms": 122
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 2944,
+   "duree_ms": 217
+  },
+  {
+   "texte": "donné",
+   "debut_ms": 3175,
+   "duree_ms": 258
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3447,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3623,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 3718,
+   "duree_ms": 639
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 4371,
+   "duree_ms": 231
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4615,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 4751,
+   "duree_ms": 503
+  }
+ ]
+}

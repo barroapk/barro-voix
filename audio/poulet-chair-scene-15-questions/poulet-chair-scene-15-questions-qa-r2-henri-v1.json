@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-15-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu peux aussi vendre directement aux clients, sans intermédiaire : tu gardes toute la marge.",
+ "texte_prononce": "Tu peux aussi vendre directement aux clients, sans intermédiaire : tu gardes toute la marge.",
+ "substitutions": [],
+ "duree_ms": 6096,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 308,
+   "duree_ms": 163
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 485,
+   "duree_ms": 272
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 770,
+   "duree_ms": 340
+  },
+  {
+   "texte": "directement",
+   "debut_ms": 1123,
+   "duree_ms": 611
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 1748,
+   "duree_ms": 68
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1830,
+   "duree_ms": 448
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2618,
+   "duree_ms": 136
+  },
+  {
+   "texte": "intermédiaire",
+   "debut_ms": 2767,
+   "duree_ms": 829
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3827,
+   "duree_ms": 136
+  },
+  {
+   "texte": "gardes",
+   "debut_ms": 3977,
+   "duree_ms": 312
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 4303,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4534,
+   "duree_ms": 109
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 4656,
+   "duree_ms": 489
+  }
+ ]
+}

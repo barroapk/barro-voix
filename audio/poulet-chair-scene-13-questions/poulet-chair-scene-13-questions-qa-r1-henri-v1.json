@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-13-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un flacon de vaccin sert souvent pour beaucoup de poulets. Pour une petite bande, partage un flacon avec d'autres éleveurs le même jour.",
+ "texte_prononce": "Un flacon de vaccin sert souvent pour beaucoup de poulets. Pour une petite bande, partage un flacon avec d'autres éleveurs le même jour.",
+ "substitutions": [],
+ "duree_ms": 9120,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "flacon",
+   "debut_ms": 295,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 689,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 824,
+   "duree_ms": 394
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 1232,
+   "duree_ms": 231
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1477,
+   "duree_ms": 408
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1898,
+   "duree_ms": 231
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 2142,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2468,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2604,
+   "duree_ms": 435
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 3981,
+   "duree_ms": 204
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4198,
+   "duree_ms": 122
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 4334,
+   "duree_ms": 353
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 4701,
+   "duree_ms": 353
+  },
+  {
+   "texte": "partage",
+   "debut_ms": 5408,
+   "duree_ms": 421
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5842,
+   "duree_ms": 95
+  },
+  {
+   "texte": "flacon",
+   "debut_ms": 5951,
+   "duree_ms": 394
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 6359,
+   "duree_ms": 258
+  },
+  {
+   "texte": "d'autres",
+   "debut_ms": 6630,
+   "duree_ms": 326
+  },
+  {
+   "texte": "éleveurs",
+   "debut_ms": 6970,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7351,
+   "duree_ms": 82
+  },
+  {
+   "texte": "même",
+   "debut_ms": 7446,
+   "duree_ms": 190
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 7649,
+   "duree_ms": 516
+  }
+ ]
+}

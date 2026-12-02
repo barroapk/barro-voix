@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si : sous le coût de revient, plus tu vends, plus tu perds.",
+ "texte_prononce": "Si : sous le coût de revient, plus tu vends, plus tu perds.",
+ "substitutions": [],
+ "duree_ms": 4728,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sous",
+   "debut_ms": 729,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 892,
+   "duree_ms": 122
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 1028,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1191,
+   "duree_ms": 109
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 1314,
+   "duree_ms": 448
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2034,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2292,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 2468,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2930,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3121,
+   "duree_ms": 163
+  },
+  {
+   "texte": "perds",
+   "debut_ms": 3297,
+   "duree_ms": 489
+  }
+ ]
+}

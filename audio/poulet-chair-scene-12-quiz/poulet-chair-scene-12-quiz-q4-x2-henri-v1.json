@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On les brûle ou on les enterre profond, loin du poulailler et des puits.",
+ "texte_prononce": "On les brûle ou on les enterre profond, loin du poulailler et des puits.",
+ "substitutions": [],
+ "duree_ms": 4536,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 136
+  },
+  {
+   "texte": "les",
+   "debut_ms": 254,
+   "duree_ms": 122
+  },
+  {
+   "texte": "brûle",
+   "debut_ms": 390,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 689,
+   "duree_ms": 82
+  },
+  {
+   "texte": "on",
+   "debut_ms": 784,
+   "duree_ms": 68
+  },
+  {
+   "texte": "les",
+   "debut_ms": 865,
+   "duree_ms": 95
+  },
+  {
+   "texte": "enterre",
+   "debut_ms": 974,
+   "duree_ms": 380
+  },
+  {
+   "texte": "profond",
+   "debut_ms": 1368,
+   "duree_ms": 489
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 2142,
+   "duree_ms": 190
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2346,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2496,
+   "duree_ms": 489
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2998,
+   "duree_ms": 54
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3066,
+   "duree_ms": 122
+  },
+  {
+   "texte": "puits",
+   "debut_ms": 3202,
+   "duree_ms": 380
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-12",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poulet en bonne santé est vif : il court, il picore, il boit, et ses plumes sont lisses et propres.",
+ "texte_prononce": "Un poulet en bonne santé est vif : il court, il picore, il boit, et ses plumes sont lisses et propres.",
+ "substitutions": [],
+ "duree_ms": 6408,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 275,
+   "duree_ms": 262
+  },
+  {
+   "texte": "en",
+   "debut_ms": 550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 662,
+   "duree_ms": 225
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 900,
+   "duree_ms": 312
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1225,
+   "duree_ms": 62
+  },
+  {
+   "texte": "vif",
+   "debut_ms": 1300,
+   "duree_ms": 312
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1800,
+   "duree_ms": 100
+  },
+  {
+   "texte": "court",
+   "debut_ms": 1912,
+   "duree_ms": 338
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2550,
+   "duree_ms": 112
+  },
+  {
+   "texte": "picore",
+   "debut_ms": 2675,
+   "duree_ms": 475
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3375,
+   "duree_ms": 88
+  },
+  {
+   "texte": "boit",
+   "debut_ms": 3475,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4025,
+   "duree_ms": 75
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4112,
+   "duree_ms": 162
+  },
+  {
+   "texte": "plumes",
+   "debut_ms": 4288,
+   "duree_ms": 250
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 4550,
+   "duree_ms": 150
+  },
+  {
+   "texte": "lisses",
+   "debut_ms": 4712,
+   "duree_ms": 212
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4938,
+   "duree_ms": 50
+  },
+  {
+   "texte": "propres",
+   "debut_ms": 5000,
+   "duree_ms": 525
+  }
+ ]
+}

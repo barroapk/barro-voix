@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vingt kilos, c'est beaucoup trop : un poulet de chair mange environ quatre kilos jusqu'à la vente.",
+ "texte_prononce": "Vingt kilos, c'est beaucoup trop : un poulet de chair mange environ quatre kilos jusqu'à la vente.",
+ "substitutions": [],
+ "duree_ms": 6288,
+ "reperes": [
+  {
+   "texte": "Vingt",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 390,
+   "duree_ms": 394
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1110,
+   "duree_ms": 136
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1259,
+   "duree_ms": 312
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1585,
+   "duree_ms": 340
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2238,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2346,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2618,
+   "duree_ms": 149
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 2781,
+   "duree_ms": 245
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 3039,
+   "duree_ms": 245
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 3297,
+   "duree_ms": 353
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 3664,
+   "duree_ms": 326
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 4004,
+   "duree_ms": 326
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 4343,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4697,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 4833,
+   "duree_ms": 503
+  }
+ ]
+}

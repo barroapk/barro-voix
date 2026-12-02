@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le jour de la vente, c'est trop tard : tes poulets attendent, et mangent encore. Cherche tes clients avant.",
+ "texte_prononce": "Le jour de la vente, c'est trop tard : tes poulets attendent, et mangent encore. Cherche tes clients avant.",
+ "substitutions": [],
+ "duree_ms": 7704,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 335,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 566,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 661,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 797,
+   "duree_ms": 380
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1409,
+   "duree_ms": 136
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1558,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tard",
+   "debut_ms": 1776,
+   "duree_ms": 408
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2468,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2618,
+   "duree_ms": 272
+  },
+  {
+   "texte": "attendent",
+   "debut_ms": 2903,
+   "duree_ms": 476
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3583,
+   "duree_ms": 41
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 3637,
+   "duree_ms": 245
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 3895,
+   "duree_ms": 598
+  },
+  {
+   "texte": "Cherche",
+   "debut_ms": 5435,
+   "duree_ms": 408
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 5856,
+   "duree_ms": 136
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 6005,
+   "duree_ms": 367
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 6386,
+   "duree_ms": 367
+  }
+ ]
+}

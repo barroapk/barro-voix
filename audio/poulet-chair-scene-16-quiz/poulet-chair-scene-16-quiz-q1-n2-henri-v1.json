@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sans bilan, tu refais les mêmes erreurs à la bande suivante. On écrit tout.",
+ "texte_prononce": "Sans bilan, tu refais les mêmes erreurs à la bande suivante. On écrit tout.",
+ "substitutions": [],
+ "duree_ms": 6240,
+ "reperes": [
+  {
+   "texte": "Sans",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "bilan",
+   "debut_ms": 390,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1137,
+   "duree_ms": 136
+  },
+  {
+   "texte": "refais",
+   "debut_ms": 1286,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1612,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mêmes",
+   "debut_ms": 1748,
+   "duree_ms": 217
+  },
+  {
+   "texte": "erreurs",
+   "debut_ms": 1979,
+   "duree_ms": 408
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2401,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2455,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 2577,
+   "duree_ms": 217
+  },
+  {
+   "texte": "suivante",
+   "debut_ms": 2808,
+   "duree_ms": 666
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4429,
+   "duree_ms": 149
+  },
+  {
+   "texte": "écrit",
+   "debut_ms": 4592,
+   "duree_ms": 380
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4986,
+   "duree_ms": 312
+  }
+ ]
+}

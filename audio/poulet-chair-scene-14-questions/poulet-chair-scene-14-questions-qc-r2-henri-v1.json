@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-14-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'électricité et l'eau payées pour la bande vont dans le reste des dépenses.",
+ "texte_prononce": "L'électricité et l'eau payées pour la bande vont dans le reste des dépenses.",
+ "substitutions": [],
+ "duree_ms": 4680,
+ "reperes": [
+  {
+   "texte": "L'électricité",
+   "debut_ms": 104,
+   "duree_ms": 883
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1001,
+   "duree_ms": 68
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1083,
+   "duree_ms": 136
+  },
+  {
+   "texte": "payées",
+   "debut_ms": 1232,
+   "duree_ms": 353
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1599,
+   "duree_ms": 163
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1776,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 1884,
+   "duree_ms": 272
+  },
+  {
+   "texte": "vont",
+   "debut_ms": 2170,
+   "duree_ms": 149
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2333,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2455,
+   "duree_ms": 95
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2564,
+   "duree_ms": 340
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2917,
+   "duree_ms": 95
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 3026,
+   "duree_ms": 707
+  }
+ ]
+}

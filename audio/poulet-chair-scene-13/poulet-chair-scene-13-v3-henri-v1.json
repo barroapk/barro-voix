@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-13",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chez nous, deux maladies sont très dangereuses. La maladie de Newcastle : les poulets respirent mal, tremblent, et beaucoup meurent très vite.",
+ "texte_prononce": "Chez nous, deux maladies sont très dangereuses. La maladie de Newcastle : les poulets respirent mal, tremblent, et beaucoup meurent très vite.",
+ "substitutions": [],
+ "duree_ms": 9000,
+ "reperes": [
+  {
+   "texte": "Chez",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 875,
+   "duree_ms": 138
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 1025,
+   "duree_ms": 388
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1425,
+   "duree_ms": 150
+  },
+  {
+   "texte": "très",
+   "debut_ms": 1588,
+   "duree_ms": 175
+  },
+  {
+   "texte": "dangereuses",
+   "debut_ms": 1775,
+   "duree_ms": 625
+  },
+  {
+   "texte": "La",
+   "debut_ms": 3275,
+   "duree_ms": 175
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 3462,
+   "duree_ms": 350
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3825,
+   "duree_ms": 88
+  },
+  {
+   "texte": "Newcastle",
+   "debut_ms": 3925,
+   "duree_ms": 675
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4925,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 5050,
+   "duree_ms": 238
+  },
+  {
+   "texte": "respirent",
+   "debut_ms": 5300,
+   "duree_ms": 400
+  },
+  {
+   "texte": "mal",
+   "debut_ms": 5712,
+   "duree_ms": 312
+  },
+  {
+   "texte": "tremblent",
+   "debut_ms": 6325,
+   "duree_ms": 412
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6938,
+   "duree_ms": 50
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 7000,
+   "duree_ms": 300
+  },
+  {
+   "texte": "meurent",
+   "debut_ms": 7312,
+   "duree_ms": 175
+  },
+  {
+   "texte": "très",
+   "debut_ms": 7500,
+   "duree_ms": 188
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 7700,
+   "duree_ms": 425
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si le marché paie moins, cherche à baisser tes dépenses, par exemple l'aliment gaspillé.",
+ "texte_prononce": "Si le marché paie moins, cherche à baisser tes dépenses, par exemple l'aliment gaspillé.",
+ "substitutions": [],
+ "duree_ms": 6048,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 362,
+   "duree_ms": 82
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 458,
+   "duree_ms": 340
+  },
+  {
+   "texte": "paie",
+   "debut_ms": 811,
+   "duree_ms": 149
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 974,
+   "duree_ms": 299
+  },
+  {
+   "texte": "cherche",
+   "debut_ms": 1599,
+   "duree_ms": 353
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1966,
+   "duree_ms": 68
+  },
+  {
+   "texte": "baisser",
+   "debut_ms": 2047,
+   "duree_ms": 285
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2346,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 2482,
+   "duree_ms": 598
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3392,
+   "duree_ms": 190
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 3596,
+   "duree_ms": 435
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 4045,
+   "duree_ms": 353
+  },
+  {
+   "texte": "gaspillé",
+   "debut_ms": 4411,
+   "duree_ms": 666
+  }
+ ]
+}

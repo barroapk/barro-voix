@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les vaccins coûtent peu à côté de l'aliment. Dans notre exemple, l'aliment coûte bien plus que la moitié du total.",
+ "texte_prononce": "Les vaccins coûtent peu à côté de l'aliment. Dans notre exemple, l'aliment coûte bien plus que la moitié du total.",
+ "substitutions": [],
+ "duree_ms": 8064,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "vaccins",
+   "debut_ms": 308,
+   "duree_ms": 394
+  },
+  {
+   "texte": "coûtent",
+   "debut_ms": 716,
+   "duree_ms": 272
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1001,
+   "duree_ms": 163
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1178,
+   "duree_ms": 109
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 1300,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1640,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 1748,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 3166,
+   "duree_ms": 231
+  },
+  {
+   "texte": "notre",
+   "debut_ms": 3410,
+   "duree_ms": 272
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 3696,
+   "duree_ms": 489
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 4524,
+   "duree_ms": 380
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 4918,
+   "duree_ms": 258
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5190,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5435,
+   "duree_ms": 299
+  },
+  {
+   "texte": "que",
+   "debut_ms": 5747,
+   "duree_ms": 136
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5897,
+   "duree_ms": 95
+  },
+  {
+   "texte": "moitié",
+   "debut_ms": 6005,
+   "duree_ms": 367
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6386,
+   "duree_ms": 122
+  },
+  {
+   "texte": "total",
+   "debut_ms": 6522,
+   "duree_ms": 598
+  }
+ ]
+}

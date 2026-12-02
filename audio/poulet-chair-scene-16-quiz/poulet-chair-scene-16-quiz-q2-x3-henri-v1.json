@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un déchet devient un engrais : c'est une richesse de plus pour l'éleveur.",
+ "texte_prononce": "Un déchet devient un engrais : c'est une richesse de plus pour l'éleveur.",
+ "substitutions": [],
+ "duree_ms": 4968,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "déchet",
+   "debut_ms": 295,
+   "duree_ms": 353
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 661,
+   "duree_ms": 367
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1042,
+   "duree_ms": 68
+  },
+  {
+   "texte": "engrais",
+   "debut_ms": 1123,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1911,
+   "duree_ms": 136
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2061,
+   "duree_ms": 217
+  },
+  {
+   "texte": "richesse",
+   "debut_ms": 2292,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2713,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2876,
+   "duree_ms": 312
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3202,
+   "duree_ms": 190
+  },
+  {
+   "texte": "l'éleveur",
+   "debut_ms": 3406,
+   "duree_ms": 625
+  }
+ ]
+}

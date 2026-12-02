@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Trois : les vaccins et les soins. Et quatre : le reste, comme la litière, le transport et l'éclairage. Dans notre exemple, comptons huit mille francs pour chacun.",
+ "texte_prononce": "Trois : les vaccins et les soins. Et quatre : le reste, comme la litière, le transport et l'éclairage. Dans notre exemple, comptons huit mille francs pour chacun.",
+ "substitutions": [],
+ "duree_ms": 11040,
+ "reperes": [
+  {
+   "texte": "Trois",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "les",
+   "debut_ms": 775,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vaccins",
+   "debut_ms": 900,
+   "duree_ms": 425
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1338,
+   "duree_ms": 38
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1388,
+   "duree_ms": 112
+  },
+  {
+   "texte": "soins",
+   "debut_ms": 1512,
+   "duree_ms": 338
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 2712,
+   "duree_ms": 150
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 2875,
+   "duree_ms": 400
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3462,
+   "duree_ms": 100
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 3575,
+   "duree_ms": 350
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 4112,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4300,
+   "duree_ms": 88
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 4400,
+   "duree_ms": 512
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5162,
+   "duree_ms": 88
+  },
+  {
+   "texte": "transport",
+   "debut_ms": 5262,
+   "duree_ms": 462
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5738,
+   "duree_ms": 25
+  },
+  {
+   "texte": "l'éclairage",
+   "debut_ms": 5775,
+   "duree_ms": 700
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 7338,
+   "duree_ms": 212
+  },
+  {
+   "texte": "notre",
+   "debut_ms": 7562,
+   "duree_ms": 250
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 7825,
+   "duree_ms": 500
+  },
+  {
+   "texte": "comptons",
+   "debut_ms": 8662,
+   "duree_ms": 288
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 8962,
+   "duree_ms": 150
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 9125,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 9300,
+   "duree_ms": 225
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 9538,
+   "duree_ms": 200
+  },
+  {
+   "texte": "chacun",
+   "debut_ms": 9750,
+   "duree_ms": 412
+  }
+ ]
+}

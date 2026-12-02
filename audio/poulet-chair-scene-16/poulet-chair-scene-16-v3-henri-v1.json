@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ouvre ton cahier et écris quatre nombres : les poulets vendus, les morts, le total des dépenses, et l'argent gagné.",
+ "texte_prononce": "Ouvre ton cahier et écris quatre nombres : les poulets vendus, les morts, le total des dépenses, et l'argent gagné.",
+ "substitutions": [],
+ "duree_ms": 7224,
+ "reperes": [
+  {
+   "texte": "Ouvre",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 412,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 575,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 962,
+   "duree_ms": 100
+  },
+  {
+   "texte": "écris",
+   "debut_ms": 1075,
+   "duree_ms": 275
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 1362,
+   "duree_ms": 312
+  },
+  {
+   "texte": "nombres",
+   "debut_ms": 1688,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2325,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2450,
+   "duree_ms": 262
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 2725,
+   "duree_ms": 388
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 3525,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4088,
+   "duree_ms": 88
+  },
+  {
+   "texte": "total",
+   "debut_ms": 4188,
+   "duree_ms": 362
+  },
+  {
+   "texte": "des",
+   "debut_ms": 4562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 4675,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5512,
+   "duree_ms": 38
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 5562,
+   "duree_ms": 325
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 5900,
+   "duree_ms": 450
+  }
+ ]
+}

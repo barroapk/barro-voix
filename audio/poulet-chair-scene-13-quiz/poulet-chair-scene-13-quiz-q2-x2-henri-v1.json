@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Achète-le juste avant de vacciner, et transporte-le dans une glacière avec de la glace.",
+ "texte_prononce": "Achète-le juste avant de vacciner, et transporte-le dans une glacière avec de la glace.",
+ "substitutions": [],
+ "duree_ms": 5760,
+ "reperes": [
+  {
+   "texte": "Achète-le",
+   "debut_ms": 104,
+   "duree_ms": 571
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 689,
+   "duree_ms": 299
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1001,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1205,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vacciner",
+   "debut_ms": 1327,
+   "duree_ms": 584
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2238,
+   "duree_ms": 54
+  },
+  {
+   "texte": "transporte-le",
+   "debut_ms": 2305,
+   "duree_ms": 666
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2985,
+   "duree_ms": 122
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3121,
+   "duree_ms": 177
+  },
+  {
+   "texte": "glacière",
+   "debut_ms": 3311,
+   "duree_ms": 503
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3827,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4031,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4140,
+   "duree_ms": 95
+  },
+  {
+   "texte": "glace",
+   "debut_ms": 4248,
+   "duree_ms": 571
+  }
+ ]
+}

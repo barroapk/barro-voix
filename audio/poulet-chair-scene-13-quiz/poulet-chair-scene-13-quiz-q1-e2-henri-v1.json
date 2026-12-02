@@ -1,0 +1,32 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pourquoi vacciner ses poulets ?",
+ "texte_prononce": "Pourquoi vacciner ses poulets ?",
+ "substitutions": [],
+ "duree_ms": 2328,
+ "reperes": [
+  {
+   "texte": "Pourquoi",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "vacciner",
+   "debut_ms": 488,
+   "duree_ms": 438
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 938,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1075,
+   "duree_ms": 388
+  }
+ ]
+}

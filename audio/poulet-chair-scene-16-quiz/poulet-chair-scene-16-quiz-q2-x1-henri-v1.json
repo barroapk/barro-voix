@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On sort toute la litière avec les fientes.",
+ "texte_prononce": "On sort toute la litière avec les fientes.",
+ "substitutions": [],
+ "duree_ms": 3264,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "sort",
+   "debut_ms": 295,
+   "duree_ms": 245
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 553,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 784,
+   "duree_ms": 95
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 892,
+   "duree_ms": 462
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1368,
+   "duree_ms": 245
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1626,
+   "duree_ms": 109
+  },
+  {
+   "texte": "fientes",
+   "debut_ms": 1748,
+   "duree_ms": 571
+  }
+ ]
+}

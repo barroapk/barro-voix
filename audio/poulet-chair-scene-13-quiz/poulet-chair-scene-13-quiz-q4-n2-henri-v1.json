@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vacciner au hasard, c'est risquer de perdre ta bande. Le vétérinaire fixe les dates.",
+ "texte_prononce": "Vacciner au hasard, c'est risquer de perdre ta bande. Le vétérinaire fixe les dates.",
+ "substitutions": [],
+ "duree_ms": 6960,
+ "reperes": [
+  {
+   "texte": "Vacciner",
+   "debut_ms": 104,
+   "duree_ms": 584
+  },
+  {
+   "texte": "au",
+   "debut_ms": 702,
+   "duree_ms": 95
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 811,
+   "duree_ms": 476
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1545,
+   "duree_ms": 136
+  },
+  {
+   "texte": "risquer",
+   "debut_ms": 1694,
+   "duree_ms": 380
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2088,
+   "duree_ms": 136
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 2238,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2591,
+   "duree_ms": 136
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 2740,
+   "duree_ms": 448
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4130,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 4348,
+   "duree_ms": 611
+  },
+  {
+   "texte": "fixe",
+   "debut_ms": 4973,
+   "duree_ms": 353
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5340,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dates",
+   "debut_ms": 5476,
+   "duree_ms": 516
+  }
+ ]
+}

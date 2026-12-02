@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le bilan, c'est le résumé de ta bande : ce qui a marché, ce qui a coûté, et ce que tu as gagné.",
+ "texte_prononce": "Le bilan, c'est le résumé de ta bande : ce qui a marché, ce qui a coûté, et ce que tu as gagné.",
+ "substitutions": [],
+ "duree_ms": 6600,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "bilan",
+   "debut_ms": 300,
+   "duree_ms": 350
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 975,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1100,
+   "duree_ms": 75
+  },
+  {
+   "texte": "résumé",
+   "debut_ms": 1188,
+   "duree_ms": 362
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1562,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 1688,
+   "duree_ms": 138
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 1838,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2438,
+   "duree_ms": 138
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2588,
+   "duree_ms": 162
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2762,
+   "duree_ms": 38
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 2812,
+   "duree_ms": 438
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3675,
+   "duree_ms": 150
+  },
+  {
+   "texte": "a",
+   "debut_ms": 3838,
+   "duree_ms": 50
+  },
+  {
+   "texte": "coûté",
+   "debut_ms": 3900,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4650,
+   "duree_ms": 100
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4762,
+   "duree_ms": 125
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4900,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5050,
+   "duree_ms": 150
+  },
+  {
+   "texte": "as",
+   "debut_ms": 5212,
+   "duree_ms": 62
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 5288,
+   "duree_ms": 438
+  }
+ ]
+}

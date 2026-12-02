@@ -1,0 +1,152 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle envoie des photos de ses poulets sur son téléphone, et elle prend les commandes à l'avance. Le jour de la vente, chaque poulet a déjà son client.",
+ "texte_prononce": "Elle envoie des photos de ses poulets sur son téléphone, et elle prend les commandes à l'avance. Le jour de la vente, chaque poulet a déjà son client.",
+ "substitutions": [],
+ "duree_ms": 8832,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "envoie",
+   "debut_ms": 288,
+   "duree_ms": 250
+  },
+  {
+   "texte": "des",
+   "debut_ms": 550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 662,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 962,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1250,
+   "duree_ms": 262
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1525,
+   "duree_ms": 175
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1712,
+   "duree_ms": 125
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1850,
+   "duree_ms": 562
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2725,
+   "duree_ms": 50
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2788,
+   "duree_ms": 125
+  },
+  {
+   "texte": "prend",
+   "debut_ms": 2925,
+   "duree_ms": 162
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3100,
+   "duree_ms": 88
+  },
+  {
+   "texte": "commandes",
+   "debut_ms": 3200,
+   "duree_ms": 375
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3588,
+   "duree_ms": 25
+  },
+  {
+   "texte": "l'avance",
+   "debut_ms": 3625,
+   "duree_ms": 662
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 5150,
+   "duree_ms": 200
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 5362,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5575,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5675,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 5800,
+   "duree_ms": 338
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 6425,
+   "duree_ms": 262
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 6700,
+   "duree_ms": 275
+  },
+  {
+   "texte": "a",
+   "debut_ms": 6988,
+   "duree_ms": 62
+  },
+  {
+   "texte": "déjà",
+   "debut_ms": 7062,
+   "duree_ms": 300
+  },
+  {
+   "texte": "son",
+   "debut_ms": 7375,
+   "duree_ms": 138
+  },
+  {
+   "texte": "client",
+   "debut_ms": 7525,
+   "duree_ms": 438
+  }
+ ]
+}

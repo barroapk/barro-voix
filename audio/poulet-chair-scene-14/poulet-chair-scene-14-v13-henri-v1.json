@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v13",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : le total des dépenses, divisé par les poulets vendus, donne ton coût de revient.",
+ "texte_prononce": "Retiens : le total des dépenses, divisé par les poulets vendus, donne ton coût de revient.",
+ "substitutions": [],
+ "duree_ms": 5880,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "le",
+   "debut_ms": 888,
+   "duree_ms": 162
+  },
+  {
+   "texte": "total",
+   "debut_ms": 1062,
+   "duree_ms": 362
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1438,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1550,
+   "duree_ms": 562
+  },
+  {
+   "texte": "divisé",
+   "debut_ms": 2362,
+   "duree_ms": 375
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2750,
+   "duree_ms": 162
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2925,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3012,
+   "duree_ms": 262
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 3288,
+   "duree_ms": 350
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 3925,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4150,
+   "duree_ms": 150
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 4312,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4475,
+   "duree_ms": 88
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 4575,
+   "duree_ms": 438
+  }
+ ]
+}

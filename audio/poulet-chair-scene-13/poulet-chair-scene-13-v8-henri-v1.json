@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-13",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mais attention : c'est ton vétérinaire qui fixe le programme exact, selon ta région et tes poussins. Demande-lui son programme dès l'achat des poussins.",
+ "texte_prononce": "Mais attention : c'est ton vétérinaire qui fixe le programme exact, selon ta région et tes poussins. Demande-lui son programme dès l'achat des poussins.",
+ "substitutions": [],
+ "duree_ms": 9048,
+ "reperes": [
+  {
+   "texte": "Mais",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "attention",
+   "debut_ms": 275,
+   "duree_ms": 562
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1088,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1225,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 1375,
+   "duree_ms": 562
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1950,
+   "duree_ms": 150
+  },
+  {
+   "texte": "fixe",
+   "debut_ms": 2112,
+   "duree_ms": 300
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "programme",
+   "debut_ms": 2550,
+   "duree_ms": 362
+  },
+  {
+   "texte": "exact",
+   "debut_ms": 2925,
+   "duree_ms": 450
+  },
+  {
+   "texte": "selon",
+   "debut_ms": 3662,
+   "duree_ms": 225
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3900,
+   "duree_ms": 138
+  },
+  {
+   "texte": "région",
+   "debut_ms": 4050,
+   "duree_ms": 350
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4412,
+   "duree_ms": 62
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4488,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 4625,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Demande-lui",
+   "debut_ms": 5962,
+   "duree_ms": 625
+  },
+  {
+   "texte": "son",
+   "debut_ms": 6600,
+   "duree_ms": 150
+  },
+  {
+   "texte": "programme",
+   "debut_ms": 6762,
+   "duree_ms": 400
+  },
+  {
+   "texte": "dès",
+   "debut_ms": 7175,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'achat",
+   "debut_ms": 7288,
+   "duree_ms": 300
+  },
+  {
+   "texte": "des",
+   "debut_ms": 7600,
+   "duree_ms": 100
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 7712,
+   "duree_ms": 475
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poulet est mort. Que fais-tu ?",
+ "texte_prononce": "Un poulet est mort. Que fais-tu ?",
+ "substitutions": [],
+ "duree_ms": 3432,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 275,
+   "duree_ms": 275
+  },
+  {
+   "texte": "est",
+   "debut_ms": 562,
+   "duree_ms": 62
+  },
+  {
+   "texte": "mort",
+   "debut_ms": 638,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Que",
+   "debut_ms": 1925,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fais-tu",
+   "debut_ms": 2125,
+   "duree_ms": 425
+  }
+ ]
+}

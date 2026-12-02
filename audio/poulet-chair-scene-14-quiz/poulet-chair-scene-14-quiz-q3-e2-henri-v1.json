@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Jusqu'à la vente, un poulet mange environ combien d'aliment ?",
+ "texte_prononce": "Jusqu'à la vente, un poulet mange environ combien d'aliment ?",
+ "substitutions": [],
+ "duree_ms": 3864,
+ "reperes": [
+  {
+   "texte": "Jusqu'à",
+   "debut_ms": 100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "la",
+   "debut_ms": 500,
+   "duree_ms": 100
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 612,
+   "duree_ms": 325
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1250,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1338,
+   "duree_ms": 238
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 1588,
+   "duree_ms": 238
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 1838,
+   "duree_ms": 338
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 2188,
+   "duree_ms": 338
+  },
+  {
+   "texte": "d'aliment",
+   "debut_ms": 2538,
+   "duree_ms": 462
+  }
+ ]
+}

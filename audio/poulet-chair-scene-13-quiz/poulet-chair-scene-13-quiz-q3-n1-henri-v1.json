@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est l'inverse : le savon, le désinfectant et le chlore tuent le vaccin dans l'eau.",
+ "texte_prononce": "C'est l'inverse : le savon, le désinfectant et le chlore tuent le vaccin dans l'eau.",
+ "substitutions": [],
+ "duree_ms": 5520,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'inverse",
+   "debut_ms": 349,
+   "duree_ms": 598
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1232,
+   "duree_ms": 122
+  },
+  {
+   "texte": "savon",
+   "debut_ms": 1368,
+   "duree_ms": 421
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2088,
+   "duree_ms": 122
+  },
+  {
+   "texte": "désinfectant",
+   "debut_ms": 2224,
+   "duree_ms": 707
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2944,
+   "duree_ms": 54
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3012,
+   "duree_ms": 136
+  },
+  {
+   "texte": "chlore",
+   "debut_ms": 3161,
+   "duree_ms": 272
+  },
+  {
+   "texte": "tuent",
+   "debut_ms": 3447,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3610,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 3718,
+   "duree_ms": 353
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4085,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 4248,
+   "duree_ms": 312
+  }
+ ]
+}

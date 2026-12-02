@@ -1,0 +1,67 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La marge, c'est ce que tu gagnes sur un seul poulet.",
+ "texte_prononce": "La marge, c'est ce que tu gagnes sur un seul poulet.",
+ "substitutions": [],
+ "duree_ms": 3816,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 322,
+   "duree_ms": 421
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1042,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1218,
+   "duree_ms": 136
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1368,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1517,
+   "duree_ms": 136
+  },
+  {
+   "texte": "gagnes",
+   "debut_ms": 1667,
+   "duree_ms": 272
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1952,
+   "duree_ms": 217
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2183,
+   "duree_ms": 68
+  },
+  {
+   "texte": "seul",
+   "debut_ms": 2265,
+   "duree_ms": 204
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2482,
+   "duree_ms": 394
+  }
+ ]
+}

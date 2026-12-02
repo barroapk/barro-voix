@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Sans vide sanitaire, les microbes de l'ancienne bande attaquent les nouveaux poussins.",
+ "texte_prononce": "Sans vide sanitaire, les microbes de l'ancienne bande attaquent les nouveaux poussins.",
+ "substitutions": [],
+ "duree_ms": 5112,
+ "reperes": [
+  {
+   "texte": "Sans",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 390,
+   "duree_ms": 204
+  },
+  {
+   "texte": "sanitaire",
+   "debut_ms": 607,
+   "duree_ms": 666
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1626,
+   "duree_ms": 82
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 1721,
+   "duree_ms": 408
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2142,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'ancienne",
+   "debut_ms": 2251,
+   "duree_ms": 421
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 2686,
+   "duree_ms": 231
+  },
+  {
+   "texte": "attaquent",
+   "debut_ms": 2930,
+   "duree_ms": 340
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3284,
+   "duree_ms": 82
+  },
+  {
+   "texte": "nouveaux",
+   "debut_ms": 3379,
+   "duree_ms": 285
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 3678,
+   "duree_ms": 489
+  }
+ ]
+}

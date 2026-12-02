@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans une bande, qu'est-ce qui coûte le plus cher ?",
+ "texte_prononce": "Dans une bande, qu'est-ce qui coûte le plus cher ?",
+ "substitutions": [],
+ "duree_ms": 3288,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "une",
+   "debut_ms": 338,
+   "duree_ms": 175
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 525,
+   "duree_ms": 338
+  },
+  {
+   "texte": "qu'est-ce",
+   "debut_ms": 1150,
+   "duree_ms": 212
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1375,
+   "duree_ms": 125
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 1512,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1738,
+   "duree_ms": 88
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1838,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1988,
+   "duree_ms": 425
+  }
+ ]
+}

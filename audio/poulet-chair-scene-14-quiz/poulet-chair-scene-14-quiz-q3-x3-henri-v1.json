@@ -1,0 +1,67 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tu gardes tes poulets plus longtemps, ils mangent encore plus.",
+ "texte_prononce": "Si tu gardes tes poulets plus longtemps, ils mangent encore plus.",
+ "substitutions": [],
+ "duree_ms": 4392,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 362,
+   "duree_ms": 149
+  },
+  {
+   "texte": "gardes",
+   "debut_ms": 526,
+   "duree_ms": 312
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 852,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1001,
+   "duree_ms": 285
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1300,
+   "duree_ms": 163
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 1477,
+   "duree_ms": 421
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 2251,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 2360,
+   "duree_ms": 245
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 2618,
+   "duree_ms": 258
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2890,
+   "duree_ms": 543
+  }
+ ]
+}

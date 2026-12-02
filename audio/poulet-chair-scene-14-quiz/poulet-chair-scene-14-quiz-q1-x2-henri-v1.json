@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est pour cela qu'il faut le ranger au sec et ne pas le gaspiller.",
+ "texte_prononce": "C'est pour cela qu'il faut le ranger au sec et ne pas le gaspiller.",
+ "substitutions": [],
+ "duree_ms": 4296,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 376,
+   "duree_ms": 217
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 607,
+   "duree_ms": 245
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 865,
+   "duree_ms": 204
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1083,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1246,
+   "duree_ms": 95
+  },
+  {
+   "texte": "ranger",
+   "debut_ms": 1354,
+   "duree_ms": 462
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1830,
+   "duree_ms": 82
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 1925,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2251,
+   "duree_ms": 41
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2305,
+   "duree_ms": 136
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2455,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2604,
+   "duree_ms": 82
+  },
+  {
+   "texte": "gaspiller",
+   "debut_ms": 2699,
+   "duree_ms": 652
+  }
+ ]
+}

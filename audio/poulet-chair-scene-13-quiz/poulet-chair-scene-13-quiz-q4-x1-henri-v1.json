@@ -1,0 +1,67 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le vétérinaire connaît les maladies de ta région et tes poussins.",
+ "texte_prononce": "Le vétérinaire connaît les maladies de ta région et tes poussins.",
+ "substitutions": [],
+ "duree_ms": 4296,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 322,
+   "duree_ms": 707
+  },
+  {
+   "texte": "connaît",
+   "debut_ms": 1042,
+   "duree_ms": 272
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1327,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 1436,
+   "duree_ms": 394
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1843,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2007,
+   "duree_ms": 149
+  },
+  {
+   "texte": "région",
+   "debut_ms": 2170,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2577,
+   "duree_ms": 82
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 2672,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 2822,
+   "duree_ms": 503
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-15-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Note dans ton cahier chaque client qui te doit de l'argent, avec la date.",
+ "texte_prononce": "Note dans ton cahier chaque client qui te doit de l'argent, avec la date.",
+ "substitutions": [],
+ "duree_ms": 4824,
+ "reperes": [
+  {
+   "texte": "Note",
+   "debut_ms": 104,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 430,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 566,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 743,
+   "duree_ms": 326
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1083,
+   "duree_ms": 258
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1354,
+   "duree_ms": 353
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1721,
+   "duree_ms": 149
+  },
+  {
+   "texte": "te",
+   "debut_ms": 1884,
+   "duree_ms": 122
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 2020,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2197,
+   "duree_ms": 82
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 2292,
+   "duree_ms": 476
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2958,
+   "duree_ms": 258
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3229,
+   "duree_ms": 109
+  },
+  {
+   "texte": "date",
+   "debut_ms": 3352,
+   "duree_ms": 530
+  }
+ ]
+}

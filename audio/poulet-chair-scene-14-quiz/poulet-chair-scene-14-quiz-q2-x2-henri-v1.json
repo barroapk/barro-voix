@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les poulets morts ont coûté de l'argent, mais ne rapportent rien : ce coût se répartit sur les vivants.",
+ "texte_prononce": "Les poulets morts ont coûté de l'argent, mais ne rapportent rien : ce coût se répartit sur les vivants.",
+ "substitutions": [],
+ "duree_ms": 6096,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 349,
+   "duree_ms": 285
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 648,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 892,
+   "duree_ms": 68
+  },
+  {
+   "texte": "coûté",
+   "debut_ms": 974,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1300,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 1409,
+   "duree_ms": 476
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 2210,
+   "duree_ms": 95
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2319,
+   "duree_ms": 109
+  },
+  {
+   "texte": "rapportent",
+   "debut_ms": 2441,
+   "duree_ms": 435
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 2890,
+   "duree_ms": 299
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3501,
+   "duree_ms": 122
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 3637,
+   "duree_ms": 190
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3841,
+   "duree_ms": 122
+  },
+  {
+   "texte": "répartit",
+   "debut_ms": 3977,
+   "duree_ms": 476
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 4466,
+   "duree_ms": 149
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4629,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vivants",
+   "debut_ms": 4738,
+   "duree_ms": 421
+  }
+ ]
+}

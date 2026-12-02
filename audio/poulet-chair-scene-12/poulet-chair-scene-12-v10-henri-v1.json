@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-12",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens les trois gestes : isoler le malade, appeler le vétérinaire, et enlever les morts tout de suite, pour les brûler ou les enterrer loin du poulailler.",
+ "texte_prononce": "Retiens les trois gestes : isoler le malade, appeler le vétérinaire, et enlever les morts tout de suite, pour les brûler ou les enterrer loin du poulailler.",
+ "substitutions": [],
+ "duree_ms": 8424,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 425
+  },
+  {
+   "texte": "les",
+   "debut_ms": 538,
+   "duree_ms": 100
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 650,
+   "duree_ms": 200
+  },
+  {
+   "texte": "gestes",
+   "debut_ms": 862,
+   "duree_ms": 375
+  },
+  {
+   "texte": "isoler",
+   "debut_ms": 1438,
+   "duree_ms": 338
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1788,
+   "duree_ms": 88
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 1888,
+   "duree_ms": 412
+  },
+  {
+   "texte": "appeler",
+   "debut_ms": 2562,
+   "duree_ms": 288
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2862,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 2988,
+   "duree_ms": 675
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3925,
+   "duree_ms": 50
+  },
+  {
+   "texte": "enlever",
+   "debut_ms": 3988,
+   "duree_ms": 275
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4275,
+   "duree_ms": 100
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 4388,
+   "duree_ms": 225
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4625,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4775,
+   "duree_ms": 100
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 4888,
+   "duree_ms": 300
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 5475,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5638,
+   "duree_ms": 100
+  },
+  {
+   "texte": "brûler",
+   "debut_ms": 5750,
+   "duree_ms": 338
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 6100,
+   "duree_ms": 62
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6175,
+   "duree_ms": 100
+  },
+  {
+   "texte": "enterrer",
+   "debut_ms": 6288,
+   "duree_ms": 412
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 6712,
+   "duree_ms": 175
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6900,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 7038,
+   "duree_ms": 525
+  }
+ ]
+}

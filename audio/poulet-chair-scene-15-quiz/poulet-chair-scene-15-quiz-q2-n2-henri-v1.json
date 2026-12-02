@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après la vente, il n'y a plus rien à vendre. Les clients se cherchent pendant la bande.",
+ "texte_prononce": "Après la vente, il n'y a plus rien à vendre. Les clients se cherchent pendant la bande.",
+ "substitutions": [],
+ "duree_ms": 6480,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 104,
+   "duree_ms": 340
+  },
+  {
+   "texte": "la",
+   "debut_ms": 458,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 593,
+   "duree_ms": 326
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1246,
+   "duree_ms": 68
+  },
+  {
+   "texte": "n'y",
+   "debut_ms": 1327,
+   "duree_ms": 68
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1409,
+   "duree_ms": 54
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1477,
+   "duree_ms": 163
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 1653,
+   "duree_ms": 190
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1857,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 1993,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 3438,
+   "duree_ms": 217
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 3668,
+   "duree_ms": 380
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4062,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cherchent",
+   "debut_ms": 4239,
+   "duree_ms": 394
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 4647,
+   "duree_ms": 299
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4959,
+   "duree_ms": 122
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5095,
+   "duree_ms": 448
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le transport compte, mais c'est une petite dépense. La plus grosse, c'est l'aliment.",
+ "texte_prononce": "Le transport compte, mais c'est une petite dépense. La plus grosse, c'est l'aliment.",
+ "substitutions": [],
+ "duree_ms": 6696,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "transport",
+   "debut_ms": 322,
+   "duree_ms": 462
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 797,
+   "duree_ms": 367
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 1422,
+   "duree_ms": 149
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1585,
+   "duree_ms": 122
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1721,
+   "duree_ms": 190
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 1925,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dépense",
+   "debut_ms": 2251,
+   "duree_ms": 679
+  },
+  {
+   "texte": "La",
+   "debut_ms": 3872,
+   "duree_ms": 231
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4117,
+   "duree_ms": 190
+  },
+  {
+   "texte": "grosse",
+   "debut_ms": 4321,
+   "duree_ms": 489
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5027,
+   "duree_ms": 190
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 5231,
+   "duree_ms": 516
+  }
+ ]
+}

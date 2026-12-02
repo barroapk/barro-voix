@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-12-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non. Un poulet malade ou mort de maladie ne se mange pas et ne se vend pas : il peut rendre les gens malades.",
+ "texte_prononce": "Non. Un poulet malade ou mort de maladie ne se mange pas et ne se vend pas : il peut rendre les gens malades.",
+ "substitutions": [],
+ "duree_ms": 7320,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1413,
+   "duree_ms": 177
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1603,
+   "duree_ms": 272
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 1889,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2255,
+   "duree_ms": 54
+  },
+  {
+   "texte": "mort",
+   "debut_ms": 2323,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2554,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 2663,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3071,
+   "duree_ms": 136
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3220,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 3370,
+   "duree_ms": 258
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3641,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3832,
+   "duree_ms": 41
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3886,
+   "duree_ms": 136
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4035,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 4185,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4348,
+   "duree_ms": 245
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4905,
+   "duree_ms": 122
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 5041,
+   "duree_ms": 149
+  },
+  {
+   "texte": "rendre",
+   "debut_ms": 5204,
+   "duree_ms": 312
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5530,
+   "duree_ms": 109
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 5652,
+   "duree_ms": 163
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 5829,
+   "duree_ms": 557
+  }
+ ]
+}

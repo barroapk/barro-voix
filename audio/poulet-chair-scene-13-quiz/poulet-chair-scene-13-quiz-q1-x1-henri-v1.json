@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le vaccin apprend au corps du poulet à reconnaître la maladie, pour se défendre quand elle arrive.",
+ "texte_prononce": "Le vaccin apprend au corps du poulet à reconnaître la maladie, pour se défendre quand elle arrive.",
+ "substitutions": [],
+ "duree_ms": 6120,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 308,
+   "duree_ms": 380
+  },
+  {
+   "texte": "apprend",
+   "debut_ms": 702,
+   "duree_ms": 326
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1042,
+   "duree_ms": 82
+  },
+  {
+   "texte": "corps",
+   "debut_ms": 1137,
+   "duree_ms": 217
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1368,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1517,
+   "duree_ms": 285
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1816,
+   "duree_ms": 82
+  },
+  {
+   "texte": "reconnaître",
+   "debut_ms": 1911,
+   "duree_ms": 598
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2523,
+   "duree_ms": 82
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 2618,
+   "duree_ms": 489
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3433,
+   "duree_ms": 163
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3610,
+   "duree_ms": 122
+  },
+  {
+   "texte": "défendre",
+   "debut_ms": 3746,
+   "duree_ms": 516
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 4276,
+   "duree_ms": 149
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 4439,
+   "duree_ms": 204
+  },
+  {
+   "texte": "arrive",
+   "debut_ms": 4656,
+   "duree_ms": 516
+  }
+ ]
+}

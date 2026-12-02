@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-13",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Voici un exemple de programme, publié dans une étude sur le poulet de chair. Vers sept jours, un vaccin contre les deux maladies en même temps.",
+ "texte_prononce": "Voici un exemple de programme, publié dans une étude sur le poulet de chair. Vers sept jours, un vaccin contre les deux maladies en même temps.",
+ "substitutions": [],
+ "duree_ms": 9048,
+ "reperes": [
+  {
+   "texte": "Voici",
+   "debut_ms": 100,
+   "duree_ms": 500
+  },
+  {
+   "texte": "un",
+   "debut_ms": 612,
+   "duree_ms": 62
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 688,
+   "duree_ms": 475
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1175,
+   "duree_ms": 125
+  },
+  {
+   "texte": "programme",
+   "debut_ms": 1312,
+   "duree_ms": 512
+  },
+  {
+   "texte": "publié",
+   "debut_ms": 2138,
+   "duree_ms": 375
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2525,
+   "duree_ms": 125
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2662,
+   "duree_ms": 175
+  },
+  {
+   "texte": "étude",
+   "debut_ms": 2850,
+   "duree_ms": 300
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 3162,
+   "duree_ms": 150
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3325,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 3425,
+   "duree_ms": 238
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3675,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 3812,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Vers",
+   "debut_ms": 5112,
+   "duree_ms": 275
+  },
+  {
+   "texte": "sept",
+   "debut_ms": 5400,
+   "duree_ms": 188
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 5600,
+   "duree_ms": 312
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6188,
+   "duree_ms": 50
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 6250,
+   "duree_ms": 375
+  },
+  {
+   "texte": "contre",
+   "debut_ms": 6638,
+   "duree_ms": 288
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 7050,
+   "duree_ms": 138
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 7200,
+   "duree_ms": 388
+  },
+  {
+   "texte": "en",
+   "debut_ms": 7600,
+   "duree_ms": 75
+  },
+  {
+   "texte": "même",
+   "debut_ms": 7688,
+   "duree_ms": 200
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 7900,
+   "duree_ms": 288
+  }
+ ]
+}

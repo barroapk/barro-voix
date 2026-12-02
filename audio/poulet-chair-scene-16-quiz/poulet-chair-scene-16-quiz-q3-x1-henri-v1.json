@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après le lavage et la désinfection, le poulailler reste vide et fermé.",
+ "texte_prononce": "Après le lavage et la désinfection, le poulailler reste vide et fermé.",
+ "substitutions": [],
+ "duree_ms": 4920,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 471,
+   "duree_ms": 95
+  },
+  {
+   "texte": "lavage",
+   "debut_ms": 580,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 988,
+   "duree_ms": 27
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1028,
+   "duree_ms": 95
+  },
+  {
+   "texte": "désinfection",
+   "debut_ms": 1137,
+   "duree_ms": 788
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2265,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2387,
+   "duree_ms": 408
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2808,
+   "duree_ms": 340
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 3161,
+   "duree_ms": 231
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3406,
+   "duree_ms": 54
+  },
+  {
+   "texte": "fermé",
+   "debut_ms": 3474,
+   "duree_ms": 489
+  }
+ ]
+}

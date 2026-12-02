@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-13",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "D'abord, garde le vaccin au froid, du vendeur jusqu'au poulailler, dans une glacière : c'est la chaîne du froid. Un vaccin qui a chauffé ne protège plus.",
+ "texte_prononce": "D'abord, garde le vaccin au froid, du vendeur jusqu'au poulailler, dans une glacière : c'est la chaîne du froid. Un vaccin qui a chauffé ne protège plus.",
+ "substitutions": [],
+ "duree_ms": 9840,
+ "reperes": [
+  {
+   "texte": "D'abord",
+   "debut_ms": 100,
+   "duree_ms": 575
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 950,
+   "duree_ms": 250
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1212,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 1312,
+   "duree_ms": 350
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1675,
+   "duree_ms": 75
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 1762,
+   "duree_ms": 362
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2412,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 2538,
+   "duree_ms": 338
+  },
+  {
+   "texte": "jusqu'au",
+   "debut_ms": 2888,
+   "duree_ms": 312
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 3212,
+   "duree_ms": 462
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4088,
+   "duree_ms": 162
+  },
+  {
+   "texte": "glacière",
+   "debut_ms": 4262,
+   "duree_ms": 588
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5250,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chaîne",
+   "debut_ms": 5375,
+   "duree_ms": 225
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5612,
+   "duree_ms": 125
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 5750,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 7038,
+   "duree_ms": 162
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 7212,
+   "duree_ms": 362
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 7588,
+   "duree_ms": 188
+  },
+  {
+   "texte": "a",
+   "debut_ms": 7788,
+   "duree_ms": 62
+  },
+  {
+   "texte": "chauffé",
+   "debut_ms": 7862,
+   "duree_ms": 362
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 8238,
+   "duree_ms": 100
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 8350,
+   "duree_ms": 375
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 8738,
+   "duree_ms": 238
+  }
+ ]
+}

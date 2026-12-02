@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q3-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si, ça change tout : un reste de savon peut rendre le vaccin inutile.",
+ "texte_prononce": "Si, ça change tout : un reste de savon peut rendre le vaccin inutile.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "ça",
+   "debut_ms": 797,
+   "duree_ms": 163
+  },
+  {
+   "texte": "change",
+   "debut_ms": 974,
+   "duree_ms": 285
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1273,
+   "duree_ms": 258
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1871,
+   "duree_ms": 82
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 1966,
+   "duree_ms": 312
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2292,
+   "duree_ms": 122
+  },
+  {
+   "texte": "savon",
+   "debut_ms": 2428,
+   "duree_ms": 312
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2754,
+   "duree_ms": 177
+  },
+  {
+   "texte": "rendre",
+   "debut_ms": 2944,
+   "duree_ms": 312
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3270,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 3365,
+   "duree_ms": 367
+  },
+  {
+   "texte": "inutile",
+   "debut_ms": 3746,
+   "duree_ms": 639
+  }
+ ]
+}

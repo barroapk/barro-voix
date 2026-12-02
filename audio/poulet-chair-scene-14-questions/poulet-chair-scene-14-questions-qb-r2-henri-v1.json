@@ -1,0 +1,67 @@
+{
+ "scene": "poulet-chair-scene-14-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tu paies quelqu'un pour t'aider, ajoute son salaire aux dépenses.",
+ "texte_prononce": "Si tu paies quelqu'un pour t'aider, ajoute son salaire aux dépenses.",
+ "substitutions": [],
+ "duree_ms": 4632,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 349,
+   "duree_ms": 149
+  },
+  {
+   "texte": "paies",
+   "debut_ms": 512,
+   "duree_ms": 163
+  },
+  {
+   "texte": "quelqu'un",
+   "debut_ms": 689,
+   "duree_ms": 435
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1137,
+   "duree_ms": 204
+  },
+  {
+   "texte": "t'aider",
+   "debut_ms": 1354,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ajoute",
+   "debut_ms": 2061,
+   "duree_ms": 367
+  },
+  {
+   "texte": "son",
+   "debut_ms": 2441,
+   "duree_ms": 149
+  },
+  {
+   "texte": "salaire",
+   "debut_ms": 2604,
+   "duree_ms": 326
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 2944,
+   "duree_ms": 41
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 2998,
+   "duree_ms": 679
+  }
+ ]
+}

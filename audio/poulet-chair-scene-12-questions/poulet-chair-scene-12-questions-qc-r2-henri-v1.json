@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-12-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Place-la loin des autres poulets, à l'ombre, et lave-toi les mains après chaque visite.",
+ "texte_prononce": "Place-la loin des autres poulets, à l'ombre, et lave-toi les mains après chaque visite.",
+ "substitutions": [],
+ "duree_ms": 5448,
+ "reperes": [
+  {
+   "texte": "Place-la",
+   "debut_ms": 104,
+   "duree_ms": 435
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 553,
+   "duree_ms": 217
+  },
+  {
+   "texte": "des",
+   "debut_ms": 784,
+   "duree_ms": 122
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 920,
+   "duree_ms": 299
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1232,
+   "duree_ms": 408
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1857,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1979,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2632,
+   "duree_ms": 27
+  },
+  {
+   "texte": "lave-toi",
+   "debut_ms": 2672,
+   "duree_ms": 408
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3093,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mains",
+   "debut_ms": 3202,
+   "duree_ms": 177
+  },
+  {
+   "texte": "après",
+   "debut_ms": 3392,
+   "duree_ms": 285
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3691,
+   "duree_ms": 245
+  },
+  {
+   "texte": "visite",
+   "debut_ms": 3949,
+   "duree_ms": 557
+  }
+ ]
+}

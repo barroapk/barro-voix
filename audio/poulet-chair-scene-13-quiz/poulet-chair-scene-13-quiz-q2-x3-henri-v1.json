@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un vaccin qui a chauffé a l'air normal, mais il ne sert plus à rien : c'est de l'argent perdu.",
+ "texte_prononce": "Un vaccin qui a chauffé a l'air normal, mais il ne sert plus à rien : c'est de l'argent perdu.",
+ "substitutions": [],
+ "duree_ms": 6024,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 281,
+   "duree_ms": 367
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 661,
+   "duree_ms": 177
+  },
+  {
+   "texte": "a",
+   "debut_ms": 852,
+   "duree_ms": 68
+  },
+  {
+   "texte": "chauffé",
+   "debut_ms": 933,
+   "duree_ms": 380
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1327,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 1395,
+   "duree_ms": 149
+  },
+  {
+   "texte": "normal",
+   "debut_ms": 1558,
+   "duree_ms": 530
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 2441,
+   "duree_ms": 109
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2564,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2699,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 2849,
+   "duree_ms": 204
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3066,
+   "duree_ms": 177
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3257,
+   "duree_ms": 136
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 3406,
+   "duree_ms": 285
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3990,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4153,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 4262,
+   "duree_ms": 312
+  },
+  {
+   "texte": "perdu",
+   "debut_ms": 4588,
+   "duree_ms": 489
+  }
+ ]
+}

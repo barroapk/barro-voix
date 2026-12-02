@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Jamais de poulet malade ou mort dans l'assiette d'un client.",
+ "texte_prononce": "Jamais de poulet malade ou mort dans l'assiette d'un client.",
+ "substitutions": [],
+ "duree_ms": 3768,
+ "reperes": [
+  {
+   "texte": "Jamais",
+   "debut_ms": 104,
+   "duree_ms": 394
+  },
+  {
+   "texte": "de",
+   "debut_ms": 512,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 661,
+   "duree_ms": 258
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 933,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1286,
+   "duree_ms": 68
+  },
+  {
+   "texte": "mort",
+   "debut_ms": 1368,
+   "duree_ms": 272
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1653,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'assiette",
+   "debut_ms": 1776,
+   "duree_ms": 408
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 2197,
+   "duree_ms": 149
+  },
+  {
+   "texte": "client",
+   "debut_ms": 2360,
+   "duree_ms": 462
+  }
+ ]
+}

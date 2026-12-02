@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-16-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les maraîchers et les cultivateurs l'achètent souvent : c'est un petit revenu en plus.",
+ "texte_prononce": "Les maraîchers et les cultivateurs l'achètent souvent : c'est un petit revenu en plus.",
+ "substitutions": [],
+ "duree_ms": 5448,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "maraîchers",
+   "debut_ms": 335,
+   "duree_ms": 503
+  },
+  {
+   "texte": "et",
+   "debut_ms": 852,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 906,
+   "duree_ms": 95
+  },
+  {
+   "texte": "cultivateurs",
+   "debut_ms": 1015,
+   "duree_ms": 761
+  },
+  {
+   "texte": "l'achètent",
+   "debut_ms": 1789,
+   "duree_ms": 394
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 2197,
+   "duree_ms": 394
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2890,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2998,
+   "duree_ms": 149
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 3161,
+   "duree_ms": 285
+  },
+  {
+   "texte": "revenu",
+   "debut_ms": 3460,
+   "duree_ms": 367
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3841,
+   "duree_ms": 82
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3936,
+   "duree_ms": 571
+  }
+ ]
+}

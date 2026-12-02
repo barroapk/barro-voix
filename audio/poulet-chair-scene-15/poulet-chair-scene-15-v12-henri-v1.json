@@ -1,0 +1,152 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, écris le nom de cinq clients possibles près de chez toi. Dans la prochaine leçon, la dernière, nous ferons les comptes de ta bande.",
+ "texte_prononce": "Avant la prochaine leçon, écris le nom de cinq clients possibles près de chez toi. Dans la prochaine leçon, la dernière, nous ferons les comptes de ta bande.",
+ "substitutions": [],
+ "duree_ms": 9504,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 388
+  },
+  {
+   "texte": "écris",
+   "debut_ms": 1588,
+   "duree_ms": 262
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1862,
+   "duree_ms": 88
+  },
+  {
+   "texte": "nom",
+   "debut_ms": 1962,
+   "duree_ms": 112
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2088,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 2238,
+   "duree_ms": 188
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 2438,
+   "duree_ms": 312
+  },
+  {
+   "texte": "possibles",
+   "debut_ms": 2762,
+   "duree_ms": 488
+  },
+  {
+   "texte": "près",
+   "debut_ms": 3262,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3450,
+   "duree_ms": 112
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 3575,
+   "duree_ms": 150
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 3738,
+   "duree_ms": 362
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4962,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5150,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 5250,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 5638,
+   "duree_ms": 375
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6262,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dernière",
+   "debut_ms": 6375,
+   "duree_ms": 488
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7125,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ferons",
+   "debut_ms": 7288,
+   "duree_ms": 262
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "comptes",
+   "debut_ms": 7675,
+   "duree_ms": 250
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7938,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 8062,
+   "duree_ms": 125
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 8200,
+   "duree_ms": 425
+  }
+ ]
+}

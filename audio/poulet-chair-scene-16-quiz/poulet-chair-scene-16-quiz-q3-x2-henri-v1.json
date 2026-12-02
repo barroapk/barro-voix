@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pendant au moins deux semaines, les microbes qui restent meurent.",
+ "texte_prononce": "Pendant au moins deux semaines, les microbes qui restent meurent.",
+ "substitutions": [],
+ "duree_ms": 4200,
+ "reperes": [
+  {
+   "texte": "Pendant",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "au",
+   "debut_ms": 417,
+   "duree_ms": 82
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 512,
+   "duree_ms": 190
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 716,
+   "duree_ms": 163
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 892,
+   "duree_ms": 489
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1667,
+   "duree_ms": 82
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 1762,
+   "duree_ms": 448
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2224,
+   "duree_ms": 177
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 2414,
+   "duree_ms": 312
+  },
+  {
+   "texte": "meurent",
+   "debut_ms": 2740,
+   "duree_ms": 503
+  }
+ ]
+}

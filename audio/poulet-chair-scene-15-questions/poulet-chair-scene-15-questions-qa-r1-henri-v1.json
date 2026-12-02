@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-15-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Alors il faut baisser tes dépenses : comparer les prix de l'aliment, éviter le gaspillage, et perdre moins de poulets.",
+ "texte_prononce": "Alors il faut baisser tes dépenses : comparer les prix de l'aliment, éviter le gaspillage, et perdre moins de poulets.",
+ "substitutions": [],
+ "duree_ms": 7488,
+ "reperes": [
+  {
+   "texte": "Alors",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "il",
+   "debut_ms": 471,
+   "duree_ms": 122
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 607,
+   "duree_ms": 149
+  },
+  {
+   "texte": "baisser",
+   "debut_ms": 770,
+   "duree_ms": 299
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1083,
+   "duree_ms": 122
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1218,
+   "duree_ms": 598
+  },
+  {
+   "texte": "comparer",
+   "debut_ms": 2156,
+   "duree_ms": 421
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2591,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2713,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2930,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 3066,
+   "duree_ms": 476
+  },
+  {
+   "texte": "éviter",
+   "debut_ms": 3868,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4248,
+   "duree_ms": 95
+  },
+  {
+   "texte": "gaspillage",
+   "debut_ms": 4357,
+   "duree_ms": 734
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5362,
+   "duree_ms": 82
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 5458,
+   "duree_ms": 367
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 5838,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6015,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 6137,
+   "duree_ms": 408
+  }
+ ]
+}

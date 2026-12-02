@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non : le poulet mange encore beaucoup, mais grossit moins vite. Chaque jour en plus coûte de l'aliment.",
+ "texte_prononce": "Non : le poulet mange encore beaucoup, mais grossit moins vite. Chaque jour en plus coûte de l'aliment.",
+ "substitutions": [],
+ "duree_ms": 7512,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "le",
+   "debut_ms": 716,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 852,
+   "duree_ms": 258
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 1123,
+   "duree_ms": 245
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1382,
+   "duree_ms": 326
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1721,
+   "duree_ms": 448
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 2509,
+   "duree_ms": 136
+  },
+  {
+   "texte": "grossit",
+   "debut_ms": 2659,
+   "duree_ms": 380
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 3053,
+   "duree_ms": 217
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 3284,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Chaque",
+   "debut_ms": 4715,
+   "duree_ms": 326
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 5054,
+   "duree_ms": 258
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5326,
+   "duree_ms": 82
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 5421,
+   "duree_ms": 285
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 5720,
+   "duree_ms": 245
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5978,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 6101,
+   "duree_ms": 476
+  }
+ ]
+}

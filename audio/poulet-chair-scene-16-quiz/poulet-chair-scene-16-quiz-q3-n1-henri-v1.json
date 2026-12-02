@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un jour, c'est trop court : les microbes n'ont pas le temps de mourir. Il faut au moins deux semaines.",
+ "texte_prononce": "Un jour, c'est trop court : les microbes n'ont pas le temps de mourir. Il faut au moins deux semaines.",
+ "substitutions": [],
+ "duree_ms": 7224,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 295,
+   "duree_ms": 367
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 947,
+   "duree_ms": 122
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1083,
+   "duree_ms": 217
+  },
+  {
+   "texte": "court",
+   "debut_ms": 1314,
+   "duree_ms": 394
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2007,
+   "duree_ms": 82
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 2102,
+   "duree_ms": 435
+  },
+  {
+   "texte": "n'ont",
+   "debut_ms": 2550,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2713,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2890,
+   "duree_ms": 122
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 3026,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3202,
+   "duree_ms": 95
+  },
+  {
+   "texte": "mourir",
+   "debut_ms": 3311,
+   "duree_ms": 584
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4837,
+   "duree_ms": 217
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 5068,
+   "duree_ms": 177
+  },
+  {
+   "texte": "au",
+   "debut_ms": 5258,
+   "duree_ms": 68
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 5340,
+   "duree_ms": 204
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5557,
+   "duree_ms": 163
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 5734,
+   "duree_ms": 543
+  }
+ ]
+}

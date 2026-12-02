@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-16-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Choisis une seule chose à améliorer : moins de morts, moins d'aliment gaspillé, ou un meilleur prix de vente.",
+ "texte_prononce": "Choisis une seule chose à améliorer : moins de morts, moins d'aliment gaspillé, ou un meilleur prix de vente.",
+ "substitutions": [],
+ "duree_ms": 7128,
+ "reperes": [
+  {
+   "texte": "Choisis",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "une",
+   "debut_ms": 580,
+   "duree_ms": 149
+  },
+  {
+   "texte": "seule",
+   "debut_ms": 743,
+   "duree_ms": 231
+  },
+  {
+   "texte": "chose",
+   "debut_ms": 988,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1300,
+   "duree_ms": 68
+  },
+  {
+   "texte": "améliorer",
+   "debut_ms": 1382,
+   "duree_ms": 598
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2333,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2509,
+   "duree_ms": 136
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 2659,
+   "duree_ms": 367
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 3365,
+   "duree_ms": 163
+  },
+  {
+   "texte": "d'aliment",
+   "debut_ms": 3542,
+   "duree_ms": 367
+  },
+  {
+   "texte": "gaspillé",
+   "debut_ms": 3922,
+   "duree_ms": 598
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4805,
+   "duree_ms": 95
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4914,
+   "duree_ms": 68
+  },
+  {
+   "texte": "meilleur",
+   "debut_ms": 4996,
+   "duree_ms": 340
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 5349,
+   "duree_ms": 177
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5539,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 5689,
+   "duree_ms": 489
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-13-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est pour cela qu'on retire l'eau avant : les poulets ont soif et boivent tous vite.",
+ "texte_prononce": "C'est pour cela qu'on retire l'eau avant : les poulets ont soif et boivent tous vite.",
+ "substitutions": [],
+ "duree_ms": 5064,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 362,
+   "duree_ms": 204
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 580,
+   "duree_ms": 231
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 824,
+   "duree_ms": 163
+  },
+  {
+   "texte": "retire",
+   "debut_ms": 1001,
+   "duree_ms": 326
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1341,
+   "duree_ms": 136
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1490,
+   "duree_ms": 340
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2183,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2305,
+   "duree_ms": 285
+  },
+  {
+   "texte": "ont",
+   "debut_ms": 2604,
+   "duree_ms": 95
+  },
+  {
+   "texte": "soif",
+   "debut_ms": 2713,
+   "duree_ms": 340
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3066,
+   "duree_ms": 41
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 3121,
+   "duree_ms": 245
+  },
+  {
+   "texte": "tous",
+   "debut_ms": 3379,
+   "duree_ms": 272
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 3664,
+   "duree_ms": 448
+  }
+ ]
+}

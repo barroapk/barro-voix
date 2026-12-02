@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les poussins morts ne se vendent pas. Pour un vrai calcul, on divise par les poulets vendus.",
+ "texte_prononce": "Les poussins morts ne se vendent pas. Pour un vrai calcul, on divise par les poulets vendus.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 308,
+   "duree_ms": 353
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 675,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 920,
+   "duree_ms": 122
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1055,
+   "duree_ms": 163
+  },
+  {
+   "texte": "vendent",
+   "debut_ms": 1232,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pas.",
+   "debut_ms": 1477,
+   "duree_ms": 285
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 2704,
+   "duree_ms": 231
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2948,
+   "duree_ms": 68
+  },
+  {
+   "texte": "vrai",
+   "debut_ms": 3030,
+   "duree_ms": 204
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 3247,
+   "duree_ms": 598
+  },
+  {
+   "texte": "on",
+   "debut_ms": 4076,
+   "duree_ms": 54
+  },
+  {
+   "texte": "divise",
+   "debut_ms": 4144,
+   "duree_ms": 408
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4565,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4742,
+   "duree_ms": 82
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4837,
+   "duree_ms": 285
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 5136,
+   "duree_ms": 476
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après six semaines environ, le poulet grossit moins vite, mais il mange toujours.",
+ "texte_prononce": "Après six semaines environ, le poulet grossit moins vite, mais il mange toujours.",
+ "substitutions": [],
+ "duree_ms": 5448,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "six",
+   "debut_ms": 471,
+   "duree_ms": 177
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 661,
+   "duree_ms": 326
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 1001,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1748,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1857,
+   "duree_ms": 258
+  },
+  {
+   "texte": "grossit",
+   "debut_ms": 2129,
+   "duree_ms": 380
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 2523,
+   "duree_ms": 217
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 2754,
+   "duree_ms": 285
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 3311,
+   "duree_ms": 149
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3474,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 3610,
+   "duree_ms": 245
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 3868,
+   "duree_ms": 625
+  }
+ ]
+}

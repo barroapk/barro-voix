@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Tes poulets sont vendus, bravo ! Mais le travail n'est pas fini : il reste à faire les comptes, et à nettoyer.",
+ "texte_prononce": "Bonjour ! Tes poulets sont vendus, bravo ! Mais le travail n'est pas fini : il reste à faire les comptes, et à nettoyer.",
+ "substitutions": [],
+ "duree_ms": 8952,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Tes",
+   "debut_ms": 1600,
+   "duree_ms": 175
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1788,
+   "duree_ms": 262
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2062,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 2225,
+   "duree_ms": 362
+  },
+  {
+   "texte": "bravo",
+   "debut_ms": 2900,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Mais",
+   "debut_ms": 4275,
+   "duree_ms": 188
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4475,
+   "duree_ms": 88
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 4575,
+   "duree_ms": 388
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 4975,
+   "duree_ms": 112
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 5100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "fini",
+   "debut_ms": 5262,
+   "duree_ms": 375
+  },
+  {
+   "texte": "il",
+   "debut_ms": 5925,
+   "duree_ms": 138
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 6075,
+   "duree_ms": 262
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6350,
+   "duree_ms": 62
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 6425,
+   "duree_ms": 200
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6638,
+   "duree_ms": 88
+  },
+  {
+   "texte": "comptes",
+   "debut_ms": 6738,
+   "duree_ms": 350
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7388,
+   "duree_ms": 62
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7462,
+   "duree_ms": 50
+  },
+  {
+   "texte": "nettoyer",
+   "debut_ms": 7525,
+   "duree_ms": 562
+  }
+ ]
+}

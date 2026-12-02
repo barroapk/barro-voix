@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-14-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Remplace simplement dix-huit mille par ton prix. Le calcul reste le même : quatre sacs fois le prix d'un sac.",
+ "texte_prononce": "Remplace simplement dix-huit mille par ton prix. Le calcul reste le même : quatre sacs fois le prix d'un sac.",
+ "substitutions": [],
+ "duree_ms": 7944,
+ "reperes": [
+  {
+   "texte": "Remplace",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "simplement",
+   "debut_ms": 661,
+   "duree_ms": 503
+  },
+  {
+   "texte": "dix-huit",
+   "debut_ms": 1178,
+   "duree_ms": 367
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1558,
+   "duree_ms": 177
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1748,
+   "duree_ms": 177
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1939,
+   "duree_ms": 149
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 2102,
+   "duree_ms": 353
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3397,
+   "duree_ms": 217
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 3628,
+   "duree_ms": 462
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 4103,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4416,
+   "duree_ms": 109
+  },
+  {
+   "texte": "même",
+   "debut_ms": 4538,
+   "duree_ms": 353
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 5190,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 5516,
+   "duree_ms": 231
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 5761,
+   "duree_ms": 204
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5978,
+   "duree_ms": 95
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 6087,
+   "duree_ms": 177
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 6277,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sac",
+   "debut_ms": 6454,
+   "duree_ms": 543
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ton prix de vente doit être plus haut que ton coût de revient. La différence s'appelle la marge : c'est ce que tu gagnes sur un poulet.",
+ "texte_prononce": "Ton prix de vente doit être plus haut que ton coût de revient. La différence s'appelle la marge : c'est ce que tu gagnes sur un poulet.",
+ "substitutions": [],
+ "duree_ms": 7680,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 300,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 475,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 612,
+   "duree_ms": 238
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 862,
+   "duree_ms": 125
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1000,
+   "duree_ms": 288
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1300,
+   "duree_ms": 175
+  },
+  {
+   "texte": "haut",
+   "debut_ms": 1488,
+   "duree_ms": 100
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1600,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1750,
+   "duree_ms": 150
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 1912,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2088,
+   "duree_ms": 88
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 2188,
+   "duree_ms": 438
+  },
+  {
+   "texte": "La",
+   "debut_ms": 3488,
+   "duree_ms": 175
+  },
+  {
+   "texte": "différence",
+   "debut_ms": 3675,
+   "duree_ms": 525
+  },
+  {
+   "texte": "s'appelle",
+   "debut_ms": 4212,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4550,
+   "duree_ms": 88
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 4650,
+   "duree_ms": 388
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5300,
+   "duree_ms": 150
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 5462,
+   "duree_ms": 138
+  },
+  {
+   "texte": "que",
+   "debut_ms": 5612,
+   "duree_ms": 125
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5750,
+   "duree_ms": 138
+  },
+  {
+   "texte": "gagnes",
+   "debut_ms": 5900,
+   "duree_ms": 262
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 6175,
+   "duree_ms": 188
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6375,
+   "duree_ms": 50
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 6438,
+   "duree_ms": 362
+  }
+ ]
+}

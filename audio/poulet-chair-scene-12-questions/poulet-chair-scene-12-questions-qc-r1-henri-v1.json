@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-12-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un simple carton percé, ou une petite cage de grillage, avec un peu de litière, de l'eau et de l'aliment, suffit.",
+ "texte_prononce": "Un simple carton percé, ou une petite cage de grillage, avec un peu de litière, de l'eau et de l'aliment, suffit.",
+ "substitutions": [],
+ "duree_ms": 7800,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 308,
+   "duree_ms": 367
+  },
+  {
+   "texte": "carton",
+   "debut_ms": 689,
+   "duree_ms": 380
+  },
+  {
+   "texte": "percé",
+   "debut_ms": 1083,
+   "duree_ms": 489
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1789,
+   "duree_ms": 41
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1843,
+   "duree_ms": 149
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 2007,
+   "duree_ms": 340
+  },
+  {
+   "texte": "cage",
+   "debut_ms": 2360,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2632,
+   "duree_ms": 122
+  },
+  {
+   "texte": "grillage",
+   "debut_ms": 2767,
+   "duree_ms": 584
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 3664,
+   "duree_ms": 258
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3936,
+   "duree_ms": 68
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 4017,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4180,
+   "duree_ms": 95
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 4289,
+   "duree_ms": 543
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5064,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5227,
+   "duree_ms": 190
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5430,
+   "duree_ms": 54
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5498,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 5634,
+   "duree_ms": 448
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 6382,
+   "duree_ms": 476
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le prix du poussin n'est qu'une partie des dépenses. La marge, c'est le prix de vente moins le coût de revient.",
+ "texte_prononce": "Le prix du poussin n'est qu'une partie des dépenses. La marge, c'est le prix de vente moins le coût de revient.",
+ "substitutions": [],
+ "duree_ms": 7464,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 349,
+   "duree_ms": 177
+  },
+  {
+   "texte": "du",
+   "debut_ms": 539,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poussin",
+   "debut_ms": 675,
+   "duree_ms": 394
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 1083,
+   "duree_ms": 122
+  },
+  {
+   "texte": "qu'une",
+   "debut_ms": 1218,
+   "duree_ms": 245
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 1477,
+   "duree_ms": 353
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1843,
+   "duree_ms": 82
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1939,
+   "duree_ms": 693
+  },
+  {
+   "texte": "La",
+   "debut_ms": 3573,
+   "duree_ms": 204
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 3791,
+   "duree_ms": 435
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4511,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4674,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4796,
+   "duree_ms": 190
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5000,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 5149,
+   "duree_ms": 272
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 5435,
+   "duree_ms": 204
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5652,
+   "duree_ms": 109
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 5774,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5951,
+   "duree_ms": 95
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 6060,
+   "duree_ms": 462
+  }
+ ]
+}

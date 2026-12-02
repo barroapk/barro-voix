@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Certaines maladies tuent beaucoup de poulets en quelques jours. Chaque heure compte.",
+ "texte_prononce": "Certaines maladies tuent beaucoup de poulets en quelques jours. Chaque heure compte.",
+ "substitutions": [],
+ "duree_ms": 5856,
+ "reperes": [
+  {
+   "texte": "Certaines",
+   "debut_ms": 104,
+   "duree_ms": 489
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 607,
+   "duree_ms": 408
+  },
+  {
+   "texte": "tuent",
+   "debut_ms": 1028,
+   "duree_ms": 149
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1191,
+   "duree_ms": 326
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1531,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1680,
+   "duree_ms": 285
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1979,
+   "duree_ms": 95
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 2088,
+   "duree_ms": 367
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 2468,
+   "duree_ms": 489
+  },
+  {
+   "texte": "Chaque",
+   "debut_ms": 3899,
+   "duree_ms": 353
+  },
+  {
+   "texte": "heure",
+   "debut_ms": 4266,
+   "duree_ms": 122
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 4402,
+   "duree_ms": 516
+  }
+ ]
+}

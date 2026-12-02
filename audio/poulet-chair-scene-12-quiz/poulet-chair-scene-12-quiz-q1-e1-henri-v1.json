@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Lequel de ces signes montre un poulet malade ?",
+ "texte_prononce": "Lequel de ces signes montre un poulet malade ?",
+ "substitutions": [],
+ "duree_ms": 3144,
+ "reperes": [
+  {
+   "texte": "Lequel",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "de",
+   "debut_ms": 550,
+   "duree_ms": 125
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 688,
+   "duree_ms": 125
+  },
+  {
+   "texte": "signes",
+   "debut_ms": 825,
+   "duree_ms": 312
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 1150,
+   "duree_ms": 288
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1450,
+   "duree_ms": 50
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1512,
+   "duree_ms": 225
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 1750,
+   "duree_ms": 525
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Exemple : trois mille deux cents moins deux mille six cents, cela fait six cents francs.",
+ "texte_prononce": "Exemple : trois mille deux cents moins deux mille six cents, cela fait six cents francs.",
+ "substitutions": [],
+ "duree_ms": 5208,
+ "reperes": [
+  {
+   "texte": "Exemple",
+   "debut_ms": 104,
+   "duree_ms": 652
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 974,
+   "duree_ms": 217
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1205,
+   "duree_ms": 190
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1409,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 1585,
+   "duree_ms": 149
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1748,
+   "duree_ms": 177
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1939,
+   "duree_ms": 109
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 2061,
+   "duree_ms": 149
+  },
+  {
+   "texte": "six",
+   "debut_ms": 2224,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 2401,
+   "duree_ms": 448
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 3080,
+   "duree_ms": 272
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 3365,
+   "duree_ms": 190
+  },
+  {
+   "texte": "six",
+   "debut_ms": 3569,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 3746,
+   "duree_ms": 163
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 3922,
+   "duree_ms": 340
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q1-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le vaccin ne guérit pas : il prépare le corps avant la maladie. Il se donne aux poulets en bonne santé.",
+ "texte_prononce": "Le vaccin ne guérit pas : il prépare le corps avant la maladie. Il se donne aux poulets en bonne santé.",
+ "substitutions": [],
+ "duree_ms": 7224,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 308,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 702,
+   "duree_ms": 109
+  },
+  {
+   "texte": "guérit",
+   "debut_ms": 824,
+   "duree_ms": 285
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1123,
+   "duree_ms": 258
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1721,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 1843,
+   "duree_ms": 380
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2238,
+   "duree_ms": 109
+  },
+  {
+   "texte": "corps",
+   "debut_ms": 2360,
+   "duree_ms": 285
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 2659,
+   "duree_ms": 190
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2862,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 2971,
+   "duree_ms": 543
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4457,
+   "duree_ms": 217
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4688,
+   "duree_ms": 136
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 4837,
+   "duree_ms": 217
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 5068,
+   "duree_ms": 68
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 5149,
+   "duree_ms": 299
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5462,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 5571,
+   "duree_ms": 217
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 5802,
+   "duree_ms": 489
+  }
+ ]
+}

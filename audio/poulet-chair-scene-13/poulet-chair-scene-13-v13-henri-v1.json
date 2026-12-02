@@ -1,0 +1,152 @@
+{
+ "scene": "poulet-chair-scene-13",
+ "segment": "v13",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens trois règles : un vaccin gardé au froid, une eau sans chlore ni savon, et tout bu en moins de deux heures. Note chaque vaccin dans ton cahier.",
+ "texte_prononce": "Retiens trois règles : un vaccin gardé au froid, une eau sans chlore ni savon, et tout bu en moins de deux heures. Note chaque vaccin dans ton cahier.",
+ "substitutions": [],
+ "duree_ms": 9216,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 438
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 550,
+   "duree_ms": 225
+  },
+  {
+   "texte": "règles",
+   "debut_ms": 788,
+   "duree_ms": 362
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1412,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 1512,
+   "duree_ms": 338
+  },
+  {
+   "texte": "gardé",
+   "debut_ms": 1862,
+   "duree_ms": 312
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2188,
+   "duree_ms": 75
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 2275,
+   "duree_ms": 350
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2950,
+   "duree_ms": 125
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 3088,
+   "duree_ms": 75
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 3175,
+   "duree_ms": 188
+  },
+  {
+   "texte": "chlore",
+   "debut_ms": 3375,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 3650,
+   "duree_ms": 125
+  },
+  {
+   "texte": "savon",
+   "debut_ms": 3788,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4412,
+   "duree_ms": 75
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 4500,
+   "duree_ms": 162
+  },
+  {
+   "texte": "bu",
+   "debut_ms": 4675,
+   "duree_ms": 150
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4838,
+   "duree_ms": 62
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 4912,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5100,
+   "duree_ms": 112
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5225,
+   "duree_ms": 138
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 5375,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Note",
+   "debut_ms": 6650,
+   "duree_ms": 288
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 6950,
+   "duree_ms": 238
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 7200,
+   "duree_ms": 362
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 7575,
+   "duree_ms": 138
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 7725,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 7888,
+   "duree_ms": 450
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comment calcule-t-on la marge sur un poulet ?",
+ "texte_prononce": "Comment calcule-t-on la marge sur un poulet ?",
+ "substitutions": [],
+ "duree_ms": 2904,
+ "reperes": [
+  {
+   "texte": "Comment",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "calcule-t-on",
+   "debut_ms": 438,
+   "duree_ms": 575
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1025,
+   "duree_ms": 100
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 1138,
+   "duree_ms": 275
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 1425,
+   "duree_ms": 162
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1600,
+   "duree_ms": 50
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1662,
+   "duree_ms": 362
+  }
+ ]
+}

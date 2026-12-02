@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mélangée aux fientes, elle devient un fumier qui nourrit la terre des champs.",
+ "texte_prononce": "Mélangée aux fientes, elle devient un fumier qui nourrit la terre des champs.",
+ "substitutions": [],
+ "duree_ms": 4824,
+ "reperes": [
+  {
+   "texte": "Mélangée",
+   "debut_ms": 104,
+   "duree_ms": 584
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 702,
+   "duree_ms": 82
+  },
+  {
+   "texte": "fientes",
+   "debut_ms": 797,
+   "duree_ms": 476
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1640,
+   "duree_ms": 95
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 1748,
+   "duree_ms": 340
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2102,
+   "duree_ms": 82
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 2197,
+   "duree_ms": 367
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2577,
+   "duree_ms": 163
+  },
+  {
+   "texte": "nourrit",
+   "debut_ms": 2754,
+   "duree_ms": 272
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3039,
+   "duree_ms": 136
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3189,
+   "duree_ms": 217
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3420,
+   "duree_ms": 136
+  },
+  {
+   "texte": "champs",
+   "debut_ms": 3569,
+   "duree_ms": 312
+  }
+ ]
+}

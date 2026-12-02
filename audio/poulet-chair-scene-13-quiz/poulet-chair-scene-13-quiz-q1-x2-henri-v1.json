@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense aux vaccins des enfants au centre de santé : on les fait avant la maladie, pas après.",
+ "texte_prononce": "Pense aux vaccins des enfants au centre de santé : on les fait avant la maladie, pas après.",
+ "substitutions": [],
+ "duree_ms": 5784,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 390,
+   "duree_ms": 54
+  },
+  {
+   "texte": "vaccins",
+   "debut_ms": 458,
+   "duree_ms": 353
+  },
+  {
+   "texte": "des",
+   "debut_ms": 824,
+   "duree_ms": 122
+  },
+  {
+   "texte": "enfants",
+   "debut_ms": 960,
+   "duree_ms": 394
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1368,
+   "duree_ms": 95
+  },
+  {
+   "texte": "centre",
+   "debut_ms": 1477,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1830,
+   "duree_ms": 122
+  },
+  {
+   "texte": "santé",
+   "debut_ms": 1966,
+   "duree_ms": 489
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2754,
+   "duree_ms": 41
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2808,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 2944,
+   "duree_ms": 190
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 3148,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3379,
+   "duree_ms": 82
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 3474,
+   "duree_ms": 476
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4248,
+   "duree_ms": 136
+  },
+  {
+   "texte": "après",
+   "debut_ms": 4398,
+   "duree_ms": 448
+  }
+ ]
+}

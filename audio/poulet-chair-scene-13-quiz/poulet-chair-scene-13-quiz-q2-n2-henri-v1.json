@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Dans la poche, le vaccin se réchauffe vite. On le transporte dans une glacière.",
+ "texte_prononce": "Dans la poche, le vaccin se réchauffe vite. On le transporte dans une glacière.",
+ "substitutions": [],
+ "duree_ms": 6672,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "la",
+   "debut_ms": 322,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poche",
+   "debut_ms": 444,
+   "duree_ms": 448
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1218,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 1354,
+   "duree_ms": 421
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1789,
+   "duree_ms": 149
+  },
+  {
+   "texte": "réchauffe",
+   "debut_ms": 1952,
+   "duree_ms": 380
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 2346,
+   "duree_ms": 476
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3764,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3913,
+   "duree_ms": 122
+  },
+  {
+   "texte": "transporte",
+   "debut_ms": 4049,
+   "duree_ms": 611
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 4674,
+   "duree_ms": 136
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4823,
+   "duree_ms": 177
+  },
+  {
+   "texte": "glacière",
+   "debut_ms": 5014,
+   "duree_ms": 707
+  }
+ ]
+}

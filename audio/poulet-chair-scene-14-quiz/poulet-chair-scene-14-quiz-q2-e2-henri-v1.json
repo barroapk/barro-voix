@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le coût de revient, c'est le total divisé par quoi ?",
+ "texte_prononce": "Le coût de revient, c'est le total divisé par quoi ?",
+ "substitutions": [],
+ "duree_ms": 3600,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 312,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 462,
+   "duree_ms": 112
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 588,
+   "duree_ms": 438
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1238,
+   "duree_ms": 112
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1362,
+   "duree_ms": 100
+  },
+  {
+   "texte": "total",
+   "debut_ms": 1475,
+   "duree_ms": 362
+  },
+  {
+   "texte": "divisé",
+   "debut_ms": 1850,
+   "duree_ms": 362
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2225,
+   "duree_ms": 175
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 2412,
+   "duree_ms": 312
+  }
+ ]
+}

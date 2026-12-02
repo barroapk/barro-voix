@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les sacs ne se vendent pas au client. On divise par les poulets vendus.",
+ "texte_prononce": "Les sacs ne se vendent pas au client. On divise par les poulets vendus.",
+ "substitutions": [],
+ "duree_ms": 5520,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 349,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 634,
+   "duree_ms": 122
+  },
+  {
+   "texte": "se",
+   "debut_ms": 770,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vendent",
+   "debut_ms": 920,
+   "duree_ms": 231
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1164,
+   "duree_ms": 163
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1341,
+   "duree_ms": 136
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1490,
+   "duree_ms": 462
+  },
+  {
+   "texte": "On",
+   "debut_ms": 2894,
+   "duree_ms": 149
+  },
+  {
+   "texte": "divise",
+   "debut_ms": 3057,
+   "duree_ms": 435
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3505,
+   "duree_ms": 177
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3696,
+   "duree_ms": 82
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3791,
+   "duree_ms": 285
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 4090,
+   "duree_ms": 462
+  }
+ ]
+}

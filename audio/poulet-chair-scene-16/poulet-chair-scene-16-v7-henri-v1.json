@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Enfin, le vide sanitaire : le poulailler reste vide et fermé au moins deux semaines, pour que les microbes meurent.",
+ "texte_prononce": "Enfin, le vide sanitaire : le poulailler reste vide et fermé au moins deux semaines, pour que les microbes meurent.",
+ "substitutions": [],
+ "duree_ms": 6816,
+ "reperes": [
+  {
+   "texte": "Enfin",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 888,
+   "duree_ms": 162
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 1062,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sanitaire",
+   "debut_ms": 1262,
+   "duree_ms": 612
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2125,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2225,
+   "duree_ms": 375
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2612,
+   "duree_ms": 312
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 2938,
+   "duree_ms": 200
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3150,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fermé",
+   "debut_ms": 3225,
+   "duree_ms": 325
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3562,
+   "duree_ms": 62
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 3638,
+   "duree_ms": 188
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 3838,
+   "duree_ms": 150
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 4000,
+   "duree_ms": 412
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4712,
+   "duree_ms": 162
+  },
+  {
+   "texte": "que",
+   "debut_ms": 4888,
+   "duree_ms": 112
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5012,
+   "duree_ms": 88
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 5112,
+   "duree_ms": 388
+  },
+  {
+   "texte": "meurent",
+   "debut_ms": 5512,
+   "duree_ms": 425
+  }
+ ]
+}

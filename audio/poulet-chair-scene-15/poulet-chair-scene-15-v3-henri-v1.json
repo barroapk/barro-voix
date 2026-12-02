@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Va au marché et regarde les prix des autres vendeurs de poulets de chair. Ton prix doit rester proche du leur, sinon les clients iront ailleurs.",
+ "texte_prononce": "Va au marché et regarde les prix des autres vendeurs de poulets de chair. Ton prix doit rester proche du leur, sinon les clients iront ailleurs.",
+ "substitutions": [],
+ "duree_ms": 8544,
+ "reperes": [
+  {
+   "texte": "Va",
+   "debut_ms": 100,
+   "duree_ms": 238
+  },
+  {
+   "texte": "au",
+   "debut_ms": 350,
+   "duree_ms": 62
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 425,
+   "duree_ms": 350
+  },
+  {
+   "texte": "et",
+   "debut_ms": 788,
+   "duree_ms": 62
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 862,
+   "duree_ms": 412
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1288,
+   "duree_ms": 112
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1412,
+   "duree_ms": 188
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1612,
+   "duree_ms": 112
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 1738,
+   "duree_ms": 300
+  },
+  {
+   "texte": "vendeurs",
+   "debut_ms": 2050,
+   "duree_ms": 350
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2412,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2550,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2788,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 2938,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Ton",
+   "debut_ms": 4250,
+   "duree_ms": 200
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4462,
+   "duree_ms": 162
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 4638,
+   "duree_ms": 125
+  },
+  {
+   "texte": "rester",
+   "debut_ms": 4775,
+   "duree_ms": 312
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 5100,
+   "duree_ms": 250
+  },
+  {
+   "texte": "du",
+   "debut_ms": 5362,
+   "duree_ms": 125
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 5500,
+   "duree_ms": 312
+  },
+  {
+   "texte": "sinon",
+   "debut_ms": 6138,
+   "duree_ms": 262
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6412,
+   "duree_ms": 100
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 6525,
+   "duree_ms": 362
+  },
+  {
+   "texte": "iront",
+   "debut_ms": 6900,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ailleurs",
+   "debut_ms": 7125,
+   "duree_ms": 538
+  }
+ ]
+}

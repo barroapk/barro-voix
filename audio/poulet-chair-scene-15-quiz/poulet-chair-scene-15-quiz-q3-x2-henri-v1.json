@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Chaque jour en plus, c'est de l'aliment payé pour peu de poids gagné.",
+ "texte_prononce": "Chaque jour en plus, c'est de l'aliment payé pour peu de poids gagné.",
+ "substitutions": [],
+ "duree_ms": 4632,
+ "reperes": [
+  {
+   "texte": "Chaque",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 417,
+   "duree_ms": 204
+  },
+  {
+   "texte": "en",
+   "debut_ms": 634,
+   "duree_ms": 95
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 743,
+   "duree_ms": 448
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1463,
+   "duree_ms": 136
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1612,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 1735,
+   "duree_ms": 367
+  },
+  {
+   "texte": "payé",
+   "debut_ms": 2115,
+   "duree_ms": 353
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2482,
+   "duree_ms": 231
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 2727,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2890,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poids",
+   "debut_ms": 3012,
+   "duree_ms": 190
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 3216,
+   "duree_ms": 462
+  }
+ ]
+}

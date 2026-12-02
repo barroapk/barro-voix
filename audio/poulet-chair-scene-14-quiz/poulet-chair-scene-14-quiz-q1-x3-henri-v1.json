@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comparer les prix des sacs chez plusieurs vendeurs peut beaucoup changer ton bénéfice.",
+ "texte_prononce": "Comparer les prix des sacs chez plusieurs vendeurs peut beaucoup changer ton bénéfice.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Comparer",
+   "debut_ms": 104,
+   "duree_ms": 503
+  },
+  {
+   "texte": "les",
+   "debut_ms": 621,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 743,
+   "duree_ms": 190
+  },
+  {
+   "texte": "des",
+   "debut_ms": 947,
+   "duree_ms": 136
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 1096,
+   "duree_ms": 245
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 1354,
+   "duree_ms": 177
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 1545,
+   "duree_ms": 448
+  },
+  {
+   "texte": "vendeurs",
+   "debut_ms": 2007,
+   "duree_ms": 448
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2468,
+   "duree_ms": 163
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 2645,
+   "duree_ms": 326
+  },
+  {
+   "texte": "changer",
+   "debut_ms": 2985,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3379,
+   "duree_ms": 149
+  },
+  {
+   "texte": "bénéfice",
+   "debut_ms": 3542,
+   "duree_ms": 829
+  }
+ ]
+}

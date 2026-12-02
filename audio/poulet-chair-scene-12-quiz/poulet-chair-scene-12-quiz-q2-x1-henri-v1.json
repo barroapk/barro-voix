@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Isoler, c'est mettre le malade à part, loin des autres, pour protéger la bande.",
+ "texte_prononce": "Isoler, c'est mettre le malade à part, loin des autres, pour protéger la bande.",
+ "substitutions": [],
+ "duree_ms": 5880,
+ "reperes": [
+  {
+   "texte": "Isoler",
+   "debut_ms": 104,
+   "duree_ms": 530
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 988,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mettre",
+   "debut_ms": 1123,
+   "duree_ms": 285
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1422,
+   "duree_ms": 82
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 1517,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1843,
+   "duree_ms": 68
+  },
+  {
+   "texte": "part",
+   "debut_ms": 1925,
+   "duree_ms": 380
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 2591,
+   "duree_ms": 190
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2795,
+   "duree_ms": 136
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 2944,
+   "duree_ms": 435
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3651,
+   "duree_ms": 204
+  },
+  {
+   "texte": "protéger",
+   "debut_ms": 3868,
+   "duree_ms": 489
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4371,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 4493,
+   "duree_ms": 448
+  }
+ ]
+}

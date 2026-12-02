@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-16-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Note ton objectif en première page de ton nouveau cahier.",
+ "texte_prononce": "Note ton objectif en première page de ton nouveau cahier.",
+ "substitutions": [],
+ "duree_ms": 4008,
+ "reperes": [
+  {
+   "texte": "Note",
+   "debut_ms": 104,
+   "duree_ms": 326
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 444,
+   "duree_ms": 149
+  },
+  {
+   "texte": "objectif",
+   "debut_ms": 607,
+   "duree_ms": 611
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1232,
+   "duree_ms": 82
+  },
+  {
+   "texte": "première",
+   "debut_ms": 1327,
+   "duree_ms": 394
+  },
+  {
+   "texte": "page",
+   "debut_ms": 1735,
+   "duree_ms": 272
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2020,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2170,
+   "duree_ms": 149
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 2333,
+   "duree_ms": 245
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2591,
+   "duree_ms": 476
+  }
+ ]
+}

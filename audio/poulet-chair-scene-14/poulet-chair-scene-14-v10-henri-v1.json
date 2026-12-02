@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Cent vingt-cinq mille cinq cents, divisé par quarante-huit, cela fait environ deux mille six cents francs par poulet. Ne vends jamais en dessous de ce prix.",
+ "texte_prononce": "Cent vingt-cinq mille cinq cents, divisé par quarante-huit, cela fait environ deux mille six cents francs par poulet. Ne vends jamais en dessous de ce prix.",
+ "substitutions": [],
+ "duree_ms": 8928,
+ "reperes": [
+  {
+   "texte": "Cent",
+   "debut_ms": 100,
+   "duree_ms": 225
+  },
+  {
+   "texte": "vingt-cinq",
+   "debut_ms": 338,
+   "duree_ms": 350
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 700,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 850,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 1012,
+   "duree_ms": 475
+  },
+  {
+   "texte": "divisé",
+   "debut_ms": 1725,
+   "duree_ms": 400
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2138,
+   "duree_ms": 188
+  },
+  {
+   "texte": "quarante-huit",
+   "debut_ms": 2338,
+   "duree_ms": 612
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 3238,
+   "duree_ms": 212
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 3462,
+   "duree_ms": 150
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 3625,
+   "duree_ms": 350
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 3988,
+   "duree_ms": 112
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 4112,
+   "duree_ms": 150
+  },
+  {
+   "texte": "six",
+   "debut_ms": 4275,
+   "duree_ms": 162
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 4450,
+   "duree_ms": 162
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 4625,
+   "duree_ms": 250
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4888,
+   "duree_ms": 200
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 5100,
+   "duree_ms": 388
+  },
+  {
+   "texte": "Ne",
+   "debut_ms": 6350,
+   "duree_ms": 200
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 6562,
+   "duree_ms": 138
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 6712,
+   "duree_ms": 338
+  },
+  {
+   "texte": "en",
+   "debut_ms": 7062,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dessous",
+   "debut_ms": 7175,
+   "duree_ms": 300
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7488,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 7612,
+   "duree_ms": 125
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 7750,
+   "duree_ms": 312
+  }
+ ]
+}

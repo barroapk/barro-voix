@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-12",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Écoute aussi leur respiration. Un poulet qui tousse, qui éternue, ou qui respire avec un bruit, est peut-être malade des poumons.",
+ "texte_prononce": "Écoute aussi leur respiration. Un poulet qui tousse, qui éternue, ou qui respire avec un bruit, est peut-être malade des poumons.",
+ "substitutions": [],
+ "duree_ms": 8328,
+ "reperes": [
+  {
+   "texte": "Écoute",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 488,
+   "duree_ms": 250
+  },
+  {
+   "texte": "leur",
+   "debut_ms": 750,
+   "duree_ms": 150
+  },
+  {
+   "texte": "respiration",
+   "debut_ms": 912,
+   "duree_ms": 750
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 2525,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2700,
+   "duree_ms": 250
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2962,
+   "duree_ms": 150
+  },
+  {
+   "texte": "tousse",
+   "debut_ms": 3125,
+   "duree_ms": 375
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 3688,
+   "duree_ms": 138
+  },
+  {
+   "texte": "éternue",
+   "debut_ms": 3838,
+   "duree_ms": 462
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4575,
+   "duree_ms": 50
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4638,
+   "duree_ms": 162
+  },
+  {
+   "texte": "respire",
+   "debut_ms": 4812,
+   "duree_ms": 425
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 5250,
+   "duree_ms": 225
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5488,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bruit",
+   "debut_ms": 5575,
+   "duree_ms": 312
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6175,
+   "duree_ms": 62
+  },
+  {
+   "texte": "peut-être",
+   "debut_ms": 6250,
+   "duree_ms": 400
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 6662,
+   "duree_ms": 262
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6938,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poumons",
+   "debut_ms": 7062,
+   "duree_ms": 388
+  }
+ ]
+}

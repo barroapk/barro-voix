@@ -1,0 +1,157 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Maintenant, le coût de revient : ce que te coûte un poulet, tout compris. On divise le total par le nombre de poulets vendus, et non par les poussins achetés.",
+ "texte_prononce": "Maintenant, le coût de revient : ce que te coûte un poulet, tout compris. On divise le total par le nombre de poulets vendus, et non par les poussins achetés.",
+ "substitutions": [],
+ "duree_ms": 9648,
+ "reperes": [
+  {
+   "texte": "Maintenant",
+   "debut_ms": 100,
+   "duree_ms": 575
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1000,
+   "duree_ms": 138
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 1150,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1300,
+   "duree_ms": 100
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 1412,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2075,
+   "duree_ms": 138
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2225,
+   "duree_ms": 125
+  },
+  {
+   "texte": "te",
+   "debut_ms": 2362,
+   "duree_ms": 138
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 2512,
+   "duree_ms": 238
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2762,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2850,
+   "duree_ms": 350
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 3300,
+   "duree_ms": 125
+  },
+  {
+   "texte": "compris",
+   "debut_ms": 3438,
+   "duree_ms": 475
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4775,
+   "duree_ms": 138
+  },
+  {
+   "texte": "divise",
+   "debut_ms": 4925,
+   "duree_ms": 362
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5300,
+   "duree_ms": 112
+  },
+  {
+   "texte": "total",
+   "debut_ms": 5425,
+   "duree_ms": 400
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5838,
+   "duree_ms": 162
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6012,
+   "duree_ms": 75
+  },
+  {
+   "texte": "nombre",
+   "debut_ms": 6100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6375,
+   "duree_ms": 112
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 6500,
+   "duree_ms": 225
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 6738,
+   "duree_ms": 400
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7462,
+   "duree_ms": 62
+  },
+  {
+   "texte": "non",
+   "debut_ms": 7538,
+   "duree_ms": 150
+  },
+  {
+   "texte": "par",
+   "debut_ms": 7700,
+   "duree_ms": 175
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7888,
+   "duree_ms": 75
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 7975,
+   "duree_ms": 312
+  },
+  {
+   "texte": "achetés",
+   "debut_ms": 8300,
+   "duree_ms": 488
+  }
+ ]
+}

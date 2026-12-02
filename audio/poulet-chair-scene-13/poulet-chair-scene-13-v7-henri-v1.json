@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-13",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vers quatorze jours, un rappel contre Gumboro : c'est une deuxième dose du même vaccin. Et vers vingt et un jours, un rappel contre Newcastle.",
+ "texte_prononce": "Vers quatorze jours, un rappel contre Gumboro : c'est une deuxième dose du même vaccin. Et vers vingt et un jours, un rappel contre Newcastle.",
+ "substitutions": [],
+ "duree_ms": 9384,
+ "reperes": [
+  {
+   "texte": "Vers",
+   "debut_ms": 100,
+   "duree_ms": 275
+  },
+  {
+   "texte": "quatorze",
+   "debut_ms": 388,
+   "duree_ms": 400
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 800,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1438,
+   "duree_ms": 50
+  },
+  {
+   "texte": "rappel",
+   "debut_ms": 1500,
+   "duree_ms": 362
+  },
+  {
+   "texte": "contre",
+   "debut_ms": 1875,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Gumboro",
+   "debut_ms": 2212,
+   "duree_ms": 525
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3025,
+   "duree_ms": 100
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3138,
+   "duree_ms": 200
+  },
+  {
+   "texte": "deuxième",
+   "debut_ms": 3350,
+   "duree_ms": 375
+  },
+  {
+   "texte": "dose",
+   "debut_ms": 3738,
+   "duree_ms": 225
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3975,
+   "duree_ms": 112
+  },
+  {
+   "texte": "même",
+   "debut_ms": 4100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 4288,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 5650,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 5812,
+   "duree_ms": 188
+  },
+  {
+   "texte": "vingt",
+   "debut_ms": 6012,
+   "duree_ms": 138
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6162,
+   "duree_ms": 150
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6325,
+   "duree_ms": 75
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 6412,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7050,
+   "duree_ms": 50
+  },
+  {
+   "texte": "rappel",
+   "debut_ms": 7112,
+   "duree_ms": 362
+  },
+  {
+   "texte": "contre",
+   "debut_ms": 7488,
+   "duree_ms": 300
+  },
+  {
+   "texte": "Newcastle",
+   "debut_ms": 7800,
+   "duree_ms": 712
+  }
+ ]
+}

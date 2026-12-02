@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Prends les commandes à l'avance, comme Awa, avec des photos sur ton téléphone.",
+ "texte_prononce": "Prends les commandes à l'avance, comme Awa, avec des photos sur ton téléphone.",
+ "substitutions": [],
+ "duree_ms": 5352,
+ "reperes": [
+  {
+   "texte": "Prends",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "les",
+   "debut_ms": 349,
+   "duree_ms": 95
+  },
+  {
+   "texte": "commandes",
+   "debut_ms": 458,
+   "duree_ms": 394
+  },
+  {
+   "texte": "à",
+   "debut_ms": 865,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'avance",
+   "debut_ms": 920,
+   "duree_ms": 611
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1721,
+   "duree_ms": 231
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 1966,
+   "duree_ms": 326
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2550,
+   "duree_ms": 272
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2835,
+   "duree_ms": 109
+  },
+  {
+   "texte": "photos",
+   "debut_ms": 2958,
+   "duree_ms": 340
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 3311,
+   "duree_ms": 190
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3515,
+   "duree_ms": 149
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3678,
+   "duree_ms": 720
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q4-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qui décide des dates des vaccins ?",
+ "texte_prononce": "Qui décide des dates des vaccins ?",
+ "substitutions": [],
+ "duree_ms": 2472,
+ "reperes": [
+  {
+   "texte": "Qui",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "décide",
+   "debut_ms": 300,
+   "duree_ms": 350
+  },
+  {
+   "texte": "des",
+   "debut_ms": 662,
+   "duree_ms": 125
+  },
+  {
+   "texte": "dates",
+   "debut_ms": 800,
+   "duree_ms": 200
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1012,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vaccins",
+   "debut_ms": 1138,
+   "duree_ms": 462
+  }
+ ]
+}

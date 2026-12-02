@@ -1,0 +1,192 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un : les poussins. Au Burkina, le prix le plus haut fixé par l'État pour un poussin de chair est de sept cent cinquante francs. Pour cinquante poussins, cela fait au plus trente-sept mille cinq cents francs.",
+ "texte_prononce": "Un : les poussins. Au Burkina, le prix le plus haut fixé par l'État pour un poussin de chair est de sept cent cinquante francs. Pour cinquante poussins, cela fait au plus trente-sept mille cinq cents francs.",
+ "substitutions": [],
+ "duree_ms": 12024,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "les",
+   "debut_ms": 562,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 700,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Au",
+   "debut_ms": 2012,
+   "duree_ms": 150
+  },
+  {
+   "texte": "Burkina",
+   "debut_ms": 2175,
+   "duree_ms": 550
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3050,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3312,
+   "duree_ms": 125
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3450,
+   "duree_ms": 175
+  },
+  {
+   "texte": "haut",
+   "debut_ms": 3638,
+   "duree_ms": 75
+  },
+  {
+   "texte": "fixé",
+   "debut_ms": 3725,
+   "duree_ms": 362
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "l'État",
+   "debut_ms": 4262,
+   "duree_ms": 275
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4550,
+   "duree_ms": 200
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4762,
+   "duree_ms": 50
+  },
+  {
+   "texte": "poussin",
+   "debut_ms": 4825,
+   "duree_ms": 350
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5188,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 5338,
+   "duree_ms": 262
+  },
+  {
+   "texte": "est",
+   "debut_ms": 5612,
+   "duree_ms": 38
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5662,
+   "duree_ms": 138
+  },
+  {
+   "texte": "sept",
+   "debut_ms": 5812,
+   "duree_ms": 225
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 6050,
+   "duree_ms": 112
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 6175,
+   "duree_ms": 388
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 6575,
+   "duree_ms": 300
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 7738,
+   "duree_ms": 225
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 7975,
+   "duree_ms": 350
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 8338,
+   "duree_ms": 425
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 9038,
+   "duree_ms": 238
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 9288,
+   "duree_ms": 175
+  },
+  {
+   "texte": "au",
+   "debut_ms": 9475,
+   "duree_ms": 100
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 9588,
+   "duree_ms": 262
+  },
+  {
+   "texte": "trente-sept",
+   "debut_ms": 9862,
+   "duree_ms": 438
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 10312,
+   "duree_ms": 175
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 10500,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 10662,
+   "duree_ms": 150
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 10825,
+   "duree_ms": 325
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q1-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les quatre nombres du bilan : poulets vendus, morts, total des dépenses, argent gagné.",
+ "texte_prononce": "Les quatre nombres du bilan : poulets vendus, morts, total des dépenses, argent gagné.",
+ "substitutions": [],
+ "duree_ms": 6504,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 322,
+   "duree_ms": 353
+  },
+  {
+   "texte": "nombres",
+   "debut_ms": 689,
+   "duree_ms": 299
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1001,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bilan",
+   "debut_ms": 1123,
+   "duree_ms": 380
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1776,
+   "duree_ms": 245
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 2034,
+   "duree_ms": 421
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 2740,
+   "duree_ms": 408
+  },
+  {
+   "texte": "total",
+   "debut_ms": 3433,
+   "duree_ms": 421
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3868,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 3990,
+   "duree_ms": 584
+  },
+  {
+   "texte": "argent",
+   "debut_ms": 4765,
+   "duree_ms": 285
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 5064,
+   "duree_ms": 489
+  }
+ ]
+}

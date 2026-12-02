@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : un prix au-dessus du coût de revient, proche du marché, et des clients trouvés avant la vente.",
+ "texte_prononce": "Retiens : un prix au-dessus du coût de revient, proche du marché, et des clients trouvés avant la vente.",
+ "substitutions": [],
+ "duree_ms": 6312,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "un",
+   "debut_ms": 938,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 1050,
+   "duree_ms": 200
+  },
+  {
+   "texte": "au-dessus",
+   "debut_ms": 1262,
+   "duree_ms": 338
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1612,
+   "duree_ms": 112
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 1738,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1900,
+   "duree_ms": 88
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 2000,
+   "duree_ms": 438
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 2712,
+   "duree_ms": 250
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2975,
+   "duree_ms": 100
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 3088,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3788,
+   "duree_ms": 62
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3862,
+   "duree_ms": 112
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 3988,
+   "duree_ms": 300
+  },
+  {
+   "texte": "trouvés",
+   "debut_ms": 4300,
+   "duree_ms": 350
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 4662,
+   "duree_ms": 200
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 5000,
+   "duree_ms": 450
+  }
+ ]
+}

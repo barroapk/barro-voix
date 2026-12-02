@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q2-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un médicament au hasard peut ne servir à rien, et coûter cher. C'est le vétérinaire qui dit quoi donner.",
+ "texte_prononce": "Un médicament au hasard peut ne servir à rien, et coûter cher. C'est le vétérinaire qui dit quoi donner.",
+ "substitutions": [],
+ "duree_ms": 7608,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 163
+  },
+  {
+   "texte": "médicament",
+   "debut_ms": 281,
+   "duree_ms": 639
+  },
+  {
+   "texte": "au",
+   "debut_ms": 933,
+   "duree_ms": 68
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 1015,
+   "duree_ms": 353
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1382,
+   "duree_ms": 163
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1558,
+   "duree_ms": 122
+  },
+  {
+   "texte": "servir",
+   "debut_ms": 1694,
+   "duree_ms": 421
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2129,
+   "duree_ms": 54
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 2197,
+   "duree_ms": 326
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2849,
+   "duree_ms": 54
+  },
+  {
+   "texte": "coûter",
+   "debut_ms": 2917,
+   "duree_ms": 326
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 3257,
+   "duree_ms": 503
+  },
+  {
+   "texte": "C'est",
+   "debut_ms": 4701,
+   "duree_ms": 245
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4959,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 5054,
+   "duree_ms": 666
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5734,
+   "duree_ms": 163
+  },
+  {
+   "texte": "dit",
+   "debut_ms": 5910,
+   "duree_ms": 149
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 6073,
+   "duree_ms": 177
+  },
+  {
+   "texte": "donner",
+   "debut_ms": 6264,
+   "duree_ms": 394
+  }
+ ]
+}

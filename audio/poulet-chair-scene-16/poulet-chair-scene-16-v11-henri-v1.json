@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Tu as terminé le parcours d'élevage de poulets de chair. Tu sais préparer, nourrir, soigner, compter et vendre. Félicitations ! Ta prochaine bande sera encore meilleure.",
+ "texte_prononce": "Tu as terminé le parcours d'élevage de poulets de chair. Tu sais préparer, nourrir, soigner, compter et vendre. Félicitations ! Ta prochaine bande sera encore meilleure.",
+ "substitutions": [],
+ "duree_ms": 12768,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "as",
+   "debut_ms": 300,
+   "duree_ms": 75
+  },
+  {
+   "texte": "terminé",
+   "debut_ms": 388,
+   "duree_ms": 400
+  },
+  {
+   "texte": "le",
+   "debut_ms": 800,
+   "duree_ms": 100
+  },
+  {
+   "texte": "parcours",
+   "debut_ms": 912,
+   "duree_ms": 388
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 1312,
+   "duree_ms": 375
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1700,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1850,
+   "duree_ms": 225
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2088,
+   "duree_ms": 138
+  },
+  {
+   "texte": "chair",
+   "debut_ms": 2238,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 3538,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sais",
+   "debut_ms": 3738,
+   "duree_ms": 150
+  },
+  {
+   "texte": "préparer",
+   "debut_ms": 3900,
+   "duree_ms": 538
+  },
+  {
+   "texte": "nourrir",
+   "debut_ms": 4675,
+   "duree_ms": 488
+  },
+  {
+   "texte": "soigner",
+   "debut_ms": 5462,
+   "duree_ms": 450
+  },
+  {
+   "texte": "compter",
+   "debut_ms": 6225,
+   "duree_ms": 375
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6612,
+   "duree_ms": 62
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 6688,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Félicitations",
+   "debut_ms": 8038,
+   "duree_ms": 925
+  },
+  {
+   "texte": "Ta",
+   "debut_ms": 9825,
+   "duree_ms": 175
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 10012,
+   "duree_ms": 388
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 10412,
+   "duree_ms": 250
+  },
+  {
+   "texte": "sera",
+   "debut_ms": 10675,
+   "duree_ms": 262
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 10950,
+   "duree_ms": 300
+  },
+  {
+   "texte": "meilleure",
+   "debut_ms": 11262,
+   "duree_ms": 625
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "scene": "poulet-chair-scene-13",
+ "segment": "v14",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, trouve le vétérinaire ou l'agent d'élevage le plus proche, et garde son numéro. Dans la prochaine leçon, nous calculerons ce que coûtent tes cinquante poulets.",
+ "texte_prononce": "Avant la prochaine leçon, trouve le vétérinaire ou l'agent d'élevage le plus proche, et garde son numéro. Dans la prochaine leçon, nous calculerons ce que coûtent tes cinquante poulets.",
+ "substitutions": [],
+ "duree_ms": 10344,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 388
+  },
+  {
+   "texte": "trouve",
+   "debut_ms": 1600,
+   "duree_ms": 225
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1838,
+   "duree_ms": 75
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 1925,
+   "duree_ms": 588
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2525,
+   "duree_ms": 50
+  },
+  {
+   "texte": "l'agent",
+   "debut_ms": 2588,
+   "duree_ms": 262
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 2862,
+   "duree_ms": 375
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3250,
+   "duree_ms": 100
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3362,
+   "duree_ms": 150
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 3525,
+   "duree_ms": 450
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4250,
+   "duree_ms": 62
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 4325,
+   "duree_ms": 262
+  },
+  {
+   "texte": "son",
+   "debut_ms": 4600,
+   "duree_ms": 125
+  },
+  {
+   "texte": "numéro",
+   "debut_ms": 4738,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 6075,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6262,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 6362,
+   "duree_ms": 388
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 6762,
+   "duree_ms": 388
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 7375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "calculerons",
+   "debut_ms": 7488,
+   "duree_ms": 562
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 8062,
+   "duree_ms": 125
+  },
+  {
+   "texte": "que",
+   "debut_ms": 8200,
+   "duree_ms": 138
+  },
+  {
+   "texte": "coûtent",
+   "debut_ms": 8350,
+   "duree_ms": 225
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 8588,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 8738,
+   "duree_ms": 350
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 9100,
+   "duree_ms": 362
+  }
+ ]
+}

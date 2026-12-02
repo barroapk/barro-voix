@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ton cahier te montre où va l'argent, pour faire mieux à la bande suivante.",
+ "texte_prononce": "Ton cahier te montre où va l'argent, pour faire mieux à la bande suivante.",
+ "substitutions": [],
+ "duree_ms": 4728,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 308,
+   "duree_ms": 299
+  },
+  {
+   "texte": "te",
+   "debut_ms": 621,
+   "duree_ms": 136
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 770,
+   "duree_ms": 312
+  },
+  {
+   "texte": "où",
+   "debut_ms": 1096,
+   "duree_ms": 41
+  },
+  {
+   "texte": "va",
+   "debut_ms": 1151,
+   "duree_ms": 122
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 1286,
+   "duree_ms": 462
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2061,
+   "duree_ms": 177
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 2251,
+   "duree_ms": 204
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 2468,
+   "duree_ms": 204
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2686,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2740,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 2862,
+   "duree_ms": 231
+  },
+  {
+   "texte": "suivante",
+   "debut_ms": 3107,
+   "duree_ms": 666
+  }
+ ]
+}

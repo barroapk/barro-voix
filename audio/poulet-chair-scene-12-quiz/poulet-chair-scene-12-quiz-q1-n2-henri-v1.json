@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Boire beaucoup par forte chaleur, c'est normal : le poulet se rafraîchit en buvant.",
+ "texte_prononce": "Boire beaucoup par forte chaleur, c'est normal : le poulet se rafraîchit en buvant.",
+ "substitutions": [],
+ "duree_ms": 5736,
+ "reperes": [
+  {
+   "texte": "Boire",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 471,
+   "duree_ms": 312
+  },
+  {
+   "texte": "par",
+   "debut_ms": 797,
+   "duree_ms": 204
+  },
+  {
+   "texte": "forte",
+   "debut_ms": 1015,
+   "duree_ms": 258
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 1286,
+   "duree_ms": 557
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2129,
+   "duree_ms": 122
+  },
+  {
+   "texte": "normal",
+   "debut_ms": 2265,
+   "duree_ms": 543
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3134,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 3257,
+   "duree_ms": 272
+  },
+  {
+   "texte": "se",
+   "debut_ms": 3542,
+   "duree_ms": 136
+  },
+  {
+   "texte": "rafraîchit",
+   "debut_ms": 3691,
+   "duree_ms": 530
+  },
+  {
+   "texte": "en",
+   "debut_ms": 4235,
+   "duree_ms": 82
+  },
+  {
+   "texte": "buvant",
+   "debut_ms": 4330,
+   "duree_ms": 462
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vends au bon moment, vers six semaines. Un poulet gardé trop longtemps mange encore beaucoup, mais grossit moins vite : ta marge fond.",
+ "texte_prononce": "Vends au bon moment, vers six semaines. Un poulet gardé trop longtemps mange encore beaucoup, mais grossit moins vite : ta marge fond.",
+ "substitutions": [],
+ "duree_ms": 8352,
+ "reperes": [
+  {
+   "texte": "Vends",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "au",
+   "debut_ms": 375,
+   "duree_ms": 75
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 462,
+   "duree_ms": 162
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 638,
+   "duree_ms": 375
+  },
+  {
+   "texte": "vers",
+   "debut_ms": 1238,
+   "duree_ms": 188
+  },
+  {
+   "texte": "six",
+   "debut_ms": 1438,
+   "duree_ms": 150
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 1600,
+   "duree_ms": 525
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3000,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 3162,
+   "duree_ms": 250
+  },
+  {
+   "texte": "gardé",
+   "debut_ms": 3425,
+   "duree_ms": 312
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 3750,
+   "duree_ms": 188
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 3950,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 4275,
+   "duree_ms": 225
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 4512,
+   "duree_ms": 288
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 4812,
+   "duree_ms": 412
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 5550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "grossit",
+   "debut_ms": 5662,
+   "duree_ms": 325
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 6000,
+   "duree_ms": 200
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 6212,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 6788,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 6925,
+   "duree_ms": 275
+  },
+  {
+   "texte": "fond",
+   "debut_ms": 7212,
+   "duree_ms": 262
+  }
+ ]
+}

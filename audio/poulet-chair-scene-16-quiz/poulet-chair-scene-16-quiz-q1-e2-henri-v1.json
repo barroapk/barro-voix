@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le bilan d'une bande contient quoi ?",
+ "texte_prononce": "Le bilan d'une bande contient quoi ?",
+ "substitutions": [],
+ "duree_ms": 2520,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "bilan",
+   "debut_ms": 288,
+   "duree_ms": 262
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 562,
+   "duree_ms": 175
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 750,
+   "duree_ms": 212
+  },
+  {
+   "texte": "contient",
+   "debut_ms": 975,
+   "duree_ms": 350
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 1338,
+   "duree_ms": 300
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v7",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On additionne tout : trente-sept mille cinq cents, plus soixante-douze mille, plus seize mille. Le total fait cent vingt-cinq mille cinq cents francs.",
+ "texte_prononce": "On additionne tout : trente-sept mille cinq cents, plus soixante-douze mille, plus seize mille. Le total fait cent vingt-cinq mille cinq cents francs.",
+ "substitutions": [],
+ "duree_ms": 8857,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 100,
+   "duree_ms": 150
+  },
+  {
+   "texte": "additionne",
+   "debut_ms": 262,
+   "duree_ms": 538
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 812,
+   "duree_ms": 262
+  },
+  {
+   "texte": "trente-sept",
+   "debut_ms": 1350,
+   "duree_ms": 438
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 1800,
+   "duree_ms": 175
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 1988,
+   "duree_ms": 175
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 2175,
+   "duree_ms": 250
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2675,
+   "duree_ms": 250
+  },
+  {
+   "texte": "soixante-douze",
+   "debut_ms": 2938,
+   "duree_ms": 550
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 3500,
+   "duree_ms": 275
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4000,
+   "duree_ms": 275
+  },
+  {
+   "texte": "seize",
+   "debut_ms": 4288,
+   "duree_ms": 238
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 4538,
+   "duree_ms": 362
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 5762,
+   "duree_ms": 225
+  },
+  {
+   "texte": "total",
+   "debut_ms": 6000,
+   "duree_ms": 388
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 6400,
+   "duree_ms": 175
+  },
+  {
+   "texte": "cent",
+   "debut_ms": 6588,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vingt-cinq",
+   "debut_ms": 6750,
+   "duree_ms": 350
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 7112,
+   "duree_ms": 162
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 7288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 7450,
+   "duree_ms": 150
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 7612,
+   "duree_ms": 350
+  }
+ ]
+}

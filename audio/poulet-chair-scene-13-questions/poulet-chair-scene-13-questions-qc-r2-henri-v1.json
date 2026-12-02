@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-13-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ton vétérinaire peut aussi te donner une poudre qui protège le vaccin dans l'eau.",
+ "texte_prononce": "Ton vétérinaire peut aussi te donner une poudre qui protège le vaccin dans l'eau.",
+ "substitutions": [],
+ "duree_ms": 5040,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 295,
+   "duree_ms": 666
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 974,
+   "duree_ms": 136
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 1123,
+   "duree_ms": 312
+  },
+  {
+   "texte": "te",
+   "debut_ms": 1449,
+   "duree_ms": 136
+  },
+  {
+   "texte": "donner",
+   "debut_ms": 1599,
+   "duree_ms": 285
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1898,
+   "duree_ms": 163
+  },
+  {
+   "texte": "poudre",
+   "debut_ms": 2074,
+   "duree_ms": 353
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2441,
+   "duree_ms": 163
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 2618,
+   "duree_ms": 476
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3107,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 3243,
+   "duree_ms": 353
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3610,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 3773,
+   "duree_ms": 312
+  }
+ ]
+}

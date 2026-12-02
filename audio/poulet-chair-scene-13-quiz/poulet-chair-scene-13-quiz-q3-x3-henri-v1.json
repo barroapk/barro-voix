@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comme ça, chaque goutte de vaccin reste efficace.",
+ "texte_prononce": "Comme ça, chaque goutte de vaccin reste efficace.",
+ "substitutions": [],
+ "duree_ms": 3984,
+ "reperes": [
+  {
+   "texte": "Comme",
+   "debut_ms": 104,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ça",
+   "debut_ms": 390,
+   "duree_ms": 245
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1001,
+   "duree_ms": 258
+  },
+  {
+   "texte": "goutte",
+   "debut_ms": 1273,
+   "duree_ms": 204
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1490,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 1626,
+   "duree_ms": 394
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2034,
+   "duree_ms": 272
+  },
+  {
+   "texte": "efficace",
+   "debut_ms": 2319,
+   "duree_ms": 720
+  }
+ ]
+}

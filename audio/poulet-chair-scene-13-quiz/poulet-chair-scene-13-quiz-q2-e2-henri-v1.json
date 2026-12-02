@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Où mettre le vaccin après l'achat ?",
+ "texte_prononce": "Où mettre le vaccin après l'achat ?",
+ "substitutions": [],
+ "duree_ms": 2544,
+ "reperes": [
+  {
+   "texte": "Où",
+   "debut_ms": 100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "mettre",
+   "debut_ms": 250,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 538,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 638,
+   "duree_ms": 350
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1000,
+   "duree_ms": 225
+  },
+  {
+   "texte": "l'achat",
+   "debut_ms": 1238,
+   "duree_ms": 425
+  }
+ ]
+}

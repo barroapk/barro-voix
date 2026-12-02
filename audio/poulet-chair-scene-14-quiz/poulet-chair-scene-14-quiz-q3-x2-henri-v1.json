@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ce chiffre est un repère : regarde ton cahier pour connaître ce que mangent vraiment tes poulets.",
+ "texte_prononce": "Ce chiffre est un repère : regarde ton cahier pour connaître ce que mangent vraiment tes poulets.",
+ "substitutions": [],
+ "duree_ms": 5952,
+ "reperes": [
+  {
+   "texte": "Ce",
+   "debut_ms": 104,
+   "duree_ms": 258
+  },
+  {
+   "texte": "chiffre",
+   "debut_ms": 376,
+   "duree_ms": 312
+  },
+  {
+   "texte": "est",
+   "debut_ms": 702,
+   "duree_ms": 41
+  },
+  {
+   "texte": "un",
+   "debut_ms": 757,
+   "duree_ms": 149
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 920,
+   "duree_ms": 557
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 1816,
+   "duree_ms": 408
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2238,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2414,
+   "duree_ms": 340
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2767,
+   "duree_ms": 204
+  },
+  {
+   "texte": "connaître",
+   "debut_ms": 2985,
+   "duree_ms": 476
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3474,
+   "duree_ms": 122
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3610,
+   "duree_ms": 136
+  },
+  {
+   "texte": "mangent",
+   "debut_ms": 3759,
+   "duree_ms": 258
+  },
+  {
+   "texte": "vraiment",
+   "debut_ms": 4031,
+   "duree_ms": 394
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4439,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4602,
+   "duree_ms": 394
+  }
+ ]
+}

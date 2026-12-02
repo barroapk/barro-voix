@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-12",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde aussi les fientes. Des fientes avec du sang, toutes blanches ou très vertes et liquides, c'est un signal d'alarme.",
+ "texte_prononce": "Regarde aussi les fientes. Des fientes avec du sang, toutes blanches ou très vertes et liquides, c'est un signal d'alarme.",
+ "substitutions": [],
+ "duree_ms": 7896,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 500
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 612,
+   "duree_ms": 250
+  },
+  {
+   "texte": "les",
+   "debut_ms": 875,
+   "duree_ms": 112
+  },
+  {
+   "texte": "fientes",
+   "debut_ms": 1000,
+   "duree_ms": 525
+  },
+  {
+   "texte": "Des",
+   "debut_ms": 2388,
+   "duree_ms": 225
+  },
+  {
+   "texte": "fientes",
+   "debut_ms": 2625,
+   "duree_ms": 300
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2938,
+   "duree_ms": 212
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3162,
+   "duree_ms": 150
+  },
+  {
+   "texte": "sang",
+   "debut_ms": 3325,
+   "duree_ms": 250
+  },
+  {
+   "texte": "toutes",
+   "debut_ms": 3888,
+   "duree_ms": 225
+  },
+  {
+   "texte": "blanches",
+   "debut_ms": 4125,
+   "duree_ms": 300
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4438,
+   "duree_ms": 75
+  },
+  {
+   "texte": "très",
+   "debut_ms": 4525,
+   "duree_ms": 212
+  },
+  {
+   "texte": "vertes",
+   "debut_ms": 4750,
+   "duree_ms": 288
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5050,
+   "duree_ms": 38
+  },
+  {
+   "texte": "liquides",
+   "debut_ms": 5100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5825,
+   "duree_ms": 100
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5938,
+   "duree_ms": 138
+  },
+  {
+   "texte": "signal",
+   "debut_ms": 6088,
+   "duree_ms": 338
+  },
+  {
+   "texte": "d'alarme",
+   "debut_ms": 6438,
+   "duree_ms": 575
+  }
+ ]
+}

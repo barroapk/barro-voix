@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour quarante-huit poulets, cela fait vingt-huit mille huit cents francs de bénéfice : l'argent qui reste quand tout est payé.",
+ "texte_prononce": "Pour quarante-huit poulets, cela fait vingt-huit mille huit cents francs de bénéfice : l'argent qui reste quand tout est payé.",
+ "substitutions": [],
+ "duree_ms": 6696,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "quarante-huit",
+   "debut_ms": 325,
+   "duree_ms": 438
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 775,
+   "duree_ms": 338
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 1425,
+   "duree_ms": 212
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1650,
+   "duree_ms": 150
+  },
+  {
+   "texte": "vingt-huit",
+   "debut_ms": 1812,
+   "duree_ms": 312
+  },
+  {
+   "texte": "mille",
+   "debut_ms": 2138,
+   "duree_ms": 138
+  },
+  {
+   "texte": "huit",
+   "debut_ms": 2288,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 2438,
+   "duree_ms": 312
+  },
+  {
+   "texte": "francs",
+   "debut_ms": 2762,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2975,
+   "duree_ms": 125
+  },
+  {
+   "texte": "bénéfice",
+   "debut_ms": 3112,
+   "duree_ms": 638
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 3975,
+   "duree_ms": 375
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4362,
+   "duree_ms": 162
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 4538,
+   "duree_ms": 312
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 4862,
+   "duree_ms": 175
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5050,
+   "duree_ms": 175
+  },
+  {
+   "texte": "est",
+   "debut_ms": 5238,
+   "duree_ms": 150
+  },
+  {
+   "texte": "payé",
+   "debut_ms": 5400,
+   "duree_ms": 412
+  }
+ ]
+}

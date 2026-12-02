@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Après la bande, la litière sale, on en fait quoi ?",
+ "texte_prononce": "Après la bande, la litière sale, on en fait quoi ?",
+ "substitutions": [],
+ "duree_ms": 3768,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 438,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 562,
+   "duree_ms": 325
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1162,
+   "duree_ms": 138
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 1312,
+   "duree_ms": 350
+  },
+  {
+   "texte": "sale",
+   "debut_ms": 1675,
+   "duree_ms": 338
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2175,
+   "duree_ms": 50
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2238,
+   "duree_ms": 125
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 2375,
+   "duree_ms": 212
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 2600,
+   "duree_ms": 300
+  }
+ ]
+}

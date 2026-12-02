@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Car quelques poulets meurent pendant la bande : c'est la mortalité. Si deux poulets meurent, tu en vends quarante-huit.",
+ "texte_prononce": "Car quelques poulets meurent pendant la bande : c'est la mortalité. Si deux poulets meurent, tu en vends quarante-huit.",
+ "substitutions": [],
+ "duree_ms": 7344,
+ "reperes": [
+  {
+   "texte": "Car",
+   "debut_ms": 100,
+   "duree_ms": 212
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 325,
+   "duree_ms": 325
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 662,
+   "duree_ms": 250
+  },
+  {
+   "texte": "meurent",
+   "debut_ms": 925,
+   "duree_ms": 225
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 1162,
+   "duree_ms": 250
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 1550,
+   "duree_ms": 325
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 2138,
+   "duree_ms": 125
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2275,
+   "duree_ms": 88
+  },
+  {
+   "texte": "mortalité",
+   "debut_ms": 2375,
+   "duree_ms": 738
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 3988,
+   "duree_ms": 262
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 4262,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 4412,
+   "duree_ms": 250
+  },
+  {
+   "texte": "meurent",
+   "debut_ms": 4675,
+   "duree_ms": 338
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5312,
+   "duree_ms": 175
+  },
+  {
+   "texte": "en",
+   "debut_ms": 5500,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 5600,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quarante-huit",
+   "debut_ms": 5738,
+   "duree_ms": 725
+  }
+ ]
+}

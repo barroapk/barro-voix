@@ -1,0 +1,27 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "f6",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Oui, bien joué !",
+ "texte_prononce": "Oui, bien joué !",
+ "substitutions": [],
+ "duree_ms": 2112,
+ "reperes": [
+  {
+   "texte": "Oui",
+   "debut_ms": 100,
+   "duree_ms": 275
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 650,
+   "duree_ms": 225
+  },
+  {
+   "texte": "joué",
+   "debut_ms": 888,
+   "duree_ms": 350
+  }
+ ]
+}

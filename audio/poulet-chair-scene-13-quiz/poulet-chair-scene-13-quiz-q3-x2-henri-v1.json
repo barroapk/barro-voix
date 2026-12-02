@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'eau du vaccin doit être propre, fraîche, et sans chlore.",
+ "texte_prononce": "L'eau du vaccin doit être propre, fraîche, et sans chlore.",
+ "substitutions": [],
+ "duree_ms": 4512,
+ "reperes": [
+  {
+   "texte": "L'eau",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "du",
+   "debut_ms": 362,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 498,
+   "duree_ms": 367
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 879,
+   "duree_ms": 149
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1042,
+   "duree_ms": 312
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1368,
+   "duree_ms": 448
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 2034,
+   "duree_ms": 503
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2740,
+   "duree_ms": 68
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2822,
+   "duree_ms": 204
+  },
+  {
+   "texte": "chlore",
+   "debut_ms": 3039,
+   "duree_ms": 516
+  }
+ ]
+}

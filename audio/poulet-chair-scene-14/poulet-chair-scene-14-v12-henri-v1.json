@@ -1,0 +1,157 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle reprend son cahier, additionne chaque dépense, puis divise par ses poulets vendus. Ses prix ne sont pas les tiens : fais toujours le calcul avec ceux de ton marché.",
+ "texte_prononce": "Elle reprend son cahier, additionne chaque dépense, puis divise par ses poulets vendus. Ses prix ne sont pas les tiens : fais toujours le calcul avec ceux de ton marché.",
+ "substitutions": [],
+ "duree_ms": 9984,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "reprend",
+   "debut_ms": 288,
+   "duree_ms": 350
+  },
+  {
+   "texte": "son",
+   "debut_ms": 650,
+   "duree_ms": 138
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 800,
+   "duree_ms": 412
+  },
+  {
+   "texte": "additionne",
+   "debut_ms": 1400,
+   "duree_ms": 512
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1925,
+   "duree_ms": 225
+  },
+  {
+   "texte": "dépense",
+   "debut_ms": 2162,
+   "duree_ms": 562
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 2962,
+   "duree_ms": 138
+  },
+  {
+   "texte": "divise",
+   "debut_ms": 3112,
+   "duree_ms": 350
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3475,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 3662,
+   "duree_ms": 125
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 3800,
+   "duree_ms": 250
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 4062,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Ses",
+   "debut_ms": 5350,
+   "duree_ms": 238
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 5600,
+   "duree_ms": 175
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 5788,
+   "duree_ms": 125
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 5925,
+   "duree_ms": 150
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 6088,
+   "duree_ms": 138
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6238,
+   "duree_ms": 100
+  },
+  {
+   "texte": "tiens",
+   "debut_ms": 6350,
+   "duree_ms": 300
+  },
+  {
+   "texte": "fais",
+   "debut_ms": 6925,
+   "duree_ms": 138
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 7075,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7412,
+   "duree_ms": 88
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 7512,
+   "duree_ms": 450
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 7975,
+   "duree_ms": 212
+  },
+  {
+   "texte": "ceux",
+   "debut_ms": 8200,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8350,
+   "duree_ms": 112
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 8475,
+   "duree_ms": 125
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 8612,
+   "duree_ms": 500
+  }
+ ]
+}

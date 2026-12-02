@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Lave-toi les mains après avoir touché un poulet malade.",
+ "texte_prononce": "Lave-toi les mains après avoir touché un poulet malade.",
+ "substitutions": [],
+ "duree_ms": 3816,
+ "reperes": [
+  {
+   "texte": "Lave-toi",
+   "debut_ms": 104,
+   "duree_ms": 489
+  },
+  {
+   "texte": "les",
+   "debut_ms": 607,
+   "duree_ms": 109
+  },
+  {
+   "texte": "mains",
+   "debut_ms": 729,
+   "duree_ms": 190
+  },
+  {
+   "texte": "après",
+   "debut_ms": 933,
+   "duree_ms": 258
+  },
+  {
+   "texte": "avoir",
+   "debut_ms": 1205,
+   "duree_ms": 340
+  },
+  {
+   "texte": "touché",
+   "debut_ms": 1558,
+   "duree_ms": 394
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1966,
+   "duree_ms": 82
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2061,
+   "duree_ms": 258
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 2333,
+   "duree_ms": 543
+  }
+ ]
+}

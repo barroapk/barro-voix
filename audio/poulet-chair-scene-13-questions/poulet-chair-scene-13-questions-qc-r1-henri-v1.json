@@ -1,0 +1,142 @@
+{
+ "scene": "poulet-chair-scene-13-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le chlore, qu'on met dans l'eau du robinet, tue le vaccin. Prends l'eau d'un puits propre, ou laisse l'eau du robinet reposer une nuit à l'air.",
+ "texte_prononce": "Le chlore, qu'on met dans l'eau du robinet, tue le vaccin. Prends l'eau d'un puits propre, ou laisse l'eau du robinet reposer une nuit à l'air.",
+ "substitutions": [],
+ "duree_ms": 9240,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "chlore",
+   "debut_ms": 362,
+   "duree_ms": 435
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 1123,
+   "duree_ms": 163
+  },
+  {
+   "texte": "met",
+   "debut_ms": 1300,
+   "duree_ms": 136
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1449,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1612,
+   "duree_ms": 136
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1762,
+   "duree_ms": 136
+  },
+  {
+   "texte": "robinet",
+   "debut_ms": 1911,
+   "duree_ms": 503
+  },
+  {
+   "texte": "tue",
+   "debut_ms": 2713,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2876,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 2971,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Prends",
+   "debut_ms": 4416,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 4660,
+   "duree_ms": 122
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 4796,
+   "duree_ms": 163
+  },
+  {
+   "texte": "puits",
+   "debut_ms": 4973,
+   "duree_ms": 163
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 5149,
+   "duree_ms": 435
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5938,
+   "duree_ms": 41
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 5992,
+   "duree_ms": 231
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 6236,
+   "duree_ms": 149
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6399,
+   "duree_ms": 122
+  },
+  {
+   "texte": "robinet",
+   "debut_ms": 6535,
+   "duree_ms": 394
+  },
+  {
+   "texte": "reposer",
+   "debut_ms": 6943,
+   "duree_ms": 476
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7432,
+   "duree_ms": 122
+  },
+  {
+   "texte": "nuit",
+   "debut_ms": 7568,
+   "duree_ms": 190
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7772,
+   "duree_ms": 54
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 7840,
+   "duree_ms": 448
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q4-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "On enlève les morts dès qu'on les voit, avec des gants ou un sac.",
+ "texte_prononce": "On enlève les morts dès qu'on les voit, avec des gants ou un sac.",
+ "substitutions": [],
+ "duree_ms": 4248,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "enlève",
+   "debut_ms": 267,
+   "duree_ms": 340
+  },
+  {
+   "texte": "les",
+   "debut_ms": 621,
+   "duree_ms": 109
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 743,
+   "duree_ms": 217
+  },
+  {
+   "texte": "dès",
+   "debut_ms": 974,
+   "duree_ms": 122
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 1110,
+   "duree_ms": 163
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1286,
+   "duree_ms": 109
+  },
+  {
+   "texte": "voit",
+   "debut_ms": 1409,
+   "duree_ms": 299
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1952,
+   "duree_ms": 258
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2224,
+   "duree_ms": 136
+  },
+  {
+   "texte": "gants",
+   "debut_ms": 2373,
+   "duree_ms": 204
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2591,
+   "duree_ms": 68
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2672,
+   "duree_ms": 82
+  },
+  {
+   "texte": "sac",
+   "debut_ms": 2767,
+   "duree_ms": 543
+  }
+ ]
+}

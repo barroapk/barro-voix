@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Multiplie la marge par les poulets vendus, et tu trouves ton bénéfice.",
+ "texte_prononce": "Multiplie la marge par les poulets vendus, et tu trouves ton bénéfice.",
+ "substitutions": [],
+ "duree_ms": 4968,
+ "reperes": [
+  {
+   "texte": "Multiplie",
+   "debut_ms": 104,
+   "duree_ms": 639
+  },
+  {
+   "texte": "la",
+   "debut_ms": 757,
+   "duree_ms": 122
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 892,
+   "duree_ms": 285
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1191,
+   "duree_ms": 177
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1382,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1490,
+   "duree_ms": 285
+  },
+  {
+   "texte": "vendus",
+   "debut_ms": 1789,
+   "duree_ms": 408
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2536,
+   "duree_ms": 54
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2604,
+   "duree_ms": 149
+  },
+  {
+   "texte": "trouves",
+   "debut_ms": 2767,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3039,
+   "duree_ms": 149
+  },
+  {
+   "texte": "bénéfice",
+   "debut_ms": 3202,
+   "duree_ms": 815
+  }
+ ]
+}

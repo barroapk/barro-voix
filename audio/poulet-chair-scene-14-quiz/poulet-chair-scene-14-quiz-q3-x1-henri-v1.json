@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour cinquante poulets, cela fait environ deux cents kilos, soit quatre sacs.",
+ "texte_prononce": "Pour cinquante poulets, cela fait environ deux cents kilos, soit quatre sacs.",
+ "substitutions": [],
+ "duree_ms": 5328,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 349,
+   "duree_ms": 380
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 743,
+   "duree_ms": 380
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 1409,
+   "duree_ms": 272
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1694,
+   "duree_ms": 163
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 1871,
+   "duree_ms": 394
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 2278,
+   "duree_ms": 177
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 2468,
+   "duree_ms": 136
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 2618,
+   "duree_ms": 380
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 3324,
+   "duree_ms": 163
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 3501,
+   "duree_ms": 353
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 3868,
+   "duree_ms": 503
+  }
+ ]
+}

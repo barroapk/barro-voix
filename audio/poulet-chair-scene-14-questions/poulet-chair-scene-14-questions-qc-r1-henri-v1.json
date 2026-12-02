@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-14-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le matériel sert à plusieurs bandes. Partage son prix : par exemple, un abreuvoir qui dure cinq bandes compte pour un cinquième à chaque bande.",
+ "texte_prononce": "Le matériel sert à plusieurs bandes. Partage son prix : par exemple, un abreuvoir qui dure cinq bandes compte pour un cinquième à chaque bande.",
+ "substitutions": [],
+ "duree_ms": 9745,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 190
+  },
+  {
+   "texte": "matériel",
+   "debut_ms": 308,
+   "duree_ms": 530
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 852,
+   "duree_ms": 285
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1151,
+   "duree_ms": 54
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 1218,
+   "duree_ms": 435
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 1667,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Partage",
+   "debut_ms": 3084,
+   "duree_ms": 462
+  },
+  {
+   "texte": "son",
+   "debut_ms": 3560,
+   "duree_ms": 149
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3723,
+   "duree_ms": 326
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4375,
+   "duree_ms": 190
+  },
+  {
+   "texte": "exemple",
+   "debut_ms": 4579,
+   "duree_ms": 503
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5367,
+   "duree_ms": 68
+  },
+  {
+   "texte": "abreuvoir",
+   "debut_ms": 5448,
+   "duree_ms": 530
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5992,
+   "duree_ms": 149
+  },
+  {
+   "texte": "dure",
+   "debut_ms": 6155,
+   "duree_ms": 231
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 6399,
+   "duree_ms": 204
+  },
+  {
+   "texte": "bandes",
+   "debut_ms": 6617,
+   "duree_ms": 231
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 6861,
+   "duree_ms": 353
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 7228,
+   "duree_ms": 217
+  },
+  {
+   "texte": "un",
+   "debut_ms": 7459,
+   "duree_ms": 68
+  },
+  {
+   "texte": "cinquième",
+   "debut_ms": 7541,
+   "duree_ms": 448
+  },
+  {
+   "texte": "à",
+   "debut_ms": 8003,
+   "duree_ms": 68
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 8084,
+   "duree_ms": 258
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 8356,
+   "duree_ms": 435
+  }
+ ]
+}

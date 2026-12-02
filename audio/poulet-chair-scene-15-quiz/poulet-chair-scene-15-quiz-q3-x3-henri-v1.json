@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Vendre au bon moment, c'est garder ta marge.",
+ "texte_prononce": "Vendre au bon moment, c'est garder ta marge.",
+ "substitutions": [],
+ "duree_ms": 3504,
+ "reperes": [
+  {
+   "texte": "Vendre",
+   "debut_ms": 104,
+   "duree_ms": 408
+  },
+  {
+   "texte": "au",
+   "debut_ms": 526,
+   "duree_ms": 82
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 621,
+   "duree_ms": 177
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 811,
+   "duree_ms": 380
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1436,
+   "duree_ms": 109
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 1558,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 1911,
+   "duree_ms": 136
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 2061,
+   "duree_ms": 489
+  }
+ ]
+}

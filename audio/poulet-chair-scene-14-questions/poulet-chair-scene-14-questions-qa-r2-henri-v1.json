@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-14-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Achète plusieurs sacs à la fois, ou avec d'autres éleveurs : le prix est souvent plus bas.",
+ "texte_prononce": "Achète plusieurs sacs à la fois, ou avec d'autres éleveurs : le prix est souvent plus bas.",
+ "substitutions": [],
+ "duree_ms": 5784,
+ "reperes": [
+  {
+   "texte": "Achète",
+   "debut_ms": 104,
+   "duree_ms": 394
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 512,
+   "duree_ms": 448
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 974,
+   "duree_ms": 258
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1246,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1300,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fois",
+   "debut_ms": 1436,
+   "duree_ms": 340
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2102,
+   "duree_ms": 82
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2197,
+   "duree_ms": 231
+  },
+  {
+   "texte": "d'autres",
+   "debut_ms": 2441,
+   "duree_ms": 299
+  },
+  {
+   "texte": "éleveurs",
+   "debut_ms": 2754,
+   "duree_ms": 516
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3569,
+   "duree_ms": 109
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 3691,
+   "duree_ms": 245
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3949,
+   "duree_ms": 68
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 4031,
+   "duree_ms": 326
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 4371,
+   "duree_ms": 177
+  },
+  {
+   "texte": "bas",
+   "debut_ms": 4561,
+   "duree_ms": 285
+  }
+ ]
+}

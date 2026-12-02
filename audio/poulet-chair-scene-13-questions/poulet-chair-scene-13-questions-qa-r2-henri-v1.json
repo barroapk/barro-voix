@@ -1,0 +1,102 @@
+{
+ "scene": "poulet-chair-scene-13-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Demande le prix exact à ton vétérinaire, et note-le dans ton cahier : c'est une dépense de la bande.",
+ "texte_prononce": "Demande le prix exact à ton vétérinaire, et note-le dans ton cahier : c'est une dépense de la bande.",
+ "substitutions": [],
+ "duree_ms": 6504,
+ "reperes": [
+  {
+   "texte": "Demande",
+   "debut_ms": 104,
+   "duree_ms": 489
+  },
+  {
+   "texte": "le",
+   "debut_ms": 607,
+   "duree_ms": 136
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 757,
+   "duree_ms": 217
+  },
+  {
+   "texte": "exact",
+   "debut_ms": 988,
+   "duree_ms": 421
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1422,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1490,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 1653,
+   "duree_ms": 707
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2672,
+   "duree_ms": 27
+  },
+  {
+   "texte": "note-le",
+   "debut_ms": 2713,
+   "duree_ms": 367
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3093,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3243,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 3420,
+   "duree_ms": 408
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4099,
+   "duree_ms": 109
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4221,
+   "duree_ms": 190
+  },
+  {
+   "texte": "dépense",
+   "debut_ms": 4425,
+   "duree_ms": 435
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4873,
+   "duree_ms": 109
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4996,
+   "duree_ms": 95
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5104,
+   "duree_ms": 462
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-15-questions",
+ "segment": "qc-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est risqué : si le client ne paie pas, ta marge disparaît. Demande au moins une avance au moment de la commande.",
+ "texte_prononce": "C'est risqué : si le client ne paie pas, ta marge disparaît. Demande au moins une avance au moment de la commande.",
+ "substitutions": [],
+ "duree_ms": 8088,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 245
+  },
+  {
+   "texte": "risqué",
+   "debut_ms": 362,
+   "duree_ms": 503
+  },
+  {
+   "texte": "si",
+   "debut_ms": 1178,
+   "duree_ms": 163
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1354,
+   "duree_ms": 122
+  },
+  {
+   "texte": "client",
+   "debut_ms": 1490,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1816,
+   "duree_ms": 109
+  },
+  {
+   "texte": "paie",
+   "debut_ms": 1939,
+   "duree_ms": 163
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2115,
+   "duree_ms": 231
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 2686,
+   "duree_ms": 136
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 2835,
+   "duree_ms": 245
+  },
+  {
+   "texte": "disparaît",
+   "debut_ms": 3093,
+   "duree_ms": 639
+  },
+  {
+   "texte": "Demande",
+   "debut_ms": 4674,
+   "duree_ms": 489
+  },
+  {
+   "texte": "au",
+   "debut_ms": 5177,
+   "duree_ms": 54
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 5245,
+   "duree_ms": 204
+  },
+  {
+   "texte": "une",
+   "debut_ms": 5462,
+   "duree_ms": 149
+  },
+  {
+   "texte": "avance",
+   "debut_ms": 5625,
+   "duree_ms": 367
+  },
+  {
+   "texte": "au",
+   "debut_ms": 6005,
+   "duree_ms": 41
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 6060,
+   "duree_ms": 258
+  },
+  {
+   "texte": "de",
+   "debut_ms": 6332,
+   "duree_ms": 95
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6440,
+   "duree_ms": 95
+  },
+  {
+   "texte": "commande",
+   "debut_ms": 6549,
+   "duree_ms": 584
+  }
+ ]
+}

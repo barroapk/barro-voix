@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q1-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense à toi quand tu as de la fièvre : tu restes couché, tu n'as plus faim. Le poulet aussi.",
+ "texte_prononce": "Pense à toi quand tu as de la fièvre : tu restes couché, tu n'as plus faim. Le poulet aussi.",
+ "substitutions": [],
+ "duree_ms": 6984,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 104,
+   "duree_ms": 299
+  },
+  {
+   "texte": "à",
+   "debut_ms": 417,
+   "duree_ms": 68
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 498,
+   "duree_ms": 204
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 716,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 892,
+   "duree_ms": 163
+  },
+  {
+   "texte": "as",
+   "debut_ms": 1069,
+   "duree_ms": 54
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1137,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1232,
+   "duree_ms": 82
+  },
+  {
+   "texte": "fièvre",
+   "debut_ms": 1327,
+   "duree_ms": 516
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2061,
+   "duree_ms": 149
+  },
+  {
+   "texte": "restes",
+   "debut_ms": 2224,
+   "duree_ms": 340
+  },
+  {
+   "texte": "couché",
+   "debut_ms": 2577,
+   "duree_ms": 462
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3365,
+   "duree_ms": 122
+  },
+  {
+   "texte": "n'as",
+   "debut_ms": 3501,
+   "duree_ms": 109
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3623,
+   "duree_ms": 190
+  },
+  {
+   "texte": "faim",
+   "debut_ms": 3827,
+   "duree_ms": 312
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 5095,
+   "duree_ms": 217
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 5326,
+   "duree_ms": 272
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 5611,
+   "duree_ms": 421
+  }
+ ]
+}

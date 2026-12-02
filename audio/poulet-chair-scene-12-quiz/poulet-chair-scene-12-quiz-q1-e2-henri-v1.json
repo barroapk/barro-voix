@@ -1,0 +1,37 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q1-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comment reconnaître un poulet malade ?",
+ "texte_prononce": "Comment reconnaître un poulet malade ?",
+ "substitutions": [],
+ "duree_ms": 2664,
+ "reperes": [
+  {
+   "texte": "Comment",
+   "debut_ms": 100,
+   "duree_ms": 338
+  },
+  {
+   "texte": "reconnaître",
+   "debut_ms": 450,
+   "duree_ms": 525
+  },
+  {
+   "texte": "un",
+   "debut_ms": 988,
+   "duree_ms": 50
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1050,
+   "duree_ms": 238
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 1300,
+   "duree_ms": 500
+  }
+ ]
+}

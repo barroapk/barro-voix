@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-16-questions",
+ "segment": "qa-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Stocke-le en tas couvert, loin du poulailler, en attendant.",
+ "texte_prononce": "Stocke-le en tas couvert, loin du poulailler, en attendant.",
+ "substitutions": [],
+ "duree_ms": 4440,
+ "reperes": [
+  {
+   "texte": "Stocke-le",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "en",
+   "debut_ms": 661,
+   "duree_ms": 82
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 757,
+   "duree_ms": 149
+  },
+  {
+   "texte": "couvert",
+   "debut_ms": 920,
+   "duree_ms": 503
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 1721,
+   "duree_ms": 204
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1939,
+   "duree_ms": 136
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2088,
+   "duree_ms": 543
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2822,
+   "duree_ms": 68
+  },
+  {
+   "texte": "attendant",
+   "debut_ms": 2903,
+   "duree_ms": 598
+  }
+ ]
+}

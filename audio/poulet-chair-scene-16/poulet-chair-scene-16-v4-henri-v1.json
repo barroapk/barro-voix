@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Compare avec ta bande d'avant. Plus de morts, c'est peut-être un problème de chaleur ou d'eau. Moins d'argent gagné, regarde d'abord le prix de l'aliment.",
+ "texte_prononce": "Compare avec ta bande d'avant. Plus de morts, c'est peut-être un problème de chaleur ou d'eau. Moins d'argent gagné, regarde d'abord le prix de l'aliment.",
+ "substitutions": [],
+ "duree_ms": 9672,
+ "reperes": [
+  {
+   "texte": "Compare",
+   "debut_ms": 100,
+   "duree_ms": 400
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 512,
+   "duree_ms": 200
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 725,
+   "duree_ms": 112
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 850,
+   "duree_ms": 200
+  },
+  {
+   "texte": "d'avant",
+   "debut_ms": 1062,
+   "duree_ms": 375
+  },
+  {
+   "texte": "Plus",
+   "debut_ms": 2300,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2488,
+   "duree_ms": 125
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 2625,
+   "duree_ms": 312
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3225,
+   "duree_ms": 112
+  },
+  {
+   "texte": "peut-être",
+   "debut_ms": 3350,
+   "duree_ms": 388
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3750,
+   "duree_ms": 50
+  },
+  {
+   "texte": "problème",
+   "debut_ms": 3812,
+   "duree_ms": 338
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4162,
+   "duree_ms": 125
+  },
+  {
+   "texte": "chaleur",
+   "debut_ms": 4300,
+   "duree_ms": 288
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4600,
+   "duree_ms": 62
+  },
+  {
+   "texte": "d'eau",
+   "debut_ms": 4675,
+   "duree_ms": 325
+  },
+  {
+   "texte": "Moins",
+   "debut_ms": 5862,
+   "duree_ms": 250
+  },
+  {
+   "texte": "d'argent",
+   "debut_ms": 6125,
+   "duree_ms": 350
+  },
+  {
+   "texte": "gagné",
+   "debut_ms": 6488,
+   "duree_ms": 412
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 7238,
+   "duree_ms": 350
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 7600,
+   "duree_ms": 338
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7950,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 8062,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 8250,
+   "duree_ms": 100
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 8362,
+   "duree_ms": 438
+  }
+ ]
+}

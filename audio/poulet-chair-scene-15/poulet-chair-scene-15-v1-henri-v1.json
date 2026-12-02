@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Tu connais ton coût de revient. Maintenant, fixons ton prix de vente, et trouvons des clients avant même la fin de la bande.",
+ "texte_prononce": "Bonjour ! Tu connais ton coût de revient. Maintenant, fixons ton prix de vente, et trouvons des clients avant même la fin de la bande.",
+ "substitutions": [],
+ "duree_ms": 9216,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 1600,
+   "duree_ms": 150
+  },
+  {
+   "texte": "connais",
+   "debut_ms": 1762,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2038,
+   "duree_ms": 162
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 2212,
+   "duree_ms": 150
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 2488,
+   "duree_ms": 438
+  },
+  {
+   "texte": "Maintenant",
+   "debut_ms": 3788,
+   "duree_ms": 575
+  },
+  {
+   "texte": "fixons",
+   "debut_ms": 4688,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 5012,
+   "duree_ms": 162
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 5188,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5362,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 5500,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6150,
+   "duree_ms": 50
+  },
+  {
+   "texte": "trouvons",
+   "debut_ms": 6212,
+   "duree_ms": 300
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6525,
+   "duree_ms": 125
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 6662,
+   "duree_ms": 338
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 7012,
+   "duree_ms": 200
+  },
+  {
+   "texte": "même",
+   "debut_ms": 7225,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7425,
+   "duree_ms": 112
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 7550,
+   "duree_ms": 188
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7750,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7850,
+   "duree_ms": 88
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 7950,
+   "duree_ms": 400
+  }
+ ]
+}

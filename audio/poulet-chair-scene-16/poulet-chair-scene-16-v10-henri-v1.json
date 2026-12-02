@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v10",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Retiens : un bilan écrit, un poulailler propre, et un vide sanitaire, avant chaque nouvelle bande.",
+ "texte_prononce": "Retiens : un bilan écrit, un poulailler propre, et un vide sanitaire, avant chaque nouvelle bande.",
+ "substitutions": [],
+ "duree_ms": 6384,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 100,
+   "duree_ms": 550
+  },
+  {
+   "texte": "un",
+   "debut_ms": 888,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bilan",
+   "debut_ms": 1000,
+   "duree_ms": 275
+  },
+  {
+   "texte": "écrit",
+   "debut_ms": 1288,
+   "duree_ms": 412
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2025,
+   "duree_ms": 88
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 2125,
+   "duree_ms": 375
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 2512,
+   "duree_ms": 388
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3175,
+   "duree_ms": 75
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3262,
+   "duree_ms": 75
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 3350,
+   "duree_ms": 188
+  },
+  {
+   "texte": "sanitaire",
+   "debut_ms": 3550,
+   "duree_ms": 600
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 4325,
+   "duree_ms": 188
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 4525,
+   "duree_ms": 238
+  },
+  {
+   "texte": "nouvelle",
+   "debut_ms": 4775,
+   "duree_ms": 300
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5088,
+   "duree_ms": 412
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "scene": "poulet-chair-scene-13",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mélange le vaccin dans une eau propre et fraîche, sans chlore, en suivant la notice du flacon. Puis remplis les abreuvoirs. Les poulets doivent tout boire en moins de deux heures.",
+ "texte_prononce": "Mélange le vaccin dans une eau propre et fraîche, sans chlore, en suivant la notice du flacon. Puis remplis les abreuvoirs. Les poulets doivent tout boire en moins de deux heures.",
+ "substitutions": [],
+ "duree_ms": 10968,
+ "reperes": [
+  {
+   "texte": "Mélange",
+   "debut_ms": 100,
+   "duree_ms": 462
+  },
+  {
+   "texte": "le",
+   "debut_ms": 575,
+   "duree_ms": 100
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 688,
+   "duree_ms": 338
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1038,
+   "duree_ms": 125
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1175,
+   "duree_ms": 188
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 1375,
+   "duree_ms": 62
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1450,
+   "duree_ms": 338
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1800,
+   "duree_ms": 62
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 1875,
+   "duree_ms": 425
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2475,
+   "duree_ms": 188
+  },
+  {
+   "texte": "chlore",
+   "debut_ms": 2675,
+   "duree_ms": 388
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3250,
+   "duree_ms": 50
+  },
+  {
+   "texte": "suivant",
+   "debut_ms": 3312,
+   "duree_ms": 350
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3675,
+   "duree_ms": 75
+  },
+  {
+   "texte": "notice",
+   "debut_ms": 3762,
+   "duree_ms": 338
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4112,
+   "duree_ms": 125
+  },
+  {
+   "texte": "flacon",
+   "debut_ms": 4250,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 5562,
+   "duree_ms": 225
+  },
+  {
+   "texte": "remplis",
+   "debut_ms": 5800,
+   "duree_ms": 338
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6150,
+   "duree_ms": 100
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 6262,
+   "duree_ms": 825
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 7950,
+   "duree_ms": 200
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 8162,
+   "duree_ms": 238
+  },
+  {
+   "texte": "doivent",
+   "debut_ms": 8412,
+   "duree_ms": 238
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 8662,
+   "duree_ms": 162
+  },
+  {
+   "texte": "boire",
+   "debut_ms": 8838,
+   "duree_ms": 238
+  },
+  {
+   "texte": "en",
+   "debut_ms": 9088,
+   "duree_ms": 75
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 9175,
+   "duree_ms": 175
+  },
+  {
+   "texte": "de",
+   "debut_ms": 9362,
+   "duree_ms": 112
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 9488,
+   "duree_ms": 138
+  },
+  {
+   "texte": "heures",
+   "debut_ms": 9638,
+   "duree_ms": 438
+  }
+ ]
+}

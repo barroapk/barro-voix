@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Si tu le laisses avec les autres, la maladie peut passer à toute la bande. On l'isole tout de suite.",
+ "texte_prononce": "Si tu le laisses avec les autres, la maladie peut passer à toute la bande. On l'isole tout de suite.",
+ "substitutions": [],
+ "duree_ms": 7320,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 349,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 498,
+   "duree_ms": 95
+  },
+  {
+   "texte": "laisses",
+   "debut_ms": 607,
+   "duree_ms": 231
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 852,
+   "duree_ms": 258
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1123,
+   "duree_ms": 122
+  },
+  {
+   "texte": "autres",
+   "debut_ms": 1259,
+   "duree_ms": 394
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2007,
+   "duree_ms": 109
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 2129,
+   "duree_ms": 435
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 2577,
+   "duree_ms": 163
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 2754,
+   "duree_ms": 353
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3121,
+   "duree_ms": 82
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 3216,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3447,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 3569,
+   "duree_ms": 435
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4946,
+   "duree_ms": 149
+  },
+  {
+   "texte": "l'isole",
+   "debut_ms": 5109,
+   "duree_ms": 394
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 5516,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5693,
+   "duree_ms": 136
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 5842,
+   "duree_ms": 543
+  }
+ ]
+}

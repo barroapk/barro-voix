@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q4-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non : si tu vends moins cher que ce que le poulet t'a coûté, chaque vente te fait perdre de l'argent.",
+ "texte_prononce": "Non : si tu vends moins cher que ce que le poulet t'a coûté, chaque vente te fait perdre de l'argent.",
+ "substitutions": [],
+ "duree_ms": 6192,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 353
+  },
+  {
+   "texte": "si",
+   "debut_ms": 770,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 947,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vends",
+   "debut_ms": 1110,
+   "duree_ms": 149
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1273,
+   "duree_ms": 190
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1477,
+   "duree_ms": 258
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1748,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1898,
+   "duree_ms": 109
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2020,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2156,
+   "duree_ms": 109
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 2278,
+   "duree_ms": 245
+  },
+  {
+   "texte": "t'a",
+   "debut_ms": 2536,
+   "duree_ms": 136
+  },
+  {
+   "texte": "coûté",
+   "debut_ms": 2686,
+   "duree_ms": 448
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3501,
+   "duree_ms": 258
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 3773,
+   "duree_ms": 231
+  },
+  {
+   "texte": "te",
+   "debut_ms": 4017,
+   "duree_ms": 136
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 4167,
+   "duree_ms": 149
+  },
+  {
+   "texte": "perdre",
+   "debut_ms": 4330,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4683,
+   "duree_ms": 82
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 4778,
+   "duree_ms": 476
+  }
+ ]
+}

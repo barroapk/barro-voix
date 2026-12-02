@@ -1,0 +1,57 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q3-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Les nouveaux poussins arrivent alors dans un poulailler sain.",
+ "texte_prononce": "Les nouveaux poussins arrivent alors dans un poulailler sain.",
+ "substitutions": [],
+ "duree_ms": 3624,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "nouveaux",
+   "debut_ms": 335,
+   "duree_ms": 299
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 648,
+   "duree_ms": 380
+  },
+  {
+   "texte": "arrivent",
+   "debut_ms": 1042,
+   "duree_ms": 272
+  },
+  {
+   "texte": "alors",
+   "debut_ms": 1327,
+   "duree_ms": 258
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1599,
+   "duree_ms": 122
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1735,
+   "duree_ms": 163
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 1911,
+   "duree_ms": 421
+  },
+  {
+   "texte": "sain",
+   "debut_ms": 2346,
+   "duree_ms": 340
+  }
+ ]
+}

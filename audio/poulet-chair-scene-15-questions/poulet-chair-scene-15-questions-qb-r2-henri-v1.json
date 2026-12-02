@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-15-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour débuter, vendre vivant est plus simple. Ajoute la préparation quand tu auras des clients fidèles.",
+ "texte_prononce": "Pour débuter, vendre vivant est plus simple. Ajoute la préparation quand tu auras des clients fidèles.",
+ "substitutions": [],
+ "duree_ms": 7368,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "débuter",
+   "debut_ms": 349,
+   "duree_ms": 584
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 1191,
+   "duree_ms": 299
+  },
+  {
+   "texte": "vivant",
+   "debut_ms": 1504,
+   "duree_ms": 285
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1803,
+   "duree_ms": 68
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1884,
+   "duree_ms": 190
+  },
+  {
+   "texte": "simple",
+   "debut_ms": 2088,
+   "duree_ms": 503
+  },
+  {
+   "texte": "Ajoute",
+   "debut_ms": 3533,
+   "duree_ms": 408
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3954,
+   "duree_ms": 122
+  },
+  {
+   "texte": "préparation",
+   "debut_ms": 4090,
+   "duree_ms": 679
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 4783,
+   "duree_ms": 177
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4973,
+   "duree_ms": 190
+  },
+  {
+   "texte": "auras",
+   "debut_ms": 5177,
+   "duree_ms": 177
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5367,
+   "duree_ms": 122
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 5503,
+   "duree_ms": 326
+  },
+  {
+   "texte": "fidèles",
+   "debut_ms": 5842,
+   "duree_ms": 571
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q1-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quoi sert un vaccin ?",
+ "texte_prononce": "À quoi sert un vaccin ?",
+ "substitutions": [],
+ "duree_ms": 2065,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 138
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 250,
+   "duree_ms": 212
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 475,
+   "duree_ms": 212
+  },
+  {
+   "texte": "un",
+   "debut_ms": 700,
+   "duree_ms": 38
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 750,
+   "duree_ms": 438
+  }
+ ]
+}

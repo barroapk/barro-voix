@@ -1,0 +1,67 @@
+{
+ "scene": "poulet-chair-scene-13-questions",
+ "segment": "qb-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Mets assez d'abreuvoirs pour que tous puissent boire en même temps.",
+ "texte_prononce": "Mets assez d'abreuvoirs pour que tous puissent boire en même temps.",
+ "substitutions": [],
+ "duree_ms": 4008,
+ "reperes": [
+  {
+   "texte": "Mets",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "assez",
+   "debut_ms": 349,
+   "duree_ms": 258
+  },
+  {
+   "texte": "d'abreuvoirs",
+   "debut_ms": 621,
+   "duree_ms": 625
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1259,
+   "duree_ms": 190
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1463,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tous",
+   "debut_ms": 1640,
+   "duree_ms": 272
+  },
+  {
+   "texte": "puissent",
+   "debut_ms": 1925,
+   "duree_ms": 258
+  },
+  {
+   "texte": "boire",
+   "debut_ms": 2197,
+   "duree_ms": 231
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2441,
+   "duree_ms": 68
+  },
+  {
+   "texte": "même",
+   "debut_ms": 2523,
+   "duree_ms": 231
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 2767,
+   "duree_ms": 299
+  }
+ ]
+}

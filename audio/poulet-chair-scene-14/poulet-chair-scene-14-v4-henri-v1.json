@@ -1,0 +1,147 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v4",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Deux : l'aliment, la plus grosse dépense. Un poulet mange environ quatre kilos d'aliment jusqu'à la vente. Pour cinquante poulets, cela fait deux cents kilos, soit quatre sacs.",
+ "texte_prononce": "Deux : l'aliment, la plus grosse dépense. Un poulet mange environ quatre kilos d'aliment jusqu'à la vente. Pour cinquante poulets, cela fait deux cents kilos, soit quatre sacs.",
+ "substitutions": [],
+ "duree_ms": 11784,
+ "reperes": [
+  {
+   "texte": "Deux",
+   "debut_ms": 100,
+   "duree_ms": 375
+  },
+  {
+   "texte": "l'aliment",
+   "debut_ms": 762,
+   "duree_ms": 462
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1488,
+   "duree_ms": 150
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1650,
+   "duree_ms": 162
+  },
+  {
+   "texte": "grosse",
+   "debut_ms": 1825,
+   "duree_ms": 250
+  },
+  {
+   "texte": "dépense",
+   "debut_ms": 2088,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3588,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 3762,
+   "duree_ms": 250
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 4025,
+   "duree_ms": 238
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 4275,
+   "duree_ms": 338
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 4625,
+   "duree_ms": 325
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 4962,
+   "duree_ms": 275
+  },
+  {
+   "texte": "d'aliment",
+   "debut_ms": 5250,
+   "duree_ms": 362
+  },
+  {
+   "texte": "jusqu'à",
+   "debut_ms": 5625,
+   "duree_ms": 312
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5950,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 6075,
+   "duree_ms": 462
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 7400,
+   "duree_ms": 212
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 7625,
+   "duree_ms": 362
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 8000,
+   "duree_ms": 338
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 8550,
+   "duree_ms": 238
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 8800,
+   "duree_ms": 150
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 8962,
+   "duree_ms": 162
+  },
+  {
+   "texte": "cents",
+   "debut_ms": 9138,
+   "duree_ms": 138
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 9288,
+   "duree_ms": 350
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 9938,
+   "duree_ms": 150
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 10100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "sacs",
+   "debut_ms": 10438,
+   "duree_ms": 462
+  }
+ ]
+}

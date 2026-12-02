@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que faire de la vieille litière ?",
+ "texte_prononce": "Que faire de la vieille litière ?",
+ "substitutions": [],
+ "duree_ms": 2376,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "faire",
+   "debut_ms": 288,
+   "duree_ms": 200
+  },
+  {
+   "texte": "de",
+   "debut_ms": 500,
+   "duree_ms": 88
+  },
+  {
+   "texte": "la",
+   "debut_ms": 600,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vieille",
+   "debut_ms": 700,
+   "duree_ms": 225
+  },
+  {
+   "texte": "litière",
+   "debut_ms": 938,
+   "duree_ms": 562
+  }
+ ]
+}

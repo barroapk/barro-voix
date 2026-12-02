@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q2-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "C'est la chaîne du froid : le vaccin reste au froid du vendeur jusqu'au poulailler.",
+ "texte_prononce": "C'est la chaîne du froid : le vaccin reste au froid du vendeur jusqu'au poulailler.",
+ "substitutions": [],
+ "duree_ms": 5160,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "la",
+   "debut_ms": 335,
+   "duree_ms": 122
+  },
+  {
+   "texte": "chaîne",
+   "debut_ms": 471,
+   "duree_ms": 231
+  },
+  {
+   "texte": "du",
+   "debut_ms": 716,
+   "duree_ms": 136
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 865,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1545,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 1667,
+   "duree_ms": 394
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2074,
+   "duree_ms": 272
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2360,
+   "duree_ms": 68
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 2441,
+   "duree_ms": 258
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2713,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vendeur",
+   "debut_ms": 2849,
+   "duree_ms": 408
+  },
+  {
+   "texte": "jusqu'au",
+   "debut_ms": 3270,
+   "duree_ms": 340
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 3623,
+   "duree_ms": 584
+  }
+ ]
+}

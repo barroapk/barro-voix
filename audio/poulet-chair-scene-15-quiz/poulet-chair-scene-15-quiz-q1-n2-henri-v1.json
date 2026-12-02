@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le total des dépenses sert à trouver le coût de revient. La marge, c'est ce qui reste après la vente d'un poulet.",
+ "texte_prononce": "Le total des dépenses sert à trouver le coût de revient. La marge, c'est ce qui reste après la vente d'un poulet.",
+ "substitutions": [],
+ "duree_ms": 7680,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "total",
+   "debut_ms": 349,
+   "duree_ms": 408
+  },
+  {
+   "texte": "des",
+   "debut_ms": 770,
+   "duree_ms": 109
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 892,
+   "duree_ms": 448
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 1354,
+   "duree_ms": 231
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1599,
+   "duree_ms": 41
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 1653,
+   "duree_ms": 326
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1993,
+   "duree_ms": 122
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 2129,
+   "duree_ms": 163
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2305,
+   "duree_ms": 95
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 2414,
+   "duree_ms": 476
+  },
+  {
+   "texte": "La",
+   "debut_ms": 3832,
+   "duree_ms": 204
+  },
+  {
+   "texte": "marge",
+   "debut_ms": 4049,
+   "duree_ms": 421
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4783,
+   "duree_ms": 149
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 4946,
+   "duree_ms": 136
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 5095,
+   "duree_ms": 163
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 5272,
+   "duree_ms": 285
+  },
+  {
+   "texte": "après",
+   "debut_ms": 5571,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5829,
+   "duree_ms": 109
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 5951,
+   "duree_ms": 231
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 6196,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 6332,
+   "duree_ms": 408
+  }
+ ]
+}

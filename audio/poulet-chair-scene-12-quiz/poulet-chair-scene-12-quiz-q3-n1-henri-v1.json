@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q3-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Non : un mort de temps en temps peut arriver, mais plusieurs le même jour, c'est le signe d'une maladie grave.",
+ "texte_prononce": "Non : un mort de temps en temps peut arriver, mais plusieurs le même jour, c'est le signe d'une maladie grave.",
+ "substitutions": [],
+ "duree_ms": 6960,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "un",
+   "debut_ms": 743,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mort",
+   "debut_ms": 879,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1110,
+   "duree_ms": 136
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 1259,
+   "duree_ms": 190
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1463,
+   "duree_ms": 82
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 1558,
+   "duree_ms": 177
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 1748,
+   "duree_ms": 136
+  },
+  {
+   "texte": "arriver",
+   "debut_ms": 1898,
+   "duree_ms": 503
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 2740,
+   "duree_ms": 136
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 2890,
+   "duree_ms": 448
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3352,
+   "duree_ms": 95
+  },
+  {
+   "texte": "même",
+   "debut_ms": 3460,
+   "duree_ms": 204
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 3678,
+   "duree_ms": 380
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4343,
+   "duree_ms": 122
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4479,
+   "duree_ms": 122
+  },
+  {
+   "texte": "signe",
+   "debut_ms": 4615,
+   "duree_ms": 312
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 4941,
+   "duree_ms": 163
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 5118,
+   "duree_ms": 367
+  },
+  {
+   "texte": "grave",
+   "debut_ms": 5498,
+   "duree_ms": 503
+  }
+ ]
+}

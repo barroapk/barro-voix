@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-12",
+ "segment": "v12",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, observe tes poulets chaque matin pendant cinq minutes. Dans la prochaine leçon, nous verrons comment protéger ta bande avec le vétérinaire.",
+ "texte_prononce": "Avant la prochaine leçon, observe tes poulets chaque matin pendant cinq minutes. Dans la prochaine leçon, nous verrons comment protéger ta bande avec le vétérinaire.",
+ "substitutions": [],
+ "duree_ms": 9600,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 100,
+   "duree_ms": 262
+  },
+  {
+   "texte": "la",
+   "debut_ms": 375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 488,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 875,
+   "duree_ms": 388
+  },
+  {
+   "texte": "observe",
+   "debut_ms": 1588,
+   "duree_ms": 388
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1988,
+   "duree_ms": 138
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2138,
+   "duree_ms": 275
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2425,
+   "duree_ms": 238
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 2675,
+   "duree_ms": 362
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 3050,
+   "duree_ms": 288
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 3350,
+   "duree_ms": 188
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 3550,
+   "duree_ms": 475
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4888,
+   "duree_ms": 175
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5075,
+   "duree_ms": 88
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 5175,
+   "duree_ms": 375
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 5562,
+   "duree_ms": 375
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 6188,
+   "duree_ms": 88
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 6288,
+   "duree_ms": 238
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 6538,
+   "duree_ms": 275
+  },
+  {
+   "texte": "protéger",
+   "debut_ms": 6825,
+   "duree_ms": 450
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 7288,
+   "duree_ms": 150
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 7450,
+   "duree_ms": 238
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 7700,
+   "duree_ms": 212
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7925,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 8025,
+   "duree_ms": 700
+  }
+ ]
+}

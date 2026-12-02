@@ -1,0 +1,87 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q2-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le jour de la vente, chaque poulet part tout de suite, sans frais en plus.",
+ "texte_prononce": "Le jour de la vente, chaque poulet part tout de suite, sans frais en plus.",
+ "substitutions": [],
+ "duree_ms": 5088,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 335,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 566,
+   "duree_ms": 82
+  },
+  {
+   "texte": "la",
+   "debut_ms": 661,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vente",
+   "debut_ms": 797,
+   "duree_ms": 367
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1463,
+   "duree_ms": 272
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1748,
+   "duree_ms": 258
+  },
+  {
+   "texte": "part",
+   "debut_ms": 2020,
+   "duree_ms": 204
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 2238,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2401,
+   "duree_ms": 68
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 2482,
+   "duree_ms": 326
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 3039,
+   "duree_ms": 190
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 3243,
+   "duree_ms": 204
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3460,
+   "duree_ms": 95
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3569,
+   "duree_ms": 571
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q1-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le vaccin ne fait pas grossir : il protège contre une maladie précise.",
+ "texte_prononce": "Le vaccin ne fait pas grossir : il protège contre une maladie précise.",
+ "substitutions": [],
+ "duree_ms": 5136,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 204
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 322,
+   "duree_ms": 367
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 702,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 838,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1001,
+   "duree_ms": 136
+  },
+  {
+   "texte": "grossir",
+   "debut_ms": 1151,
+   "duree_ms": 598
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2074,
+   "duree_ms": 109
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 2197,
+   "duree_ms": 448
+  },
+  {
+   "texte": "contre",
+   "debut_ms": 2659,
+   "duree_ms": 326
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2998,
+   "duree_ms": 109
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 3121,
+   "duree_ms": 367
+  },
+  {
+   "texte": "précise",
+   "debut_ms": 3501,
+   "duree_ms": 679
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-12",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Puis elle appelle le vétérinaire, et elle note dans son cahier d'élevage ce qu'elle a vu.",
+ "texte_prononce": "Puis elle appelle le vétérinaire, et elle note dans son cahier d'élevage ce qu'elle a vu.",
+ "substitutions": [],
+ "duree_ms": 4752,
+ "reperes": [
+  {
+   "texte": "Puis",
+   "debut_ms": 100,
+   "duree_ms": 175
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 288,
+   "duree_ms": 100
+  },
+  {
+   "texte": "appelle",
+   "debut_ms": 400,
+   "duree_ms": 288
+  },
+  {
+   "texte": "le",
+   "debut_ms": 700,
+   "duree_ms": 88
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 800,
+   "duree_ms": 662
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1800,
+   "duree_ms": 50
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1862,
+   "duree_ms": 100
+  },
+  {
+   "texte": "note",
+   "debut_ms": 1975,
+   "duree_ms": 200
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2188,
+   "duree_ms": 125
+  },
+  {
+   "texte": "son",
+   "debut_ms": 2325,
+   "duree_ms": 150
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 2488,
+   "duree_ms": 250
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 2750,
+   "duree_ms": 425
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3188,
+   "duree_ms": 138
+  },
+  {
+   "texte": "qu'elle",
+   "debut_ms": 3338,
+   "duree_ms": 200
+  },
+  {
+   "texte": "a",
+   "debut_ms": 3550,
+   "duree_ms": 38
+  },
+  {
+   "texte": "vu",
+   "debut_ms": 3600,
+   "duree_ms": 288
+  }
+ ]
+}

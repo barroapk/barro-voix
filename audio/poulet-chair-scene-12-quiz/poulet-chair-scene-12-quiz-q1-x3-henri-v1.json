@@ -1,0 +1,77 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde tes poulets chaque matin : un malade repéré tôt, c'est une bande sauvée.",
+ "texte_prononce": "Regarde tes poulets chaque matin : un malade repéré tôt, c'est une bande sauvée.",
+ "substitutions": [],
+ "duree_ms": 5664,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 104,
+   "duree_ms": 543
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 661,
+   "duree_ms": 149
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 824,
+   "duree_ms": 312
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1151,
+   "duree_ms": 272
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 1436,
+   "duree_ms": 462
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2251,
+   "duree_ms": 95
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 2360,
+   "duree_ms": 299
+  },
+  {
+   "texte": "repéré",
+   "debut_ms": 2672,
+   "duree_ms": 435
+  },
+  {
+   "texte": "tôt",
+   "debut_ms": 3121,
+   "duree_ms": 285
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3705,
+   "duree_ms": 82
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3800,
+   "duree_ms": 204
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 4017,
+   "duree_ms": 231
+  },
+  {
+   "texte": "sauvée",
+   "debut_ms": 4262,
+   "duree_ms": 462
+  }
+ ]
+}

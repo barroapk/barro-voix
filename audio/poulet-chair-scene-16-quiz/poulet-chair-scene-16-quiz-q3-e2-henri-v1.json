@@ -1,0 +1,52 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q3-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le poulailler doit rester vide combien de temps ?",
+ "texte_prononce": "Le poulailler doit rester vide combien de temps ?",
+ "substitutions": [],
+ "duree_ms": 2953,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 100,
+   "duree_ms": 200
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 312,
+   "duree_ms": 375
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 700,
+   "duree_ms": 125
+  },
+  {
+   "texte": "rester",
+   "debut_ms": 838,
+   "duree_ms": 325
+  },
+  {
+   "texte": "vide",
+   "debut_ms": 1175,
+   "duree_ms": 200
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 1388,
+   "duree_ms": 288
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1688,
+   "duree_ms": 112
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 1812,
+   "duree_ms": 275
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Beaucoup d'éleveurs vendent leurs poulets sans savoir s'ils gagnent de l'argent. Toi, tu vas apprendre à calculer tes coûts.",
+ "texte_prononce": "Bonjour ! Beaucoup d'éleveurs vendent leurs poulets sans savoir s'ils gagnent de l'argent. Toi, tu vas apprendre à calculer tes coûts.",
+ "substitutions": [],
+ "duree_ms": 8688,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Beaucoup",
+   "debut_ms": 1600,
+   "duree_ms": 362
+  },
+  {
+   "texte": "d'éleveurs",
+   "debut_ms": 1975,
+   "duree_ms": 362
+  },
+  {
+   "texte": "vendent",
+   "debut_ms": 2350,
+   "duree_ms": 212
+  },
+  {
+   "texte": "leurs",
+   "debut_ms": 2575,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2750,
+   "duree_ms": 275
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 3038,
+   "duree_ms": 150
+  },
+  {
+   "texte": "savoir",
+   "debut_ms": 3200,
+   "duree_ms": 375
+  },
+  {
+   "texte": "s'ils",
+   "debut_ms": 3588,
+   "duree_ms": 225
+  },
+  {
+   "texte": "gagnent",
+   "debut_ms": 3825,
+   "duree_ms": 275
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4112,
+   "duree_ms": 88
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 4212,
+   "duree_ms": 450
+  },
+  {
+   "texte": "Toi",
+   "debut_ms": 5525,
+   "duree_ms": 312
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 6150,
+   "duree_ms": 138
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 6300,
+   "duree_ms": 125
+  },
+  {
+   "texte": "apprendre",
+   "debut_ms": 6438,
+   "duree_ms": 400
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6850,
+   "duree_ms": 50
+  },
+  {
+   "texte": "calculer",
+   "debut_ms": 6912,
+   "duree_ms": 475
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 7400,
+   "duree_ms": 112
+  },
+  {
+   "texte": "coûts",
+   "debut_ms": 7525,
+   "duree_ms": 300
+  }
+ ]
+}

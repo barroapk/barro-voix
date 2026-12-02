@@ -1,0 +1,122 @@
+{
+ "scene": "poulet-chair-scene-12",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Attention : ne donne jamais un médicament au hasard. Les antibiotiques, des médicaments contre les microbes, se donnent seulement sur conseil du vétérinaire.",
+ "texte_prononce": "Attention : ne donne jamais un médicament au hasard. Les antibiotiques, des médicaments contre les microbes, se donnent seulement sur conseil du vétérinaire.",
+ "substitutions": [],
+ "duree_ms": 9984,
+ "reperes": [
+  {
+   "texte": "Attention",
+   "debut_ms": 100,
+   "duree_ms": 612
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 975,
+   "duree_ms": 138
+  },
+  {
+   "texte": "donne",
+   "debut_ms": 1125,
+   "duree_ms": 188
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 1325,
+   "duree_ms": 350
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1688,
+   "duree_ms": 75
+  },
+  {
+   "texte": "médicament",
+   "debut_ms": 1775,
+   "duree_ms": 538
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2325,
+   "duree_ms": 62
+  },
+  {
+   "texte": "hasard",
+   "debut_ms": 2400,
+   "duree_ms": 512
+  },
+  {
+   "texte": "Les",
+   "debut_ms": 3775,
+   "duree_ms": 188
+  },
+  {
+   "texte": "antibiotiques",
+   "debut_ms": 3975,
+   "duree_ms": 775
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5075,
+   "duree_ms": 112
+  },
+  {
+   "texte": "médicaments",
+   "debut_ms": 5200,
+   "duree_ms": 500
+  },
+  {
+   "texte": "contre",
+   "debut_ms": 5712,
+   "duree_ms": 300
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6025,
+   "duree_ms": 88
+  },
+  {
+   "texte": "microbes",
+   "debut_ms": 6125,
+   "duree_ms": 488
+  },
+  {
+   "texte": "se",
+   "debut_ms": 6888,
+   "duree_ms": 138
+  },
+  {
+   "texte": "donnent",
+   "debut_ms": 7038,
+   "duree_ms": 200
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 7250,
+   "duree_ms": 338
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 7600,
+   "duree_ms": 200
+  },
+  {
+   "texte": "conseil",
+   "debut_ms": 7812,
+   "duree_ms": 388
+  },
+  {
+   "texte": "du",
+   "debut_ms": 8212,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 8338,
+   "duree_ms": 750
+  }
+ ]
+}

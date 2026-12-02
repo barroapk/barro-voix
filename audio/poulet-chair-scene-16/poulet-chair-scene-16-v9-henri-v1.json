@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-16",
+ "segment": "v9",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Elle porte le fumier dans son champ, puis elle lave et désinfecte son poulailler. Dans deux semaines, de nouveaux poussins arriveront.",
+ "texte_prononce": "Elle porte le fumier dans son champ, puis elle lave et désinfecte son poulailler. Dans deux semaines, de nouveaux poussins arriveront.",
+ "substitutions": [],
+ "duree_ms": 8112,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "porte",
+   "debut_ms": 300,
+   "duree_ms": 275
+  },
+  {
+   "texte": "le",
+   "debut_ms": 588,
+   "duree_ms": 100
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 700,
+   "duree_ms": 288
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 1000,
+   "duree_ms": 138
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1150,
+   "duree_ms": 188
+  },
+  {
+   "texte": "champ",
+   "debut_ms": 1350,
+   "duree_ms": 275
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 1938,
+   "duree_ms": 162
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2112,
+   "duree_ms": 188
+  },
+  {
+   "texte": "lave",
+   "debut_ms": 2312,
+   "duree_ms": 212
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2538,
+   "duree_ms": 50
+  },
+  {
+   "texte": "désinfecte",
+   "debut_ms": 2600,
+   "duree_ms": 612
+  },
+  {
+   "texte": "son",
+   "debut_ms": 3225,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 3388,
+   "duree_ms": 538
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4788,
+   "duree_ms": 262
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 5062,
+   "duree_ms": 150
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 5225,
+   "duree_ms": 462
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5988,
+   "duree_ms": 112
+  },
+  {
+   "texte": "nouveaux",
+   "debut_ms": 6112,
+   "duree_ms": 262
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 6388,
+   "duree_ms": 338
+  },
+  {
+   "texte": "arriveront",
+   "debut_ms": 6738,
+   "duree_ms": 500
+  }
+ ]
+}

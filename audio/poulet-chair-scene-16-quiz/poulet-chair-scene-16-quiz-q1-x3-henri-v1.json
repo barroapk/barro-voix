@@ -1,0 +1,72 @@
+{
+ "scene": "poulet-chair-scene-16-quiz",
+ "segment": "q1-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "En comparant avec la bande d'avant, tu trouves ce qu'il faut améliorer.",
+ "texte_prononce": "En comparant avec la bande d'avant, tu trouves ce qu'il faut améliorer.",
+ "substitutions": [],
+ "duree_ms": 4656,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 104,
+   "duree_ms": 149
+  },
+  {
+   "texte": "comparant",
+   "debut_ms": 267,
+   "duree_ms": 489
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 770,
+   "duree_ms": 245
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1028,
+   "duree_ms": 109
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 1151,
+   "duree_ms": 217
+  },
+  {
+   "texte": "d'avant",
+   "debut_ms": 1382,
+   "duree_ms": 408
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2047,
+   "duree_ms": 109
+  },
+  {
+   "texte": "trouves",
+   "debut_ms": 2170,
+   "duree_ms": 272
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2455,
+   "duree_ms": 136
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 2604,
+   "duree_ms": 204
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 2822,
+   "duree_ms": 149
+  },
+  {
+   "texte": "améliorer",
+   "debut_ms": 2985,
+   "duree_ms": 720
+  }
+ ]
+}

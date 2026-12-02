@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Comment garder un vaccin jusqu'au poulailler ?",
+ "texte_prononce": "Comment garder un vaccin jusqu'au poulailler ?",
+ "substitutions": [],
+ "duree_ms": 2904,
+ "reperes": [
+  {
+   "texte": "Comment",
+   "debut_ms": 100,
+   "duree_ms": 300
+  },
+  {
+   "texte": "garder",
+   "debut_ms": 412,
+   "duree_ms": 338
+  },
+  {
+   "texte": "un",
+   "debut_ms": 762,
+   "duree_ms": 50
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 825,
+   "duree_ms": 350
+  },
+  {
+   "texte": "jusqu'au",
+   "debut_ms": 1188,
+   "duree_ms": 325
+  },
+  {
+   "texte": "poulailler",
+   "debut_ms": 1525,
+   "duree_ms": 500
+  }
+ ]
+}

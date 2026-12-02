@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q4-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Demande-lui son programme dès l'achat des poussins, et écris les dates dans ton cahier.",
+ "texte_prononce": "Demande-lui son programme dès l'achat des poussins, et écris les dates dans ton cahier.",
+ "substitutions": [],
+ "duree_ms": 5304,
+ "reperes": [
+  {
+   "texte": "Demande-lui",
+   "debut_ms": 104,
+   "duree_ms": 666
+  },
+  {
+   "texte": "son",
+   "debut_ms": 784,
+   "duree_ms": 163
+  },
+  {
+   "texte": "programme",
+   "debut_ms": 960,
+   "duree_ms": 435
+  },
+  {
+   "texte": "dès",
+   "debut_ms": 1409,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'achat",
+   "debut_ms": 1531,
+   "duree_ms": 312
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1857,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poussins",
+   "debut_ms": 1993,
+   "duree_ms": 476
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2835,
+   "duree_ms": 68
+  },
+  {
+   "texte": "écris",
+   "debut_ms": 2917,
+   "duree_ms": 299
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3229,
+   "duree_ms": 95
+  },
+  {
+   "texte": "dates",
+   "debut_ms": 3338,
+   "duree_ms": 217
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3569,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3705,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 3868,
+   "duree_ms": 489
+  }
+ ]
+}

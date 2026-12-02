@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q4-x3",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "L'exemple du cours, sept, quatorze et vingt et un jours, est un repère, pas une règle.",
+ "texte_prononce": "L'exemple du cours, sept, quatorze et vingt et un jours, est un repère, pas une règle.",
+ "substitutions": [],
+ "duree_ms": 6576,
+ "reperes": [
+  {
+   "texte": "L'exemple",
+   "debut_ms": 104,
+   "duree_ms": 571
+  },
+  {
+   "texte": "du",
+   "debut_ms": 689,
+   "duree_ms": 149
+  },
+  {
+   "texte": "cours",
+   "debut_ms": 852,
+   "duree_ms": 394
+  },
+  {
+   "texte": "sept",
+   "debut_ms": 1517,
+   "duree_ms": 380
+  },
+  {
+   "texte": "quatorze",
+   "debut_ms": 2224,
+   "duree_ms": 421
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2659,
+   "duree_ms": 54
+  },
+  {
+   "texte": "vingt",
+   "debut_ms": 2727,
+   "duree_ms": 163
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2903,
+   "duree_ms": 177
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3093,
+   "duree_ms": 68
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 3175,
+   "duree_ms": 367
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3786,
+   "duree_ms": 41
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3841,
+   "duree_ms": 163
+  },
+  {
+   "texte": "repère",
+   "debut_ms": 4017,
+   "duree_ms": 530
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 4792,
+   "duree_ms": 149
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4955,
+   "duree_ms": 190
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 5159,
+   "duree_ms": 476
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q3-x1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "La veille, on lave les abreuvoirs à l'eau claire seulement.",
+ "texte_prononce": "La veille, on lave les abreuvoirs à l'eau claire seulement.",
+ "substitutions": [],
+ "duree_ms": 4056,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "veille",
+   "debut_ms": 349,
+   "duree_ms": 340
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1028,
+   "duree_ms": 68
+  },
+  {
+   "texte": "lave",
+   "debut_ms": 1110,
+   "duree_ms": 231
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1354,
+   "duree_ms": 109
+  },
+  {
+   "texte": "abreuvoirs",
+   "debut_ms": 1477,
+   "duree_ms": 584
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2074,
+   "duree_ms": 41
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2129,
+   "duree_ms": 122
+  },
+  {
+   "texte": "claire",
+   "debut_ms": 2265,
+   "duree_ms": 285
+  },
+  {
+   "texte": "seulement",
+   "debut_ms": 2564,
+   "duree_ms": 530
+  }
+ ]
+}

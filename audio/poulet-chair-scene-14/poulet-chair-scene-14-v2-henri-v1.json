@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-14",
+ "segment": "v2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ton cahier d'élevage t'aide : toutes tes dépenses y sont notées. Il y a quatre grandes dépenses.",
+ "texte_prononce": "Ton cahier d'élevage t'aide : toutes tes dépenses y sont notées. Il y a quatre grandes dépenses.",
+ "substitutions": [],
+ "duree_ms": 6288,
+ "reperes": [
+  {
+   "texte": "Ton",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 300,
+   "duree_ms": 250
+  },
+  {
+   "texte": "d'élevage",
+   "debut_ms": 562,
+   "duree_ms": 412
+  },
+  {
+   "texte": "t'aide",
+   "debut_ms": 988,
+   "duree_ms": 325
+  },
+  {
+   "texte": "toutes",
+   "debut_ms": 1588,
+   "duree_ms": 200
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1800,
+   "duree_ms": 100
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 1912,
+   "duree_ms": 425
+  },
+  {
+   "texte": "y",
+   "debut_ms": 2350,
+   "duree_ms": 62
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2425,
+   "duree_ms": 138
+  },
+  {
+   "texte": "notées",
+   "debut_ms": 2575,
+   "duree_ms": 412
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 3850,
+   "duree_ms": 175
+  },
+  {
+   "texte": "y",
+   "debut_ms": 4038,
+   "duree_ms": 62
+  },
+  {
+   "texte": "a",
+   "debut_ms": 4112,
+   "duree_ms": 62
+  },
+  {
+   "texte": "quatre",
+   "debut_ms": 4188,
+   "duree_ms": 312
+  },
+  {
+   "texte": "grandes",
+   "debut_ms": 4512,
+   "duree_ms": 238
+  },
+  {
+   "texte": "dépenses",
+   "debut_ms": 4762,
+   "duree_ms": 650
+  }
+ ]
+}

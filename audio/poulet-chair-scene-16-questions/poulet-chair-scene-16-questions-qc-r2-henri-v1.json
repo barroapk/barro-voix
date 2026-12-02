@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-16-questions",
+ "segment": "qc-r2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Reviens revoir n'importe quelle leçon : elles restent dans ton téléphone.",
+ "texte_prononce": "Reviens revoir n'importe quelle leçon : elles restent dans ton téléphone.",
+ "substitutions": [],
+ "duree_ms": 4800,
+ "reperes": [
+  {
+   "texte": "Reviens",
+   "debut_ms": 104,
+   "duree_ms": 462
+  },
+  {
+   "texte": "revoir",
+   "debut_ms": 580,
+   "duree_ms": 340
+  },
+  {
+   "texte": "n'importe",
+   "debut_ms": 933,
+   "duree_ms": 435
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 1382,
+   "duree_ms": 190
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 1585,
+   "duree_ms": 421
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 2292,
+   "duree_ms": 136
+  },
+  {
+   "texte": "restent",
+   "debut_ms": 2441,
+   "duree_ms": 340
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2795,
+   "duree_ms": 122
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2930,
+   "duree_ms": 149
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 3093,
+   "duree_ms": 747
+  }
+ ]
+}

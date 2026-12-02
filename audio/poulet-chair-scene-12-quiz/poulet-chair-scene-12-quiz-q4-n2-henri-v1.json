@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q4-n2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Jamais : un poulet mort de maladie ne se vend pas et ne se mange pas. On le brûle ou on l'enterre.",
+ "texte_prononce": "Jamais : un poulet mort de maladie ne se vend pas et ne se mange pas. On le brûle ou on l'enterre.",
+ "substitutions": [],
+ "duree_ms": 7008,
+ "reperes": [
+  {
+   "texte": "Jamais",
+   "debut_ms": 104,
+   "duree_ms": 530
+  },
+  {
+   "texte": "un",
+   "debut_ms": 960,
+   "duree_ms": 95
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 1069,
+   "duree_ms": 285
+  },
+  {
+   "texte": "mort",
+   "debut_ms": 1368,
+   "duree_ms": 217
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1599,
+   "duree_ms": 95
+  },
+  {
+   "texte": "maladie",
+   "debut_ms": 1708,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2102,
+   "duree_ms": 149
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2265,
+   "duree_ms": 122
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 2401,
+   "duree_ms": 149
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2564,
+   "duree_ms": 177
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2754,
+   "duree_ms": 54
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2822,
+   "duree_ms": 136
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2971,
+   "duree_ms": 122
+  },
+  {
+   "texte": "mange",
+   "debut_ms": 3107,
+   "duree_ms": 245
+  },
+  {
+   "texte": "pas.",
+   "debut_ms": 3365,
+   "duree_ms": 285
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4592,
+   "duree_ms": 149
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4755,
+   "duree_ms": 136
+  },
+  {
+   "texte": "brûle",
+   "debut_ms": 4905,
+   "duree_ms": 299
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 5217,
+   "duree_ms": 54
+  },
+  {
+   "texte": "on",
+   "debut_ms": 5285,
+   "duree_ms": 95
+  },
+  {
+   "texte": "l'enterre",
+   "debut_ms": 5394,
+   "duree_ms": 666
+  }
+ ]
+}

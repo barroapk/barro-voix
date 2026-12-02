@@ -1,0 +1,62 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q3-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Que se passe-t-il si tu gardes tes poulets trop longtemps ?",
+ "texte_prononce": "Que se passe-t-il si tu gardes tes poulets trop longtemps ?",
+ "substitutions": [],
+ "duree_ms": 3360,
+ "reperes": [
+  {
+   "texte": "Que",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "se",
+   "debut_ms": 300,
+   "duree_ms": 125
+  },
+  {
+   "texte": "passe-t-il",
+   "debut_ms": 438,
+   "duree_ms": 400
+  },
+  {
+   "texte": "si",
+   "debut_ms": 850,
+   "duree_ms": 138
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1000,
+   "duree_ms": 125
+  },
+  {
+   "texte": "gardes",
+   "debut_ms": 1138,
+   "duree_ms": 300
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 1450,
+   "duree_ms": 150
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 1612,
+   "duree_ms": 238
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1862,
+   "duree_ms": 175
+  },
+  {
+   "texte": "longtemps",
+   "debut_ms": 2050,
+   "duree_ms": 438
+  }
+ ]
+}

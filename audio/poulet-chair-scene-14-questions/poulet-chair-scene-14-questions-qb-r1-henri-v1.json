@@ -1,0 +1,117 @@
+{
+ "scene": "poulet-chair-scene-14-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le calcul du cours ne compte que l'argent dépensé. Ce qui reste à la fin, c'est le paiement de ton travail.",
+ "texte_prononce": "Le calcul du cours ne compte que l'argent dépensé. Ce qui reste à la fin, c'est le paiement de ton travail.",
+ "substitutions": [],
+ "duree_ms": 7704,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 217
+  },
+  {
+   "texte": "calcul",
+   "debut_ms": 335,
+   "duree_ms": 448
+  },
+  {
+   "texte": "du",
+   "debut_ms": 797,
+   "duree_ms": 136
+  },
+  {
+   "texte": "cours",
+   "debut_ms": 947,
+   "duree_ms": 258
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1218,
+   "duree_ms": 122
+  },
+  {
+   "texte": "compte",
+   "debut_ms": 1354,
+   "duree_ms": 299
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1667,
+   "duree_ms": 136
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 1816,
+   "duree_ms": 312
+  },
+  {
+   "texte": "dépensé",
+   "debut_ms": 2142,
+   "duree_ms": 693
+  },
+  {
+   "texte": "Ce",
+   "debut_ms": 3777,
+   "duree_ms": 231
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4022,
+   "duree_ms": 163
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 4198,
+   "duree_ms": 312
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4524,
+   "duree_ms": 41
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4579,
+   "duree_ms": 122
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 4715,
+   "duree_ms": 272
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5299,
+   "duree_ms": 109
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5421,
+   "duree_ms": 109
+  },
+  {
+   "texte": "paiement",
+   "debut_ms": 5543,
+   "duree_ms": 285
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5842,
+   "duree_ms": 109
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 5965,
+   "duree_ms": 136
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 6114,
+   "duree_ms": 639
+  }
+ ]
+}

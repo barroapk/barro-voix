@@ -1,0 +1,82 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q2-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Ensuite, appelle le vétérinaire et note ce que tu as vu dans ton cahier.",
+ "texte_prononce": "Ensuite, appelle le vétérinaire et note ce que tu as vu dans ton cahier.",
+ "substitutions": [],
+ "duree_ms": 4824,
+ "reperes": [
+  {
+   "texte": "Ensuite",
+   "debut_ms": 104,
+   "duree_ms": 516
+  },
+  {
+   "texte": "appelle",
+   "debut_ms": 960,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1273,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 1368,
+   "duree_ms": 652
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2034,
+   "duree_ms": 27
+  },
+  {
+   "texte": "note",
+   "debut_ms": 2074,
+   "duree_ms": 245
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2333,
+   "duree_ms": 136
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2482,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2645,
+   "duree_ms": 163
+  },
+  {
+   "texte": "as",
+   "debut_ms": 2822,
+   "duree_ms": 68
+  },
+  {
+   "texte": "vu",
+   "debut_ms": 2903,
+   "duree_ms": 149
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 3066,
+   "duree_ms": 136
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 3216,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cahier",
+   "debut_ms": 3392,
+   "duree_ms": 476
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "scene": "poulet-chair-scene-15-questions",
+ "segment": "qb-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Un poulet préparé, propre et emballé, se vend plus cher, mais demande du travail, de l'eau propre, et du froid.",
+ "texte_prononce": "Un poulet préparé, propre et emballé, se vend plus cher, mais demande du travail, de l'eau propre, et du froid.",
+ "substitutions": [],
+ "duree_ms": 7824,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 104,
+   "duree_ms": 177
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 295,
+   "duree_ms": 272
+  },
+  {
+   "texte": "préparé",
+   "debut_ms": 580,
+   "duree_ms": 611
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 1463,
+   "duree_ms": 380
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1857,
+   "duree_ms": 68
+  },
+  {
+   "texte": "emballé",
+   "debut_ms": 1939,
+   "duree_ms": 435
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2672,
+   "duree_ms": 136
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 2822,
+   "duree_ms": 149
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 2985,
+   "duree_ms": 190
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 3189,
+   "duree_ms": 421
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 3868,
+   "duree_ms": 109
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 3990,
+   "duree_ms": 312
+  },
+  {
+   "texte": "du",
+   "debut_ms": 4316,
+   "duree_ms": 109
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 4439,
+   "duree_ms": 516
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5199,
+   "duree_ms": 109
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 5322,
+   "duree_ms": 109
+  },
+  {
+   "texte": "propre",
+   "debut_ms": 5444,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6164,
+   "duree_ms": 41
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6218,
+   "duree_ms": 149
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 6382,
+   "duree_ms": 489
+  }
+ ]
+}

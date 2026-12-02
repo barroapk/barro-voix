@@ -1,0 +1,67 @@
+{
+ "scene": "poulet-chair-scene-14-quiz",
+ "segment": "q2-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pour le coût de revient, on divise le total par quoi ?",
+ "texte_prononce": "Pour le coût de revient, on divise le total par quoi ?",
+ "substitutions": [],
+ "duree_ms": 3624,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "le",
+   "debut_ms": 300,
+   "duree_ms": 100
+  },
+  {
+   "texte": "coût",
+   "debut_ms": 412,
+   "duree_ms": 138
+  },
+  {
+   "texte": "de",
+   "debut_ms": 562,
+   "duree_ms": 100
+  },
+  {
+   "texte": "revient",
+   "debut_ms": 675,
+   "duree_ms": 450
+  },
+  {
+   "texte": "on",
+   "debut_ms": 1312,
+   "duree_ms": 75
+  },
+  {
+   "texte": "divise",
+   "debut_ms": 1400,
+   "duree_ms": 375
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1788,
+   "duree_ms": 100
+  },
+  {
+   "texte": "total",
+   "debut_ms": 1900,
+   "duree_ms": 350
+  },
+  {
+   "texte": "par",
+   "debut_ms": 2262,
+   "duree_ms": 175
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 2450,
+   "duree_ms": 300
+  }
+ ]
+}

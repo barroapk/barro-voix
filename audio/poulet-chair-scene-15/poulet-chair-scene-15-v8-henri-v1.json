@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v8",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Regarde comment Awa trouve ses clients.",
+ "texte_prononce": "Regarde comment Awa trouve ses clients.",
+ "substitutions": [],
+ "duree_ms": 2856,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 100,
+   "duree_ms": 488
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 600,
+   "duree_ms": 300
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 912,
+   "duree_ms": 200
+  },
+  {
+   "texte": "trouve",
+   "debut_ms": 1125,
+   "duree_ms": 262
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1400,
+   "duree_ms": 125
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1538,
+   "duree_ms": 438
+  }
+ ]
+}

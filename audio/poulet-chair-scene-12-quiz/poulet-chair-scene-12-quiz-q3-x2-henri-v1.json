@@ -1,0 +1,107 @@
+{
+ "scene": "poulet-chair-scene-12-quiz",
+ "segment": "q3-x2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Appelle le vétérinaire tout de suite, et dis-lui combien de poulets sont morts et ce que tu as vu.",
+ "texte_prononce": "Appelle le vétérinaire tout de suite, et dis-lui combien de poulets sont morts et ce que tu as vu.",
+ "substitutions": [],
+ "duree_ms": 5640,
+ "reperes": [
+  {
+   "texte": "Appelle",
+   "debut_ms": 104,
+   "duree_ms": 367
+  },
+  {
+   "texte": "le",
+   "debut_ms": 485,
+   "duree_ms": 82
+  },
+  {
+   "texte": "vétérinaire",
+   "debut_ms": 580,
+   "duree_ms": 611
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1205,
+   "duree_ms": 149
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1368,
+   "duree_ms": 82
+  },
+  {
+   "texte": "suite",
+   "debut_ms": 1463,
+   "duree_ms": 312
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2088,
+   "duree_ms": 41
+  },
+  {
+   "texte": "dis-lui",
+   "debut_ms": 2142,
+   "duree_ms": 299
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 2455,
+   "duree_ms": 340
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2808,
+   "duree_ms": 122
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2944,
+   "duree_ms": 258
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 3216,
+   "duree_ms": 177
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 3406,
+   "duree_ms": 299
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3718,
+   "duree_ms": 68
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3800,
+   "duree_ms": 149
+  },
+  {
+   "texte": "que",
+   "debut_ms": 3963,
+   "duree_ms": 149
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 4126,
+   "duree_ms": 163
+  },
+  {
+   "texte": "as",
+   "debut_ms": 4303,
+   "duree_ms": 68
+  },
+  {
+   "texte": "vu",
+   "debut_ms": 4384,
+   "duree_ms": 299
+  }
+ ]
+}

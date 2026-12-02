@@ -1,0 +1,137 @@
+{
+ "scene": "poulet-chair-scene-12",
+ "segment": "v1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Un bon éleveur regarde ses poulets chaque matin. Aujourd'hui, tu vas apprendre à reconnaître un poulet malade, avant que toute la bande soit touchée.",
+ "texte_prononce": "Bonjour ! Un bon éleveur regarde ses poulets chaque matin. Aujourd'hui, tu vas apprendre à reconnaître un poulet malade, avant que toute la bande soit touchée.",
+ "substitutions": [],
+ "duree_ms": 10392,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 100,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 1600,
+   "duree_ms": 162
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 1775,
+   "duree_ms": 162
+  },
+  {
+   "texte": "éleveur",
+   "debut_ms": 1950,
+   "duree_ms": 325
+  },
+  {
+   "texte": "regarde",
+   "debut_ms": 2288,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 2712,
+   "duree_ms": 162
+  },
+  {
+   "texte": "poulets",
+   "debut_ms": 2888,
+   "duree_ms": 288
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3188,
+   "duree_ms": 238
+  },
+  {
+   "texte": "matin",
+   "debut_ms": 3438,
+   "duree_ms": 425
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 4725,
+   "duree_ms": 575
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5625,
+   "duree_ms": 125
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 5762,
+   "duree_ms": 112
+  },
+  {
+   "texte": "apprendre",
+   "debut_ms": 5888,
+   "duree_ms": 412
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6312,
+   "duree_ms": 38
+  },
+  {
+   "texte": "reconnaître",
+   "debut_ms": 6362,
+   "duree_ms": 512
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6888,
+   "duree_ms": 38
+  },
+  {
+   "texte": "poulet",
+   "debut_ms": 6938,
+   "duree_ms": 250
+  },
+  {
+   "texte": "malade",
+   "debut_ms": 7200,
+   "duree_ms": 438
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 7962,
+   "duree_ms": 212
+  },
+  {
+   "texte": "que",
+   "debut_ms": 8188,
+   "duree_ms": 150
+  },
+  {
+   "texte": "toute",
+   "debut_ms": 8350,
+   "duree_ms": 188
+  },
+  {
+   "texte": "la",
+   "debut_ms": 8550,
+   "duree_ms": 100
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 8662,
+   "duree_ms": 225
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 8900,
+   "duree_ms": 138
+  },
+  {
+   "texte": "touchée",
+   "debut_ms": 9050,
+   "duree_ms": 462
+  }
+ ]
+}

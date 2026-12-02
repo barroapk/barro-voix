@@ -1,0 +1,97 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q2-n1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Le soleil chauffe le vaccin, et un vaccin chauffé ne protège plus. On le garde au froid.",
+ "texte_prononce": "Le soleil chauffe le vaccin, et un vaccin chauffé ne protège plus. On le garde au froid.",
+ "substitutions": [],
+ "duree_ms": 6864,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 104,
+   "duree_ms": 231
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 349,
+   "duree_ms": 367
+  },
+  {
+   "texte": "chauffe",
+   "debut_ms": 729,
+   "duree_ms": 299
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1042,
+   "duree_ms": 95
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 1151,
+   "duree_ms": 503
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2020,
+   "duree_ms": 109
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2142,
+   "duree_ms": 54
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 2210,
+   "duree_ms": 408
+  },
+  {
+   "texte": "chauffé",
+   "debut_ms": 2632,
+   "duree_ms": 394
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 3039,
+   "duree_ms": 109
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 3161,
+   "duree_ms": 408
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3583,
+   "duree_ms": 245
+  },
+  {
+   "texte": "On",
+   "debut_ms": 4769,
+   "duree_ms": 136
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4918,
+   "duree_ms": 109
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 5041,
+   "duree_ms": 299
+  },
+  {
+   "texte": "au",
+   "debut_ms": 5353,
+   "duree_ms": 68
+  },
+  {
+   "texte": "froid",
+   "debut_ms": 5435,
+   "duree_ms": 476
+  }
+ ]
+}

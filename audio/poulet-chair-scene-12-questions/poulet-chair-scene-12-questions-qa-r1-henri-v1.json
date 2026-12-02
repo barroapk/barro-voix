@@ -1,0 +1,127 @@
+{
+ "scene": "poulet-chair-scene-12-questions",
+ "segment": "qa-r1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Appelle-le quand même au téléphone : décris ce que tu vois, combien sont malades, et combien sont morts. Tu peux aussi envoyer une photo.",
+ "texte_prononce": "Appelle-le quand même au téléphone : décris ce que tu vois, combien sont malades, et combien sont morts. Tu peux aussi envoyer une photo.",
+ "substitutions": [],
+ "duree_ms": 9552,
+ "reperes": [
+  {
+   "texte": "Appelle-le",
+   "debut_ms": 104,
+   "duree_ms": 503
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 621,
+   "duree_ms": 177
+  },
+  {
+   "texte": "même",
+   "debut_ms": 811,
+   "duree_ms": 204
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1028,
+   "duree_ms": 68
+  },
+  {
+   "texte": "téléphone",
+   "debut_ms": 1110,
+   "duree_ms": 679
+  },
+  {
+   "texte": "décris",
+   "debut_ms": 2102,
+   "duree_ms": 380
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2496,
+   "duree_ms": 122
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2632,
+   "duree_ms": 136
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2781,
+   "duree_ms": 149
+  },
+  {
+   "texte": "vois",
+   "debut_ms": 2944,
+   "duree_ms": 272
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 3555,
+   "duree_ms": 394
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 3963,
+   "duree_ms": 163
+  },
+  {
+   "texte": "malades",
+   "debut_ms": 4140,
+   "duree_ms": 435
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4819,
+   "duree_ms": 41
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 4873,
+   "duree_ms": 394
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 5281,
+   "duree_ms": 163
+  },
+  {
+   "texte": "morts",
+   "debut_ms": 5458,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 6875,
+   "duree_ms": 204
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 7092,
+   "duree_ms": 177
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 7283,
+   "duree_ms": 285
+  },
+  {
+   "texte": "envoyer",
+   "debut_ms": 7582,
+   "duree_ms": 394
+  },
+  {
+   "texte": "une",
+   "debut_ms": 7989,
+   "duree_ms": 109
+  },
+  {
+   "texte": "photo",
+   "debut_ms": 8111,
+   "duree_ms": 503
+  }
+ ]
+}

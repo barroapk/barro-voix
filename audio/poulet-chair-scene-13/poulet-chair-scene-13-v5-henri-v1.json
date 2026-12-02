@@ -1,0 +1,92 @@
+{
+ "scene": "poulet-chair-scene-13",
+ "segment": "v5",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Aucun médicament ne guérit ces deux maladies. Seul le vaccin, donné à temps, protège ta bande.",
+ "texte_prononce": "Aucun médicament ne guérit ces deux maladies. Seul le vaccin, donné à temps, protège ta bande.",
+ "substitutions": [],
+ "duree_ms": 7080,
+ "reperes": [
+  {
+   "texte": "Aucun",
+   "debut_ms": 100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "médicament",
+   "debut_ms": 438,
+   "duree_ms": 538
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 988,
+   "duree_ms": 112
+  },
+  {
+   "texte": "guérit",
+   "debut_ms": 1112,
+   "duree_ms": 312
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 1438,
+   "duree_ms": 150
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1600,
+   "duree_ms": 138
+  },
+  {
+   "texte": "maladies",
+   "debut_ms": 1750,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Seul",
+   "debut_ms": 3100,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3438,
+   "duree_ms": 100
+  },
+  {
+   "texte": "vaccin",
+   "debut_ms": 3550,
+   "duree_ms": 462
+  },
+  {
+   "texte": "donné",
+   "debut_ms": 4275,
+   "duree_ms": 275
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4562,
+   "duree_ms": 88
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 4662,
+   "duree_ms": 238
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 5225,
+   "duree_ms": 412
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 5650,
+   "duree_ms": 138
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5800,
+   "duree_ms": 400
+  }
+ ]
+}

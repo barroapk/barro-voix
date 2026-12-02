@@ -1,0 +1,47 @@
+{
+ "scene": "poulet-chair-scene-15-quiz",
+ "segment": "q2-e2",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "À quel moment faut-il trouver des clients ?",
+ "texte_prononce": "À quel moment faut-il trouver des clients ?",
+ "substitutions": [],
+ "duree_ms": 2784,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 100,
+   "duree_ms": 125
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 238,
+   "duree_ms": 188
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 438,
+   "duree_ms": 250
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 700,
+   "duree_ms": 350
+  },
+  {
+   "texte": "trouver",
+   "debut_ms": 1062,
+   "duree_ms": 300
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1375,
+   "duree_ms": 100
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 1488,
+   "duree_ms": 412
+  }
+ ]
+}

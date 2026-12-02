@@ -1,0 +1,132 @@
+{
+ "scene": "poulet-chair-scene-15",
+ "segment": "v11",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Pense aussi aux grandes fêtes et à la fin d'année : les clients achètent plus. Prévois ta bande pour qu'elle soit prête à ces dates.",
+ "texte_prononce": "Pense aussi aux grandes fêtes et à la fin d'année : les clients achètent plus. Prévois ta bande pour qu'elle soit prête à ces dates.",
+ "substitutions": [],
+ "duree_ms": 7728,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 100,
+   "duree_ms": 250
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 362,
+   "duree_ms": 262
+  },
+  {
+   "texte": "aux",
+   "debut_ms": 638,
+   "duree_ms": 62
+  },
+  {
+   "texte": "grandes",
+   "debut_ms": 712,
+   "duree_ms": 262
+  },
+  {
+   "texte": "fêtes",
+   "debut_ms": 988,
+   "duree_ms": 275
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1275,
+   "duree_ms": 75
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1362,
+   "duree_ms": 38
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1412,
+   "duree_ms": 112
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 1538,
+   "duree_ms": 188
+  },
+  {
+   "texte": "d'année",
+   "debut_ms": 1738,
+   "duree_ms": 350
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2400,
+   "duree_ms": 100
+  },
+  {
+   "texte": "clients",
+   "debut_ms": 2512,
+   "duree_ms": 325
+  },
+  {
+   "texte": "achètent",
+   "debut_ms": 2850,
+   "duree_ms": 300
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3162,
+   "duree_ms": 500
+  },
+  {
+   "texte": "Prévois",
+   "debut_ms": 4525,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 4862,
+   "duree_ms": 138
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 5012,
+   "duree_ms": 262
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 5288,
+   "duree_ms": 162
+  },
+  {
+   "texte": "qu'elle",
+   "debut_ms": 5462,
+   "duree_ms": 188
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 5662,
+   "duree_ms": 188
+  },
+  {
+   "texte": "prête",
+   "debut_ms": 5862,
+   "duree_ms": 275
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6150,
+   "duree_ms": 50
+  },
+  {
+   "texte": "ces",
+   "debut_ms": 6212,
+   "duree_ms": 138
+  },
+  {
+   "texte": "dates",
+   "debut_ms": 6362,
+   "duree_ms": 475
+  }
+ ]
+}

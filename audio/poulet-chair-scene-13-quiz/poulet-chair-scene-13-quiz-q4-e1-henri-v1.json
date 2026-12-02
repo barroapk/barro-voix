@@ -1,0 +1,42 @@
+{
+ "scene": "poulet-chair-scene-13-quiz",
+ "segment": "q4-e1",
+ "voix": "henri",
+ "version": 1,
+ "texte_affiche": "Qui fixe le programme de vaccination ?",
+ "texte_prononce": "Qui fixe le programme de vaccination ?",
+ "substitutions": [],
+ "duree_ms": 2856,
+ "reperes": [
+  {
+   "texte": "Qui",
+   "debut_ms": 100,
+   "duree_ms": 188
+  },
+  {
+   "texte": "fixe",
+   "debut_ms": 300,
+   "duree_ms": 300
+  },
+  {
+   "texte": "le",
+   "debut_ms": 612,
+   "duree_ms": 125
+  },
+  {
+   "texte": "programme",
+   "debut_ms": 750,
+   "duree_ms": 362
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1125,
+   "duree_ms": 112
+  },
+  {
+   "texte": "vaccination",
+   "debut_ms": 1250,
+   "duree_ms": 712
+  }
+ ]
+}
