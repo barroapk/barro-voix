@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q2-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une petite graine a peu de force pour pousser.",
+ "texte_prononce": "Une petite graine a peu de force pour pousser.",
+ "substitutions": [],
+ "duree_ms": 3044,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 197,
+   "duree_ms": 349
+  },
+  {
+   "texte": "graine",
+   "debut_ms": 569,
+   "duree_ms": 371
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1068,
+   "duree_ms": 105
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1254,
+   "duree_ms": 116
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1405,
+   "duree_ms": 81
+  },
+  {
+   "texte": "force",
+   "debut_ms": 1567,
+   "duree_ms": 233
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1834,
+   "duree_ms": 105
+  },
+  {
+   "texte": "pousser",
+   "debut_ms": 1997,
+   "duree_ms": 697
+  }
+ ]
+}

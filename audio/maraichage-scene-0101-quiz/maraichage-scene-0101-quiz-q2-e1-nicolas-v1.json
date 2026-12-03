@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q2-e1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Quelle saison est le grand moment du maraîchage ?",
+ "texte_prononce": "Quelle saison est le grand moment du maraîchage ?",
+ "substitutions": [],
+ "duree_ms": 2765,
+ "reperes": [
+  {
+   "texte": "Quelle",
+   "debut_ms": 0,
+   "duree_ms": 244
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 279,
+   "duree_ms": 267
+  },
+  {
+   "texte": "est",
+   "debut_ms": 592,
+   "duree_ms": 81
+  },
+  {
+   "texte": "le",
+   "debut_ms": 720,
+   "duree_ms": 81
+  },
+  {
+   "texte": "grand",
+   "debut_ms": 859,
+   "duree_ms": 232
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 1126,
+   "duree_ms": 267
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1428,
+   "duree_ms": 70
+  },
+  {
+   "texte": "maraîchage",
+   "debut_ms": 1544,
+   "duree_ms": 662
+  }
+ ]
+}

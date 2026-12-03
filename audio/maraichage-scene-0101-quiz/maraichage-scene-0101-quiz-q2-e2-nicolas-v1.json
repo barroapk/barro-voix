@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q2-e2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "À quelle saison les légumes se vendent-ils le mieux ?",
+ "texte_prononce": "À quelle saison les légumes se vendent-ils le mieux ?",
+ "substitutions": [],
+ "duree_ms": 3044,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 0,
+   "duree_ms": 93
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 163,
+   "duree_ms": 174
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 383,
+   "duree_ms": 314
+  },
+  {
+   "texte": "les",
+   "debut_ms": 743,
+   "duree_ms": 105
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 882,
+   "duree_ms": 407
+  },
+  {
+   "texte": "se",
+   "debut_ms": 1312,
+   "duree_ms": 104
+  },
+  {
+   "texte": "vendent-ils",
+   "debut_ms": 1474,
+   "duree_ms": 453
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1950,
+   "duree_ms": 105
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 2125,
+   "duree_ms": 232
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q2-x3",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "C'est pour cela qu'on laisse des allées.",
+ "texte_prononce": "C'est pour cela qu'on laisse des allées.",
+ "substitutions": [],
+ "duree_ms": 2347,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 0,
+   "duree_ms": 209
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 232,
+   "duree_ms": 140
+  },
+  {
+   "texte": "cela",
+   "debut_ms": 418,
+   "duree_ms": 267
+  },
+  {
+   "texte": "qu'on",
+   "debut_ms": 743,
+   "duree_ms": 139
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 917,
+   "duree_ms": 174
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1126,
+   "duree_ms": 151
+  },
+  {
+   "texte": "allées",
+   "debut_ms": 1358,
+   "duree_ms": 639
+  }
+ ]
+}

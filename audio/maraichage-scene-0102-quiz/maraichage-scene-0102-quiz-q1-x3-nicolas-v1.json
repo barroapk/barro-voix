@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q1-x3",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Éloigne-toi des grands arbres, qui font de l'ombre et boivent l'eau du sol.",
+ "texte_prononce": "Éloigne-toi des grands arbres, qui font de l'ombre et boivent l'eau du sol.",
+ "substitutions": [],
+ "duree_ms": 4669,
+ "reperes": [
+  {
+   "texte": "Éloigne-toi",
+   "debut_ms": 0,
+   "duree_ms": 662
+  },
+  {
+   "texte": "des",
+   "debut_ms": 697,
+   "duree_ms": 92
+  },
+  {
+   "texte": "grands",
+   "debut_ms": 813,
+   "duree_ms": 220
+  },
+  {
+   "texte": "arbres",
+   "debut_ms": 1091,
+   "duree_ms": 395
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1788,
+   "duree_ms": 116
+  },
+  {
+   "texte": "font",
+   "debut_ms": 1950,
+   "duree_ms": 140
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2113,
+   "duree_ms": 70
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 2229,
+   "duree_ms": 360
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2728,
+   "duree_ms": 140
+  },
+  {
+   "texte": "boivent",
+   "debut_ms": 2914,
+   "duree_ms": 325
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 3262,
+   "duree_ms": 140
+  },
+  {
+   "texte": "du",
+   "debut_ms": 3437,
+   "duree_ms": 92
+  },
+  {
+   "texte": "sol",
+   "debut_ms": 3587,
+   "duree_ms": 732
+  }
+ ]
+}

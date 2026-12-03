@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Aujourd'hui, un atelier : fabriquer ton compost. Le compost, c'est la nourriture naturelle de la terre : des restes de plantes et du fumier, les crottes des animaux, qui pourrissent lentement.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, un atelier : fabriquer ton compost. Le compost, c'est la nourriture naturelle de la terre : des restes de plantes et du fumier, les crottes des animaux, qui pourrissent lentement.",
+ "substitutions": [],
+ "duree_ms": 11449,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 0,
+   "duree_ms": 511
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 766,
+   "duree_ms": 685
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1509,
+   "duree_ms": 128
+  },
+  {
+   "texte": "atelier",
+   "debut_ms": 1718,
+   "duree_ms": 488
+  },
+  {
+   "texte": "fabriquer",
+   "debut_ms": 2473,
+   "duree_ms": 453
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 2961,
+   "duree_ms": 92
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 3100,
+   "duree_ms": 673
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 3947,
+   "duree_ms": 116
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 4110,
+   "duree_ms": 592
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 4783,
+   "duree_ms": 174
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4981,
+   "duree_ms": 58
+  },
+  {
+   "texte": "nourriture",
+   "debut_ms": 5085,
+   "duree_ms": 430
+  },
+  {
+   "texte": "naturelle",
+   "debut_ms": 5538,
+   "duree_ms": 395
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5956,
+   "duree_ms": 58
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6060,
+   "duree_ms": 70
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 6188,
+   "duree_ms": 372
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6757,
+   "duree_ms": 116
+  },
+  {
+   "texte": "restes",
+   "debut_ms": 6908,
+   "duree_ms": 313
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7245,
+   "duree_ms": 81
+  },
+  {
+   "texte": "plantes",
+   "debut_ms": 7372,
+   "duree_ms": 325
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7732,
+   "duree_ms": 105
+  },
+  {
+   "texte": "du",
+   "debut_ms": 7860,
+   "duree_ms": 93
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 8011,
+   "duree_ms": 441
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8661,
+   "duree_ms": 116
+  },
+  {
+   "texte": "crottes",
+   "debut_ms": 8800,
+   "duree_ms": 256
+  },
+  {
+   "texte": "des",
+   "debut_ms": 9079,
+   "duree_ms": 116
+  },
+  {
+   "texte": "animaux",
+   "debut_ms": 9265,
+   "duree_ms": 441
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 9776,
+   "duree_ms": 127
+  },
+  {
+   "texte": "pourrissent",
+   "debut_ms": 9950,
+   "duree_ms": 371
+  },
+  {
+   "texte": "lentement",
+   "debut_ms": 10391,
+   "duree_ms": 708
+  }
+ ]
+}

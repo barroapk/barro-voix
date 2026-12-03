@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q2-x3",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Pense à l'eau avant de choisir ton terrain.",
+ "texte_prononce": "Pense à l'eau avant de choisir ton terrain.",
+ "substitutions": [],
+ "duree_ms": 2626,
+ "reperes": [
+  {
+   "texte": "Pense",
+   "debut_ms": 0,
+   "duree_ms": 372
+  },
+  {
+   "texte": "à",
+   "debut_ms": 406,
+   "duree_ms": 35
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 476,
+   "duree_ms": 221
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 801,
+   "duree_ms": 244
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1080,
+   "duree_ms": 81
+  },
+  {
+   "texte": "choisir",
+   "debut_ms": 1196,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1567,
+   "duree_ms": 105
+  },
+  {
+   "texte": "terrain",
+   "debut_ms": 1718,
+   "duree_ms": 558
+  }
+ ]
+}

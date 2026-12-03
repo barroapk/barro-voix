@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q2-x2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une fine couche de terre la protège, sans l'étouffer.",
+ "texte_prononce": "Une fine couche de terre la protège, sans l'étouffer.",
+ "substitutions": [],
+ "duree_ms": 3508,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "fine",
+   "debut_ms": 197,
+   "duree_ms": 256
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 488,
+   "duree_ms": 220
+  },
+  {
+   "texte": "de",
+   "debut_ms": 743,
+   "duree_ms": 81
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 906,
+   "duree_ms": 278
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1207,
+   "duree_ms": 70
+  },
+  {
+   "texte": "protège",
+   "debut_ms": 1335,
+   "duree_ms": 650
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2218,
+   "duree_ms": 197
+  },
+  {
+   "texte": "l'étouffer",
+   "debut_ms": 2450,
+   "duree_ms": 708
+  }
+ ]
+}

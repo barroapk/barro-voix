@@ -1,0 +1,137 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v5",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Choisis un coin à l'ombre, près de l'eau. Monte le tas en couches : une couche sèche, une couche verte, un peu de fumier, puis recommence.",
+ "texte_prononce": "Choisis un coin à l'ombre, près de l'eau. Monte le tas en couches : une couche sèche, une couche verte, un peu de fumier, puis recommence.",
+ "substitutions": [],
+ "duree_ms": 7873,
+ "reperes": [
+  {
+   "texte": "Choisis",
+   "debut_ms": 0,
+   "duree_ms": 522
+  },
+  {
+   "texte": "un",
+   "debut_ms": 546,
+   "duree_ms": 151
+  },
+  {
+   "texte": "coin",
+   "debut_ms": 755,
+   "duree_ms": 209
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1010,
+   "duree_ms": 35
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1103,
+   "duree_ms": 360
+  },
+  {
+   "texte": "près",
+   "debut_ms": 1486,
+   "duree_ms": 186
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1695,
+   "duree_ms": 70
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1811,
+   "duree_ms": 256
+  },
+  {
+   "texte": "Monte",
+   "debut_ms": 2276,
+   "duree_ms": 243
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2554,
+   "duree_ms": 70
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 2682,
+   "duree_ms": 151
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2856,
+   "duree_ms": 58
+  },
+  {
+   "texte": "couches",
+   "debut_ms": 2972,
+   "duree_ms": 383
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3564,
+   "duree_ms": 140
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 3738,
+   "duree_ms": 221
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 3982,
+   "duree_ms": 407
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4505,
+   "duree_ms": 139
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 4679,
+   "duree_ms": 209
+  },
+  {
+   "texte": "verte",
+   "debut_ms": 4911,
+   "duree_ms": 383
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5538,
+   "duree_ms": 93
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 5677,
+   "duree_ms": 105
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5805,
+   "duree_ms": 46
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 5886,
+   "duree_ms": 476
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 6536,
+   "duree_ms": 175
+  },
+  {
+   "texte": "recommence",
+   "debut_ms": 6734,
+   "duree_ms": 789
+  }
+ ]
+}

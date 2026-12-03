@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q4-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le cycle tourne comme une roue : chaque étape prépare la suivante.",
+ "texte_prononce": "Le cycle tourne comme une roue : chaque étape prépare la suivante.",
+ "substitutions": [],
+ "duree_ms": 4297,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 209
+  },
+  {
+   "texte": "cycle",
+   "debut_ms": 232,
+   "duree_ms": 314
+  },
+  {
+   "texte": "tourne",
+   "debut_ms": 592,
+   "duree_ms": 209
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 824,
+   "duree_ms": 174
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1022,
+   "duree_ms": 93
+  },
+  {
+   "texte": "roue",
+   "debut_ms": 1149,
+   "duree_ms": 221
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1695,
+   "duree_ms": 325
+  },
+  {
+   "texte": "étape",
+   "debut_ms": 2043,
+   "duree_ms": 360
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 2426,
+   "duree_ms": 465
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2914,
+   "duree_ms": 70
+  },
+  {
+   "texte": "suivante",
+   "debut_ms": 3030,
+   "duree_ms": 917
+  }
+ ]
+}

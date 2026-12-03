@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v8",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Elle termine en nivelant avec le râteau, puis elle arrose. Sa planche est prête, souple comme un coussin.",
+ "texte_prononce": "Elle termine en nivelant avec le râteau, puis elle arrose. Sa planche est prête, souple comme un coussin.",
+ "substitutions": [],
+ "duree_ms": 5644,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 0,
+   "duree_ms": 186
+  },
+  {
+   "texte": "termine",
+   "debut_ms": 221,
+   "duree_ms": 394
+  },
+  {
+   "texte": "en",
+   "debut_ms": 639,
+   "duree_ms": 46
+  },
+  {
+   "texte": "nivelant",
+   "debut_ms": 708,
+   "duree_ms": 360
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 1091,
+   "duree_ms": 186
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1324,
+   "duree_ms": 46
+  },
+  {
+   "texte": "râteau",
+   "debut_ms": 1405,
+   "duree_ms": 348
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 1776,
+   "duree_ms": 163
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1997,
+   "duree_ms": 104
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 2125,
+   "duree_ms": 487
+  },
+  {
+   "texte": "Sa",
+   "debut_ms": 2937,
+   "duree_ms": 140
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 3123,
+   "duree_ms": 302
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3448,
+   "duree_ms": 70
+  },
+  {
+   "texte": "prête",
+   "debut_ms": 3541,
+   "duree_ms": 372
+  },
+  {
+   "texte": "souple",
+   "debut_ms": 4029,
+   "duree_ms": 325
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 4400,
+   "duree_ms": 174
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4598,
+   "duree_ms": 46
+  },
+  {
+   "texte": "coussin",
+   "debut_ms": 4679,
+   "duree_ms": 615
+  }
+ ]
+}

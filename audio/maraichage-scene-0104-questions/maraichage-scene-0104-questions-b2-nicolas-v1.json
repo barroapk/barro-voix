@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0104-questions",
+ "segment": "b2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Ah, très bonne question. Regardons ça.",
+ "texte_prononce": "Ah, très bonne question. Regardons ça.",
+ "substitutions": [],
+ "duree_ms": 2626,
+ "reperes": [
+  {
+   "texte": "Ah",
+   "debut_ms": 0,
+   "duree_ms": 348
+  },
+  {
+   "texte": "très",
+   "debut_ms": 383,
+   "duree_ms": 197
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 604,
+   "duree_ms": 162
+  },
+  {
+   "texte": "question",
+   "debut_ms": 789,
+   "duree_ms": 465
+  },
+  {
+   "texte": "Regardons",
+   "debut_ms": 1498,
+   "duree_ms": 429
+  },
+  {
+   "texte": "ça",
+   "debut_ms": 1950,
+   "duree_ms": 326
+  }
+ ]
+}

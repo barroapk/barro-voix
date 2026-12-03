@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q3-x3",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "On repique quand il a quelques vraies feuilles et qu'il est solide.",
+ "texte_prononce": "On repique quand il a quelques vraies feuilles et qu'il est solide.",
+ "substitutions": [],
+ "duree_ms": 4205,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 0,
+   "duree_ms": 151
+  },
+  {
+   "texte": "repique",
+   "debut_ms": 209,
+   "duree_ms": 499
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 789,
+   "duree_ms": 175
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1022,
+   "duree_ms": 81
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1184,
+   "duree_ms": 23
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 1265,
+   "duree_ms": 326
+  },
+  {
+   "texte": "vraies",
+   "debut_ms": 1625,
+   "duree_ms": 221
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 1892,
+   "duree_ms": 395
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2473,
+   "duree_ms": 162
+  },
+  {
+   "texte": "qu'il",
+   "debut_ms": 2682,
+   "duree_ms": 162
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2926,
+   "duree_ms": 93
+  },
+  {
+   "texte": "solide",
+   "debut_ms": 3065,
+   "duree_ms": 790
+  }
+ ]
+}

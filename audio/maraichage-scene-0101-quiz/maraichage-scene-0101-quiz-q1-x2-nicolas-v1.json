@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q1-x2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une partie nourrit sa famille, le reste se vend au marché.",
+ "texte_prononce": "Une partie nourrit sa famille, le reste se vend au marché.",
+ "substitutions": [],
+ "duree_ms": 4019,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 197,
+   "duree_ms": 325
+  },
+  {
+   "texte": "nourrit",
+   "debut_ms": 546,
+   "duree_ms": 232
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 801,
+   "duree_ms": 116
+  },
+  {
+   "texte": "famille",
+   "debut_ms": 975,
+   "duree_ms": 546
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1788,
+   "duree_ms": 93
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 1939,
+   "duree_ms": 360
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2357,
+   "duree_ms": 128
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 2543,
+   "duree_ms": 232
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2856,
+   "duree_ms": 81
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 2972,
+   "duree_ms": 697
+  }
+ ]
+}

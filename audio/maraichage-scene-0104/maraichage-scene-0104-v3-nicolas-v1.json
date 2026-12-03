@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v3",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Sa longueur dépend de ton terrain, souvent cinq à dix mètres. Entre deux planches, laisse une allée d'environ un demi-mètre pour passer.",
+ "texte_prononce": "Sa longueur dépend de ton terrain, souvent cinq à dix mètres. Entre deux planches, laisse une allée d'environ un demi-mètre pour passer.",
+ "substitutions": [],
+ "duree_ms": 7177,
+ "reperes": [
+  {
+   "texte": "Sa",
+   "debut_ms": 0,
+   "duree_ms": 163
+  },
+  {
+   "texte": "longueur",
+   "debut_ms": 197,
+   "duree_ms": 291
+  },
+  {
+   "texte": "dépend",
+   "debut_ms": 534,
+   "duree_ms": 279
+  },
+  {
+   "texte": "de",
+   "debut_ms": 836,
+   "duree_ms": 70
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 952,
+   "duree_ms": 128
+  },
+  {
+   "texte": "terrain",
+   "debut_ms": 1126,
+   "duree_ms": 314
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1474,
+   "duree_ms": 395
+  },
+  {
+   "texte": "cinq",
+   "debut_ms": 1939,
+   "duree_ms": 209
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2218,
+   "duree_ms": 23
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 2287,
+   "duree_ms": 105
+  },
+  {
+   "texte": "mètres",
+   "debut_ms": 2415,
+   "duree_ms": 348
+  },
+  {
+   "texte": "Entre",
+   "debut_ms": 2879,
+   "duree_ms": 291
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 3228,
+   "duree_ms": 104
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 3355,
+   "duree_ms": 801
+  },
+  {
+   "texte": "laisse",
+   "debut_ms": 4400,
+   "duree_ms": 209
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4644,
+   "duree_ms": 104
+  },
+  {
+   "texte": "allée",
+   "debut_ms": 4772,
+   "duree_ms": 162
+  },
+  {
+   "texte": "d'environ",
+   "debut_ms": 4957,
+   "duree_ms": 418
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5410,
+   "duree_ms": 47
+  },
+  {
+   "texte": "demi-mètre",
+   "debut_ms": 5515,
+   "duree_ms": 534
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6095,
+   "duree_ms": 116
+  },
+  {
+   "texte": "passer",
+   "debut_ms": 6258,
+   "duree_ms": 569
+  }
+ ]
+}

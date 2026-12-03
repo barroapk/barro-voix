@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q3-e2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le test de la poignée de terre : quand est-ce bon signe ?",
+ "texte_prononce": "Le test de la poignée de terre : quand est-ce bon signe ?",
+ "substitutions": [],
+ "duree_ms": 3276,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 151
+  },
+  {
+   "texte": "test",
+   "debut_ms": 209,
+   "duree_ms": 209
+  },
+  {
+   "texte": "de",
+   "debut_ms": 569,
+   "duree_ms": 58
+  },
+  {
+   "texte": "la",
+   "debut_ms": 673,
+   "duree_ms": 58
+  },
+  {
+   "texte": "poignée",
+   "debut_ms": 778,
+   "duree_ms": 255
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1057,
+   "duree_ms": 69
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1184,
+   "duree_ms": 290
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 1707,
+   "duree_ms": 174
+  },
+  {
+   "texte": "est-ce",
+   "debut_ms": 1950,
+   "duree_ms": 163
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 2159,
+   "duree_ms": 128
+  },
+  {
+   "texte": "signe",
+   "debut_ms": 2334,
+   "duree_ms": 325
+  }
+ ]
+}

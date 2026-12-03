@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q4-n2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une mauvaise odeur montre un tas trop mouillé ou sans air. Un compost prêt sent la feuille morte.",
+ "texte_prononce": "Une mauvaise odeur montre un tas trop mouillé ou sans air. Un compost prêt sent la feuille morte.",
+ "substitutions": [],
+ "duree_ms": 5587,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 163
+  },
+  {
+   "texte": "mauvaise",
+   "debut_ms": 186,
+   "duree_ms": 313
+  },
+  {
+   "texte": "odeur",
+   "debut_ms": 522,
+   "duree_ms": 337
+  },
+  {
+   "texte": "montre",
+   "debut_ms": 940,
+   "duree_ms": 279
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1242,
+   "duree_ms": 47
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 1335,
+   "duree_ms": 151
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1509,
+   "duree_ms": 209
+  },
+  {
+   "texte": "mouillé",
+   "debut_ms": 1741,
+   "duree_ms": 349
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2171,
+   "duree_ms": 81
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2310,
+   "duree_ms": 186
+  },
+  {
+   "texte": "air",
+   "debut_ms": 2577,
+   "duree_ms": 314
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 3053,
+   "duree_ms": 117
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 3216,
+   "duree_ms": 441
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 3785,
+   "duree_ms": 348
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 4261,
+   "duree_ms": 209
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4493,
+   "duree_ms": 70
+  },
+  {
+   "texte": "feuille",
+   "debut_ms": 4621,
+   "duree_ms": 220
+  },
+  {
+   "texte": "morte",
+   "debut_ms": 4865,
+   "duree_ms": 372
+  }
+ ]
+}

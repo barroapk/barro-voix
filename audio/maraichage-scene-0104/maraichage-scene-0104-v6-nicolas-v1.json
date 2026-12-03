@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v6",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Regarde Awa préparer sa planche.",
+ "texte_prononce": "Regarde Awa préparer sa planche.",
+ "substitutions": [],
+ "duree_ms": 2533,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 0,
+   "duree_ms": 464
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 546,
+   "duree_ms": 383
+  },
+  {
+   "texte": "préparer",
+   "debut_ms": 998,
+   "duree_ms": 407
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 1428,
+   "duree_ms": 93
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1567,
+   "duree_ms": 616
+  }
+ ]
+}

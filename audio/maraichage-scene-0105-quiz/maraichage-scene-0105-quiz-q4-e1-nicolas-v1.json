@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q4-e1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Quand repiquer dans la journée ?",
+ "texte_prononce": "Quand repiquer dans la journée ?",
+ "substitutions": [],
+ "duree_ms": 1929,
+ "reperes": [
+  {
+   "texte": "Quand",
+   "debut_ms": 0,
+   "duree_ms": 267
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 290,
+   "duree_ms": 395
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 708,
+   "duree_ms": 116
+  },
+  {
+   "texte": "la",
+   "debut_ms": 848,
+   "duree_ms": 46
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 952,
+   "duree_ms": 337
+  }
+ ]
+}

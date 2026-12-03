@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "f2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Très bien ! Tu as bien retenu.",
+ "texte_prononce": "Très bien ! Tu as bien retenu.",
+ "substitutions": [],
+ "duree_ms": 2115,
+ "reperes": [
+  {
+   "texte": "Très",
+   "debut_ms": 0,
+   "duree_ms": 255
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 279,
+   "duree_ms": 185
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 650,
+   "duree_ms": 139
+  },
+  {
+   "texte": "as",
+   "debut_ms": 848,
+   "duree_ms": 46
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 917,
+   "duree_ms": 151
+  },
+  {
+   "texte": "retenu",
+   "debut_ms": 1103,
+   "duree_ms": 662
+  }
+ ]
+}

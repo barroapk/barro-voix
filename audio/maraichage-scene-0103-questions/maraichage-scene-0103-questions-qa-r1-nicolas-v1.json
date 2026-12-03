@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0103-questions",
+ "segment": "qa-r1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Chez les éleveurs voisins : ils nettoient souvent leurs enclos et donnent ou vendent le fumier pour peu.",
+ "texte_prononce": "Chez les éleveurs voisins : ils nettoient souvent leurs enclos et donnent ou vendent le fumier pour peu.",
+ "substitutions": [],
+ "duree_ms": 5830,
+ "reperes": [
+  {
+   "texte": "Chez",
+   "debut_ms": 0,
+   "duree_ms": 232
+  },
+  {
+   "texte": "les",
+   "debut_ms": 255,
+   "duree_ms": 105
+  },
+  {
+   "texte": "éleveurs",
+   "debut_ms": 441,
+   "duree_ms": 267
+  },
+  {
+   "texte": "voisins",
+   "debut_ms": 731,
+   "duree_ms": 372
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 1312,
+   "duree_ms": 151
+  },
+  {
+   "texte": "nettoient",
+   "debut_ms": 1486,
+   "duree_ms": 360
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 1985,
+   "duree_ms": 279
+  },
+  {
+   "texte": "leurs",
+   "debut_ms": 2287,
+   "duree_ms": 151
+  },
+  {
+   "texte": "enclos",
+   "debut_ms": 2496,
+   "duree_ms": 441
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3065,
+   "duree_ms": 186
+  },
+  {
+   "texte": "donnent",
+   "debut_ms": 3309,
+   "duree_ms": 360
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3796,
+   "duree_ms": 151
+  },
+  {
+   "texte": "vendent",
+   "debut_ms": 4005,
+   "duree_ms": 256
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4342,
+   "duree_ms": 70
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 4470,
+   "duree_ms": 337
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4853,
+   "duree_ms": 139
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 5050,
+   "duree_ms": 430
+  }
+ ]
+}

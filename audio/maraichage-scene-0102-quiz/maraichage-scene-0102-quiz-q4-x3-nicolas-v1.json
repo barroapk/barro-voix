@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q4-x3",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Pose-la avant de semer, pas après la première perte.",
+ "texte_prononce": "Pose-la avant de semer, pas après la première perte.",
+ "substitutions": [],
+ "duree_ms": 3461,
+ "reperes": [
+  {
+   "texte": "Pose-la",
+   "debut_ms": 0,
+   "duree_ms": 441
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 499,
+   "duree_ms": 232
+  },
+  {
+   "texte": "de",
+   "debut_ms": 766,
+   "duree_ms": 70
+  },
+  {
+   "texte": "semer",
+   "debut_ms": 917,
+   "duree_ms": 430
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1440,
+   "duree_ms": 209
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1672,
+   "duree_ms": 232
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1927,
+   "duree_ms": 58
+  },
+  {
+   "texte": "première",
+   "debut_ms": 2043,
+   "duree_ms": 360
+  },
+  {
+   "texte": "perte",
+   "debut_ms": 2426,
+   "duree_ms": 685
+  }
+ ]
+}

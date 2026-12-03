@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q4-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le jeune plant est fragile juste après le repiquage.",
+ "texte_prononce": "Le jeune plant est fragile juste après le repiquage.",
+ "substitutions": [],
+ "duree_ms": 3322,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 163
+  },
+  {
+   "texte": "jeune",
+   "debut_ms": 197,
+   "duree_ms": 198
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 418,
+   "duree_ms": 221
+  },
+  {
+   "texte": "est",
+   "debut_ms": 673,
+   "duree_ms": 70
+  },
+  {
+   "texte": "fragile",
+   "debut_ms": 766,
+   "duree_ms": 441
+  },
+  {
+   "texte": "juste",
+   "debut_ms": 1242,
+   "duree_ms": 302
+  },
+  {
+   "texte": "après",
+   "debut_ms": 1567,
+   "duree_ms": 244
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1834,
+   "duree_ms": 58
+  },
+  {
+   "texte": "repiquage",
+   "debut_ms": 1939,
+   "duree_ms": 1033
+  }
+ ]
+}

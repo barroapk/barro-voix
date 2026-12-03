@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "f8",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "C'est exact ! Tu progresses vite.",
+ "texte_prononce": "C'est exact ! Tu progresses vite.",
+ "substitutions": [],
+ "duree_ms": 2011,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 0,
+   "duree_ms": 221
+  },
+  {
+   "texte": "exact",
+   "debut_ms": 279,
+   "duree_ms": 371
+  },
+  {
+   "texte": "Tu",
+   "debut_ms": 836,
+   "duree_ms": 128
+  },
+  {
+   "texte": "progresses",
+   "debut_ms": 1010,
+   "duree_ms": 372
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1405,
+   "duree_ms": 256
+  }
+ ]
+}

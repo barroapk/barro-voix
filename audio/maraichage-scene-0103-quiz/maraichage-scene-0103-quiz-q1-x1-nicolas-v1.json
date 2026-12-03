@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q1-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le compost vient de restes de plantes et de fumier qui pourrissent lentement.",
+ "texte_prononce": "Le compost vient de restes de plantes et de fumier qui pourrissent lentement.",
+ "substitutions": [],
+ "duree_ms": 4390,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 197
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 232,
+   "duree_ms": 383
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 697,
+   "duree_ms": 185
+  },
+  {
+   "texte": "de",
+   "debut_ms": 906,
+   "duree_ms": 58
+  },
+  {
+   "texte": "restes",
+   "debut_ms": 1022,
+   "duree_ms": 336
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1382,
+   "duree_ms": 81
+  },
+  {
+   "texte": "plantes",
+   "debut_ms": 1509,
+   "duree_ms": 395
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1962,
+   "duree_ms": 93
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2101,
+   "duree_ms": 70
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 2252,
+   "duree_ms": 349
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2647,
+   "duree_ms": 105
+  },
+  {
+   "texte": "pourrissent",
+   "debut_ms": 2810,
+   "duree_ms": 383
+  },
+  {
+   "texte": "lentement",
+   "debut_ms": 3332,
+   "duree_ms": 708
+  }
+ ]
+}

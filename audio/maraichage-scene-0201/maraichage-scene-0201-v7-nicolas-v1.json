@@ -1,0 +1,137 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v7",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Elle creuse un petit trou, pose le plant avec sa motte, puis tasse doucement la terre autour avec les doigts. Elle arrose aussitôt, au pied.",
+ "texte_prononce": "Elle creuse un petit trou, pose le plant avec sa motte, puis tasse doucement la terre autour avec les doigts. Elle arrose aussitôt, au pied.",
+ "substitutions": [],
+ "duree_ms": 7223,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 0,
+   "duree_ms": 197
+  },
+  {
+   "texte": "creuse",
+   "debut_ms": 221,
+   "duree_ms": 209
+  },
+  {
+   "texte": "un",
+   "debut_ms": 453,
+   "duree_ms": 46
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 534,
+   "duree_ms": 255
+  },
+  {
+   "texte": "trou",
+   "debut_ms": 824,
+   "duree_ms": 325
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 1428,
+   "duree_ms": 255
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1718,
+   "duree_ms": 82
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 1869,
+   "duree_ms": 279
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2183,
+   "duree_ms": 162
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 2392,
+   "duree_ms": 93
+  },
+  {
+   "texte": "motte",
+   "debut_ms": 2543,
+   "duree_ms": 290
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 2879,
+   "duree_ms": 163
+  },
+  {
+   "texte": "tasse",
+   "debut_ms": 3065,
+   "duree_ms": 244
+  },
+  {
+   "texte": "doucement",
+   "debut_ms": 3344,
+   "duree_ms": 383
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3762,
+   "duree_ms": 69
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3889,
+   "duree_ms": 186
+  },
+  {
+   "texte": "autour",
+   "debut_ms": 4098,
+   "duree_ms": 256
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 4412,
+   "duree_ms": 186
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4656,
+   "duree_ms": 81
+  },
+  {
+   "texte": "doigts",
+   "debut_ms": 4760,
+   "duree_ms": 302
+  },
+  {
+   "texte": "Elle",
+   "debut_ms": 5120,
+   "duree_ms": 174
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 5317,
+   "duree_ms": 291
+  },
+  {
+   "texte": "aussitôt",
+   "debut_ms": 5631,
+   "duree_ms": 522
+  },
+  {
+   "texte": "au",
+   "debut_ms": 6177,
+   "duree_ms": 150
+  },
+  {
+   "texte": "pied",
+   "debut_ms": 6362,
+   "duree_ms": 511
+  }
+ ]
+}

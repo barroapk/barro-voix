@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0101-questions",
+ "segment": "qc-r1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Cela dépend du légume. La laitue se récolte vite, en quelques semaines. La tomate demande plusieurs mois.",
+ "texte_prononce": "Cela dépend du légume. La laitue se récolte vite, en quelques semaines. La tomate demande plusieurs mois.",
+ "substitutions": [],
+ "duree_ms": 6294,
+ "reperes": [
+  {
+   "texte": "Cela",
+   "debut_ms": 0,
+   "duree_ms": 279
+  },
+  {
+   "texte": "dépend",
+   "debut_ms": 337,
+   "duree_ms": 267
+  },
+  {
+   "texte": "du",
+   "debut_ms": 627,
+   "duree_ms": 58
+  },
+  {
+   "texte": "légume",
+   "debut_ms": 720,
+   "duree_ms": 534
+  },
+  {
+   "texte": "La",
+   "debut_ms": 1521,
+   "duree_ms": 139
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 1707,
+   "duree_ms": 313
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2043,
+   "duree_ms": 93
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 2183,
+   "duree_ms": 418
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 2647,
+   "duree_ms": 290
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2961,
+   "duree_ms": 127
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 3146,
+   "duree_ms": 302
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 3471,
+   "duree_ms": 488
+  },
+  {
+   "texte": "La",
+   "debut_ms": 4145,
+   "duree_ms": 116
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 4307,
+   "duree_ms": 325
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 4667,
+   "duree_ms": 337
+  },
+  {
+   "texte": "plusieurs",
+   "debut_ms": 5027,
+   "duree_ms": 360
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 5410,
+   "duree_ms": 534
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "scene": "maraichage-scene-0101-questions",
+ "segment": "qa-r1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Non. Pour un petit jardin, il faut des outils simples, une daba, un arrosoir, un râteau, et des semences. Le compost, tu le fabriques toi-même.",
+ "texte_prononce": "Non. Pour un petit jardin, il faut des outils simples, une daba, un arrosoir, un râteau, et des semences. Le compost, tu le fabriques toi-même.",
+ "substitutions": [],
+ "duree_ms": 9081,
+ "reperes": [
+  {
+   "texte": "Non",
+   "debut_ms": 0,
+   "duree_ms": 313
+  },
+  {
+   "texte": "Pour",
+   "debut_ms": 499,
+   "duree_ms": 198
+  },
+  {
+   "texte": "un",
+   "debut_ms": 731,
+   "duree_ms": 58
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 813,
+   "duree_ms": 197
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1045,
+   "duree_ms": 418
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1486,
+   "duree_ms": 58
+  },
+  {
+   "texte": "faut",
+   "debut_ms": 1625,
+   "duree_ms": 116
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1765,
+   "duree_ms": 104
+  },
+  {
+   "texte": "outils",
+   "debut_ms": 1927,
+   "duree_ms": 267
+  },
+  {
+   "texte": "simples",
+   "debut_ms": 2229,
+   "duree_ms": 406
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2763,
+   "duree_ms": 163
+  },
+  {
+   "texte": "daba",
+   "debut_ms": 2949,
+   "duree_ms": 464
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3448,
+   "duree_ms": 116
+  },
+  {
+   "texte": "arrosoir",
+   "debut_ms": 3622,
+   "duree_ms": 650
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4307,
+   "duree_ms": 105
+  },
+  {
+   "texte": "râteau",
+   "debut_ms": 4470,
+   "duree_ms": 453
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5155,
+   "duree_ms": 139
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5329,
+   "duree_ms": 104
+  },
+  {
+   "texte": "semences",
+   "debut_ms": 5457,
+   "duree_ms": 592
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 6281,
+   "duree_ms": 151
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 6478,
+   "duree_ms": 604
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 7210,
+   "duree_ms": 151
+  },
+  {
+   "texte": "le",
+   "debut_ms": 7396,
+   "duree_ms": 46
+  },
+  {
+   "texte": "fabriques",
+   "debut_ms": 7465,
+   "duree_ms": 383
+  },
+  {
+   "texte": "toi-même",
+   "debut_ms": 7953,
+   "duree_ms": 778
+  }
+ ]
+}

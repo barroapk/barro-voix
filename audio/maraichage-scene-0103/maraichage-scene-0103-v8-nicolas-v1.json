@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v8",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Après environ deux mois et demi, le compost est prêt : il est noir, il s'émiette, et il sent la feuille morte.",
+ "texte_prononce": "Après environ deux mois et demi, le compost est prêt : il est noir, il s'émiette, et il sent la feuille morte.",
+ "substitutions": [],
+ "duree_ms": 6109,
+ "reperes": [
+  {
+   "texte": "Après",
+   "debut_ms": 0,
+   "duree_ms": 464
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 499,
+   "duree_ms": 337
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 894,
+   "duree_ms": 128
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 1045,
+   "duree_ms": 151
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1219,
+   "duree_ms": 46
+  },
+  {
+   "texte": "demi",
+   "debut_ms": 1300,
+   "duree_ms": 395
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1753,
+   "duree_ms": 93
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 1892,
+   "duree_ms": 326
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2276,
+   "duree_ms": 69
+  },
+  {
+   "texte": "prêt",
+   "debut_ms": 2368,
+   "duree_ms": 256
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2798,
+   "duree_ms": 116
+  },
+  {
+   "texte": "est",
+   "debut_ms": 2984,
+   "duree_ms": 69
+  },
+  {
+   "texte": "noir",
+   "debut_ms": 3146,
+   "duree_ms": 291
+  },
+  {
+   "texte": "il",
+   "debut_ms": 3460,
+   "duree_ms": 58
+  },
+  {
+   "texte": "s'émiette",
+   "debut_ms": 3576,
+   "duree_ms": 557
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4377,
+   "duree_ms": 139
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4540,
+   "duree_ms": 58
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 4679,
+   "duree_ms": 139
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4841,
+   "duree_ms": 58
+  },
+  {
+   "texte": "feuille",
+   "debut_ms": 4969,
+   "duree_ms": 197
+  },
+  {
+   "texte": "morte",
+   "debut_ms": 5190,
+   "duree_ms": 569
+  }
+ ]
+}

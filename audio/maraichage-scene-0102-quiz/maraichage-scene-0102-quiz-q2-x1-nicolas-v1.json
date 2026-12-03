@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q2-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "En saison sèche, on arrose chaque jour.",
+ "texte_prononce": "En saison sèche, on arrose chaque jour.",
+ "substitutions": [],
+ "duree_ms": 2718,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 0,
+   "duree_ms": 128
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 174,
+   "duree_ms": 314
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 546,
+   "duree_ms": 348
+  },
+  {
+   "texte": "on",
+   "debut_ms": 975,
+   "duree_ms": 128
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 1184,
+   "duree_ms": 314
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1533,
+   "duree_ms": 232
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1788,
+   "duree_ms": 580
+  }
+ ]
+}

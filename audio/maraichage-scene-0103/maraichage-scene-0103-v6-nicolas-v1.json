@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v6",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Arrose chaque couche. Le tas doit être humide comme une éponge essorée, jamais trempé.",
+ "texte_prononce": "Arrose chaque couche. Le tas doit être humide comme une éponge essorée, jamais trempé.",
+ "substitutions": [],
+ "duree_ms": 5598,
+ "reperes": [
+  {
+   "texte": "Arrose",
+   "debut_ms": 0,
+   "duree_ms": 546
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 604,
+   "duree_ms": 336
+  },
+  {
+   "texte": "couche",
+   "debut_ms": 964,
+   "duree_ms": 418
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 1660,
+   "duree_ms": 128
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 1834,
+   "duree_ms": 140
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 1997,
+   "duree_ms": 151
+  },
+  {
+   "texte": "être",
+   "debut_ms": 2229,
+   "duree_ms": 151
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 2403,
+   "duree_ms": 407
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 2868,
+   "duree_ms": 197
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3088,
+   "duree_ms": 93
+  },
+  {
+   "texte": "éponge",
+   "debut_ms": 3204,
+   "duree_ms": 372
+  },
+  {
+   "texte": "essorée",
+   "debut_ms": 3599,
+   "duree_ms": 488
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 4296,
+   "duree_ms": 278
+  },
+  {
+   "texte": "trempé",
+   "debut_ms": 4598,
+   "duree_ms": 650
+  }
+ ]
+}

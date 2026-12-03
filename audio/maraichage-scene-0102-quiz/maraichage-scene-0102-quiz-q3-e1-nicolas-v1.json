@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q3-e1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Tu serres une poignée de terre humide. Quand est-elle bonne ?",
+ "texte_prononce": "Tu serres une poignée de terre humide. Quand est-elle bonne ?",
+ "substitutions": [],
+ "duree_ms": 3415,
+ "reperes": [
+  {
+   "texte": "Tu",
+   "debut_ms": 0,
+   "duree_ms": 163
+  },
+  {
+   "texte": "serres",
+   "debut_ms": 221,
+   "duree_ms": 220
+  },
+  {
+   "texte": "une",
+   "debut_ms": 511,
+   "duree_ms": 93
+  },
+  {
+   "texte": "poignée",
+   "debut_ms": 639,
+   "duree_ms": 267
+  },
+  {
+   "texte": "de",
+   "debut_ms": 929,
+   "duree_ms": 81
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1057,
+   "duree_ms": 220
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 1324,
+   "duree_ms": 522
+  },
+  {
+   "texte": "Quand",
+   "debut_ms": 1962,
+   "duree_ms": 186
+  },
+  {
+   "texte": "est-elle",
+   "debut_ms": 2218,
+   "duree_ms": 243
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 2496,
+   "duree_ms": 290
+  }
+ ]
+}

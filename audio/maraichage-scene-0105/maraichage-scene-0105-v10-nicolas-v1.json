@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v10",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Retiens : un semis serré à l'ombre légère, un arrosage doux, puis le repiquage le soir, quand le plant est solide.",
+ "texte_prononce": "Retiens : un semis serré à l'ombre légère, un arrosage doux, puis le repiquage le soir, quand le plant est solide.",
+ "substitutions": [],
+ "duree_ms": 7316,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 0,
+   "duree_ms": 418
+  },
+  {
+   "texte": "un",
+   "debut_ms": 720,
+   "duree_ms": 104
+  },
+  {
+   "texte": "semis",
+   "debut_ms": 871,
+   "duree_ms": 476
+  },
+  {
+   "texte": "serré",
+   "debut_ms": 1382,
+   "duree_ms": 313
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1741,
+   "duree_ms": 24
+  },
+  {
+   "texte": "l'ombre",
+   "debut_ms": 1811,
+   "duree_ms": 279
+  },
+  {
+   "texte": "légère",
+   "debut_ms": 2113,
+   "duree_ms": 557
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2879,
+   "duree_ms": 105
+  },
+  {
+   "texte": "arrosage",
+   "debut_ms": 3042,
+   "duree_ms": 453
+  },
+  {
+   "texte": "doux",
+   "debut_ms": 3529,
+   "duree_ms": 314
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 4017,
+   "duree_ms": 174
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4214,
+   "duree_ms": 47
+  },
+  {
+   "texte": "repiquage",
+   "debut_ms": 4307,
+   "duree_ms": 511
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4853,
+   "duree_ms": 70
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 4969,
+   "duree_ms": 511
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 5689,
+   "duree_ms": 128
+  },
+  {
+   "texte": "le",
+   "debut_ms": 5840,
+   "duree_ms": 69
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 5956,
+   "duree_ms": 197
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6200,
+   "duree_ms": 69
+  },
+  {
+   "texte": "solide",
+   "debut_ms": 6385,
+   "duree_ms": 581
+  }
+ ]
+}

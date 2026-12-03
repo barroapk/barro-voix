@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Un bon jardin commence par un bon endroit. Aujourd'hui, tu vas apprendre à choisir ton terrain et ton eau.",
+ "texte_prononce": "Bonjour ! Un bon jardin commence par un bon endroit. Aujourd'hui, tu vas apprendre à choisir ton terrain et ton eau.",
+ "substitutions": [],
+ "duree_ms": 6294,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 0,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Un",
+   "debut_ms": 789,
+   "duree_ms": 105
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 929,
+   "duree_ms": 128
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1115,
+   "duree_ms": 371
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 1544,
+   "duree_ms": 348
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1927,
+   "duree_ms": 116
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2113,
+   "duree_ms": 58
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 2229,
+   "duree_ms": 151
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 2450,
+   "duree_ms": 406
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 2972,
+   "duree_ms": 488
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3483,
+   "duree_ms": 93
+  },
+  {
+   "texte": "vas",
+   "debut_ms": 3611,
+   "duree_ms": 127
+  },
+  {
+   "texte": "apprendre",
+   "debut_ms": 3773,
+   "duree_ms": 441
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4272,
+   "duree_ms": 70
+  },
+  {
+   "texte": "choisir",
+   "debut_ms": 4400,
+   "duree_ms": 337
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 4795,
+   "duree_ms": 104
+  },
+  {
+   "texte": "terrain",
+   "debut_ms": 4957,
+   "duree_ms": 302
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5306,
+   "duree_ms": 58
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 5387,
+   "duree_ms": 174
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 5619,
+   "duree_ms": 325
+  }
+ ]
+}

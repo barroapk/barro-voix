@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v7",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Puis on arrose et on soigne chaque jour. Enfin, on récolte les légumes mûrs, et on les vend frais, avant qu'ils s'abîment.",
+ "texte_prononce": "Puis on arrose et on soigne chaque jour. Enfin, on récolte les légumes mûrs, et on les vend frais, avant qu'ils s'abîment.",
+ "substitutions": [],
+ "duree_ms": 7084,
+ "reperes": [
+  {
+   "texte": "Puis",
+   "debut_ms": 0,
+   "duree_ms": 209
+  },
+  {
+   "texte": "on",
+   "debut_ms": 232,
+   "duree_ms": 70
+  },
+  {
+   "texte": "arrose",
+   "debut_ms": 383,
+   "duree_ms": 395
+  },
+  {
+   "texte": "et",
+   "debut_ms": 801,
+   "duree_ms": 47
+  },
+  {
+   "texte": "on",
+   "debut_ms": 894,
+   "duree_ms": 70
+  },
+  {
+   "texte": "soigne",
+   "debut_ms": 1022,
+   "duree_ms": 429
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1498,
+   "duree_ms": 220
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1741,
+   "duree_ms": 407
+  },
+  {
+   "texte": "Enfin",
+   "debut_ms": 2194,
+   "duree_ms": 441
+  },
+  {
+   "texte": "on",
+   "debut_ms": 2682,
+   "duree_ms": 93
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 2833,
+   "duree_ms": 453
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3332,
+   "duree_ms": 105
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 3471,
+   "duree_ms": 442
+  },
+  {
+   "texte": "mûrs",
+   "debut_ms": 3971,
+   "duree_ms": 360
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4540,
+   "duree_ms": 139
+  },
+  {
+   "texte": "on",
+   "debut_ms": 4725,
+   "duree_ms": 58
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4830,
+   "duree_ms": 93
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 4957,
+   "duree_ms": 163
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 5166,
+   "duree_ms": 314
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 5526,
+   "duree_ms": 279
+  },
+  {
+   "texte": "qu'ils",
+   "debut_ms": 5828,
+   "duree_ms": 186
+  },
+  {
+   "texte": "s'abîment",
+   "debut_ms": 6037,
+   "duree_ms": 697
+  }
+ ]
+}

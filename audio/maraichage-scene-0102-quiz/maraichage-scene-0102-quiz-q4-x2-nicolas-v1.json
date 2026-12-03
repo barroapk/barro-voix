@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q4-x2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Grillage ou branches épineuses : choisis ce que tu trouves près de chez toi.",
+ "texte_prononce": "Grillage ou branches épineuses : choisis ce que tu trouves près de chez toi.",
+ "substitutions": [],
+ "duree_ms": 5087,
+ "reperes": [
+  {
+   "texte": "Grillage",
+   "debut_ms": 0,
+   "duree_ms": 627
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 650,
+   "duree_ms": 47
+  },
+  {
+   "texte": "branches",
+   "debut_ms": 743,
+   "duree_ms": 441
+  },
+  {
+   "texte": "épineuses",
+   "debut_ms": 1277,
+   "duree_ms": 604
+  },
+  {
+   "texte": "choisis",
+   "debut_ms": 2159,
+   "duree_ms": 511
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 2705,
+   "duree_ms": 93
+  },
+  {
+   "texte": "que",
+   "debut_ms": 2856,
+   "duree_ms": 81
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2984,
+   "duree_ms": 81
+  },
+  {
+   "texte": "trouves",
+   "debut_ms": 3111,
+   "duree_ms": 279
+  },
+  {
+   "texte": "près",
+   "debut_ms": 3576,
+   "duree_ms": 244
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3843,
+   "duree_ms": 81
+  },
+  {
+   "texte": "chez",
+   "debut_ms": 3959,
+   "duree_ms": 139
+  },
+  {
+   "texte": "toi",
+   "debut_ms": 4122,
+   "duree_ms": 615
+  }
+ ]
+}

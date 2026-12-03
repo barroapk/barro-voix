@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q3-x2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le compost mûrit alors plus vite et sans mauvaise odeur.",
+ "texte_prononce": "Le compost mûrit alors plus vite et sans mauvaise odeur.",
+ "substitutions": [],
+ "duree_ms": 3461,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 197
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 232,
+   "duree_ms": 383
+  },
+  {
+   "texte": "mûrit",
+   "debut_ms": 720,
+   "duree_ms": 290
+  },
+  {
+   "texte": "alors",
+   "debut_ms": 1033,
+   "duree_ms": 221
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1289,
+   "duree_ms": 174
+  },
+  {
+   "texte": "vite",
+   "debut_ms": 1486,
+   "duree_ms": 279
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1811,
+   "duree_ms": 93
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 1939,
+   "duree_ms": 151
+  },
+  {
+   "texte": "mauvaise",
+   "debut_ms": 2125,
+   "duree_ms": 336
+  },
+  {
+   "texte": "odeur",
+   "debut_ms": 2485,
+   "duree_ms": 626
+  }
+ ]
+}

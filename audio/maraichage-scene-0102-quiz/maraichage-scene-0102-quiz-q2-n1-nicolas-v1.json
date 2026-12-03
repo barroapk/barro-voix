@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q2-n1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Si l'eau est loin, tu t'épuises chaque jour à porter des seaux, et tu arroses moins bien.",
+ "texte_prononce": "Si l'eau est loin, tu t'épuises chaque jour à porter des seaux, et tu arroses moins bien.",
+ "substitutions": [],
+ "duree_ms": 5180,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 0,
+   "duree_ms": 163
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 221,
+   "duree_ms": 139
+  },
+  {
+   "texte": "est",
+   "debut_ms": 406,
+   "duree_ms": 82
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 522,
+   "duree_ms": 302
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 848,
+   "duree_ms": 92
+  },
+  {
+   "texte": "t'épuises",
+   "debut_ms": 975,
+   "duree_ms": 372
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1370,
+   "duree_ms": 244
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 1637,
+   "duree_ms": 244
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1927,
+   "duree_ms": 23
+  },
+  {
+   "texte": "porter",
+   "debut_ms": 2009,
+   "duree_ms": 267
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2299,
+   "duree_ms": 127
+  },
+  {
+   "texte": "seaux",
+   "debut_ms": 2473,
+   "duree_ms": 279
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2984,
+   "duree_ms": 151
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3158,
+   "duree_ms": 151
+  },
+  {
+   "texte": "arroses",
+   "debut_ms": 3344,
+   "duree_ms": 429
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 4005,
+   "duree_ms": 244
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 4284,
+   "duree_ms": 546
+  }
+ ]
+}

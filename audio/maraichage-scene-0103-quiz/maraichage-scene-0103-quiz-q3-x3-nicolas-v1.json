@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q3-x3",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Toutes les deux à trois semaines, un coup de pelle suffit.",
+ "texte_prononce": "Toutes les deux à trois semaines, un coup de pelle suffit.",
+ "substitutions": [],
+ "duree_ms": 3369,
+ "reperes": [
+  {
+   "texte": "Toutes",
+   "debut_ms": 0,
+   "duree_ms": 255
+  },
+  {
+   "texte": "les",
+   "debut_ms": 279,
+   "duree_ms": 93
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 418,
+   "duree_ms": 221
+  },
+  {
+   "texte": "à",
+   "debut_ms": 731,
+   "duree_ms": 58
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 871,
+   "duree_ms": 197
+  },
+  {
+   "texte": "semaines",
+   "debut_ms": 1091,
+   "duree_ms": 476
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1730,
+   "duree_ms": 104
+  },
+  {
+   "texte": "coup",
+   "debut_ms": 1892,
+   "duree_ms": 128
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2055,
+   "duree_ms": 58
+  },
+  {
+   "texte": "pelle",
+   "debut_ms": 2159,
+   "duree_ms": 163
+  },
+  {
+   "texte": "suffit",
+   "debut_ms": 2345,
+   "duree_ms": 674
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q3-n1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Trop de légumes d'un coup, c'est trop de travail et d'erreurs. On commence par deux ou trois.",
+ "texte_prononce": "Trop de légumes d'un coup, c'est trop de travail et d'erreurs. On commence par deux ou trois.",
+ "substitutions": [],
+ "duree_ms": 6109,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 0,
+   "duree_ms": 279
+  },
+  {
+   "texte": "de",
+   "debut_ms": 313,
+   "duree_ms": 70
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 430,
+   "duree_ms": 383
+  },
+  {
+   "texte": "d'un",
+   "debut_ms": 836,
+   "duree_ms": 139
+  },
+  {
+   "texte": "coup",
+   "debut_ms": 1010,
+   "duree_ms": 325
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 1474,
+   "duree_ms": 198
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1695,
+   "duree_ms": 139
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1869,
+   "duree_ms": 81
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 1997,
+   "duree_ms": 499
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2728,
+   "duree_ms": 186
+  },
+  {
+   "texte": "d'erreurs",
+   "debut_ms": 2949,
+   "duree_ms": 557
+  },
+  {
+   "texte": "On",
+   "debut_ms": 3669,
+   "duree_ms": 127
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 3843,
+   "duree_ms": 453
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4377,
+   "duree_ms": 209
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 4667,
+   "duree_ms": 198
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 4957,
+   "duree_ms": 163
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 5166,
+   "duree_ms": 593
+  }
+ ]
+}

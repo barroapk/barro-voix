@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q1-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le maraîcher cultive des légumes : tomate, oignon, chou, laitue, gombo.",
+ "texte_prononce": "Le maraîcher cultive des légumes : tomate, oignon, chou, laitue, gombo.",
+ "substitutions": [],
+ "duree_ms": 5505,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 163
+  },
+  {
+   "texte": "maraîcher",
+   "debut_ms": 209,
+   "duree_ms": 395
+  },
+  {
+   "texte": "cultive",
+   "debut_ms": 639,
+   "duree_ms": 348
+  },
+  {
+   "texte": "des",
+   "debut_ms": 1010,
+   "duree_ms": 81
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1115,
+   "duree_ms": 452
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 1823,
+   "duree_ms": 545
+  },
+  {
+   "texte": "oignon",
+   "debut_ms": 2426,
+   "duree_ms": 581
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 3193,
+   "duree_ms": 429
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 3680,
+   "duree_ms": 511
+  },
+  {
+   "texte": "gombo",
+   "debut_ms": 4423,
+   "duree_ms": 732
+  }
+ ]
+}

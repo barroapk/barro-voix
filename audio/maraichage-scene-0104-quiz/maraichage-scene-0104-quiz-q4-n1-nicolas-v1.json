@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q4-n1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une poignée, c'est bien trop peu : la terre reste pauvre.",
+ "texte_prononce": "Une poignée, c'est bien trop peu : la terre reste pauvre.",
+ "substitutions": [],
+ "duree_ms": 3833,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "poignée",
+   "debut_ms": 197,
+   "duree_ms": 534
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 766,
+   "duree_ms": 151
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 940,
+   "duree_ms": 209
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1184,
+   "duree_ms": 209
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1428,
+   "duree_ms": 197
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2020,
+   "duree_ms": 105
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2206,
+   "duree_ms": 232
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2473,
+   "duree_ms": 325
+  },
+  {
+   "texte": "pauvre",
+   "debut_ms": 2856,
+   "duree_ms": 627
+  }
+ ]
+}

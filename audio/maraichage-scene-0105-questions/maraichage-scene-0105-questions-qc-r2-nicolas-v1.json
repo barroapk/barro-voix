@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0105-questions",
+ "segment": "qc-r2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Vérifie aussi que la terre n'est ni trop sèche, ni trempée.",
+ "texte_prononce": "Vérifie aussi que la terre n'est ni trop sèche, ni trempée.",
+ "substitutions": [],
+ "duree_ms": 3833,
+ "reperes": [
+  {
+   "texte": "Vérifie",
+   "debut_ms": 0,
+   "duree_ms": 511
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 534,
+   "duree_ms": 244
+  },
+  {
+   "texte": "que",
+   "debut_ms": 836,
+   "duree_ms": 81
+  },
+  {
+   "texte": "la",
+   "debut_ms": 952,
+   "duree_ms": 70
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1103,
+   "duree_ms": 325
+  },
+  {
+   "texte": "n'est",
+   "debut_ms": 1474,
+   "duree_ms": 140
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 1741,
+   "duree_ms": 105
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1881,
+   "duree_ms": 174
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 2078,
+   "duree_ms": 372
+  },
+  {
+   "texte": "ni",
+   "debut_ms": 2717,
+   "duree_ms": 116
+  },
+  {
+   "texte": "trempée",
+   "debut_ms": 2879,
+   "duree_ms": 604
+  }
+ ]
+}

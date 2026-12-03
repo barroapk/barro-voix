@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q3-e1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Pour débuter, combien de légumes cultiver ?",
+ "texte_prononce": "Pour débuter, combien de légumes cultiver ?",
+ "substitutions": [],
+ "duree_ms": 2533,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "débuter",
+   "debut_ms": 209,
+   "duree_ms": 371
+  },
+  {
+   "texte": "combien",
+   "debut_ms": 604,
+   "duree_ms": 313
+  },
+  {
+   "texte": "de",
+   "debut_ms": 964,
+   "duree_ms": 58
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 1057,
+   "duree_ms": 325
+  },
+  {
+   "texte": "cultiver",
+   "debut_ms": 1405,
+   "duree_ms": 476
+  }
+ ]
+}

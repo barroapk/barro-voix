@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v5",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Ces repères changent un peu selon la variété. Lis le sachet de semences, ou demande au technicien agricole de ta zone.",
+ "texte_prononce": "Ces repères changent un peu selon la variété. Lis le sachet de semences, ou demande au technicien agricole de ta zone.",
+ "substitutions": [],
+ "duree_ms": 6852,
+ "reperes": [
+  {
+   "texte": "Ces",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "repères",
+   "debut_ms": 209,
+   "duree_ms": 395
+  },
+  {
+   "texte": "changent",
+   "debut_ms": 627,
+   "duree_ms": 279
+  },
+  {
+   "texte": "un",
+   "debut_ms": 975,
+   "duree_ms": 47
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1080,
+   "duree_ms": 127
+  },
+  {
+   "texte": "selon",
+   "debut_ms": 1254,
+   "duree_ms": 232
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1521,
+   "duree_ms": 58
+  },
+  {
+   "texte": "variété",
+   "debut_ms": 1649,
+   "duree_ms": 638
+  },
+  {
+   "texte": "Lis",
+   "debut_ms": 2496,
+   "duree_ms": 174
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2694,
+   "duree_ms": 69
+  },
+  {
+   "texte": "sachet",
+   "debut_ms": 2833,
+   "duree_ms": 302
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3170,
+   "duree_ms": 69
+  },
+  {
+   "texte": "semences",
+   "debut_ms": 3286,
+   "duree_ms": 510
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3866,
+   "duree_ms": 93
+  },
+  {
+   "texte": "demande",
+   "debut_ms": 4005,
+   "duree_ms": 360
+  },
+  {
+   "texte": "au",
+   "debut_ms": 4389,
+   "duree_ms": 46
+  },
+  {
+   "texte": "technicien",
+   "debut_ms": 4481,
+   "duree_ms": 558
+  },
+  {
+   "texte": "agricole",
+   "debut_ms": 5085,
+   "duree_ms": 465
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5584,
+   "duree_ms": 70
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 5700,
+   "duree_ms": 105
+  },
+  {
+   "texte": "zone",
+   "debut_ms": 5863,
+   "duree_ms": 639
+  }
+ ]
+}

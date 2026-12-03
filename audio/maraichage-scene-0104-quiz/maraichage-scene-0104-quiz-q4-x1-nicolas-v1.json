@@ -1,0 +1,77 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q4-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Pour un mètre carré, deux à trois kilos, soit environ un petit seau.",
+ "texte_prononce": "Pour un mètre carré, deux à trois kilos, soit environ un petit seau.",
+ "substitutions": [],
+ "duree_ms": 4483,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 0,
+   "duree_ms": 221
+  },
+  {
+   "texte": "un",
+   "debut_ms": 267,
+   "duree_ms": 58
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 348,
+   "duree_ms": 267
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 662,
+   "duree_ms": 476
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 1405,
+   "duree_ms": 209
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1672,
+   "duree_ms": 23
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 1741,
+   "duree_ms": 163
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 1927,
+   "duree_ms": 430
+  },
+  {
+   "texte": "soit",
+   "debut_ms": 2589,
+   "duree_ms": 209
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 2833,
+   "duree_ms": 325
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3216,
+   "duree_ms": 70
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 3309,
+   "duree_ms": 278
+  },
+  {
+   "texte": "seau",
+   "debut_ms": 3622,
+   "duree_ms": 511
+  }
+ ]
+}

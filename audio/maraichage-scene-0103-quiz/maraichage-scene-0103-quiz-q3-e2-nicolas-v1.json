@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q3-e2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "À quoi sert de retourner le compost ?",
+ "texte_prononce": "À quoi sert de retourner le compost ?",
+ "substitutions": [],
+ "duree_ms": 2300,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 0,
+   "duree_ms": 93
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 163,
+   "duree_ms": 116
+  },
+  {
+   "texte": "sert",
+   "debut_ms": 313,
+   "duree_ms": 198
+  },
+  {
+   "texte": "de",
+   "debut_ms": 534,
+   "duree_ms": 70
+  },
+  {
+   "texte": "retourner",
+   "debut_ms": 639,
+   "duree_ms": 371
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1033,
+   "duree_ms": 58
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 1126,
+   "duree_ms": 441
+  }
+ ]
+}

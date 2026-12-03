@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le maraîcher, c'est la personne qui fait ce métier. Avec un petit jardin bien tenu, il nourrit sa famille et gagne de l'argent chaque semaine au marché.",
+ "texte_prononce": "Le maraîcher, c'est la personne qui fait ce métier. Avec un petit jardin bien tenu, il nourrit sa famille et gagne de l'argent chaque semaine au marché.",
+ "substitutions": [],
+ "duree_ms": 7641,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 151
+  },
+  {
+   "texte": "maraîcher",
+   "debut_ms": 197,
+   "duree_ms": 430
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 650,
+   "duree_ms": 128
+  },
+  {
+   "texte": "la",
+   "debut_ms": 801,
+   "duree_ms": 58
+  },
+  {
+   "texte": "personne",
+   "debut_ms": 906,
+   "duree_ms": 325
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1254,
+   "duree_ms": 93
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1405,
+   "duree_ms": 116
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1544,
+   "duree_ms": 81
+  },
+  {
+   "texte": "métier",
+   "debut_ms": 1672,
+   "duree_ms": 441
+  },
+  {
+   "texte": "Avec",
+   "debut_ms": 2287,
+   "duree_ms": 244
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2589,
+   "duree_ms": 46
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 2670,
+   "duree_ms": 232
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 2926,
+   "duree_ms": 290
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 3251,
+   "duree_ms": 197
+  },
+  {
+   "texte": "tenu",
+   "debut_ms": 3495,
+   "duree_ms": 371
+  },
+  {
+   "texte": "il",
+   "debut_ms": 4075,
+   "duree_ms": 93
+  },
+  {
+   "texte": "nourrit",
+   "debut_ms": 4214,
+   "duree_ms": 221
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 4458,
+   "duree_ms": 93
+  },
+  {
+   "texte": "famille",
+   "debut_ms": 4609,
+   "duree_ms": 360
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5120,
+   "duree_ms": 128
+  },
+  {
+   "texte": "gagne",
+   "debut_ms": 5306,
+   "duree_ms": 197
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5526,
+   "duree_ms": 70
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 5631,
+   "duree_ms": 348
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 6014,
+   "duree_ms": 244
+  },
+  {
+   "texte": "semaine",
+   "debut_ms": 6281,
+   "duree_ms": 302
+  },
+  {
+   "texte": "au",
+   "debut_ms": 6606,
+   "duree_ms": 47
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 6687,
+   "duree_ms": 604
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v11",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Retiens les trois règles : soleil, eau proche, terre légère. Et pose une bonne clôture avant de semer.",
+ "texte_prononce": "Retiens les trois règles : soleil, eau proche, terre légère. Et pose une bonne clôture avant de semer.",
+ "substitutions": [],
+ "duree_ms": 6109,
+ "reperes": [
+  {
+   "texte": "Retiens",
+   "debut_ms": 0,
+   "duree_ms": 372
+  },
+  {
+   "texte": "les",
+   "debut_ms": 395,
+   "duree_ms": 81
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 499,
+   "duree_ms": 174
+  },
+  {
+   "texte": "règles",
+   "debut_ms": 697,
+   "duree_ms": 336
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 1265,
+   "duree_ms": 523
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 1858,
+   "duree_ms": 127
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 2032,
+   "duree_ms": 418
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2508,
+   "duree_ms": 209
+  },
+  {
+   "texte": "légère",
+   "debut_ms": 2740,
+   "duree_ms": 534
+  },
+  {
+   "texte": "Et",
+   "debut_ms": 3448,
+   "duree_ms": 128
+  },
+  {
+   "texte": "pose",
+   "debut_ms": 3611,
+   "duree_ms": 232
+  },
+  {
+   "texte": "une",
+   "debut_ms": 3866,
+   "duree_ms": 93
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 3982,
+   "duree_ms": 198
+  },
+  {
+   "texte": "clôture",
+   "debut_ms": 4203,
+   "duree_ms": 534
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 4795,
+   "duree_ms": 267
+  },
+  {
+   "texte": "de",
+   "debut_ms": 5085,
+   "duree_ms": 70
+  },
+  {
+   "texte": "semer",
+   "debut_ms": 5213,
+   "duree_ms": 546
+  }
+ ]
+}

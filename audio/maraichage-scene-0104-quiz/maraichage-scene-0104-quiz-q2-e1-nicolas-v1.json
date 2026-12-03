@@ -1,0 +1,37 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q2-e1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Peut-on marcher sur une planche ?",
+ "texte_prononce": "Peut-on marcher sur une planche ?",
+ "substitutions": [],
+ "duree_ms": 1975,
+ "reperes": [
+  {
+   "texte": "Peut-on",
+   "debut_ms": 0,
+   "duree_ms": 360
+  },
+  {
+   "texte": "marcher",
+   "debut_ms": 406,
+   "duree_ms": 291
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 731,
+   "duree_ms": 128
+  },
+  {
+   "texte": "une",
+   "debut_ms": 906,
+   "duree_ms": 92
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1022,
+   "duree_ms": 360
+  }
+ ]
+}

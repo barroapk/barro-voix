@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q2-n2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Un tas sec ne se décompose pas : rien ne se passe pendant des mois.",
+ "texte_prononce": "Un tas sec ne se décompose pas : rien ne se passe pendant des mois.",
+ "substitutions": [],
+ "duree_ms": 4251,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 0,
+   "duree_ms": 151
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 197,
+   "duree_ms": 175
+  },
+  {
+   "texte": "sec",
+   "debut_ms": 406,
+   "duree_ms": 244
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 789,
+   "duree_ms": 93
+  },
+  {
+   "texte": "se",
+   "debut_ms": 917,
+   "duree_ms": 47
+  },
+  {
+   "texte": "décompose",
+   "debut_ms": 987,
+   "duree_ms": 511
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1533,
+   "duree_ms": 185
+  },
+  {
+   "texte": "rien",
+   "debut_ms": 2194,
+   "duree_ms": 221
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2438,
+   "duree_ms": 70
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2554,
+   "duree_ms": 47
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 2635,
+   "duree_ms": 244
+  },
+  {
+   "texte": "pendant",
+   "debut_ms": 2914,
+   "duree_ms": 290
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3228,
+   "duree_ms": 81
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 3344,
+   "duree_ms": 557
+  }
+ ]
+}

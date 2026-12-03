@@ -1,0 +1,117 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v11",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, commence ton tas de compost. Dans la prochaine leçon, nous préparerons la terre où vivront tes légumes.",
+ "texte_prononce": "Avant la prochaine leçon, commence ton tas de compost. Dans la prochaine leçon, nous préparerons la terre où vivront tes légumes.",
+ "substitutions": [],
+ "duree_ms": 8712,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 0,
+   "duree_ms": 290
+  },
+  {
+   "texte": "la",
+   "debut_ms": 313,
+   "duree_ms": 59
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 418,
+   "duree_ms": 313
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 755,
+   "duree_ms": 360
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 1149,
+   "duree_ms": 314
+  },
+  {
+   "texte": "ton",
+   "debut_ms": 1486,
+   "duree_ms": 105
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 1637,
+   "duree_ms": 116
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1776,
+   "duree_ms": 70
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 1892,
+   "duree_ms": 593
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 2810,
+   "duree_ms": 174
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3007,
+   "duree_ms": 58
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 3123,
+   "duree_ms": 325
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 3471,
+   "duree_ms": 395
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 3901,
+   "duree_ms": 116
+  },
+  {
+   "texte": "préparerons",
+   "debut_ms": 4040,
+   "duree_ms": 511
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4586,
+   "duree_ms": 81
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 4748,
+   "duree_ms": 337
+  },
+  {
+   "texte": "où",
+   "debut_ms": 5132,
+   "duree_ms": 104
+  },
+  {
+   "texte": "vivront",
+   "debut_ms": 5283,
+   "duree_ms": 313
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 5619,
+   "duree_ms": 105
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 5747,
+   "duree_ms": 615
+  }
+ ]
+}

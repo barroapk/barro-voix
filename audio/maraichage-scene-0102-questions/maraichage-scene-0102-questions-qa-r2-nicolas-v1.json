@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0102-questions",
+ "segment": "qa-r2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Place les légumes qui aiment la fraîcheur, comme la laitue, du côté un peu ombragé.",
+ "texte_prononce": "Place les légumes qui aiment la fraîcheur, comme la laitue, du côté un peu ombragé.",
+ "substitutions": [],
+ "duree_ms": 4483,
+ "reperes": [
+  {
+   "texte": "Place",
+   "debut_ms": 0,
+   "duree_ms": 325
+  },
+  {
+   "texte": "les",
+   "debut_ms": 348,
+   "duree_ms": 82
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 464,
+   "duree_ms": 395
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 882,
+   "duree_ms": 116
+  },
+  {
+   "texte": "aiment",
+   "debut_ms": 1033,
+   "duree_ms": 174
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1265,
+   "duree_ms": 59
+  },
+  {
+   "texte": "fraîcheur",
+   "debut_ms": 1382,
+   "duree_ms": 476
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1881,
+   "duree_ms": 220
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2125,
+   "duree_ms": 58
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 2241,
+   "duree_ms": 453
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2717,
+   "duree_ms": 93
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 2856,
+   "duree_ms": 267
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3181,
+   "duree_ms": 58
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3286,
+   "duree_ms": 116
+  },
+  {
+   "texte": "ombragé",
+   "debut_ms": 3437,
+   "duree_ms": 696
+  }
+ ]
+}

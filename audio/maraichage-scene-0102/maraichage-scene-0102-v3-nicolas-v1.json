@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v3",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Deuxième règle : l'eau tout près. En saison sèche, tu arroses chaque jour. Si l'eau est loin, tu t'épuises à porter des seaux.",
+ "texte_prononce": "Deuxième règle : l'eau tout près. En saison sèche, tu arroses chaque jour. Si l'eau est loin, tu t'épuises à porter des seaux.",
+ "substitutions": [],
+ "duree_ms": 7037,
+ "reperes": [
+  {
+   "texte": "Deuxième",
+   "debut_ms": 0,
+   "duree_ms": 418
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 453,
+   "duree_ms": 290
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1057,
+   "duree_ms": 162
+  },
+  {
+   "texte": "tout",
+   "debut_ms": 1265,
+   "duree_ms": 117
+  },
+  {
+   "texte": "près",
+   "debut_ms": 1405,
+   "duree_ms": 371
+  },
+  {
+   "texte": "En",
+   "debut_ms": 1846,
+   "duree_ms": 151
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 2043,
+   "duree_ms": 279
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 2380,
+   "duree_ms": 395
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 2949,
+   "duree_ms": 116
+  },
+  {
+   "texte": "arroses",
+   "debut_ms": 3111,
+   "duree_ms": 349
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 3529,
+   "duree_ms": 256
+  },
+  {
+   "texte": "jour",
+   "debut_ms": 3808,
+   "duree_ms": 372
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 4331,
+   "duree_ms": 150
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 4528,
+   "duree_ms": 151
+  },
+  {
+   "texte": "est",
+   "debut_ms": 4737,
+   "duree_ms": 70
+  },
+  {
+   "texte": "loin",
+   "debut_ms": 4830,
+   "duree_ms": 255
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5108,
+   "duree_ms": 93
+  },
+  {
+   "texte": "t'épuises",
+   "debut_ms": 5248,
+   "duree_ms": 394
+  },
+  {
+   "texte": "à",
+   "debut_ms": 5724,
+   "duree_ms": 23
+  },
+  {
+   "texte": "porter",
+   "debut_ms": 5805,
+   "duree_ms": 267
+  },
+  {
+   "texte": "des",
+   "debut_ms": 6095,
+   "duree_ms": 105
+  },
+  {
+   "texte": "seaux",
+   "debut_ms": 6235,
+   "duree_ms": 452
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q1-e1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Qu'est-ce que le maraîchage ?",
+ "texte_prononce": "Qu'est-ce que le maraîchage ?",
+ "substitutions": [],
+ "duree_ms": 1836,
+ "reperes": [
+  {
+   "texte": "Qu'est-ce",
+   "debut_ms": 0,
+   "duree_ms": 313
+  },
+  {
+   "texte": "que",
+   "debut_ms": 360,
+   "duree_ms": 116
+  },
+  {
+   "texte": "le",
+   "debut_ms": 522,
+   "duree_ms": 70
+  },
+  {
+   "texte": "maraîchage",
+   "debut_ms": 639,
+   "duree_ms": 568
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q4-x3",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Il est noir, il s'émiette, et il sent bon la feuille morte.",
+ "texte_prononce": "Il est noir, il s'émiette, et il sent bon la feuille morte.",
+ "substitutions": [],
+ "duree_ms": 3833,
+ "reperes": [
+  {
+   "texte": "Il",
+   "debut_ms": 0,
+   "duree_ms": 139
+  },
+  {
+   "texte": "est",
+   "debut_ms": 197,
+   "duree_ms": 82
+  },
+  {
+   "texte": "noir",
+   "debut_ms": 383,
+   "duree_ms": 348
+  },
+  {
+   "texte": "il",
+   "debut_ms": 778,
+   "duree_ms": 93
+  },
+  {
+   "texte": "s'émiette",
+   "debut_ms": 929,
+   "duree_ms": 569
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1625,
+   "duree_ms": 116
+  },
+  {
+   "texte": "il",
+   "debut_ms": 1765,
+   "duree_ms": 46
+  },
+  {
+   "texte": "sent",
+   "debut_ms": 1892,
+   "duree_ms": 175
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 2101,
+   "duree_ms": 151
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2310,
+   "duree_ms": 70
+  },
+  {
+   "texte": "feuille",
+   "debut_ms": 2461,
+   "duree_ms": 244
+  },
+  {
+   "texte": "morte",
+   "debut_ms": 2786,
+   "duree_ms": 697
+  }
+ ]
+}

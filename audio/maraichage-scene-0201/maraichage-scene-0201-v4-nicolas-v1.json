@@ -1,0 +1,157 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v4",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Voici des repères prudents. Tomate : environ cinquante centimètres entre deux pieds. Chou : environ quarante à cinquante centimètres. Oignon : environ dix centimètres sur la ligne, et vingt entre les lignes.",
+ "texte_prononce": "Voici des repères prudents. Tomate : environ cinquante centimètres entre deux pieds. Chou : environ quarante à cinquante centimètres. Oignon : environ dix centimètres sur la ligne, et vingt entre les lignes.",
+ "substitutions": [],
+ "duree_ms": 11821,
+ "reperes": [
+  {
+   "texte": "Voici",
+   "debut_ms": 0,
+   "duree_ms": 360
+  },
+  {
+   "texte": "des",
+   "debut_ms": 430,
+   "duree_ms": 92
+  },
+  {
+   "texte": "repères",
+   "debut_ms": 557,
+   "duree_ms": 314
+  },
+  {
+   "texte": "prudents",
+   "debut_ms": 894,
+   "duree_ms": 453
+  },
+  {
+   "texte": "Tomate",
+   "debut_ms": 1498,
+   "duree_ms": 511
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 2264,
+   "duree_ms": 441
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 2775,
+   "duree_ms": 360
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 3158,
+   "duree_ms": 604
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 3796,
+   "duree_ms": 314
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 4168,
+   "duree_ms": 116
+  },
+  {
+   "texte": "pieds",
+   "debut_ms": 4307,
+   "duree_ms": 372
+  },
+  {
+   "texte": "Chou",
+   "debut_ms": 4772,
+   "duree_ms": 290
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 5201,
+   "duree_ms": 430
+  },
+  {
+   "texte": "quarante",
+   "debut_ms": 5700,
+   "duree_ms": 395
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6118,
+   "duree_ms": 24
+  },
+  {
+   "texte": "cinquante",
+   "debut_ms": 6188,
+   "duree_ms": 290
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 6502,
+   "duree_ms": 731
+  },
+  {
+   "texte": "Oignon",
+   "debut_ms": 7384,
+   "duree_ms": 418
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 7906,
+   "duree_ms": 418
+  },
+  {
+   "texte": "dix",
+   "debut_ms": 8382,
+   "duree_ms": 140
+  },
+  {
+   "texte": "centimètres",
+   "debut_ms": 8545,
+   "duree_ms": 557
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 9253,
+   "duree_ms": 186
+  },
+  {
+   "texte": "la",
+   "debut_ms": 9474,
+   "duree_ms": 81
+  },
+  {
+   "texte": "ligne",
+   "debut_ms": 9601,
+   "duree_ms": 360
+  },
+  {
+   "texte": "et",
+   "debut_ms": 10077,
+   "duree_ms": 128
+  },
+  {
+   "texte": "vingt",
+   "debut_ms": 10252,
+   "duree_ms": 174
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 10484,
+   "duree_ms": 197
+  },
+  {
+   "texte": "les",
+   "debut_ms": 10728,
+   "duree_ms": 92
+  },
+  {
+   "texte": "lignes",
+   "debut_ms": 10844,
+   "duree_ms": 627
+  }
+ ]
+}

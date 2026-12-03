@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q4-n2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "La récolte vient à la fin. D'abord la terre, puis les semis, puis les soins.",
+ "texte_prononce": "La récolte vient à la fin. D'abord la terre, puis les semis, puis les soins.",
+ "substitutions": [],
+ "duree_ms": 4901,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 0,
+   "duree_ms": 151
+  },
+  {
+   "texte": "récolte",
+   "debut_ms": 197,
+   "duree_ms": 383
+  },
+  {
+   "texte": "vient",
+   "debut_ms": 615,
+   "duree_ms": 209
+  },
+  {
+   "texte": "à",
+   "debut_ms": 882,
+   "duree_ms": 24
+  },
+  {
+   "texte": "la",
+   "debut_ms": 940,
+   "duree_ms": 58
+  },
+  {
+   "texte": "fin",
+   "debut_ms": 1091,
+   "duree_ms": 267
+  },
+  {
+   "texte": "D'abord",
+   "debut_ms": 1776,
+   "duree_ms": 279
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2090,
+   "duree_ms": 69
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2218,
+   "duree_ms": 325
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 2682,
+   "duree_ms": 174
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2879,
+   "duree_ms": 105
+  },
+  {
+   "texte": "semis",
+   "debut_ms": 3019,
+   "duree_ms": 441
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 3646,
+   "duree_ms": 150
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3820,
+   "duree_ms": 104
+  },
+  {
+   "texte": "soins",
+   "debut_ms": 3947,
+   "duree_ms": 604
+  }
+ ]
+}

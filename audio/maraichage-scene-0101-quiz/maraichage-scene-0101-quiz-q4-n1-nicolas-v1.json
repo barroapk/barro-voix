@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q4-n1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "On ne peut pas vendre ce qui n'a pas encore poussé. On commence toujours par préparer la terre.",
+ "texte_prononce": "On ne peut pas vendre ce qui n'a pas encore poussé. On commence toujours par préparer la terre.",
+ "substitutions": [],
+ "duree_ms": 4948,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 0,
+   "duree_ms": 139
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 163,
+   "duree_ms": 58
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 267,
+   "duree_ms": 116
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 406,
+   "duree_ms": 140
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 580,
+   "duree_ms": 314
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 929,
+   "duree_ms": 93
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 1068,
+   "duree_ms": 81
+  },
+  {
+   "texte": "n'a",
+   "debut_ms": 1207,
+   "duree_ms": 70
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 1335,
+   "duree_ms": 128
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1521,
+   "duree_ms": 279
+  },
+  {
+   "texte": "poussé",
+   "debut_ms": 1823,
+   "duree_ms": 453
+  },
+  {
+   "texte": "On",
+   "debut_ms": 2438,
+   "duree_ms": 116
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 2589,
+   "duree_ms": 279
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 2891,
+   "duree_ms": 267
+  },
+  {
+   "texte": "par",
+   "debut_ms": 3181,
+   "duree_ms": 116
+  },
+  {
+   "texte": "préparer",
+   "debut_ms": 3332,
+   "duree_ms": 418
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3773,
+   "duree_ms": 70
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3924,
+   "duree_ms": 674
+  }
+ ]
+}

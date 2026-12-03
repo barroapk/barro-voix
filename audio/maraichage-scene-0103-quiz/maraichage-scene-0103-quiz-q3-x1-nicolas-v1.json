@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q3-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "En retournant, on mélange, et l'air entre au cœur du tas.",
+ "texte_prononce": "En retournant, on mélange, et l'air entre au cœur du tas.",
+ "substitutions": [],
+ "duree_ms": 3694,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 0,
+   "duree_ms": 139
+  },
+  {
+   "texte": "retournant",
+   "debut_ms": 174,
+   "duree_ms": 592
+  },
+  {
+   "texte": "on",
+   "debut_ms": 813,
+   "duree_ms": 127
+  },
+  {
+   "texte": "mélange",
+   "debut_ms": 975,
+   "duree_ms": 546
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1579,
+   "duree_ms": 139
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 1753,
+   "duree_ms": 186
+  },
+  {
+   "texte": "entre",
+   "debut_ms": 1985,
+   "duree_ms": 233
+  },
+  {
+   "texte": "au",
+   "debut_ms": 2241,
+   "duree_ms": 139
+  },
+  {
+   "texte": "cœur",
+   "debut_ms": 2415,
+   "duree_ms": 220
+  },
+  {
+   "texte": "du",
+   "debut_ms": 2682,
+   "duree_ms": 93
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 2821,
+   "duree_ms": 523
+  }
+ ]
+}

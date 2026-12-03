@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0105-questions",
+ "segment": "qb-r1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "La laitue passe souvent aussi par la pépinière. Le gombo et le haricot, eux, se sèment directement dans la planche.",
+ "texte_prononce": "La laitue passe souvent aussi par la pépinière. Le gombo et le haricot, eux, se sèment directement dans la planche.",
+ "substitutions": [],
+ "duree_ms": 6619,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 0,
+   "duree_ms": 186
+  },
+  {
+   "texte": "laitue",
+   "debut_ms": 232,
+   "duree_ms": 290
+  },
+  {
+   "texte": "passe",
+   "debut_ms": 557,
+   "duree_ms": 221
+  },
+  {
+   "texte": "souvent",
+   "debut_ms": 801,
+   "duree_ms": 325
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 1149,
+   "duree_ms": 209
+  },
+  {
+   "texte": "par",
+   "debut_ms": 1405,
+   "duree_ms": 104
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1533,
+   "duree_ms": 58
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 1637,
+   "duree_ms": 685
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2450,
+   "duree_ms": 127
+  },
+  {
+   "texte": "gombo",
+   "debut_ms": 2624,
+   "duree_ms": 383
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3065,
+   "duree_ms": 46
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3135,
+   "duree_ms": 46
+  },
+  {
+   "texte": "haricot",
+   "debut_ms": 3262,
+   "duree_ms": 616
+  },
+  {
+   "texte": "eux",
+   "debut_ms": 3913,
+   "duree_ms": 243
+  },
+  {
+   "texte": "se",
+   "debut_ms": 4180,
+   "duree_ms": 127
+  },
+  {
+   "texte": "sèment",
+   "debut_ms": 4365,
+   "duree_ms": 279
+  },
+  {
+   "texte": "directement",
+   "debut_ms": 4667,
+   "duree_ms": 604
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5294,
+   "duree_ms": 105
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5422,
+   "duree_ms": 58
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 5526,
+   "duree_ms": 743
+  }
+ ]
+}

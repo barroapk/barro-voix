@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0102-questions",
+ "segment": "qc-r2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Visite toujours le terrain avant d'accepter, avec les trois règles en tête.",
+ "texte_prononce": "Visite toujours le terrain avant d'accepter, avec les trois règles en tête.",
+ "substitutions": [],
+ "duree_ms": 4251,
+ "reperes": [
+  {
+   "texte": "Visite",
+   "debut_ms": 0,
+   "duree_ms": 395
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 418,
+   "duree_ms": 290
+  },
+  {
+   "texte": "le",
+   "debut_ms": 731,
+   "duree_ms": 70
+  },
+  {
+   "texte": "terrain",
+   "debut_ms": 859,
+   "duree_ms": 314
+  },
+  {
+   "texte": "avant",
+   "debut_ms": 1196,
+   "duree_ms": 197
+  },
+  {
+   "texte": "d'accepter",
+   "debut_ms": 1416,
+   "duree_ms": 662
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2241,
+   "duree_ms": 278
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2577,
+   "duree_ms": 82
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 2682,
+   "duree_ms": 186
+  },
+  {
+   "texte": "règles",
+   "debut_ms": 2891,
+   "duree_ms": 279
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3204,
+   "duree_ms": 70
+  },
+  {
+   "texte": "tête",
+   "debut_ms": 3320,
+   "duree_ms": 581
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Aujourd'hui, nous préparons les planches. Une planche de culture, c'est une bande de terre bien travaillée, entourée d'allées, où l'on sème et où l'on plante.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, nous préparons les planches. Une planche de culture, c'est une bande de terre bien travaillée, entourée d'allées, où l'on sème et où l'on plante.",
+ "substitutions": [],
+ "duree_ms": 8895,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 0,
+   "duree_ms": 476
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 615,
+   "duree_ms": 523
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 1161,
+   "duree_ms": 116
+  },
+  {
+   "texte": "préparons",
+   "debut_ms": 1300,
+   "duree_ms": 395
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1730,
+   "duree_ms": 93
+  },
+  {
+   "texte": "planches",
+   "debut_ms": 1846,
+   "duree_ms": 499
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 2496,
+   "duree_ms": 174
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 2694,
+   "duree_ms": 232
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2949,
+   "duree_ms": 58
+  },
+  {
+   "texte": "culture",
+   "debut_ms": 3053,
+   "duree_ms": 685
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 3982,
+   "duree_ms": 174
+  },
+  {
+   "texte": "une",
+   "debut_ms": 4249,
+   "duree_ms": 82
+  },
+  {
+   "texte": "bande",
+   "debut_ms": 4365,
+   "duree_ms": 209
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4598,
+   "duree_ms": 81
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 4737,
+   "duree_ms": 313
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 5085,
+   "duree_ms": 198
+  },
+  {
+   "texte": "travaillée",
+   "debut_ms": 5317,
+   "duree_ms": 476
+  },
+  {
+   "texte": "entourée",
+   "debut_ms": 5817,
+   "duree_ms": 348
+  },
+  {
+   "texte": "d'allées",
+   "debut_ms": 6188,
+   "duree_ms": 430
+  },
+  {
+   "texte": "où",
+   "debut_ms": 6734,
+   "duree_ms": 162
+  },
+  {
+   "texte": "l'on",
+   "debut_ms": 6931,
+   "duree_ms": 116
+  },
+  {
+   "texte": "sème",
+   "debut_ms": 7105,
+   "duree_ms": 302
+  },
+  {
+   "texte": "et",
+   "debut_ms": 7477,
+   "duree_ms": 139
+  },
+  {
+   "texte": "où",
+   "debut_ms": 7651,
+   "duree_ms": 70
+  },
+  {
+   "texte": "l'on",
+   "debut_ms": 7767,
+   "duree_ms": 105
+  },
+  {
+   "texte": "plante",
+   "debut_ms": 7930,
+   "duree_ms": 615
+  }
+ ]
+}

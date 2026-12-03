@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q3-e1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Combien de temps la tomate reste-t-elle en pépinière ?",
+ "texte_prononce": "Combien de temps la tomate reste-t-elle en pépinière ?",
+ "substitutions": [],
+ "duree_ms": 3183,
+ "reperes": [
+  {
+   "texte": "Combien",
+   "debut_ms": 0,
+   "duree_ms": 464
+  },
+  {
+   "texte": "de",
+   "debut_ms": 511,
+   "duree_ms": 69
+  },
+  {
+   "texte": "temps",
+   "debut_ms": 639,
+   "duree_ms": 162
+  },
+  {
+   "texte": "la",
+   "debut_ms": 824,
+   "duree_ms": 70
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 952,
+   "duree_ms": 395
+  },
+  {
+   "texte": "reste-t-elle",
+   "debut_ms": 1393,
+   "duree_ms": 511
+  },
+  {
+   "texte": "en",
+   "debut_ms": 1927,
+   "duree_ms": 47
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 2020,
+   "duree_ms": 581
+  }
+ ]
+}

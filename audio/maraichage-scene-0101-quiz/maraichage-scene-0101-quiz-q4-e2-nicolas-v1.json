@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q4-e2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Dans quel ordre se fait le travail au jardin ?",
+ "texte_prononce": "Dans quel ordre se fait le travail au jardin ?",
+ "substitutions": [],
+ "duree_ms": 2486,
+ "reperes": [
+  {
+   "texte": "Dans",
+   "debut_ms": 0,
+   "duree_ms": 197
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 232,
+   "duree_ms": 151
+  },
+  {
+   "texte": "ordre",
+   "debut_ms": 453,
+   "duree_ms": 197
+  },
+  {
+   "texte": "se",
+   "debut_ms": 697,
+   "duree_ms": 69
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 824,
+   "duree_ms": 116
+  },
+  {
+   "texte": "le",
+   "debut_ms": 964,
+   "duree_ms": 58
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 1068,
+   "duree_ms": 348
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1440,
+   "duree_ms": 46
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1533,
+   "duree_ms": 301
+  }
+ ]
+}

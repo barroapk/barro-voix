@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q1-n2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Un champ de mil se sème directement. La pépinière est un petit coin protégé pour les plants fragiles.",
+ "texte_prononce": "Un champ de mil se sème directement. La pépinière est un petit coin protégé pour les plants fragiles.",
+ "substitutions": [],
+ "duree_ms": 5744,
+ "reperes": [
+  {
+   "texte": "Un",
+   "debut_ms": 0,
+   "duree_ms": 139
+  },
+  {
+   "texte": "champ",
+   "debut_ms": 163,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 360,
+   "duree_ms": 70
+  },
+  {
+   "texte": "mil",
+   "debut_ms": 488,
+   "duree_ms": 220
+  },
+  {
+   "texte": "se",
+   "debut_ms": 836,
+   "duree_ms": 139
+  },
+  {
+   "texte": "sème",
+   "debut_ms": 1033,
+   "duree_ms": 209
+  },
+  {
+   "texte": "directement",
+   "debut_ms": 1265,
+   "duree_ms": 709
+  },
+  {
+   "texte": "La",
+   "debut_ms": 2159,
+   "duree_ms": 140
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 2357,
+   "duree_ms": 650
+  },
+  {
+   "texte": "est",
+   "debut_ms": 3030,
+   "duree_ms": 70
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3193,
+   "duree_ms": 46
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 3274,
+   "duree_ms": 267
+  },
+  {
+   "texte": "coin",
+   "debut_ms": 3564,
+   "duree_ms": 186
+  },
+  {
+   "texte": "protégé",
+   "debut_ms": 3796,
+   "duree_ms": 500
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 4354,
+   "duree_ms": 104
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4505,
+   "duree_ms": 93
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 4621,
+   "duree_ms": 220
+  },
+  {
+   "texte": "fragiles",
+   "debut_ms": 4865,
+   "duree_ms": 529
+  }
+ ]
+}

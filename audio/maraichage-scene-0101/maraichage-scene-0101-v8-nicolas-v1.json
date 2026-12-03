@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v8",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Regarde Awa. L'an passé, elle a commencé avec un petit jardin derrière sa maison.",
+ "texte_prononce": "Regarde Awa. L'an passé, elle a commencé avec un petit jardin derrière sa maison.",
+ "substitutions": [],
+ "duree_ms": 4948,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 0,
+   "duree_ms": 430
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 453,
+   "duree_ms": 348
+  },
+  {
+   "texte": "L'an",
+   "debut_ms": 975,
+   "duree_ms": 151
+  },
+  {
+   "texte": "passé",
+   "debut_ms": 1184,
+   "duree_ms": 453
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1672,
+   "duree_ms": 162
+  },
+  {
+   "texte": "a",
+   "debut_ms": 1858,
+   "duree_ms": 23
+  },
+  {
+   "texte": "commencé",
+   "debut_ms": 1950,
+   "duree_ms": 465
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2450,
+   "duree_ms": 220
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2786,
+   "duree_ms": 47
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 2891,
+   "duree_ms": 255
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 3181,
+   "duree_ms": 325
+  },
+  {
+   "texte": "derrière",
+   "debut_ms": 3553,
+   "duree_ms": 313
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 3889,
+   "duree_ms": 93
+  },
+  {
+   "texte": "maison",
+   "debut_ms": 4040,
+   "duree_ms": 558
+  }
+ ]
+}

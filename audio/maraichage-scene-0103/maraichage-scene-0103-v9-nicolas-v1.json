@@ -1,0 +1,97 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v9",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Voici la recette au tableau. Retiens bien les trois gestes : des couches, de l'eau, et de l'air.",
+ "texte_prononce": "Voici la recette au tableau. Retiens bien les trois gestes : des couches, de l'eau, et de l'air.",
+ "substitutions": [],
+ "duree_ms": 5366,
+ "reperes": [
+  {
+   "texte": "Voici",
+   "debut_ms": 0,
+   "duree_ms": 313
+  },
+  {
+   "texte": "la",
+   "debut_ms": 372,
+   "duree_ms": 46
+  },
+  {
+   "texte": "recette",
+   "debut_ms": 476,
+   "duree_ms": 313
+  },
+  {
+   "texte": "au",
+   "debut_ms": 813,
+   "duree_ms": 46
+  },
+  {
+   "texte": "tableau",
+   "debut_ms": 894,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Retiens",
+   "debut_ms": 1591,
+   "duree_ms": 325
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1939,
+   "duree_ms": 174
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2136,
+   "duree_ms": 82
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 2241,
+   "duree_ms": 174
+  },
+  {
+   "texte": "gestes",
+   "debut_ms": 2438,
+   "duree_ms": 360
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3053,
+   "duree_ms": 128
+  },
+  {
+   "texte": "couches",
+   "debut_ms": 3204,
+   "duree_ms": 395
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3692,
+   "duree_ms": 104
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 3855,
+   "duree_ms": 301
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4191,
+   "duree_ms": 128
+  },
+  {
+   "texte": "de",
+   "debut_ms": 4354,
+   "duree_ms": 58
+  },
+  {
+   "texte": "l'air",
+   "debut_ms": 4458,
+   "duree_ms": 558
+  }
+ ]
+}

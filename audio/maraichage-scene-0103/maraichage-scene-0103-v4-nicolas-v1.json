@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0103",
+ "segment": "v4",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Ajoute du fumier de chèvre, de mouton ou de poule, et un peu de vieille terre.",
+ "texte_prononce": "Ajoute du fumier de chèvre, de mouton ou de poule, et un peu de vieille terre.",
+ "substitutions": [],
+ "duree_ms": 4669,
+ "reperes": [
+  {
+   "texte": "Ajoute",
+   "debut_ms": 0,
+   "duree_ms": 337
+  },
+  {
+   "texte": "du",
+   "debut_ms": 360,
+   "duree_ms": 81
+  },
+  {
+   "texte": "fumier",
+   "debut_ms": 488,
+   "duree_ms": 267
+  },
+  {
+   "texte": "de",
+   "debut_ms": 801,
+   "duree_ms": 70
+  },
+  {
+   "texte": "chèvre",
+   "debut_ms": 906,
+   "duree_ms": 418
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1533,
+   "duree_ms": 104
+  },
+  {
+   "texte": "mouton",
+   "debut_ms": 1695,
+   "duree_ms": 302
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 2043,
+   "duree_ms": 140
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2229,
+   "duree_ms": 70
+  },
+  {
+   "texte": "poule",
+   "debut_ms": 2357,
+   "duree_ms": 360
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2868,
+   "duree_ms": 116
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3053,
+   "duree_ms": 47
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3146,
+   "duree_ms": 105
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3274,
+   "duree_ms": 58
+  },
+  {
+   "texte": "vieille",
+   "debut_ms": 3379,
+   "duree_ms": 243
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3738,
+   "duree_ms": 581
+  }
+ ]
+}

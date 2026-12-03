@@ -1,0 +1,22 @@
+{
+ "scene": "maraichage-scene-0104-questions",
+ "segment": "b1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Bonne question !",
+ "texte_prononce": "Bonne question !",
+ "substitutions": [],
+ "duree_ms": 1418,
+ "reperes": [
+  {
+   "texte": "Bonne",
+   "debut_ms": 0,
+   "duree_ms": 279
+  },
+  {
+   "texte": "question",
+   "debut_ms": 313,
+   "duree_ms": 465
+  }
+ ]
+}

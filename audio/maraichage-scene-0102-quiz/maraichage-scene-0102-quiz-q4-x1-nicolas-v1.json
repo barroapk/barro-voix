@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q4-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une chèvre peut détruire une planche entière en quelques minutes.",
+ "texte_prononce": "Une chèvre peut détruire une planche entière en quelques minutes.",
+ "substitutions": [],
+ "duree_ms": 3740,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "chèvre",
+   "debut_ms": 197,
+   "duree_ms": 349
+  },
+  {
+   "texte": "peut",
+   "debut_ms": 592,
+   "duree_ms": 116
+  },
+  {
+   "texte": "détruire",
+   "debut_ms": 731,
+   "duree_ms": 360
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1115,
+   "duree_ms": 81
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1219,
+   "duree_ms": 267
+  },
+  {
+   "texte": "entière",
+   "debut_ms": 1533,
+   "duree_ms": 661
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2218,
+   "duree_ms": 150
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 2426,
+   "duree_ms": 291
+  },
+  {
+   "texte": "minutes",
+   "debut_ms": 2740,
+   "duree_ms": 650
+  }
+ ]
+}

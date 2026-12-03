@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v6",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Si elle colle comme de la pâte, elle est trop lourde : l'eau y reste, et les racines pourrissent. Il faudra l'enrichir, nous verrons comment.",
+ "texte_prononce": "Si elle colle comme de la pâte, elle est trop lourde : l'eau y reste, et les racines pourrissent. Il faudra l'enrichir, nous verrons comment.",
+ "substitutions": [],
+ "duree_ms": 7316,
+ "reperes": [
+  {
+   "texte": "Si",
+   "debut_ms": 0,
+   "duree_ms": 186
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 232,
+   "duree_ms": 116
+  },
+  {
+   "texte": "colle",
+   "debut_ms": 383,
+   "duree_ms": 244
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 662,
+   "duree_ms": 162
+  },
+  {
+   "texte": "de",
+   "debut_ms": 848,
+   "duree_ms": 58
+  },
+  {
+   "texte": "la",
+   "debut_ms": 952,
+   "duree_ms": 58
+  },
+  {
+   "texte": "pâte",
+   "debut_ms": 1080,
+   "duree_ms": 313
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 1428,
+   "duree_ms": 163
+  },
+  {
+   "texte": "est",
+   "debut_ms": 1614,
+   "duree_ms": 69
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 1718,
+   "duree_ms": 174
+  },
+  {
+   "texte": "lourde",
+   "debut_ms": 1916,
+   "duree_ms": 313
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2577,
+   "duree_ms": 198
+  },
+  {
+   "texte": "y",
+   "debut_ms": 2821,
+   "duree_ms": 35
+  },
+  {
+   "texte": "reste",
+   "debut_ms": 2926,
+   "duree_ms": 418
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3437,
+   "duree_ms": 104
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3564,
+   "duree_ms": 82
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 3669,
+   "duree_ms": 394
+  },
+  {
+   "texte": "pourrissent",
+   "debut_ms": 4087,
+   "duree_ms": 592
+  },
+  {
+   "texte": "Il",
+   "debut_ms": 4853,
+   "duree_ms": 104
+  },
+  {
+   "texte": "faudra",
+   "debut_ms": 5016,
+   "duree_ms": 243
+  },
+  {
+   "texte": "l'enrichir",
+   "debut_ms": 5294,
+   "duree_ms": 627
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 6037,
+   "duree_ms": 151
+  },
+  {
+   "texte": "verrons",
+   "debut_ms": 6211,
+   "duree_ms": 244
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 6478,
+   "duree_ms": 488
+  }
+ ]
+}

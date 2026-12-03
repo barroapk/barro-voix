@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v6",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le travail suit toujours le même cycle, comme une roue qui tourne. D'abord, on prépare la terre. Ensuite, on sème et on fait pousser les jeunes plants.",
+ "texte_prononce": "Le travail suit toujours le même cycle, comme une roue qui tourne. D'abord, on prépare la terre. Ensuite, on sème et on fait pousser les jeunes plants.",
+ "substitutions": [],
+ "duree_ms": 8152,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 139
+  },
+  {
+   "texte": "travail",
+   "debut_ms": 186,
+   "duree_ms": 336
+  },
+  {
+   "texte": "suit",
+   "debut_ms": 557,
+   "duree_ms": 163
+  },
+  {
+   "texte": "toujours",
+   "debut_ms": 743,
+   "duree_ms": 290
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1057,
+   "duree_ms": 58
+  },
+  {
+   "texte": "même",
+   "debut_ms": 1161,
+   "duree_ms": 174
+  },
+  {
+   "texte": "cycle",
+   "debut_ms": 1358,
+   "duree_ms": 360
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1741,
+   "duree_ms": 175
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1939,
+   "duree_ms": 93
+  },
+  {
+   "texte": "roue",
+   "debut_ms": 2067,
+   "duree_ms": 127
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 2218,
+   "duree_ms": 104
+  },
+  {
+   "texte": "tourne",
+   "debut_ms": 2368,
+   "duree_ms": 465
+  },
+  {
+   "texte": "D'abord",
+   "debut_ms": 3007,
+   "duree_ms": 569
+  },
+  {
+   "texte": "on",
+   "debut_ms": 3692,
+   "duree_ms": 93
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 3831,
+   "duree_ms": 314
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4168,
+   "duree_ms": 70
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 4307,
+   "duree_ms": 407
+  },
+  {
+   "texte": "Ensuite",
+   "debut_ms": 4830,
+   "duree_ms": 592
+  },
+  {
+   "texte": "on",
+   "debut_ms": 5480,
+   "duree_ms": 128
+  },
+  {
+   "texte": "sème",
+   "debut_ms": 5677,
+   "duree_ms": 360
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6153,
+   "duree_ms": 163
+  },
+  {
+   "texte": "on",
+   "debut_ms": 6362,
+   "duree_ms": 58
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 6467,
+   "duree_ms": 116
+  },
+  {
+   "texte": "pousser",
+   "debut_ms": 6606,
+   "duree_ms": 290
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6931,
+   "duree_ms": 93
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 7047,
+   "duree_ms": 221
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 7291,
+   "duree_ms": 511
+  }
+ ]
+}

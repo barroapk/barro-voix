@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q2-e1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Comment doit être l'humidité du tas ?",
+ "texte_prononce": "Comment doit être l'humidité du tas ?",
+ "substitutions": [],
+ "duree_ms": 2486,
+ "reperes": [
+  {
+   "texte": "Comment",
+   "debut_ms": 0,
+   "duree_ms": 395
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 430,
+   "duree_ms": 150
+  },
+  {
+   "texte": "être",
+   "debut_ms": 697,
+   "duree_ms": 209
+  },
+  {
+   "texte": "l'humidité",
+   "debut_ms": 940,
+   "duree_ms": 476
+  },
+  {
+   "texte": "du",
+   "debut_ms": 1463,
+   "duree_ms": 93
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 1614,
+   "duree_ms": 197
+  }
+ ]
+}

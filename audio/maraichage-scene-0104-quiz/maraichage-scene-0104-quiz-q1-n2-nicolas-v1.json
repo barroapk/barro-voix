@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q1-n2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Trop étroit : tu perds beaucoup de place dans les allées.",
+ "texte_prononce": "Trop étroit : tu perds beaucoup de place dans les allées.",
+ "substitutions": [],
+ "duree_ms": 3229,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 0,
+   "duree_ms": 395
+  },
+  {
+   "texte": "étroit",
+   "debut_ms": 499,
+   "duree_ms": 383
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1033,
+   "duree_ms": 128
+  },
+  {
+   "texte": "perds",
+   "debut_ms": 1207,
+   "duree_ms": 198
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1428,
+   "duree_ms": 244
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1707,
+   "duree_ms": 58
+  },
+  {
+   "texte": "place",
+   "debut_ms": 1811,
+   "duree_ms": 232
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 2067,
+   "duree_ms": 104
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2194,
+   "duree_ms": 105
+  },
+  {
+   "texte": "allées",
+   "debut_ms": 2380,
+   "duree_ms": 499
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q4-x2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "On l'étale, puis on le mélange à la terre ameublie.",
+ "texte_prononce": "On l'étale, puis on le mélange à la terre ameublie.",
+ "substitutions": [],
+ "duree_ms": 3090,
+ "reperes": [
+  {
+   "texte": "On",
+   "debut_ms": 0,
+   "duree_ms": 128
+  },
+  {
+   "texte": "l'étale",
+   "debut_ms": 163,
+   "duree_ms": 394
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 580,
+   "duree_ms": 175
+  },
+  {
+   "texte": "on",
+   "debut_ms": 813,
+   "duree_ms": 81
+  },
+  {
+   "texte": "le",
+   "debut_ms": 929,
+   "duree_ms": 58
+  },
+  {
+   "texte": "mélange",
+   "debut_ms": 1033,
+   "duree_ms": 523
+  },
+  {
+   "texte": "à",
+   "debut_ms": 1614,
+   "duree_ms": 46
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1741,
+   "duree_ms": 70
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1869,
+   "duree_ms": 209
+  },
+  {
+   "texte": "ameublie",
+   "debut_ms": 2101,
+   "duree_ms": 639
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q2-e2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le tas de compost doit être humide comment ?",
+ "texte_prononce": "Le tas de compost doit être humide comment ?",
+ "substitutions": [],
+ "duree_ms": 2672,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 151
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 197,
+   "duree_ms": 116
+  },
+  {
+   "texte": "de",
+   "debut_ms": 337,
+   "duree_ms": 58
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 441,
+   "duree_ms": 372
+  },
+  {
+   "texte": "doit",
+   "debut_ms": 848,
+   "duree_ms": 162
+  },
+  {
+   "texte": "être",
+   "debut_ms": 1080,
+   "duree_ms": 162
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 1277,
+   "duree_ms": 360
+  },
+  {
+   "texte": "comment",
+   "debut_ms": 1672,
+   "duree_ms": 313
+  }
+ ]
+}

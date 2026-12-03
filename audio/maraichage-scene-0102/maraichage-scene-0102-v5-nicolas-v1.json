@@ -1,0 +1,137 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v5",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Troisième règle : une terre légère. Prends une poignée de terre humide et serre-la. Si elle s'émiette un peu quand tu ouvres la main, c'est bon.",
+ "texte_prononce": "Troisième règle : une terre légère. Prends une poignée de terre humide et serre-la. Si elle s'émiette un peu quand tu ouvres la main, c'est bon.",
+ "substitutions": [],
+ "duree_ms": 7595,
+ "reperes": [
+  {
+   "texte": "Troisième",
+   "debut_ms": 0,
+   "duree_ms": 418
+  },
+  {
+   "texte": "règle",
+   "debut_ms": 453,
+   "duree_ms": 325
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1033,
+   "duree_ms": 151
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 1207,
+   "duree_ms": 209
+  },
+  {
+   "texte": "légère",
+   "debut_ms": 1440,
+   "duree_ms": 534
+  },
+  {
+   "texte": "Prends",
+   "debut_ms": 2148,
+   "duree_ms": 278
+  },
+  {
+   "texte": "une",
+   "debut_ms": 2519,
+   "duree_ms": 82
+  },
+  {
+   "texte": "poignée",
+   "debut_ms": 2624,
+   "duree_ms": 290
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2937,
+   "duree_ms": 82
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3077,
+   "duree_ms": 197
+  },
+  {
+   "texte": "humide",
+   "debut_ms": 3297,
+   "duree_ms": 314
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3669,
+   "duree_ms": 104
+  },
+  {
+   "texte": "serre-la",
+   "debut_ms": 3808,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Si",
+   "debut_ms": 4540,
+   "duree_ms": 162
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 4748,
+   "duree_ms": 105
+  },
+  {
+   "texte": "s'émiette",
+   "debut_ms": 4888,
+   "duree_ms": 406
+  },
+  {
+   "texte": "un",
+   "debut_ms": 5317,
+   "duree_ms": 47
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 5422,
+   "duree_ms": 139
+  },
+  {
+   "texte": "quand",
+   "debut_ms": 5608,
+   "duree_ms": 127
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 5759,
+   "duree_ms": 116
+  },
+  {
+   "texte": "ouvres",
+   "debut_ms": 5909,
+   "duree_ms": 244
+  },
+  {
+   "texte": "la",
+   "debut_ms": 6177,
+   "duree_ms": 69
+  },
+  {
+   "texte": "main",
+   "debut_ms": 6304,
+   "duree_ms": 174
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 6653,
+   "duree_ms": 174
+  },
+  {
+   "texte": "bon",
+   "debut_ms": 6850,
+   "duree_ms": 395
+  }
+ ]
+}

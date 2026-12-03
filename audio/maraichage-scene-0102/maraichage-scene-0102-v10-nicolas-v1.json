@@ -1,0 +1,132 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v10",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Puis elle pense à la clôture. Une clôture solide, en grillage ou en branches épineuses, garde les chèvres et les poules hors du jardin.",
+ "texte_prononce": "Puis elle pense à la clôture. Une clôture solide, en grillage ou en branches épineuses, garde les chèvres et les poules hors du jardin.",
+ "substitutions": [],
+ "duree_ms": 7409,
+ "reperes": [
+  {
+   "texte": "Puis",
+   "debut_ms": 0,
+   "duree_ms": 221
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 244,
+   "duree_ms": 104
+  },
+  {
+   "texte": "pense",
+   "debut_ms": 383,
+   "duree_ms": 209
+  },
+  {
+   "texte": "à",
+   "debut_ms": 627,
+   "duree_ms": 23
+  },
+  {
+   "texte": "la",
+   "debut_ms": 685,
+   "duree_ms": 46
+  },
+  {
+   "texte": "clôture",
+   "debut_ms": 778,
+   "duree_ms": 580
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 1509,
+   "duree_ms": 151
+  },
+  {
+   "texte": "clôture",
+   "debut_ms": 1683,
+   "duree_ms": 360
+  },
+  {
+   "texte": "solide",
+   "debut_ms": 2067,
+   "duree_ms": 418
+  },
+  {
+   "texte": "en",
+   "debut_ms": 2635,
+   "duree_ms": 140
+  },
+  {
+   "texte": "grillage",
+   "debut_ms": 2833,
+   "duree_ms": 499
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 3355,
+   "duree_ms": 47
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3460,
+   "duree_ms": 46
+  },
+  {
+   "texte": "branches",
+   "debut_ms": 3553,
+   "duree_ms": 348
+  },
+  {
+   "texte": "épineuses",
+   "debut_ms": 3959,
+   "duree_ms": 581
+  },
+  {
+   "texte": "garde",
+   "debut_ms": 4783,
+   "duree_ms": 256
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5085,
+   "duree_ms": 93
+  },
+  {
+   "texte": "chèvres",
+   "debut_ms": 5201,
+   "duree_ms": 302
+  },
+  {
+   "texte": "et",
+   "debut_ms": 5561,
+   "duree_ms": 47
+  },
+  {
+   "texte": "les",
+   "debut_ms": 5642,
+   "duree_ms": 93
+  },
+  {
+   "texte": "poules",
+   "debut_ms": 5770,
+   "duree_ms": 279
+  },
+  {
+   "texte": "hors",
+   "debut_ms": 6072,
+   "duree_ms": 244
+  },
+  {
+   "texte": "du",
+   "debut_ms": 6339,
+   "duree_ms": 70
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 6455,
+   "duree_ms": 604
+  }
+ ]
+}

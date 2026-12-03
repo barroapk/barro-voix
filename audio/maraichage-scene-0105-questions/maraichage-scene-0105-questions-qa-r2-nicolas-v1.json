@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0105-questions",
+ "segment": "qa-r2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une bonne semence coûte un peu plus cher, mais elle lève mieux : tu gagnes au final.",
+ "texte_prononce": "Une bonne semence coûte un peu plus cher, mais elle lève mieux : tu gagnes au final.",
+ "substitutions": [],
+ "duree_ms": 4994,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 221
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 255,
+   "duree_ms": 221
+  },
+  {
+   "texte": "semence",
+   "debut_ms": 499,
+   "duree_ms": 453
+  },
+  {
+   "texte": "coûte",
+   "debut_ms": 975,
+   "duree_ms": 198
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1196,
+   "duree_ms": 46
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1277,
+   "duree_ms": 105
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1416,
+   "duree_ms": 163
+  },
+  {
+   "texte": "cher",
+   "debut_ms": 1602,
+   "duree_ms": 314
+  },
+  {
+   "texte": "mais",
+   "debut_ms": 1950,
+   "duree_ms": 221
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2252,
+   "duree_ms": 209
+  },
+  {
+   "texte": "lève",
+   "debut_ms": 2485,
+   "duree_ms": 313
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 2856,
+   "duree_ms": 244
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 3402,
+   "duree_ms": 127
+  },
+  {
+   "texte": "gagnes",
+   "debut_ms": 3587,
+   "duree_ms": 233
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3866,
+   "duree_ms": 47
+  },
+  {
+   "texte": "final",
+   "debut_ms": 3947,
+   "duree_ms": 697
+  }
+ ]
+}

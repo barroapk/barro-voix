@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0102",
+ "segment": "v7",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Évite aussi les creux où l'eau stagne après la pluie, et les terrains au bord d'une route poussiéreuse.",
+ "texte_prononce": "Évite aussi les creux où l'eau stagne après la pluie, et les terrains au bord d'une route poussiéreuse.",
+ "substitutions": [],
+ "duree_ms": 6062,
+ "reperes": [
+  {
+   "texte": "Évite",
+   "debut_ms": 0,
+   "duree_ms": 372
+  },
+  {
+   "texte": "aussi",
+   "debut_ms": 395,
+   "duree_ms": 197
+  },
+  {
+   "texte": "les",
+   "debut_ms": 650,
+   "duree_ms": 105
+  },
+  {
+   "texte": "creux",
+   "debut_ms": 778,
+   "duree_ms": 279
+  },
+  {
+   "texte": "où",
+   "debut_ms": 1265,
+   "duree_ms": 186
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 1498,
+   "duree_ms": 127
+  },
+  {
+   "texte": "stagne",
+   "debut_ms": 1660,
+   "duree_ms": 511
+  },
+  {
+   "texte": "après",
+   "debut_ms": 2241,
+   "duree_ms": 348
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2612,
+   "duree_ms": 70
+  },
+  {
+   "texte": "pluie",
+   "debut_ms": 2740,
+   "duree_ms": 348
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3297,
+   "duree_ms": 116
+  },
+  {
+   "texte": "les",
+   "debut_ms": 3448,
+   "duree_ms": 93
+  },
+  {
+   "texte": "terrains",
+   "debut_ms": 3576,
+   "duree_ms": 325
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3924,
+   "duree_ms": 58
+  },
+  {
+   "texte": "bord",
+   "debut_ms": 4052,
+   "duree_ms": 255
+  },
+  {
+   "texte": "d'une",
+   "debut_ms": 4331,
+   "duree_ms": 150
+  },
+  {
+   "texte": "route",
+   "debut_ms": 4505,
+   "duree_ms": 243
+  },
+  {
+   "texte": "poussiéreuse",
+   "debut_ms": 4783,
+   "duree_ms": 929
+  }
+ ]
+}

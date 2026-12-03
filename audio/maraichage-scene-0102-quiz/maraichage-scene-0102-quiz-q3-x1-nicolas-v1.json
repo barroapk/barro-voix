@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q3-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une bonne terre se tient un peu, puis s'émiette.",
+ "texte_prononce": "Une bonne terre se tient un peu, puis s'émiette.",
+ "substitutions": [],
+ "duree_ms": 2709,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "bonne",
+   "debut_ms": 197,
+   "duree_ms": 221
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 453,
+   "duree_ms": 267
+  },
+  {
+   "texte": "se",
+   "debut_ms": 743,
+   "duree_ms": 116
+  },
+  {
+   "texte": "tient",
+   "debut_ms": 940,
+   "duree_ms": 267
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1254,
+   "duree_ms": 58
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 1358,
+   "duree_ms": 209
+  },
+  {
+   "texte": "puis",
+   "debut_ms": 1602,
+   "duree_ms": 174
+  },
+  {
+   "texte": "s'émiette",
+   "debut_ms": 1800,
+   "duree_ms": 559
+  }
+ ]
+}

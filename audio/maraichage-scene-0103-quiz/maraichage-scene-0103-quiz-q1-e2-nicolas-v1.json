@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q1-e2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Le compost, c'est quoi ?",
+ "texte_prononce": "Le compost, c'est quoi ?",
+ "substitutions": [],
+ "duree_ms": 1557,
+ "reperes": [
+  {
+   "texte": "Le",
+   "debut_ms": 0,
+   "duree_ms": 151
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 197,
+   "duree_ms": 349
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 569,
+   "duree_ms": 151
+  },
+  {
+   "texte": "quoi",
+   "debut_ms": 743,
+   "duree_ms": 209
+  }
+ ]
+}

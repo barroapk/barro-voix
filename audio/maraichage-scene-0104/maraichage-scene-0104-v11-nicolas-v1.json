@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v11",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, prépare une petite planche pour t'entraîner. Dans la prochaine leçon, nous ferons naître tes jeunes plants.",
+ "texte_prononce": "Avant la prochaine leçon, prépare une petite planche pour t'entraîner. Dans la prochaine leçon, nous ferons naître tes jeunes plants.",
+ "substitutions": [],
+ "duree_ms": 8619,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 0,
+   "duree_ms": 267
+  },
+  {
+   "texte": "la",
+   "debut_ms": 290,
+   "duree_ms": 58
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 406,
+   "duree_ms": 314
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 743,
+   "duree_ms": 383
+  },
+  {
+   "texte": "prépare",
+   "debut_ms": 1161,
+   "duree_ms": 337
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1521,
+   "duree_ms": 70
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 1614,
+   "duree_ms": 290
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 1927,
+   "duree_ms": 256
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 2206,
+   "duree_ms": 93
+  },
+  {
+   "texte": "t'entraîner",
+   "debut_ms": 2357,
+   "duree_ms": 545
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 3077,
+   "duree_ms": 139
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3239,
+   "duree_ms": 58
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 3355,
+   "duree_ms": 314
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 3692,
+   "duree_ms": 395
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 4203,
+   "duree_ms": 139
+  },
+  {
+   "texte": "ferons",
+   "debut_ms": 4365,
+   "duree_ms": 256
+  },
+  {
+   "texte": "naître",
+   "debut_ms": 4644,
+   "duree_ms": 267
+  },
+  {
+   "texte": "tes",
+   "debut_ms": 4957,
+   "duree_ms": 117
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 5097,
+   "duree_ms": 720
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 5840,
+   "duree_ms": 429
+  }
+ ]
+}

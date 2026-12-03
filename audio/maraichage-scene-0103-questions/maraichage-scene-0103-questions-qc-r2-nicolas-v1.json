@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0103-questions",
+ "segment": "qc-r2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Pour ne jamais en manquer, commence un nouveau tas chaque mois.",
+ "texte_prononce": "Pour ne jamais en manquer, commence un nouveau tas chaque mois.",
+ "substitutions": [],
+ "duree_ms": 3415,
+ "reperes": [
+  {
+   "texte": "Pour",
+   "debut_ms": 0,
+   "duree_ms": 209
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 255,
+   "duree_ms": 70
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 383,
+   "duree_ms": 267
+  },
+  {
+   "texte": "en",
+   "debut_ms": 708,
+   "duree_ms": 47
+  },
+  {
+   "texte": "manquer",
+   "debut_ms": 789,
+   "duree_ms": 488
+  },
+  {
+   "texte": "commence",
+   "debut_ms": 1335,
+   "duree_ms": 395
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1753,
+   "duree_ms": 47
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 1834,
+   "duree_ms": 244
+  },
+  {
+   "texte": "tas",
+   "debut_ms": 2136,
+   "duree_ms": 209
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2368,
+   "duree_ms": 267
+  },
+  {
+   "texte": "mois",
+   "debut_ms": 2659,
+   "duree_ms": 406
+  }
+ ]
+}

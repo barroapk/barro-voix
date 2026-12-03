@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v9",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Elle a choisi la tomate et l'oignon, ce que son marché achète le plus. Chaque samedi, elle vend ses légumes frais, et elle met une partie de l'argent de côté.",
+ "texte_prononce": "Elle a choisi la tomate et l'oignon, ce que son marché achète le plus. Chaque samedi, elle vend ses légumes frais, et elle met une partie de l'argent de côté.",
+ "substitutions": [],
+ "duree_ms": 8431,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 0,
+   "duree_ms": 197
+  },
+  {
+   "texte": "a",
+   "debut_ms": 221,
+   "duree_ms": 23
+  },
+  {
+   "texte": "choisi",
+   "debut_ms": 279,
+   "duree_ms": 267
+  },
+  {
+   "texte": "la",
+   "debut_ms": 604,
+   "duree_ms": 58
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 720,
+   "duree_ms": 383
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1149,
+   "duree_ms": 93
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 1289,
+   "duree_ms": 441
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1800,
+   "duree_ms": 104
+  },
+  {
+   "texte": "que",
+   "debut_ms": 1950,
+   "duree_ms": 93
+  },
+  {
+   "texte": "son",
+   "debut_ms": 2067,
+   "duree_ms": 116
+  },
+  {
+   "texte": "marché",
+   "debut_ms": 2218,
+   "duree_ms": 301
+  },
+  {
+   "texte": "achète",
+   "debut_ms": 2566,
+   "duree_ms": 313
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2914,
+   "duree_ms": 70
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 3042,
+   "duree_ms": 441
+  },
+  {
+   "texte": "Chaque",
+   "debut_ms": 3657,
+   "duree_ms": 256
+  },
+  {
+   "texte": "samedi",
+   "debut_ms": 3936,
+   "duree_ms": 487
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 4458,
+   "duree_ms": 186
+  },
+  {
+   "texte": "vend",
+   "debut_ms": 4667,
+   "duree_ms": 140
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 4841,
+   "duree_ms": 105
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 4981,
+   "duree_ms": 464
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 5596,
+   "duree_ms": 406
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6211,
+   "duree_ms": 128
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 6362,
+   "duree_ms": 105
+  },
+  {
+   "texte": "met",
+   "debut_ms": 6490,
+   "duree_ms": 104
+  },
+  {
+   "texte": "une",
+   "debut_ms": 6618,
+   "duree_ms": 104
+  },
+  {
+   "texte": "partie",
+   "debut_ms": 6745,
+   "duree_ms": 291
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7059,
+   "duree_ms": 58
+  },
+  {
+   "texte": "l'argent",
+   "debut_ms": 7163,
+   "duree_ms": 314
+  },
+  {
+   "texte": "de",
+   "debut_ms": 7500,
+   "duree_ms": 70
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 7616,
+   "duree_ms": 465
+  }
+ ]
+}

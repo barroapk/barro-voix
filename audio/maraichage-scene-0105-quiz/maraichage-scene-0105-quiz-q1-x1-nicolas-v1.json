@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q1-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Les graines de tomate, de chou ou d'oignon sont petites et fragiles.",
+ "texte_prononce": "Les graines de tomate, de chou ou d'oignon sont petites et fragiles.",
+ "substitutions": [],
+ "duree_ms": 3833,
+ "reperes": [
+  {
+   "texte": "Les",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "graines",
+   "debut_ms": 197,
+   "duree_ms": 233
+  },
+  {
+   "texte": "de",
+   "debut_ms": 453,
+   "duree_ms": 69
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 580,
+   "duree_ms": 430
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1033,
+   "duree_ms": 116
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 1196,
+   "duree_ms": 220
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1440,
+   "duree_ms": 46
+  },
+  {
+   "texte": "d'oignon",
+   "debut_ms": 1579,
+   "duree_ms": 383
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 2043,
+   "duree_ms": 163
+  },
+  {
+   "texte": "petites",
+   "debut_ms": 2241,
+   "duree_ms": 371
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2659,
+   "duree_ms": 116
+  },
+  {
+   "texte": "fragiles",
+   "debut_ms": 2810,
+   "duree_ms": 673
+  }
+ ]
+}

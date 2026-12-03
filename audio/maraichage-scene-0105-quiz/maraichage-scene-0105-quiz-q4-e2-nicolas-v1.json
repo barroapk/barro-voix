@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q4-e2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "À quel moment de la journée faut-il repiquer ?",
+ "texte_prononce": "À quel moment de la journée faut-il repiquer ?",
+ "substitutions": [],
+ "duree_ms": 2579,
+ "reperes": [
+  {
+   "texte": "À",
+   "debut_ms": 0,
+   "duree_ms": 93
+  },
+  {
+   "texte": "quel",
+   "debut_ms": 163,
+   "duree_ms": 127
+  },
+  {
+   "texte": "moment",
+   "debut_ms": 360,
+   "duree_ms": 255
+  },
+  {
+   "texte": "de",
+   "debut_ms": 650,
+   "duree_ms": 58
+  },
+  {
+   "texte": "la",
+   "debut_ms": 743,
+   "duree_ms": 58
+  },
+  {
+   "texte": "journée",
+   "debut_ms": 871,
+   "duree_ms": 267
+  },
+  {
+   "texte": "faut-il",
+   "debut_ms": 1173,
+   "duree_ms": 255
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 1486,
+   "duree_ms": 453
+  }
+ ]
+}

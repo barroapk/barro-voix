@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q1-n2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "La terre de route est pauvre et poussiéreuse. Le compost, ce sont des restes qui pourrissent et nourrissent la terre.",
+ "texte_prononce": "La terre de route est pauvre et poussiéreuse. Le compost, ce sont des restes qui pourrissent et nourrissent la terre.",
+ "substitutions": [],
+ "duree_ms": 6480,
+ "reperes": [
+  {
+   "texte": "La",
+   "debut_ms": 0,
+   "duree_ms": 163
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 209,
+   "duree_ms": 174
+  },
+  {
+   "texte": "de",
+   "debut_ms": 406,
+   "duree_ms": 58
+  },
+  {
+   "texte": "route",
+   "debut_ms": 499,
+   "duree_ms": 232
+  },
+  {
+   "texte": "est",
+   "debut_ms": 755,
+   "duree_ms": 69
+  },
+  {
+   "texte": "pauvre",
+   "debut_ms": 882,
+   "duree_ms": 442
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1405,
+   "duree_ms": 139
+  },
+  {
+   "texte": "poussiéreuse",
+   "debut_ms": 1579,
+   "duree_ms": 778
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 2519,
+   "duree_ms": 140
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 2705,
+   "duree_ms": 534
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 3274,
+   "duree_ms": 93
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 3425,
+   "duree_ms": 174
+  },
+  {
+   "texte": "des",
+   "debut_ms": 3622,
+   "duree_ms": 93
+  },
+  {
+   "texte": "restes",
+   "debut_ms": 3750,
+   "duree_ms": 360
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 4133,
+   "duree_ms": 116
+  },
+  {
+   "texte": "pourrissent",
+   "debut_ms": 4296,
+   "duree_ms": 464
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4841,
+   "duree_ms": 47
+  },
+  {
+   "texte": "nourrissent",
+   "debut_ms": 4934,
+   "duree_ms": 372
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5352,
+   "duree_ms": 81
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 5515,
+   "duree_ms": 615
+  }
+ ]
+}

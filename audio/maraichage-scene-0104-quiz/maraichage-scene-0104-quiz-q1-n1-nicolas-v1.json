@@ -1,0 +1,82 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q1-n1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Trop large : tu ne peux plus atteindre le milieu sans marcher sur la planche.",
+ "texte_prononce": "Trop large : tu ne peux plus atteindre le milieu sans marcher sur la planche.",
+ "substitutions": [],
+ "duree_ms": 4112,
+ "reperes": [
+  {
+   "texte": "Trop",
+   "debut_ms": 0,
+   "duree_ms": 279
+  },
+  {
+   "texte": "large",
+   "debut_ms": 313,
+   "duree_ms": 372
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1091,
+   "duree_ms": 128
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 1242,
+   "duree_ms": 58
+  },
+  {
+   "texte": "peux",
+   "debut_ms": 1324,
+   "duree_ms": 116
+  },
+  {
+   "texte": "plus",
+   "debut_ms": 1463,
+   "duree_ms": 139
+  },
+  {
+   "texte": "atteindre",
+   "debut_ms": 1637,
+   "duree_ms": 383
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2043,
+   "duree_ms": 58
+  },
+  {
+   "texte": "milieu",
+   "debut_ms": 2148,
+   "duree_ms": 290
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 2496,
+   "duree_ms": 128
+  },
+  {
+   "texte": "marcher",
+   "debut_ms": 2647,
+   "duree_ms": 267
+  },
+  {
+   "texte": "sur",
+   "debut_ms": 2949,
+   "duree_ms": 104
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3088,
+   "duree_ms": 70
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 3216,
+   "duree_ms": 546
+  }
+ ]
+}

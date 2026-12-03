@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q2-n1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "C'est beaucoup trop profond : la petite graine n'arrivera jamais à sortir.",
+ "texte_prononce": "C'est beaucoup trop profond : la petite graine n'arrivera jamais à sortir.",
+ "substitutions": [],
+ "duree_ms": 4901,
+ "reperes": [
+  {
+   "texte": "C'est",
+   "debut_ms": 0,
+   "duree_ms": 209
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 244,
+   "duree_ms": 302
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 569,
+   "duree_ms": 162
+  },
+  {
+   "texte": "profond",
+   "debut_ms": 755,
+   "duree_ms": 429
+  },
+  {
+   "texte": "la",
+   "debut_ms": 1533,
+   "duree_ms": 92
+  },
+  {
+   "texte": "petite",
+   "debut_ms": 1683,
+   "duree_ms": 326
+  },
+  {
+   "texte": "graine",
+   "debut_ms": 2032,
+   "duree_ms": 267
+  },
+  {
+   "texte": "n'arrivera",
+   "debut_ms": 2322,
+   "duree_ms": 546
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 3135,
+   "duree_ms": 383
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3564,
+   "duree_ms": 23
+  },
+  {
+   "texte": "sortir",
+   "debut_ms": 3646,
+   "duree_ms": 905
+  }
+ ]
+}

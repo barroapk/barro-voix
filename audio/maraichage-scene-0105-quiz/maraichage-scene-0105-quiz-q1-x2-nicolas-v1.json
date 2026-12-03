@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q1-x2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "En pépinière, elles sont semées serré, faciles à arroser et à protéger.",
+ "texte_prononce": "En pépinière, elles sont semées serré, faciles à arroser et à protéger.",
+ "substitutions": [],
+ "duree_ms": 4808,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 0,
+   "duree_ms": 116
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 163,
+   "duree_ms": 754
+  },
+  {
+   "texte": "elles",
+   "debut_ms": 1057,
+   "duree_ms": 174
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1254,
+   "duree_ms": 162
+  },
+  {
+   "texte": "semées",
+   "debut_ms": 1440,
+   "duree_ms": 278
+  },
+  {
+   "texte": "serré",
+   "debut_ms": 1753,
+   "duree_ms": 430
+  },
+  {
+   "texte": "faciles",
+   "debut_ms": 2229,
+   "duree_ms": 441
+  },
+  {
+   "texte": "à",
+   "debut_ms": 2752,
+   "duree_ms": 23
+  },
+  {
+   "texte": "arroser",
+   "debut_ms": 2798,
+   "duree_ms": 534
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3425,
+   "duree_ms": 151
+  },
+  {
+   "texte": "à",
+   "debut_ms": 3622,
+   "duree_ms": 24
+  },
+  {
+   "texte": "protéger",
+   "debut_ms": 3704,
+   "duree_ms": 754
+  }
+ ]
+}

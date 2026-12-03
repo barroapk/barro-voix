@@ -1,0 +1,87 @@
+{
+ "scene": "maraichage-scene-0103-quiz",
+ "segment": "q4-n1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Vert et frais, ce sont encore des herbes : le compost n'a pas commencé à mûrir.",
+ "texte_prononce": "Vert et frais, ce sont encore des herbes : le compost n'a pas commencé à mûrir.",
+ "substitutions": [],
+ "duree_ms": 5505,
+ "reperes": [
+  {
+   "texte": "Vert",
+   "debut_ms": 0,
+   "duree_ms": 406
+  },
+  {
+   "texte": "et",
+   "debut_ms": 488,
+   "duree_ms": 127
+  },
+  {
+   "texte": "frais",
+   "debut_ms": 673,
+   "duree_ms": 349
+  },
+  {
+   "texte": "ce",
+   "debut_ms": 1324,
+   "duree_ms": 104
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 1486,
+   "duree_ms": 163
+  },
+  {
+   "texte": "encore",
+   "debut_ms": 1707,
+   "duree_ms": 290
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2020,
+   "duree_ms": 151
+  },
+  {
+   "texte": "herbes",
+   "debut_ms": 2252,
+   "duree_ms": 383
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2868,
+   "duree_ms": 116
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 3030,
+   "duree_ms": 407
+  },
+  {
+   "texte": "n'a",
+   "debut_ms": 3518,
+   "duree_ms": 93
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 3669,
+   "duree_ms": 116
+  },
+  {
+   "texte": "commencé",
+   "debut_ms": 3820,
+   "duree_ms": 452
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4319,
+   "duree_ms": 23
+  },
+  {
+   "texte": "mûrir",
+   "debut_ms": 4400,
+   "duree_ms": 755
+  }
+ ]
+}

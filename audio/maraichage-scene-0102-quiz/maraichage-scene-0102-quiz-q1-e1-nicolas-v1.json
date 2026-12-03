@@ -1,0 +1,32 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q1-e1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Où placer son jardin ?",
+ "texte_prononce": "Où placer son jardin ?",
+ "substitutions": [],
+ "duree_ms": 1650,
+ "reperes": [
+  {
+   "texte": "Où",
+   "debut_ms": 0,
+   "duree_ms": 116
+  },
+  {
+   "texte": "placer",
+   "debut_ms": 163,
+   "duree_ms": 313
+  },
+  {
+   "texte": "son",
+   "debut_ms": 499,
+   "duree_ms": 128
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 685,
+   "duree_ms": 313
+  }
+ ]
+}

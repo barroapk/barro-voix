@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q3-x2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "L'air et l'eau entrent, et les racines s'enfoncent facilement.",
+ "texte_prononce": "L'air et l'eau entrent, et les racines s'enfoncent facilement.",
+ "substitutions": [],
+ "duree_ms": 3926,
+ "reperes": [
+  {
+   "texte": "L'air",
+   "debut_ms": 0,
+   "duree_ms": 348
+  },
+  {
+   "texte": "et",
+   "debut_ms": 441,
+   "duree_ms": 105
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 580,
+   "duree_ms": 186
+  },
+  {
+   "texte": "entrent",
+   "debut_ms": 848,
+   "duree_ms": 394
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1474,
+   "duree_ms": 128
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1637,
+   "duree_ms": 81
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 1753,
+   "duree_ms": 430
+  },
+  {
+   "texte": "s'enfoncent",
+   "debut_ms": 2206,
+   "duree_ms": 499
+  },
+  {
+   "texte": "facilement",
+   "debut_ms": 2798,
+   "duree_ms": 778
+  }
+ ]
+}

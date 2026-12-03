@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q3-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Avec peu de légumes, tu apprends bien chacun d'eux.",
+ "texte_prononce": "Avec peu de légumes, tu apprends bien chacun d'eux.",
+ "substitutions": [],
+ "duree_ms": 3136,
+ "reperes": [
+  {
+   "texte": "Avec",
+   "debut_ms": 0,
+   "duree_ms": 290
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 348,
+   "duree_ms": 93
+  },
+  {
+   "texte": "de",
+   "debut_ms": 476,
+   "duree_ms": 58
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 569,
+   "duree_ms": 522
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1277,
+   "duree_ms": 139
+  },
+  {
+   "texte": "apprends",
+   "debut_ms": 1474,
+   "duree_ms": 256
+  },
+  {
+   "texte": "bien",
+   "debut_ms": 1753,
+   "duree_ms": 186
+  },
+  {
+   "texte": "chacun",
+   "debut_ms": 1974,
+   "duree_ms": 325
+  },
+  {
+   "texte": "d'eux",
+   "debut_ms": 2345,
+   "duree_ms": 441
+  }
+ ]
+}

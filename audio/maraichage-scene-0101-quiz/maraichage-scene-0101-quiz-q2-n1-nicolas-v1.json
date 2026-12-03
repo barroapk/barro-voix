@@ -1,0 +1,102 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q2-n1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "En saison des pluies, beaucoup de gens cultivent : il y a plein de légumes, et les prix baissent.",
+ "texte_prononce": "En saison des pluies, beaucoup de gens cultivent : il y a plein de légumes, et les prix baissent.",
+ "substitutions": [],
+ "duree_ms": 5551,
+ "reperes": [
+  {
+   "texte": "En",
+   "debut_ms": 0,
+   "duree_ms": 116
+  },
+  {
+   "texte": "saison",
+   "debut_ms": 174,
+   "duree_ms": 256
+  },
+  {
+   "texte": "des",
+   "debut_ms": 476,
+   "duree_ms": 93
+  },
+  {
+   "texte": "pluies",
+   "debut_ms": 592,
+   "duree_ms": 314
+  },
+  {
+   "texte": "beaucoup",
+   "debut_ms": 1091,
+   "duree_ms": 267
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1393,
+   "duree_ms": 58
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 1498,
+   "duree_ms": 185
+  },
+  {
+   "texte": "cultivent",
+   "debut_ms": 1707,
+   "duree_ms": 661
+  },
+  {
+   "texte": "il",
+   "debut_ms": 2705,
+   "duree_ms": 116
+  },
+  {
+   "texte": "y",
+   "debut_ms": 2902,
+   "duree_ms": 24
+  },
+  {
+   "texte": "a",
+   "debut_ms": 2961,
+   "duree_ms": 23
+  },
+  {
+   "texte": "plein",
+   "debut_ms": 3030,
+   "duree_ms": 174
+  },
+  {
+   "texte": "de",
+   "debut_ms": 3239,
+   "duree_ms": 58
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 3344,
+   "duree_ms": 511
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4017,
+   "duree_ms": 116
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4168,
+   "duree_ms": 93
+  },
+  {
+   "texte": "prix",
+   "debut_ms": 4284,
+   "duree_ms": 186
+  },
+  {
+   "texte": "baissent",
+   "debut_ms": 4493,
+   "duree_ms": 708
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scene": "maraichage-scene-0105-questions",
+ "segment": "qc-r1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Souvent, ils sont trop serrés, ou ils manquent de lumière. Éclaircis un peu, et allège l'ombrière.",
+ "texte_prononce": "Souvent, ils sont trop serrés, ou ils manquent de lumière. Éclaircis un peu, et allège l'ombrière.",
+ "substitutions": [],
+ "duree_ms": 6248,
+ "reperes": [
+  {
+   "texte": "Souvent",
+   "debut_ms": 0,
+   "duree_ms": 546
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 592,
+   "duree_ms": 163
+  },
+  {
+   "texte": "sont",
+   "debut_ms": 778,
+   "duree_ms": 151
+  },
+  {
+   "texte": "trop",
+   "debut_ms": 952,
+   "duree_ms": 139
+  },
+  {
+   "texte": "serrés",
+   "debut_ms": 1115,
+   "duree_ms": 487
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1834,
+   "duree_ms": 105
+  },
+  {
+   "texte": "ils",
+   "debut_ms": 1974,
+   "duree_ms": 104
+  },
+  {
+   "texte": "manquent",
+   "debut_ms": 2101,
+   "duree_ms": 244
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2368,
+   "duree_ms": 70
+  },
+  {
+   "texte": "lumière",
+   "debut_ms": 2473,
+   "duree_ms": 604
+  },
+  {
+   "texte": "Éclaircis",
+   "debut_ms": 3262,
+   "duree_ms": 534
+  },
+  {
+   "texte": "un",
+   "debut_ms": 3831,
+   "duree_ms": 58
+  },
+  {
+   "texte": "peu",
+   "debut_ms": 3947,
+   "duree_ms": 302
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4435,
+   "duree_ms": 139
+  },
+  {
+   "texte": "allège",
+   "debut_ms": 4621,
+   "duree_ms": 278
+  },
+  {
+   "texte": "l'ombrière",
+   "debut_ms": 4923,
+   "duree_ms": 975
+  }
+ ]
+}

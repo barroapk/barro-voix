@@ -1,0 +1,42 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q1-e2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Quel endroit choisir pour son jardin ?",
+ "texte_prononce": "Quel endroit choisir pour son jardin ?",
+ "substitutions": [],
+ "duree_ms": 2161,
+ "reperes": [
+  {
+   "texte": "Quel",
+   "debut_ms": 0,
+   "duree_ms": 197
+  },
+  {
+   "texte": "endroit",
+   "debut_ms": 255,
+   "duree_ms": 233
+  },
+  {
+   "texte": "choisir",
+   "debut_ms": 511,
+   "duree_ms": 337
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 894,
+   "duree_ms": 116
+  },
+  {
+   "texte": "son",
+   "debut_ms": 1045,
+   "duree_ms": 116
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 1219,
+   "duree_ms": 314
+  }
+ ]
+}

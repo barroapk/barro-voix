@@ -1,0 +1,57 @@
+{
+ "scene": "maraichage-scene-0101-quiz",
+ "segment": "q3-x2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Choisis ceux que les gens achètent tous les jours.",
+ "texte_prononce": "Choisis ceux que les gens achètent tous les jours.",
+ "substitutions": [],
+ "duree_ms": 3694,
+ "reperes": [
+  {
+   "texte": "Choisis",
+   "debut_ms": 0,
+   "duree_ms": 499
+  },
+  {
+   "texte": "ceux",
+   "debut_ms": 546,
+   "duree_ms": 220
+  },
+  {
+   "texte": "que",
+   "debut_ms": 824,
+   "duree_ms": 105
+  },
+  {
+   "texte": "les",
+   "debut_ms": 964,
+   "duree_ms": 116
+  },
+  {
+   "texte": "gens",
+   "debut_ms": 1115,
+   "duree_ms": 301
+  },
+  {
+   "texte": "achètent",
+   "debut_ms": 1602,
+   "duree_ms": 592
+  },
+  {
+   "texte": "tous",
+   "debut_ms": 2357,
+   "duree_ms": 186
+  },
+  {
+   "texte": "les",
+   "debut_ms": 2566,
+   "duree_ms": 93
+  },
+  {
+   "texte": "jours",
+   "debut_ms": 2694,
+   "duree_ms": 650
+  }
+ ]
+}

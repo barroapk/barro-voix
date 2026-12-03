@@ -1,0 +1,162 @@
+{
+ "scene": "maraichage-scene-0105",
+ "segment": "v1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Bonjour ! La tomate, le chou et l'oignon ne se sèment pas directement au jardin. Ils naissent d'abord dans la pépinière, un petit coin protégé où l'on soigne les jeunes plants.",
+ "texte_prononce": "Bonjour ! La tomate, le chou et l'oignon ne se sèment pas directement au jardin. Ils naissent d'abord dans la pépinière, un petit coin protégé où l'on soigne les jeunes plants.",
+ "substitutions": [],
+ "duree_ms": 9220,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 0,
+   "duree_ms": 476
+  },
+  {
+   "texte": "La",
+   "debut_ms": 813,
+   "duree_ms": 104
+  },
+  {
+   "texte": "tomate",
+   "debut_ms": 975,
+   "duree_ms": 441
+  },
+  {
+   "texte": "le",
+   "debut_ms": 1463,
+   "duree_ms": 104
+  },
+  {
+   "texte": "chou",
+   "debut_ms": 1614,
+   "duree_ms": 162
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1834,
+   "duree_ms": 47
+  },
+  {
+   "texte": "l'oignon",
+   "debut_ms": 1904,
+   "duree_ms": 325
+  },
+  {
+   "texte": "ne",
+   "debut_ms": 2252,
+   "duree_ms": 82
+  },
+  {
+   "texte": "se",
+   "debut_ms": 2368,
+   "duree_ms": 105
+  },
+  {
+   "texte": "sèment",
+   "debut_ms": 2531,
+   "duree_ms": 209
+  },
+  {
+   "texte": "pas",
+   "debut_ms": 2775,
+   "duree_ms": 139
+  },
+  {
+   "texte": "directement",
+   "debut_ms": 2937,
+   "duree_ms": 569
+  },
+  {
+   "texte": "au",
+   "debut_ms": 3529,
+   "duree_ms": 47
+  },
+  {
+   "texte": "jardin",
+   "debut_ms": 3611,
+   "duree_ms": 418
+  },
+  {
+   "texte": "Ils",
+   "debut_ms": 4145,
+   "duree_ms": 139
+  },
+  {
+   "texte": "naissent",
+   "debut_ms": 4319,
+   "duree_ms": 244
+  },
+  {
+   "texte": "d'abord",
+   "debut_ms": 4679,
+   "duree_ms": 429
+  },
+  {
+   "texte": "dans",
+   "debut_ms": 5132,
+   "duree_ms": 127
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5283,
+   "duree_ms": 58
+  },
+  {
+   "texte": "pépinière",
+   "debut_ms": 5399,
+   "duree_ms": 685
+  },
+  {
+   "texte": "un",
+   "debut_ms": 6200,
+   "duree_ms": 81
+  },
+  {
+   "texte": "petit",
+   "debut_ms": 6339,
+   "duree_ms": 267
+  },
+  {
+   "texte": "coin",
+   "debut_ms": 6629,
+   "duree_ms": 174
+  },
+  {
+   "texte": "protégé",
+   "debut_ms": 6850,
+   "duree_ms": 511
+  },
+  {
+   "texte": "où",
+   "debut_ms": 7407,
+   "duree_ms": 81
+  },
+  {
+   "texte": "l'on",
+   "debut_ms": 7535,
+   "duree_ms": 104
+  },
+  {
+   "texte": "soigne",
+   "debut_ms": 7697,
+   "duree_ms": 302
+  },
+  {
+   "texte": "les",
+   "debut_ms": 8034,
+   "duree_ms": 93
+  },
+  {
+   "texte": "jeunes",
+   "debut_ms": 8162,
+   "duree_ms": 220
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 8406,
+   "duree_ms": 464
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "scene": "maraichage-scene-0102-quiz",
+ "segment": "q2-x2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une eau proche, c'est moins de fatigue et des légumes mieux arrosés.",
+ "texte_prononce": "Une eau proche, c'est moins de fatigue et des légumes mieux arrosés.",
+ "substitutions": [],
+ "duree_ms": 4205,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 244
+  },
+  {
+   "texte": "eau",
+   "debut_ms": 267,
+   "duree_ms": 151
+  },
+  {
+   "texte": "proche",
+   "debut_ms": 476,
+   "duree_ms": 464
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 987,
+   "duree_ms": 209
+  },
+  {
+   "texte": "moins",
+   "debut_ms": 1219,
+   "duree_ms": 209
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1463,
+   "duree_ms": 70
+  },
+  {
+   "texte": "fatigue",
+   "debut_ms": 1591,
+   "duree_ms": 418
+  },
+  {
+   "texte": "et",
+   "debut_ms": 2067,
+   "duree_ms": 92
+  },
+  {
+   "texte": "des",
+   "debut_ms": 2206,
+   "duree_ms": 93
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 2322,
+   "duree_ms": 406
+  },
+  {
+   "texte": "mieux",
+   "debut_ms": 2868,
+   "duree_ms": 278
+  },
+  {
+   "texte": "arrosés",
+   "debut_ms": 3228,
+   "duree_ms": 627
+  }
+ ]
+}

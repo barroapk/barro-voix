@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v7",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Elle enlève les cailloux et les racines d'herbes. Puis elle étale le compost, environ deux à trois kilos par mètre carré, et le mélange à la terre.",
+ "texte_prononce": "Elle enlève les cailloux et les racines d'herbes. Puis elle étale le compost, environ deux à trois kilos par mètre carré, et le mélange à la terre.",
+ "substitutions": [],
+ "duree_ms": 8245,
+ "reperes": [
+  {
+   "texte": "Elle",
+   "debut_ms": 0,
+   "duree_ms": 186
+  },
+  {
+   "texte": "enlève",
+   "debut_ms": 209,
+   "duree_ms": 279
+  },
+  {
+   "texte": "les",
+   "debut_ms": 511,
+   "duree_ms": 93
+  },
+  {
+   "texte": "cailloux",
+   "debut_ms": 627,
+   "duree_ms": 430
+  },
+  {
+   "texte": "et",
+   "debut_ms": 1173,
+   "duree_ms": 139
+  },
+  {
+   "texte": "les",
+   "debut_ms": 1347,
+   "duree_ms": 104
+  },
+  {
+   "texte": "racines",
+   "debut_ms": 1486,
+   "duree_ms": 383
+  },
+  {
+   "texte": "d'herbes",
+   "debut_ms": 1892,
+   "duree_ms": 407
+  },
+  {
+   "texte": "Puis",
+   "debut_ms": 2473,
+   "duree_ms": 186
+  },
+  {
+   "texte": "elle",
+   "debut_ms": 2682,
+   "duree_ms": 116
+  },
+  {
+   "texte": "étale",
+   "debut_ms": 2821,
+   "duree_ms": 244
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3088,
+   "duree_ms": 82
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 3216,
+   "duree_ms": 580
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 3913,
+   "duree_ms": 394
+  },
+  {
+   "texte": "deux",
+   "debut_ms": 4389,
+   "duree_ms": 174
+  },
+  {
+   "texte": "à",
+   "debut_ms": 4644,
+   "duree_ms": 58
+  },
+  {
+   "texte": "trois",
+   "debut_ms": 4783,
+   "duree_ms": 198
+  },
+  {
+   "texte": "kilos",
+   "debut_ms": 5004,
+   "duree_ms": 290
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5317,
+   "duree_ms": 140
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 5503,
+   "duree_ms": 267
+  },
+  {
+   "texte": "carré",
+   "debut_ms": 5817,
+   "duree_ms": 418
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6444,
+   "duree_ms": 104
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6583,
+   "duree_ms": 58
+  },
+  {
+   "texte": "mélange",
+   "debut_ms": 6699,
+   "duree_ms": 325
+  },
+  {
+   "texte": "à",
+   "debut_ms": 7047,
+   "duree_ms": 23
+  },
+  {
+   "texte": "la",
+   "debut_ms": 7117,
+   "duree_ms": 58
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 7245,
+   "duree_ms": 650
+  }
+ ]
+}

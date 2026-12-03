@@ -1,0 +1,127 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v12",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Avant la prochaine leçon, repique quelques plants le soir, et note la date. Dans la prochaine leçon, nous apprendrons à arroser sans gaspiller.",
+ "texte_prononce": "Avant la prochaine leçon, repique quelques plants le soir, et note la date. Dans la prochaine leçon, nous apprendrons à arroser sans gaspiller.",
+ "substitutions": [],
+ "duree_ms": 9920,
+ "reperes": [
+  {
+   "texte": "Avant",
+   "debut_ms": 0,
+   "duree_ms": 279
+  },
+  {
+   "texte": "la",
+   "debut_ms": 302,
+   "duree_ms": 58
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 406,
+   "duree_ms": 325
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 755,
+   "duree_ms": 418
+  },
+  {
+   "texte": "repique",
+   "debut_ms": 1498,
+   "duree_ms": 418
+  },
+  {
+   "texte": "quelques",
+   "debut_ms": 1950,
+   "duree_ms": 349
+  },
+  {
+   "texte": "plants",
+   "debut_ms": 2322,
+   "duree_ms": 232
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2577,
+   "duree_ms": 58
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 2682,
+   "duree_ms": 429
+  },
+  {
+   "texte": "et",
+   "debut_ms": 3135,
+   "duree_ms": 116
+  },
+  {
+   "texte": "note",
+   "debut_ms": 3309,
+   "duree_ms": 186
+  },
+  {
+   "texte": "la",
+   "debut_ms": 3529,
+   "duree_ms": 70
+  },
+  {
+   "texte": "date",
+   "debut_ms": 3657,
+   "duree_ms": 360
+  },
+  {
+   "texte": "Dans",
+   "debut_ms": 4168,
+   "duree_ms": 163
+  },
+  {
+   "texte": "la",
+   "debut_ms": 4354,
+   "duree_ms": 58
+  },
+  {
+   "texte": "prochaine",
+   "debut_ms": 4470,
+   "duree_ms": 337
+  },
+  {
+   "texte": "leçon",
+   "debut_ms": 4830,
+   "duree_ms": 394
+  },
+  {
+   "texte": "nous",
+   "debut_ms": 5271,
+   "duree_ms": 139
+  },
+  {
+   "texte": "apprendrons",
+   "debut_ms": 5468,
+   "duree_ms": 511
+  },
+  {
+   "texte": "à",
+   "debut_ms": 6014,
+   "duree_ms": 35
+  },
+  {
+   "texte": "arroser",
+   "debut_ms": 6072,
+   "duree_ms": 476
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 6618,
+   "duree_ms": 162
+  },
+  {
+   "texte": "gaspiller",
+   "debut_ms": 6803,
+   "duree_ms": 767
+  }
+ ]
+}

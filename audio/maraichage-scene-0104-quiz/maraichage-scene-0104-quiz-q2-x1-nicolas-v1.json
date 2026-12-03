@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q2-x1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une terre tassée devient dure comme une piste.",
+ "texte_prononce": "Une terre tassée devient dure comme une piste.",
+ "substitutions": [],
+ "duree_ms": 2720,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 197,
+   "duree_ms": 256
+  },
+  {
+   "texte": "tassée",
+   "debut_ms": 476,
+   "duree_ms": 418
+  },
+  {
+   "texte": "devient",
+   "debut_ms": 929,
+   "duree_ms": 360
+  },
+  {
+   "texte": "dure",
+   "debut_ms": 1312,
+   "duree_ms": 267
+  },
+  {
+   "texte": "comme",
+   "debut_ms": 1602,
+   "duree_ms": 209
+  },
+  {
+   "texte": "une",
+   "debut_ms": 1834,
+   "duree_ms": 82
+  },
+  {
+   "texte": "piste",
+   "debut_ms": 1939,
+   "duree_ms": 431
+  }
+ ]
+}

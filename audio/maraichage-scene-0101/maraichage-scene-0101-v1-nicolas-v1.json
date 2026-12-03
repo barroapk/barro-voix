@@ -1,0 +1,127 @@
+{
+ "scene": "maraichage-scene-0101",
+ "segment": "v1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Bonjour ! Aujourd'hui, tu commences un nouveau métier : le maraîchage. Le maraîchage, c'est cultiver des légumes pour les manger, et surtout pour les vendre.",
+ "texte_prononce": "Bonjour ! Aujourd'hui, tu commences un nouveau métier : le maraîchage. Le maraîchage, c'est cultiver des légumes pour les manger, et surtout pour les vendre.",
+ "substitutions": [],
+ "duree_ms": 8849,
+ "reperes": [
+  {
+   "texte": "Bonjour",
+   "debut_ms": 0,
+   "duree_ms": 488
+  },
+  {
+   "texte": "Aujourd'hui",
+   "debut_ms": 824,
+   "duree_ms": 488
+  },
+  {
+   "texte": "tu",
+   "debut_ms": 1335,
+   "duree_ms": 105
+  },
+  {
+   "texte": "commences",
+   "debut_ms": 1486,
+   "duree_ms": 325
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1834,
+   "duree_ms": 47
+  },
+  {
+   "texte": "nouveau",
+   "debut_ms": 1904,
+   "duree_ms": 209
+  },
+  {
+   "texte": "métier",
+   "debut_ms": 2148,
+   "duree_ms": 371
+  },
+  {
+   "texte": "le",
+   "debut_ms": 2810,
+   "duree_ms": 116
+  },
+  {
+   "texte": "maraîchage",
+   "debut_ms": 2984,
+   "duree_ms": 894
+  },
+  {
+   "texte": "Le",
+   "debut_ms": 4052,
+   "duree_ms": 116
+  },
+  {
+   "texte": "maraîchage",
+   "debut_ms": 4203,
+   "duree_ms": 685
+  },
+  {
+   "texte": "c'est",
+   "debut_ms": 5062,
+   "duree_ms": 197
+  },
+  {
+   "texte": "cultiver",
+   "debut_ms": 5283,
+   "duree_ms": 417
+  },
+  {
+   "texte": "des",
+   "debut_ms": 5735,
+   "duree_ms": 93
+  },
+  {
+   "texte": "légumes",
+   "debut_ms": 5851,
+   "duree_ms": 372
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6246,
+   "duree_ms": 116
+  },
+  {
+   "texte": "les",
+   "debut_ms": 6397,
+   "duree_ms": 81
+  },
+  {
+   "texte": "manger",
+   "debut_ms": 6513,
+   "duree_ms": 407
+  },
+  {
+   "texte": "et",
+   "debut_ms": 6966,
+   "duree_ms": 116
+  },
+  {
+   "texte": "surtout",
+   "debut_ms": 7117,
+   "duree_ms": 429
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 7663,
+   "duree_ms": 162
+  },
+  {
+   "texte": "les",
+   "debut_ms": 7860,
+   "duree_ms": 81
+  },
+  {
+   "texte": "vendre",
+   "debut_ms": 7964,
+   "duree_ms": 534
+  }
+ ]
+}

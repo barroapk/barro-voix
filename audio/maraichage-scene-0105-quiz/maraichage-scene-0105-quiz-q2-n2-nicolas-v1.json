@@ -1,0 +1,67 @@
+{
+ "scene": "maraichage-scene-0105-quiz",
+ "segment": "q2-n2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Sans terre, la graine sèche au soleil ou part avec l'eau.",
+ "texte_prononce": "Sans terre, la graine sèche au soleil ou part avec l'eau.",
+ "substitutions": [],
+ "duree_ms": 3554,
+ "reperes": [
+  {
+   "texte": "Sans",
+   "debut_ms": 0,
+   "duree_ms": 267
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 290,
+   "duree_ms": 302
+  },
+  {
+   "texte": "la",
+   "debut_ms": 627,
+   "duree_ms": 70
+  },
+  {
+   "texte": "graine",
+   "debut_ms": 755,
+   "duree_ms": 232
+  },
+  {
+   "texte": "sèche",
+   "debut_ms": 1022,
+   "duree_ms": 302
+  },
+  {
+   "texte": "au",
+   "debut_ms": 1358,
+   "duree_ms": 105
+  },
+  {
+   "texte": "soleil",
+   "debut_ms": 1509,
+   "duree_ms": 360
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 1962,
+   "duree_ms": 151
+  },
+  {
+   "texte": "part",
+   "debut_ms": 2159,
+   "duree_ms": 209
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2392,
+   "duree_ms": 232
+  },
+  {
+   "texte": "l'eau",
+   "debut_ms": 2705,
+   "duree_ms": 499
+  }
+ ]
+}

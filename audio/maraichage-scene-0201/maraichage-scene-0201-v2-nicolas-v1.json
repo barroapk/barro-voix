@@ -1,0 +1,147 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Repique le soir, à la fraîche. Sors chaque plant avec sa motte de terre, en le tenant par les feuilles, jamais par la tige, qui est fragile.",
+ "texte_prononce": "Repique le soir, à la fraîche. Sors chaque plant avec sa motte de terre, en le tenant par les feuilles, jamais par la tige, qui est fragile.",
+ "substitutions": [],
+ "duree_ms": 7223,
+ "reperes": [
+  {
+   "texte": "Repique",
+   "debut_ms": 0,
+   "duree_ms": 325
+  },
+  {
+   "texte": "le",
+   "debut_ms": 348,
+   "duree_ms": 58
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 441,
+   "duree_ms": 348
+  },
+  {
+   "texte": "à",
+   "debut_ms": 848,
+   "duree_ms": 34
+  },
+  {
+   "texte": "la",
+   "debut_ms": 964,
+   "duree_ms": 58
+  },
+  {
+   "texte": "fraîche",
+   "debut_ms": 1080,
+   "duree_ms": 383
+  },
+  {
+   "texte": "Sors",
+   "debut_ms": 1637,
+   "duree_ms": 221
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 1881,
+   "duree_ms": 220
+  },
+  {
+   "texte": "plant",
+   "debut_ms": 2125,
+   "duree_ms": 209
+  },
+  {
+   "texte": "avec",
+   "debut_ms": 2357,
+   "duree_ms": 174
+  },
+  {
+   "texte": "sa",
+   "debut_ms": 2577,
+   "duree_ms": 58
+  },
+  {
+   "texte": "motte",
+   "debut_ms": 2682,
+   "duree_ms": 174
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2879,
+   "duree_ms": 93
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 3030,
+   "duree_ms": 372
+  },
+  {
+   "texte": "en",
+   "debut_ms": 3471,
+   "duree_ms": 93
+  },
+  {
+   "texte": "le",
+   "debut_ms": 3611,
+   "duree_ms": 58
+  },
+  {
+   "texte": "tenant",
+   "debut_ms": 3715,
+   "duree_ms": 360
+  },
+  {
+   "texte": "par",
+   "debut_ms": 4110,
+   "duree_ms": 128
+  },
+  {
+   "texte": "les",
+   "debut_ms": 4272,
+   "duree_ms": 93
+  },
+  {
+   "texte": "feuilles",
+   "debut_ms": 4400,
+   "duree_ms": 372
+  },
+  {
+   "texte": "jamais",
+   "debut_ms": 4888,
+   "duree_ms": 255
+  },
+  {
+   "texte": "par",
+   "debut_ms": 5166,
+   "duree_ms": 117
+  },
+  {
+   "texte": "la",
+   "debut_ms": 5306,
+   "duree_ms": 69
+  },
+  {
+   "texte": "tige",
+   "debut_ms": 5422,
+   "duree_ms": 395
+  },
+  {
+   "texte": "qui",
+   "debut_ms": 6060,
+   "duree_ms": 117
+  },
+  {
+   "texte": "est",
+   "debut_ms": 6200,
+   "duree_ms": 69
+  },
+  {
+   "texte": "fragile",
+   "debut_ms": 6293,
+   "duree_ms": 580
+  }
+ ]
+}

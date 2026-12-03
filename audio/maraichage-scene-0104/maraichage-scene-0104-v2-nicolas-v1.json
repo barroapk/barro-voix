@@ -1,0 +1,112 @@
+{
+ "scene": "maraichage-scene-0104",
+ "segment": "v2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une planche fait environ un mètre de large. Ainsi, de chaque côté, ta main atteint le milieu, sans marcher dessus.",
+ "texte_prononce": "Une planche fait environ un mètre de large. Ainsi, de chaque côté, ta main atteint le milieu, sans marcher dessus.",
+ "substitutions": [],
+ "duree_ms": 6434,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 197
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 221,
+   "duree_ms": 278
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 522,
+   "duree_ms": 105
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 685,
+   "duree_ms": 313
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1057,
+   "duree_ms": 58
+  },
+  {
+   "texte": "mètre",
+   "debut_ms": 1149,
+   "duree_ms": 256
+  },
+  {
+   "texte": "de",
+   "debut_ms": 1451,
+   "duree_ms": 70
+  },
+  {
+   "texte": "large",
+   "debut_ms": 1567,
+   "duree_ms": 430
+  },
+  {
+   "texte": "Ainsi",
+   "debut_ms": 2206,
+   "duree_ms": 406
+  },
+  {
+   "texte": "de",
+   "debut_ms": 2635,
+   "duree_ms": 82
+  },
+  {
+   "texte": "chaque",
+   "debut_ms": 2752,
+   "duree_ms": 232
+  },
+  {
+   "texte": "côté",
+   "debut_ms": 3007,
+   "duree_ms": 453
+  },
+  {
+   "texte": "ta",
+   "debut_ms": 3576,
+   "duree_ms": 128
+  },
+  {
+   "texte": "main",
+   "debut_ms": 3773,
+   "duree_ms": 116
+  },
+  {
+   "texte": "atteint",
+   "debut_ms": 3924,
+   "duree_ms": 256
+  },
+  {
+   "texte": "le",
+   "debut_ms": 4203,
+   "duree_ms": 58
+  },
+  {
+   "texte": "milieu",
+   "debut_ms": 4319,
+   "duree_ms": 476
+  },
+  {
+   "texte": "sans",
+   "debut_ms": 5004,
+   "duree_ms": 151
+  },
+  {
+   "texte": "marcher",
+   "debut_ms": 5178,
+   "duree_ms": 267
+  },
+  {
+   "texte": "dessus",
+   "debut_ms": 5480,
+   "duree_ms": 604
+  }
+ ]
+}

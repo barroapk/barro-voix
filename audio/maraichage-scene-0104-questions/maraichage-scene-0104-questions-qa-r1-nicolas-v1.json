@@ -1,0 +1,122 @@
+{
+ "scene": "maraichage-scene-0104-questions",
+ "segment": "qa-r1",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une daba ou une bêche pour retourner la terre, un râteau pour niveler, et un arrosoir. Une brouette aide pour le compost.",
+ "texte_prononce": "Une daba ou une bêche pour retourner la terre, un râteau pour niveler, et un arrosoir. Une brouette aide pour le compost.",
+ "substitutions": [],
+ "duree_ms": 7688,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 232
+  },
+  {
+   "texte": "daba",
+   "debut_ms": 255,
+   "duree_ms": 430
+  },
+  {
+   "texte": "ou",
+   "debut_ms": 766,
+   "duree_ms": 128
+  },
+  {
+   "texte": "une",
+   "debut_ms": 952,
+   "duree_ms": 93
+  },
+  {
+   "texte": "bêche",
+   "debut_ms": 1068,
+   "duree_ms": 325
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 1440,
+   "duree_ms": 197
+  },
+  {
+   "texte": "retourner",
+   "debut_ms": 1660,
+   "duree_ms": 360
+  },
+  {
+   "texte": "la",
+   "debut_ms": 2043,
+   "duree_ms": 58
+  },
+  {
+   "texte": "terre",
+   "debut_ms": 2183,
+   "duree_ms": 429
+  },
+  {
+   "texte": "un",
+   "debut_ms": 2752,
+   "duree_ms": 58
+  },
+  {
+   "texte": "râteau",
+   "debut_ms": 2891,
+   "duree_ms": 337
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 3274,
+   "duree_ms": 139
+  },
+  {
+   "texte": "niveler",
+   "debut_ms": 3471,
+   "duree_ms": 430
+  },
+  {
+   "texte": "et",
+   "debut_ms": 4087,
+   "duree_ms": 139
+  },
+  {
+   "texte": "un",
+   "debut_ms": 4307,
+   "duree_ms": 70
+  },
+  {
+   "texte": "arrosoir",
+   "debut_ms": 4435,
+   "duree_ms": 662
+  },
+  {
+   "texte": "Une",
+   "debut_ms": 5259,
+   "duree_ms": 174
+  },
+  {
+   "texte": "brouette",
+   "debut_ms": 5457,
+   "duree_ms": 511
+  },
+  {
+   "texte": "aide",
+   "debut_ms": 6026,
+   "duree_ms": 220
+  },
+  {
+   "texte": "pour",
+   "debut_ms": 6269,
+   "duree_ms": 116
+  },
+  {
+   "texte": "le",
+   "debut_ms": 6432,
+   "duree_ms": 58
+  },
+  {
+   "texte": "compost",
+   "debut_ms": 6525,
+   "duree_ms": 813
+  }
+ ]
+}

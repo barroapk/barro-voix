@@ -1,0 +1,52 @@
+{
+ "scene": "maraichage-scene-0104-quiz",
+ "segment": "q1-e2",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Une planche de culture fait environ quelle largeur ?",
+ "texte_prononce": "Une planche de culture fait environ quelle largeur ?",
+ "substitutions": [],
+ "duree_ms": 3044,
+ "reperes": [
+  {
+   "texte": "Une",
+   "debut_ms": 0,
+   "duree_ms": 174
+  },
+  {
+   "texte": "planche",
+   "debut_ms": 197,
+   "duree_ms": 279
+  },
+  {
+   "texte": "de",
+   "debut_ms": 499,
+   "duree_ms": 58
+  },
+  {
+   "texte": "culture",
+   "debut_ms": 604,
+   "duree_ms": 487
+  },
+  {
+   "texte": "fait",
+   "debut_ms": 1126,
+   "duree_ms": 128
+  },
+  {
+   "texte": "environ",
+   "debut_ms": 1324,
+   "duree_ms": 301
+  },
+  {
+   "texte": "quelle",
+   "debut_ms": 1683,
+   "duree_ms": 186
+  },
+  {
+   "texte": "largeur",
+   "debut_ms": 1892,
+   "duree_ms": 476
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "scene": "maraichage-scene-0201",
+ "segment": "v6",
+ "voix": "nicolas",
+ "version": 1,
+ "texte_affiche": "Regarde Awa repiquer ses tomates, un soir.",
+ "texte_prononce": "Regarde Awa repiquer ses tomates, un soir.",
+ "substitutions": [],
+ "duree_ms": 2626,
+ "reperes": [
+  {
+   "texte": "Regarde",
+   "debut_ms": 0,
+   "duree_ms": 383
+  },
+  {
+   "texte": "Awa",
+   "debut_ms": 406,
+   "duree_ms": 151
+  },
+  {
+   "texte": "repiquer",
+   "debut_ms": 615,
+   "duree_ms": 360
+  },
+  {
+   "texte": "ses",
+   "debut_ms": 1010,
+   "duree_ms": 93
+  },
+  {
+   "texte": "tomates",
+   "debut_ms": 1138,
+   "duree_ms": 383
+  },
+  {
+   "texte": "un",
+   "debut_ms": 1556,
+   "duree_ms": 93
+  },
+  {
+   "texte": "soir",
+   "debut_ms": 1707,
+   "duree_ms": 569
+  }
+ ]
+}
